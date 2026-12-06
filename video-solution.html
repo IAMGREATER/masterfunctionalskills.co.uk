@@ -4303,7 +4303,7 @@
             html += `
               <div class="playlist-item-card" id="playlist-card-${w.id}" data-category="${w.category}" style="${isHidden ? 'display:none;' : ''}" onclick="window.MFS_STATION.load('${w.id}', true, true)">
                 <div class="playlist-thumb-box">
-                  <img src="${posterSrc}" alt="" class="playlist-thumb-img" onerror="this.src='videos/thumbnail_numbers_and_place_value.png';">
+                  <img src="${posterSrc}" alt="" class="playlist-thumb-img" onerror="this.src='videos/thumbnail_numbers_and_place_value.png';" loading="lazy">
                   <span class="playlist-thumb-duration">${w.duration}</span>
                 </div>
                 <div class="playlist-info">

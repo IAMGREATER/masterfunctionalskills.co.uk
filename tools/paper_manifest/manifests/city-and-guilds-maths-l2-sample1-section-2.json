@@ -1,0 +1,136 @@
+{
+  "id": "city-and-guilds-maths-l2-sample1-section-2",
+  "board": "City & Guilds",
+  "subject": "maths",
+  "level": 2,
+  "series": "Sample Paper 1",
+  "section": "SECTION 2 - Calculator Permitted",
+  "source": "original board PDF",
+  "source_pdf": "assets/downloads/past-papers/city-and-guilds/papers/4748-functional-skills-mathematics-l2-sample-2-calculator-paper-w-pdf.ashx.pdf",
+  "exam_duration_min": 80,
+  "video_duration_sec": 775,
+  "total_marks": 45,
+  "status": "draft",
+  "questions": [
+    {
+      "label": "Q1",
+      "page": 3,
+      "marks": 1,
+      "question_box": null,
+      "answer_box": null,
+      "time_budget_sec": 27
+    },
+    {
+      "label": "Q2",
+      "page": 3,
+      "marks": 1,
+      "question_box": null,
+      "answer_box": null,
+      "time_budget_sec": 27
+    },
+    {
+      "label": "Q3",
+      "page": 3,
+      "marks": 1,
+      "question_box": null,
+      "answer_box": null,
+      "time_budget_sec": 27
+    },
+    {
+      "label": "Q4",
+      "page": 4,
+      "marks": 1,
+      "question_box": null,
+      "answer_box": null,
+      "time_budget_sec": 27
+    },
+    {
+      "label": "Q5",
+      "page": 4,
+      "marks": 1,
+      "question_box": null,
+      "answer_box": null,
+      "time_budget_sec": 27
+    },
+    {
+      "label": "Q6",
+      "page": 5,
+      "marks": 1,
+      "question_box": null,
+      "answer_box": null,
+      "time_budget_sec": 27
+    },
+    {
+      "label": "Q7",
+      "page": 6,
+      "marks": 3,
+      "question_box": null,
+      "answer_box": null,
+      "time_budget_sec": 48
+    },
+    {
+      "label": "Q8",
+      "page": 7,
+      "marks": 4,
+      "question_box": null,
+      "answer_box": null,
+      "time_budget_sec": 59
+    },
+    {
+      "label": "Q9",
+      "page": 8,
+      "marks": 4,
+      "question_box": null,
+      "answer_box": null,
+      "time_budget_sec": 59
+    },
+    {
+      "label": "Q10",
+      "page": 10,
+      "marks": 4,
+      "question_box": null,
+      "answer_box": null,
+      "time_budget_sec": 59
+    },
+    {
+      "label": "Q11",
+      "page": 11,
+      "marks": 4,
+      "question_box": null,
+      "answer_box": null,
+      "time_budget_sec": 59
+    },
+    {
+      "label": "Q12",
+      "page": 12,
+      "marks": 4,
+      "question_box": null,
+      "answer_box": null,
+      "time_budget_sec": 59
+    },
+    {
+      "label": "Q13",
+      "page": 13,
+      "marks": 5,
+      "question_box": null,
+      "answer_box": null,
+      "time_budget_sec": 69
+    },
+    {
+      "label": "Q14",
+      "page": 14,
+      "marks": 5,
+      "question_box": null,
+      "answer_box": null,
+      "time_budget_sec": 69
+    },
+    {
+      "label": "Q15",
+      "page": 15,
+      "marks": 6,
+      "question_box": null,
+      "answer_box": null,
+      "time_budget_sec": 78
+    }
+  ]
+}

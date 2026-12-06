@@ -1,0 +1,112 @@
+{
+  "id": "edexcel-maths-l2-past-paper-10-section-b",
+  "board": "Edexcel",
+  "subject": "maths",
+  "level": 2,
+  "series": "Past Paper 10",
+  "section": "Section B (Calculator)",
+  "source": "MFS re-creation of Pearson paper",
+  "source_pdf": "assets/downloads/past-papers/edexcel/papers/FS_Maths_Level_2_Past_Paper_10.pdf",
+  "exam_duration_min": 80,
+  "video_duration_sec": 1139,
+  "total_marks": 48,
+  "status": "draft",
+  "questions": [
+    {
+      "label": "Q1",
+      "page": null,
+      "marks": 3,
+      "question_box": null,
+      "answer_box": null,
+      "time_budget_sec": 72
+    },
+    {
+      "label": "Q2",
+      "page": 10,
+      "marks": 3,
+      "question_box": null,
+      "answer_box": null,
+      "time_budget_sec": 72
+    },
+    {
+      "label": "Q3",
+      "page": 11,
+      "marks": 4,
+      "question_box": null,
+      "answer_box": null,
+      "time_budget_sec": 88
+    },
+    {
+      "label": "Q4",
+      "page": 12,
+      "marks": 3,
+      "question_box": null,
+      "answer_box": null,
+      "time_budget_sec": 72
+    },
+    {
+      "label": "Q5",
+      "page": 13,
+      "marks": 5,
+      "question_box": null,
+      "answer_box": null,
+      "time_budget_sec": 104
+    },
+    {
+      "label": "Q6",
+      "page": 14,
+      "marks": 3,
+      "question_box": null,
+      "answer_box": null,
+      "time_budget_sec": 72
+    },
+    {
+      "label": "Q7",
+      "page": 15,
+      "marks": 4,
+      "question_box": null,
+      "answer_box": null,
+      "time_budget_sec": 88
+    },
+    {
+      "label": "Q8",
+      "page": 16,
+      "marks": 6,
+      "question_box": null,
+      "answer_box": null,
+      "time_budget_sec": 120
+    },
+    {
+      "label": "Q9",
+      "page": 17,
+      "marks": 3,
+      "question_box": null,
+      "answer_box": null,
+      "time_budget_sec": 72
+    },
+    {
+      "label": "Q10",
+      "page": 14,
+      "marks": 3,
+      "question_box": null,
+      "answer_box": null,
+      "time_budget_sec": 72
+    },
+    {
+      "label": "Q11",
+      "page": 19,
+      "marks": 5,
+      "question_box": null,
+      "answer_box": null,
+      "time_budget_sec": 104
+    },
+    {
+      "label": "Q12",
+      "page": 20,
+      "marks": 6,
+      "question_box": null,
+      "answer_box": null,
+      "time_budget_sec": 123
+    }
+  ]
+}

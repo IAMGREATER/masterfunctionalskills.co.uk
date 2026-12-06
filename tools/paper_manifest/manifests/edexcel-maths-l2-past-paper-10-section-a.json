@@ -1,0 +1,48 @@
+{
+  "id": "edexcel-maths-l2-past-paper-10-section-a",
+  "board": "Edexcel",
+  "subject": "maths",
+  "level": 2,
+  "series": "Past Paper 10",
+  "section": "Section A (Non-Calculator)",
+  "source": "MFS re-creation of Pearson paper",
+  "source_pdf": "assets/downloads/past-papers/edexcel/papers/FS_Maths_Level_2_Past_Paper_10.pdf",
+  "exam_duration_min": 25,
+  "video_duration_sec": 808,
+  "total_marks": 16,
+  "status": "draft",
+  "questions": [
+    {
+      "label": "Q1",
+      "page": 3,
+      "marks": 3,
+      "question_box": null,
+      "answer_box": null,
+      "time_budget_sec": 154
+    },
+    {
+      "label": "Q2",
+      "page": 4,
+      "marks": 3,
+      "question_box": null,
+      "answer_box": null,
+      "time_budget_sec": 154
+    },
+    {
+      "label": "Q3",
+      "page": 3,
+      "marks": 4,
+      "question_box": null,
+      "answer_box": null,
+      "time_budget_sec": 188
+    },
+    {
+      "label": "Q4",
+      "page": 4,
+      "marks": 6,
+      "question_box": null,
+      "answer_box": null,
+      "time_budget_sec": 255
+    }
+  ]
+}

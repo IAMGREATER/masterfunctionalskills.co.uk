@@ -1,6 +1,7 @@
 {
   "version": "2026-11-20-v1",
   "byYtId": {
+    "kXG-hXP53Bg": "ncfe-english-l2-writing",
     "glg4XJU6dVg": "dfs-spreadsheet-formatting-charts-if-logic",
     "C60EI5sFyqU": "dfs-file-hierarchies-search-cloud-backups",
     "Re2-34Nk_JQ": "dfs-accessibility-troubleshooting-software",
@@ -131,6 +132,139 @@
     "8CZk4y8KY14": "open-awards-english-l2-writing-sam"
   },
   "videos": {
+    "ncfe-english-l2-writing": {
+      "id": "ncfe-english-l2-writing",
+      "ytId": "kXG-hXP53Bg",
+      "mode": "mock",
+      "title": "NCFE English L2 Practice Paper • Writing",
+      "tutor": "Subi",
+      "subject": "english",
+      "chapters": [
+        {
+          "start": 0,
+          "label": "Intro & Goals"
+        },
+        {
+          "start": 16,
+          "label": "Activity 1 prompt"
+        },
+        {
+          "start": 40,
+          "label": "Report plan"
+        },
+        {
+          "start": 68,
+          "label": "Model: title and opening"
+        },
+        {
+          "start": 91,
+          "label": "Model: the three groups"
+        },
+        {
+          "start": 115,
+          "label": "Model: colon and tiers"
+        },
+        {
+          "start": 148,
+          "label": "Model: the close"
+        },
+        {
+          "start": 166,
+          "label": "Activity 2 prompt"
+        },
+        {
+          "start": 188,
+          "label": "Article plan"
+        },
+        {
+          "start": 209,
+          "label": "Model: headline and opening"
+        },
+        {
+          "start": 226,
+          "label": "Model: benefits"
+        },
+        {
+          "start": 239,
+          "label": "Model: drawbacks"
+        },
+        {
+          "start": 258,
+          "label": "Model: view and close"
+        },
+        {
+          "start": 276,
+          "label": "Summary"
+        }
+      ],
+      "checks": [
+        {
+          "id": "q1",
+          "stage": "Report",
+          "archetype": "Report layout",
+          "question": "Where does the report title go, and what sits under it?",
+          "options": [
+            "A neutral title, then a To / From / Date line",
+            "Dear Sir, then the date",
+            "A greeting, then bullet points"
+          ],
+          "correct": 0,
+          "why": "A report opens with a neutral title and a memo-style To / From / Date line, not a letter greeting."
+        },
+        {
+          "id": "q2",
+          "stage": "Report",
+          "archetype": "Stakeholders",
+          "question": "Which three groups must the report name?",
+          "options": [
+            "Staff, visitors and local residents",
+            "Staff and managers",
+            "Customers and suppliers"
+          ],
+          "correct": 0,
+          "why": "The prompt names staff, visitors and people in the local area, so each needs its own line."
+        },
+        {
+          "id": "q3",
+          "stage": "Report",
+          "archetype": "Colon and list",
+          "question": "What follows the colon in Section 3?",
+          "options": [
+            "Four tiers that add up to the whole car park",
+            "A single sentence",
+            "A new heading"
+          ],
+          "correct": 0,
+          "why": "The colon introduces a parallel list of tiers: six, eight, twelve and twelve bays."
+        },
+        {
+          "id": "q4",
+          "stage": "Article",
+          "archetype": "Balance",
+          "question": "What word moves the article from benefits to drawbacks?",
+          "options": [
+            "Nevertheless",
+            "Therefore",
+            "Firstly"
+          ],
+          "correct": 0,
+          "why": "Nevertheless signals the pivot to costs while keeping the piece balanced."
+        },
+        {
+          "id": "q5",
+          "stage": "Article",
+          "archetype": "Stance",
+          "question": "How does the model state its own view?",
+          "options": [
+            "In my view, then the claim and a practical fix",
+            "By asking a question only",
+            "By repeating the prompt"
+          ],
+          "correct": 0,
+          "why": "A clear stance plus a fix answers the second bullet of the prompt."
+        }
+      ]
+    },
     "dfs-spreadsheet-formatting-charts-if-logic": {
       "id": "dfs-spreadsheet-formatting-charts-if-logic",
       "ytId": "glg4XJU6dVg",

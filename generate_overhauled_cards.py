@@ -866,25 +866,118 @@ def validate_svgs():
 
 
 def apply_tight_viewboxes():
-    """Tighten SVG viewBoxes to remove dead outer whitespace so diagrams and examples
-    fill the maximum possible space without altering internal layouts, fonts or coordinates."""
+    """Make every card diagram scale to fit its container without cropping or spilling.
+
+    Previously this cropped each SVG's viewBox to a tight bounding box, which cut off
+    long text lines and zoomed content in (making diagrams look too big). We now keep
+    the natural authored viewBox (0 0 460 {height}), force
+    `preserveAspectRatio="xMidYMid meet"`, and widen the viewBox (never shrink it) if
+    the actual content extends beyond it, so nothing is ever clipped."""
     import re
-    path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "assets", "data", "card_viewboxes.json")
-    if not os.path.exists(path):
-        print("! card_viewboxes.json not found, skipping viewBox tightening")
-        return
-    with open(path, "r", encoding="utf-8") as f:
-        boxes = json.load(f)
     applied = 0
+    widened = 0
     for card in OVERHAULED_CARDS:
-        cid = card.get("id")
-        if cid in boxes and boxes[cid]:
-            b = boxes[cid]
-            bx, by, bw, bh = b["x"], b["y"], b["w"], b["h"]
-            new_vb = f'viewBox="{bx} {by} {bw} {bh}"'
-            card["svg_html"] = re.sub(r'viewBox="[^"]+"', new_vb, card["svg_html"])
+        svg = card.get("svg_html", "")
+        if not svg:
+            continue
+        if "preserveAspectRatio" not in svg:
+            svg = svg.replace("<svg ", '<svg preserveAspectRatio="xMidYMid meet" ', 1)
             applied += 1
-    print(f"✓ Maximized {applied}/{len(OVERHAULED_CARDS)} diagrams and examples to fill full container space!")
+
+        # Compute the real content bounding box (transform-aware) and widen the
+        # viewBox to fit it if necessary (with a little breathing room).
+        try:
+            root = ET.fromstring(svg)
+        except Exception:
+            card["svg_html"] = svg
+            continue
+
+        vb = root.get("viewBox")
+        if not vb:
+            card["svg_html"] = svg
+            continue
+        vx, vy, vw, vh = [float(x) for x in vb.split()]
+
+        def _tf(t):
+            if not t:
+                return (1.0, 1.0, 0.0, 0.0)
+            t = t.strip()
+            m = re.match(r"translate\(([-\d.]+)[ ,]+([-\d.]+)\)\s*$", t)
+            if m:
+                return (1.0, 1.0, float(m.group(1)), float(m.group(2)))
+            m = re.match(r"translate\(([-\d.]+)\)\s*$", t)
+            if m:
+                return (1.0, 1.0, float(m.group(1)), 0.0)
+            m = re.match(r"scale\(([-\d.]+)\)\s*$", t)
+            if m:
+                return (float(m.group(1)), float(m.group(1)), 0.0, 0.0)
+            return None
+
+        minx = miny = 1e9
+        maxx = maxy = -1e9
+
+        def walk(el, tf):
+            nonlocal minx, miny, maxx, maxy
+            cur = _tf(el.get("transform"))
+            if cur is None:
+                cur = (1.0, 1.0, 0.0, 0.0)
+            sx, sy = tf[0] * cur[0], tf[1] * cur[1]
+            tx, ty = tf[2] * cur[0] + cur[2], tf[3] * cur[1] + cur[3]
+            ntf = (sx, sy, tx, ty)
+            tag = el.tag.split("}")[-1]
+            pts = []
+            if tag == "rect":
+                x = float(el.get("x", 0)); y = float(el.get("y", 0))
+                w = float(el.get("width", 0)); h = float(el.get("height", 0))
+                pts = [(x, y), (x + w, y + h)]
+            elif tag == "circle":
+                cx = float(el.get("cx", 0)); cy = float(el.get("cy", 0)); r = float(el.get("r", 0))
+                pts = [(cx - r, cy - r), (cx + r, cy + r)]
+            elif tag == "ellipse":
+                cx = float(el.get("cx", 0)); cy = float(el.get("cy", 0))
+                rx = float(el.get("rx", 0)); ry = float(el.get("ry", 0))
+                pts = [(cx - rx, cy - ry), (cx + rx, cy + ry)]
+            elif tag in ("polygon", "polyline"):
+                pts = [(float(a), float(b)) for a, b in re.findall(r"([-\d.]+)[ ,]+([-\d.]+)", el.get("points", ""))]
+            elif tag == "line":
+                pts = [(float(el.get("x1", 0)), float(el.get("y1", 0))),
+                       (float(el.get("x2", 0)), float(el.get("y2", 0)))]
+            elif tag == "text":
+                x = float(el.get("x", 0)); y = float(el.get("y", 0))
+                fs = float(el.get("font-size", 12)); txt = "".join(el.itertext())
+                anchor = el.get("text-anchor", "start")
+                w = len(txt) * fs * 0.62
+                if anchor == "middle":
+                    x -= w / 2
+                elif anchor == "end":
+                    x -= w
+                pts = [(x, y - fs), (x + w, y)]
+            for px, py in pts:
+                X = px * sx + tx; Y = py * sy + ty
+                minx = min(minx, X); maxx = max(maxx, X)
+                miny = min(miny, Y); maxy = max(maxy, Y)
+            for ch in el:
+                walk(ch, ntf)
+
+        for ch in root:
+            walk(ch, (1.0, 1.0, 0.0, 0.0))
+
+        if minx == 1e9:
+            card["svg_html"] = svg
+            continue
+
+        pad = 6.0
+        need_widen = minx < vx or maxx > vx + vw or miny < vy or maxy > vy + vh
+        if need_widen:
+            nx = min(vx, minx) - pad
+            ny = min(vy, miny) - pad
+            nw = max(vx + vw, maxx) - nx + pad
+            nh = max(vy + vh, maxy) - ny + pad
+            new_vb = f'viewBox="{round(nx)} {round(ny)} {round(nw)} {round(nh)}"'
+            svg = re.sub(r'viewBox="[^"]+"', new_vb, svg, count=1)
+            widened += 1
+        card["svg_html"] = svg
+    print(f"✓ Scale-to-fit set on {applied}/{len(OVERHAULED_CARDS)} diagrams; widened {widened} viewBoxes to prevent clipping.")
 
 
 def generate_js():

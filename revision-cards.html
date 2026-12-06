@@ -2100,8 +2100,11 @@
         </ul>
       </nav>
 
-      <!-- 8. BOOK EXAM ACTION BUTTON -->
+      <!-- 8. MEMBERSHIP / LOGIN + BOOK EXAM ACTION BUTTONS -->
       <div class="mfs-nav-actions">
+        <a href="membership.html" class="btn-nav-membership" style="display:inline-flex; align-items:center; gap:6px; font-weight:800; text-decoration:none; padding:8px 14px; border-radius:8px; background:rgba(5,150,105,0.12); color:#065f46; border:1px solid rgba(5,150,105,0.35); margin-right:8px;">
+          <i class="fa-solid fa-user"></i> <span class="mfs-membership-label">Membership</span>
+        </a>
         <a href="exams.html" class="btn-nav-exam">
           <i class="fa-solid fa-calendar-check"></i> Book Exam
         </a>
@@ -2513,6 +2516,7 @@
   <!-- DATA & LOGIC ENGINES -->
   <script src="assets/js/revision_cards_data.js?v=20261127v2"></script>
   <script src="assets/js/mfs-tint.js?v=20261120v12"></script>
+  <script src="assets/js/mfs-membership.js?v=20261206v1"></script>
 
   <script>
     // State management
@@ -2533,9 +2537,11 @@
     window.filteredCards = filteredCards;
 
     // Freemium gating: the first 5 cards of each subject/level deck are free samples.
-    // Full deck access is unlocked by purchasing the physical revision cards (or via the app paywall).
+    // Full deck access is unlocked by membership (physical cards / app paywall / code).
     const FREE_PER_DECK = 5;
+    const M = window.MFSMembership || null;
     function isFreeCard(card) {
+      if (M && M.isPremium && M.isPremium()) return true;
       return (card.number || 0) <= FREE_PER_DECK;
     }
     let currentIndex = 0;
@@ -2582,6 +2588,10 @@
         localStorage.setItem('mfs_card_mastery', JSON.stringify(masteryState));
       } catch (e) {
         console.warn('Could not save mastery state:', e);
+      }
+      // Sync with the membership progress engine (login + dashboard).
+      if (window.MFSMembership && window.MFSMembership.markMastered) {
+        window.MFSMembership.markMastered(card.id, isMastered);
       }
       updateMasteryBadge();
       updateMasteryButtonsState();
@@ -2862,6 +2872,11 @@
       const card = filteredCards[currentIndex];
       const theme = THEMES[card.strand_theme] || THEMES.emerald;
 
+      // Record that the learner viewed this card (membership progress engine).
+      if (window.MFSMembership && window.MFSMembership.markViewed) {
+        window.MFSMembership.markViewed(card.id);
+      }
+
       // Front Face
       const fHeader = document.getElementById('frontHeaderBar');
       if (fHeader) fHeader.style.background = theme.primary;
@@ -2908,7 +2923,7 @@
         backAnswerEl.textContent = decodeHtml(card.answer_text);
       } else {
         backAnswerEl.classList.add('premium-lock');
-        backAnswerEl.innerHTML = '<i class="fa-solid fa-lock"></i> <strong>Premium card.</strong> This answer is locked — unlock the full deck by buying the physical revision cards (or via the app paywall). The first 5 cards of every level are always free.';
+        backAnswerEl.innerHTML = '<i class="fa-solid fa-lock"></i> <strong>Premium card.</strong> This answer is locked. <a href="membership.html" style="color:#d97706; font-weight:800; text-decoration:underline;">Join membership</a> or buy the physical revision cards to unlock the full deck. The first 5 cards of every level are always free to preview.';
       }
       document.getElementById('cardCounterTextBack').textContent = `Card ${currentIndex + 1} of ${filteredCards.length}`;
       

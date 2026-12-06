@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en-GB" data-theme="sapphire" data-tint="cream">
+<head>
+  <meta name="robots" content="index, follow">
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <link rel="alternate icon" href="favicon.ico">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Membership, Login &amp; Progress | Master Functional Skills</title>
+  <meta name="description" content="Join Master Functional Skills membership to unlock the full 274-card revision deck, track your progress and mastery, and access every level of Maths, English and Digital Skills revision.">
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#0b172d">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="MFS Skills">
+  <link rel="apple-touch-icon" href="assets/img/favicon-192x192.png">
+  <script src="assets/js/mfs-pwa.js" defer></script>
+  <link rel="stylesheet" href="assets/css/mfs-theme.css?v=20261122v1">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <style>
+    :root {
+      --navy: #0f172a;
+      --accent: #0284c7;
+      --emerald: #059669;
+      --amber: #d97706;
+    }
+    .membership-hero {
+      background: linear-gradient(135deg, #070d1e 0%, #0f172a 100%);
+      color: #ffffff;
+      padding: 54px 0 44px;
+      text-align: center;
+    }
+    .membership-hero h1 { font-size: 2.3rem; font-weight: 800; color: #fff; margin-bottom: 10px; }
+    .membership-hero h1 span { color: var(--accent); }
+    .membership-hero p { font-size: 1.02rem; color: #cbd5e1; max-width: 660px; margin: 0 auto; }
+    .mem-wrap { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+    .mem-grid { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 26px; margin: 34px auto 48px; }
+    @media (max-width: 880px) { .mem-grid { grid-template-columns: 1fr; } }
+    .mem-card {
+      background: var(--bg-card, #ffffff);
+      border: 1px solid var(--border, #e2e8f0);
+      border-radius: 16px;
+      padding: 26px 24px;
+      box-shadow: 0 8px 24px rgba(15,23,42,0.05);
+    }
+    .mem-card h2 { font-size: 1.2rem; font-weight: 800; color: var(--navy); margin: 0 0 6px; }
+    .mem-card .sub { font-size: 0.9rem; color: #64748b; margin-bottom: 18px; }
+    .mem-field { margin-bottom: 14px; }
+    .mem-field label { display: block; font-size: 0.82rem; font-weight: 800; color: #334155; margin-bottom: 5px; }
+    .mem-field input {
+      width: 100%; box-sizing: border-box; padding: 10px 12px; font-size: 0.95rem;
+      border: 1.5px solid #cbd5e1; border-radius: 9px; background: #f8fafc; color: #0f172a;
+    }
+    .mem-field input:focus { outline: none; border-color: var(--accent); background: #fff; }
+    .btn { cursor: pointer; border: none; border-radius: 9px; font-weight: 800; font-size: 0.95rem; padding: 11px 16px; display: inline-flex; align-items: center; gap: 8px; justify-content: center; }
+    .btn-primary { background: var(--emerald); color: #fff; width: 100%; }
+    .btn-primary:hover { background: #047857; }
+    .btn-navy { background: var(--navy); color: #fff; width: 100%; }
+    .btn-navy:hover { background: #1e293b; }
+    .btn-outline { background: transparent; color: var(--navy); border: 1.5px solid #cbd5e1; width: 100%; }
+    .btn-outline:hover { background: #f1f5f9; }
+    .mem-status {
+      border-radius: 12px; padding: 14px 16px; font-size: 0.9rem; margin-bottom: 16px;
+      display: none; align-items: flex-start; gap: 10px; line-height: 1.4;
+    }
+    .mem-status.show { display: flex; }
+    .mem-status.free { background: #fff7ed; border: 1px solid #fed7aa; color: #9a3412; }
+    .mem-status.premium { background: #ecfdf5; border: 1px solid #a7f3d0; color: #065f46; }
+    .mem-status .fa-solid { margin-top: 2px; }
+    .mem-avatar {
+      width: 52px; height: 52px; border-radius: 50%; background: var(--navy); color: #fff;
+      display: flex; align-items: center; justify-content: center; font-size: 1.3rem; font-weight: 800; flex-shrink: 0;
+    }
+    .progress-overall { display: flex; align-items: center; gap: 16px; margin-bottom: 18px; }
+    .progress-ring {
+      width: 82px; height: 82px; border-radius: 50%; flex-shrink: 0;
+      background: conic-gradient(var(--emerald) 0deg, #e2e8f0 0deg);
+      display: flex; align-items: center; justify-content: center;
+    }
+    .progress-ring-inner {
+      width: 66px; height: 66px; border-radius: 50%; background: #fff;
+      display: flex; align-items: center; justify-content: center; font-weight: 900; color: var(--navy); font-size: 1.05rem;
+    }
+    .deck-progress { margin-top: 6px; }
+    .deck-row { margin-bottom: 14px; }
+    .deck-row .deck-label { display: flex; justify-content: space-between; font-size: 0.84rem; font-weight: 700; color: #334155; margin-bottom: 5px; }
+    .deck-bar { height: 9px; border-radius: 999px; background: #e2e8f0; overflow: hidden; }
+    .deck-bar > div { height: 100%; border-radius: 999px; background: var(--emerald); width: 0; transition: width 0.4s ease; }
+    .tier-table { width: 100%; border-collapse: collapse; font-size: 0.86rem; margin-top: 8px; }
+    .tier-table th, .tier-table td { text-align: left; padding: 9px 10px; border-bottom: 1px solid #eef2f7; }
+    .tier-table th { background: #f8fafc; color: #334155; font-weight: 800; font-size: 0.8rem; }
+    .tier-table .yes { color: var(--emerald); font-weight: 800; }
+    .tier-table .no { color: #94a3b8; }
+    .mem-note { font-size: 0.78rem; color: #94a3b8; margin-top: 14px; line-height: 1.45; }
+    .error-msg { color: #dc2626; font-size: 0.82rem; font-weight: 700; margin-top: 8px; display: none; }
+    .success-msg { color: #059669; font-size: 0.82rem; font-weight: 700; margin-top: 8px; display: none; }
+  </style>
+</head>
+<body>
+  <!-- SIMPLE HEADER -->
+  <header class="mfs-navbar" style="position:relative;">
+    <div class="revision-page-wrapper mfs-navbar-inner" style="max-width:1080px; display:flex; align-items:center; justify-content:space-between;">
+      <a href="index.html" class="mfs-brand" style="display:flex; align-items:center; gap:10px; text-decoration:none;">
+        <div class="mfs-brand-icon" style="width:40px;height:40px;border-radius:10px;background:var(--navy);color:#fff;display:flex;align-items:center;justify-content:center;"><i class="fa-solid fa-graduation-cap"></i></div>
+        <div>
+          <div class="mfs-brand-title" style="font-weight:900;color:var(--navy);line-height:1.1;">MASTER<span style="color:var(--accent);">FUNCTIONALSKILLS</span></div>
+          <div class="mfs-brand-subtitle" style="font-size:0.72rem;color:#64748b;">Delivering Skills • Achieving Goals</div>
+        </div>
+      </a>
+      <nav style="display:flex; gap:16px; flex-wrap:wrap; align-items:center;">
+        <a href="revision-cards.html" style="font-weight:700; color:var(--navy); text-decoration:none;">Revision Cards</a>
+        <a href="shop.html" style="font-weight:700; color:var(--navy); text-decoration:none;">Shop</a>
+        <a href="contact-us.html" style="font-weight:700; color:var(--navy); text-decoration:none;">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="membership-hero">
+    <div class="mfs-container">
+      <h1>Membership, Login &amp; <span>Progress</span></h1>
+      <p>Create your free learner account to track every card you master. Upgrade to unlock the complete 274-card revision deck across Maths, English and Digital Skills — with the first 5 cards of every level always free to preview.</p>
+    </div>
+  </section>
+
+  <div class="mem-wrap">
+    <div class="mem-grid">
+      <!-- LEFT: LOGIN + UNLOCK -->
+      <div>
+        <div class="mem-card" style="margin-bottom:22px;">
+          <h2><i class="fa-solid fa-user" style="color:var(--accent); margin-right:6px;"></i> Login / Create Account</h2>
+          <div class="sub">Sign in to save your revision progress. This stores your name, email and mastery locally on this device.</div>
+
+          <div class="mem-status" id="profileStatus"></div>
+
+          <form id="loginForm" onsubmit="return false;">
+            <div class="mem-field">
+              <label for="memName">Your first name</label>
+              <input type="text" id="memName" placeholder="e.g. Subi" autocomplete="given-name">
+            </div>
+            <div class="mem-field">
+              <label for="memEmail">Email address</label>
+              <input type="email" id="memEmail" placeholder="you@example.com" autocomplete="email">
+            </div>
+            <div class="error-msg" id="loginError"></div>
+            <div class="success-msg" id="loginSuccess"></div>
+            <button type="submit" class="btn btn-primary" id="loginBtn"><i class="fa-solid fa-arrow-right-to-bracket"></i> Sign In</button>
+            <button type="button" class="btn btn-outline" id="logoutBtn" style="margin-top:8px; display:none;"><i class="fa-solid fa-arrow-right-from-bracket"></i> Sign Out</button>
+          </form>
+        </div>
+
+        <div class="mem-card">
+          <h2><i class="fa-solid fa-lock-open" style="color:var(--amber); margin-right:6px;"></i> Unlock Premium</h2>
+          <div class="sub">Own the physical cards or a membership? Redeem your access code to unlock the full deck.</div>
+
+          <div class="mem-field">
+            <label for="memCode">Membership / access code</label>
+            <input type="text" id="memCode" placeholder="e.g. MFS2026" autocomplete="off">
+          </div>
+          <div class="error-msg" id="codeError"></div>
+          <div class="success-msg" id="codeSuccess"></div>
+          <button type="button" class="btn btn-primary" id="redeemBtn" style="background:var(--amber);"><i class="fa-solid fa-key"></i> Redeem Code</button>
+          <button type="button" class="btn btn-navy" id="checkoutBtn" style="margin-top:8px;"><i class="fa-solid fa-credit-card"></i> Buy Membership</button>
+          <div class="mem-note">Paid checkout is activated via a secure Stripe Payment Link. Free preview (5 cards per level) never expires.</div>
+        </div>
+      </div>
+
+      <!-- RIGHT: PROGRESS DASHBOARD -->
+      <div class="mem-card">
+        <h2><i class="fa-solid fa-chart-line" style="color:var(--emerald); margin-right:6px;"></i> My Progress &amp; Mastery</h2>
+        <div class="sub">Track your overall completion across every revision deck.</div>
+
+        <div class="mem-status free" id="dashboardHint" style="display:flex;">
+          <i class="fa-solid fa-circle-info"></i>
+          <span>Sign in (left) to start tracking your progress. Your mastery of free and premium cards is recorded here automatically.</span>
+        </div>
+
+        <div class="progress-overall">
+          <div class="progress-ring" id="progressRing">
+            <div class="progress-ring-inner" id="progressPct">0%</div>
+          </div>
+          <div>
+            <div style="font-weight:900; color:var(--navy); font-size:1.05rem;" id="progressTitle">0 / 274 cards mastered</div>
+            <div style="font-size:0.85rem; color:#64748b;" id="progressSub">Start revising to see your progress grow.</div>
+          </div>
+        </div>
+
+        <div class="deck-progress" id="deckProgress"></div>
+      </div>
+    </div>
+
+    <!-- FREE vs PREMIUM -->
+    <div class="mem-card" style="margin-bottom:48px;">
+      <h2><i class="fa-solid fa-scale-balanced" style="color:var(--accent); margin-right:6px;"></i> What's Free vs Premium</h2>
+      <div class="sub">We keep a generous free sample so you can see exactly what membership unlocks before you buy.</div>
+      <table class="tier-table">
+        <thead>
+          <tr><th>Feature</th><th>Free</th><th>Premium</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Interactive 3D revision cards (first 5 per level)</td><td class="yes">✓ Included</td><td class="yes">✓ Included</td></tr>
+          <tr><td>Full 274-card deck (all levels &amp; subjects)</td><td class="no">Locked</td><td class="yes">✓ Unlocked</td></tr>
+          <tr><td>Watermarked sample printable PDFs</td><td class="yes">✓ Download</td><td class="yes">✓ Download</td></tr>
+          <tr><td>Full printable card packs</td><td class="no">Locked</td><td class="yes">✓ Unlocked</td></tr>
+          <tr><td>Progress &amp; mastery dashboard</td><td class="yes">✓ Included</td><td class="yes">✓ Included</td></tr>
+          <tr><td>Step-by-step worked answers on every card</td><td class="no">5 per level</td><td class="yes">✓ All cards</td></tr>
+        </tbody>
+      </table>
+      <div class="mem-note">Membership also supports the physical Pocket Revision Card sets sold in the <a href="shop.html" style="color:var(--accent);">Shop</a> — the access code ships inside the box.</div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="mfs-footer" id="site-footer" style="background:#0f172a; color:#cbd5e1; padding:34px 20px;">
+    <div style="max-width:1080px; margin:0 auto; text-align:center; font-size:0.85rem;">
+      <div style="font-weight:800; color:#fff; margin-bottom:8px;">MASTER<span style="color:#0284c7;">FUNCTIONALSKILLS</span></div>
+      <div>&copy; 2026 Master Functional Skills. All rights reserved. Official UK Exam Topics.</div>
+      <div style="margin-top:10px; display:flex; gap:14px; justify-content:center; flex-wrap:wrap;">
+        <a href="index.html" style="color:#94a3b8;">Home</a>
+        <a href="revision-cards.html" style="color:#94a3b8;">Revision Cards</a>
+        <a href="shop.html" style="color:#94a3b8;">Shop</a>
+        <a href="contact-us.html" style="color:#94a3b8;">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/mfs-tint.js?v=20261120v12"></script>
+  <script src="assets/js/revision_cards_data.js?v=20261127v2"></script>
+  <script src="assets/js/mfs-membership.js?v=20261206v1"></script>
+  <script>
+    (function () {
+      var M = window.MFSMembership;
+      if (!M) return;
+
+      var DECK_KEYS = ['maths_l2', 'maths_l1', 'english_l2', 'english_l1', 'digital_skills', 'entry_level_3'];
+      var DECK_LABELS = {
+        maths_l2: 'Maths L2', maths_l1: 'Maths L1',
+        english_l2: 'English L2', english_l1: 'English L1',
+        digital_skills: 'Digital Skills', entry_level_3: 'Entry 3'
+      };
+
+      function renderProfile() {
+        var p = M.getProfile();
+        var status = document.getElementById('profileStatus');
+        var loginBtn = document.getElementById('loginBtn');
+        var logoutBtn = document.getElementById('logoutBtn');
+        var nameInput = document.getElementById('memName');
+        var emailInput = document.getElementById('memEmail');
+
+        if (p) {
+          status.className = 'mem-status show ' + (p.premium ? 'premium' : 'free');
+          status.innerHTML = (p.premium
+            ? '<i class="fa-solid fa-crown"></i>'
+            : '<i class="fa-solid fa-user-check"></i>') +
+            '<span><strong>Signed in as ' + M.escapeHtml(p.name) + '</strong> (' + M.escapeHtml(p.email || 'no email') + '). ' +
+            (p.premium
+              ? 'Premium membership active — full deck unlocked.'
+              : 'Free account — previewing 5 cards per level. Upgrade to unlock the full deck.') +
+            '</span>';
+          if (nameInput) nameInput.value = p.name || '';
+          if (emailInput) emailInput.value = p.email || '';
+          loginBtn.innerHTML = '<i class="fa-solid fa-user-pen"></i> Update Profile';
+          logoutBtn.style.display = 'inline-flex';
+        } else {
+          status.className = 'mem-status show free';
+          status.innerHTML = '<i class="fa-solid fa-circle-info"></i><span>Not signed in yet. Create a free account to track your progress.</span>';
+          loginBtn.innerHTML = '<i class="fa-solid fa-arrow-right-to-bracket"></i> Sign In';
+          logoutBtn.style.display = 'none';
+        }
+        renderDashboard();
+      }
+
+      function renderDashboard() {
+        var p = M.getProfile();
+        var hint = document.getElementById('dashboardHint');
+        var decks = {};
+        DECK_KEYS.forEach(function (k) { decks[k] = []; }); // placeholder; real ids come from revision_cards_data
+        // If the revision card data is available, map ids per deck.
+        var cards = window.MFS_OVERHAULED_CARDS || window.MFS_REVISION_CARDS || [];
+        if (cards.length) {
+          cards.forEach(function (c) {
+            var key = null;
+            if (c.level === 'e3') key = 'entry_level_3';
+            else if (c.subject === 'digital') key = 'digital_skills';
+            else if (c.subject === 'maths') key = c.level === 'l2' ? 'maths_l2' : 'maths_l1';
+            else if (c.subject === 'english') key = c.level === 'l2' ? 'english_l2' : 'english_l1';
+            if (key && decks[key]) decks[key].push(c.id);
+          });
+        }
+
+        var prog = M.getProgress(decks);
+        var ring = document.getElementById('progressRing');
+        var pct = document.getElementById('progressPct');
+        var title = document.getElementById('progressTitle');
+        var sub = document.getElementById('progressSub');
+
+        if (!p) {
+          if (hint) hint.style.display = 'flex';
+          if (ring) ring.style.background = 'conic-gradient(#e2e8f0 0deg, #e2e8f0 0deg)';
+          if (pct) pct.textContent = '0%';
+          if (title) title.textContent = 'Sign in to start tracking';
+          if (sub) sub.textContent = 'Your mastery is saved automatically as you revise.';
+          if (deckEl) renderDeckBars(decks, null);
+          return;
+        }
+
+        if (hint) hint.style.display = 'none';
+        var deg = Math.round((prog.percent / 100) * 360);
+        if (ring) ring.style.background = 'conic-gradient(var(--emerald) ' + deg + 'deg, #e2e8f0 ' + deg + 'deg)';
+        if (pct) pct.textContent = prog.percent + '%';
+        if (title) title.textContent = (prog.total ? prog.mastered + ' / ' + prog.total : prog.mastered) + ' cards mastered';
+        if (sub) sub.textContent = prog.viewed + ' card' + (prog.viewed === 1 ? '' : 's') + ' viewed so far.';
+        renderDeckBars(decks, prog.byDeck);
+      }
+
+      var deckEl = document.getElementById('deckProgress');
+      function renderDeckBars(decks, byDeck) {
+        if (!deckEl) return;
+        var html = '';
+        DECK_KEYS.forEach(function (k) {
+          var total = decks[k].length;
+          var mastered = byDeck ? byDeck[k].mastered : 0;
+          var pct = total ? Math.round((mastered / total) * 100) : 0;
+          html += '<div class="deck-row">' +
+            '<div class="deck-label"><span>' + DECK_LABELS[k] + '</span><span>' + mastered + ' / ' + total + '</span></div>' +
+            '<div class="deck-bar"><div style="width:' + pct + '%;"></div></div>' +
+            '</div>';
+        });
+        deckEl.innerHTML = html;
+      }
+
+      // Login
+      document.getElementById('loginForm').addEventListener('submit', function () {
+        var name = document.getElementById('memName').value;
+        var email = document.getElementById('memEmail').value;
+        var err = document.getElementById('loginError');
+        var ok = document.getElementById('loginSuccess');
+        err.style.display = 'none'; ok.style.display = 'none';
+        if (!name.trim()) {
+          err.textContent = 'Please enter your first name.'; err.style.display = 'block';
+          return;
+        }
+        M.login(name, email);
+        ok.textContent = 'Signed in. Your progress is now being saved.';
+        ok.style.display = 'block';
+        renderProfile();
+      });
+
+      document.getElementById('logoutBtn').addEventListener('click', function () {
+        M.logout();
+        renderProfile();
+      });
+
+      document.getElementById('redeemBtn').addEventListener('click', function () {
+        var code = document.getElementById('memCode').value;
+        var err = document.getElementById('codeError');
+        var ok = document.getElementById('codeSuccess');
+        err.style.display = 'none'; ok.style.display = 'none';
+        if (!code.trim()) {
+          err.textContent = 'Please enter your access code.'; err.style.display = 'block';
+          return;
+        }
+        if (M.unlockWithCode(code)) {
+          ok.textContent = 'Premium unlocked! The full deck is now available.';
+          ok.style.display = 'block';
+          renderProfile();
+        } else {
+          err.textContent = 'That code is not recognised. Please check it and try again.';
+          err.style.display = 'block';
+        }
+      });
+
+      document.getElementById('checkoutBtn').addEventListener('click', function () {
+        M.openCheckout();
+      });
+
+      renderProfile();
+    })();
+  </script>
+</body>
+</html>

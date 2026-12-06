@@ -1,7 +1,6 @@
 {
   "version": "2026-11-20-v1",
   "byYtId": {
-    "kXG-hXP53Bg": "ncfe-english-l2-writing",
     "glg4XJU6dVg": "dfs-spreadsheet-formatting-charts-if-logic",
     "C60EI5sFyqU": "dfs-file-hierarchies-search-cloud-backups",
     "Re2-34Nk_JQ": "dfs-accessibility-troubleshooting-software",
@@ -130,7 +129,8 @@
     "lCmXSlwsCCw": "edexcel-english-l1-past-paper-10-writing",
     "ly0tZXBz9ug": "open-awards-english-l1-writing-sam",
     "8CZk4y8KY14": "open-awards-english-l2-writing-sam",
-    "pOghZ_pm0lY": "ncfe-english-l1-writing"
+    "pOghZ_pm0lY": "ncfe-english-l1-writing",
+    "toIXrkqfRI8": "ncfe-english-l2-writing"
   },
   "videos": {
     "ncfe-english-l1-writing": {
@@ -264,7 +264,7 @@
     },
     "ncfe-english-l2-writing": {
       "id": "ncfe-english-l2-writing",
-      "ytId": "kXG-hXP53Bg",
+      "ytId": "toIXrkqfRI8",
       "mode": "mock",
       "title": "NCFE English L2 Practice Paper • Writing",
       "tutor": "Subi",
@@ -279,51 +279,51 @@
           "label": "Activity 1 prompt"
         },
         {
-          "start": 40,
+          "start": 42,
           "label": "Report plan"
         },
         {
-          "start": 68,
+          "start": 75,
           "label": "Model: title and opening"
         },
         {
-          "start": 91,
+          "start": 100,
           "label": "Model: the three groups"
         },
         {
-          "start": 115,
+          "start": 126,
           "label": "Model: colon and tiers"
         },
         {
-          "start": 148,
+          "start": 161,
           "label": "Model: the close"
         },
         {
-          "start": 166,
+          "start": 181,
           "label": "Activity 2 prompt"
         },
         {
-          "start": 188,
+          "start": 205,
           "label": "Article plan"
         },
         {
-          "start": 209,
+          "start": 228,
           "label": "Model: headline and opening"
         },
         {
-          "start": 226,
+          "start": 247,
           "label": "Model: benefits"
         },
         {
-          "start": 239,
+          "start": 262,
           "label": "Model: drawbacks"
         },
         {
-          "start": 258,
+          "start": 283,
           "label": "Model: view and close"
         },
         {
-          "start": 276,
+          "start": 303,
           "label": "Summary"
         }
       ],

@@ -473,9 +473,12 @@
     var allCleared = clearedCount === total;
 
     var isMock = v.mode === 'mock';
-    var pillLabel = isMock ? 'Examiner Trap CCQs' : '60-Second Concept Check';
+    var perQuestion = (v.checks || []).some(function (c) {
+      return c.chapterIdx !== null && c.chapterIdx !== undefined;
+    });
+    var pillLabel = isMock ? 'Quick Check Questions' : '60-Second Concept Check';
     var headingTitle = isMock
-      ? 'Per-Question Examiner Trap Checks'
+      ? (perQuestion ? 'Quick Checks: One After Each Question' : 'Quick Checks: Common Mistakes to Avoid')
       : 'Quick Concept Check: ' + v.title;
 
     var collapseIcon = ctx.collapsed ? 'fa-chevron-down' : 'fa-chevron-up';
@@ -536,7 +539,7 @@
         '<button type="button" class="mfs-vc-btn-icon" data-vc-prev-q="1" ' + (curIdx === 0 ? 'disabled style="opacity:0.45;cursor:not-allowed;"' : '') + '>' +
         '<i class="fa-solid fa-arrow-left"></i> Previous Question' +
         '</button>' +
-        '<span style="font-size:0.8rem; color:#94a3b8; font-weight:700;">Trap Check ' + (curIdx + 1) + ' of ' + v.checks.length + '</span>' +
+        '<span style="font-size:0.8rem; color:#94a3b8; font-weight:700;">Quick Check ' + (curIdx + 1) + ' of ' + v.checks.length + '</span>' +
         '<button type="button" class="mfs-vc-btn-icon" data-vc-next-q="1" ' + (curIdx >= v.checks.length - 1 ? 'disabled style="opacity:0.45;cursor:not-allowed;"' : '') + '>' +
         'Next Question <i class="fa-solid fa-arrow-right"></i>' +
         '</button>' +

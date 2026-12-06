@@ -130,12 +130,12 @@
     "lCmXSlwsCCw": "edexcel-english-l1-past-paper-10-writing",
     "ly0tZXBz9ug": "open-awards-english-l1-writing-sam",
     "8CZk4y8KY14": "open-awards-english-l2-writing-sam",
-    "X08UfnrY_x0": "ncfe-english-l1-writing"
+    "pOghZ_pm0lY": "ncfe-english-l1-writing"
   },
   "videos": {
     "ncfe-english-l1-writing": {
       "id": "ncfe-english-l1-writing",
-      "ytId": "X08UfnrY_x0",
+      "ytId": "pOghZ_pm0lY",
       "mode": "mock",
       "title": "NCFE English L1 Writing Sample Paper",
       "tutor": "Subi",
@@ -150,47 +150,47 @@
           "label": "Activity 1 prompt"
         },
         {
-          "start": 42,
+          "start": 43,
           "label": "Review plan"
         },
         {
-          "start": 64,
+          "start": 66,
           "label": "Model: headline and byline"
         },
         {
-          "start": 80,
+          "start": 83,
           "label": "Model: the opening"
         },
         {
-          "start": 93,
+          "start": 96,
           "label": "Model: what works and what must change"
         },
         {
-          "start": 105,
+          "start": 116,
           "label": "Model: improvements"
         },
         {
-          "start": 118,
+          "start": 138,
           "label": "Activity 2 prompt"
         },
         {
-          "start": 135,
+          "start": 156,
           "label": "Model: address and subject"
         },
         {
-          "start": 146,
+          "start": 168,
           "label": "Model: the warm opening"
         },
         {
-          "start": 158,
+          "start": 181,
           "label": "Model: map details"
         },
         {
-          "start": 171,
+          "start": 195,
           "label": "Model: details and invite"
         },
         {
-          "start": 184,
+          "start": 217,
           "label": "Summary"
         }
       ],

@@ -1,6 +1,7 @@
 {
   "version": "2026-11-20-v1",
   "byYtId": {
+    "3Hy_X8WxPtI": "ncfe-english-l1-writing",
     "kXG-hXP53Bg": "ncfe-english-l2-writing",
     "glg4XJU6dVg": "dfs-spreadsheet-formatting-charts-if-logic",
     "C60EI5sFyqU": "dfs-file-hierarchies-search-cloud-backups",
@@ -132,6 +133,135 @@
     "8CZk4y8KY14": "open-awards-english-l2-writing-sam"
   },
   "videos": {
+    "ncfe-english-l1-writing":     {
+      "id": "ncfe-english-l1-writing",
+      "ytId": "3Hy_X8WxPtI",
+      "mode": "mock",
+      "title": "NCFE English L1 Writing Sample Paper",
+      "tutor": "Subi",
+      "subject": "english",
+      "chapters": [
+        {
+          "start": 0,
+          "label": "Intro & Goals"
+        },
+        {
+          "start": 16,
+          "label": "Activity 1 prompt"
+        },
+        {
+          "start": 41,
+          "label": "Review plan"
+        },
+        {
+          "start": 63,
+          "label": "Model: headline and byline"
+        },
+        {
+          "start": 78,
+          "label": "Model: the opening"
+        },
+        {
+          "start": 89,
+          "label": "Model: what works and what must change"
+        },
+        {
+          "start": 100,
+          "label": "Model: improvements"
+        },
+        {
+          "start": 112,
+          "label": "Activity 2 prompt"
+        },
+        {
+          "start": 127,
+          "label": "Model: address and subject"
+        },
+        {
+          "start": 137,
+          "label": "Model: the warm opening"
+        },
+        {
+          "start": 149,
+          "label": "Model: map details"
+        },
+        {
+          "start": 161,
+          "label": "Model: details and invite"
+        },
+        {
+          "start": 172,
+          "label": "Summary"
+        }
+      ],
+      "checks": [
+        {
+          "id": "q1",
+          "stage": "Review",
+          "archetype": "Layout",
+          "question": "What does a review open with before the paragraphs?",
+          "options": [
+            "A headline, a strapline and a byline",
+            "Dear Sir and the date",
+            "A bullet list"
+          ],
+          "correct": 0,
+          "why": "A newspaper review opens with a headline, a one-line strapline and a named writer."
+        },
+        {
+          "id": "q2",
+          "stage": "Review",
+          "archetype": "Balance",
+          "question": "What makes the middle paragraph balanced?",
+          "options": [
+            "Named things that work, then named things that do not",
+            "Only complaints",
+            "Only praise"
+          ],
+          "correct": 0,
+          "why": "The model names the canal walk and market, then the boarded-up shops and bins."
+        },
+        {
+          "id": "q3",
+          "stage": "Review",
+          "archetype": "Suggestions",
+          "question": "How are the improvements laid out?",
+          "options": [
+            "Three bullets, each with what it helps",
+            "One long paragraph",
+            "A table"
+          ],
+          "correct": 0,
+          "why": "The prompt asks for suggestions, so the model gives three specific bullets."
+        },
+        {
+          "id": "q4",
+          "stage": "Email",
+          "archetype": "Email layout",
+          "question": "Which two boxes must be filled before the greeting?",
+          "options": [
+            "To and Subject",
+            "Cc and Bcc",
+            "Date and Reference"
+          ],
+          "correct": 0,
+          "why": "An email needs a To address and a Subject line; a letter layout would be wrong here."
+        },
+        {
+          "id": "q5",
+          "stage": "Email",
+          "archetype": "Persuasion",
+          "question": "How does the model use the map?",
+          "options": [
+            "Groups the attractions by what friends enjoy",
+            "Lists every label",
+            "Ignores it"
+          ],
+          "correct": 0,
+          "why": "Bands, laughs, then food: grouped by interest, then one line of energy."
+        }
+      ]
+    },
     "ncfe-english-l2-writing": {
       "id": "ncfe-english-l2-writing",
       "ytId": "kXG-hXP53Bg",

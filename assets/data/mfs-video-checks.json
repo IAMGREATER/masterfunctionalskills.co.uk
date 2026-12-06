@@ -130,7 +130,8 @@
     "ly0tZXBz9ug": "open-awards-english-l1-writing-sam",
     "8CZk4y8KY14": "open-awards-english-l2-writing-sam",
     "pOghZ_pm0lY": "ncfe-english-l1-writing",
-    "toIXrkqfRI8": "ncfe-english-l2-writing"
+    "toIXrkqfRI8": "ncfe-english-l2-writing",
+    "J4p15HifKkc": "aqa-english-l1-writing"
   },
   "videos": {
     "ncfe-english-l1-writing": {
@@ -17549,6 +17550,122 @@
           ],
           "correct": 0,
           "why": "Staying strictly within the stated 250-350 word band while matching persuasive leaflet layout protects full Level 2 compliance."
+        }
+      ]
+    },
+    "aqa-english-l1-writing": {
+      "id": "aqa-english-l1-writing",
+      "ytId": "J4p15HifKkc",
+      "mode": "mock",
+      "title": "AQA English L1 Writing (March 2023)",
+      "tutor": "Subi",
+      "subject": "english",
+      "chapters": [
+        {
+          "start": 0,
+          "label": "Intro & Goals"
+        },
+        {
+          "start": 16,
+          "label": "Task 1 prompt"
+        },
+        {
+          "start": 37,
+          "label": "Email plan"
+        },
+        {
+          "start": 58,
+          "label": "Model: the opening"
+        },
+        {
+          "start": 78,
+          "label": "Model: what should be done"
+        },
+        {
+          "start": 91,
+          "label": "Model: why it helps"
+        },
+        {
+          "start": 104,
+          "label": "Task 2 prompt"
+        },
+        {
+          "start": 122,
+          "label": "Review plan"
+        },
+        {
+          "start": 144,
+          "label": "Model: headline"
+        },
+        {
+          "start": 161,
+          "label": "Model: rides and food"
+        },
+        {
+          "start": 174,
+          "label": "Model: details and feelings"
+        },
+        {
+          "start": 185,
+          "label": "Model: the close"
+        },
+        {
+          "start": 197,
+          "label": "Summary"
+        }
+      ],
+      "checks": [
+        {
+          "id": "q1",
+          "stage": "Email",
+          "archetype": "Layout",
+          "question": "What does an AQA email open with?",
+          "options": [
+            "A subject line, then a greeting by name",
+            "Dear Sir only",
+            "A title and your address"
+          ],
+          "correct": 0,
+          "why": "The model names the idea in the subject line, then greets the reader by name."
+        },
+        {
+          "id": "q2",
+          "stage": "Email",
+          "archetype": "Bullets",
+          "question": "What three jobs does Task 1 set?",
+          "options": [
+            "What to improve, what should be done, how it helps",
+            "Who you are, your age, your job",
+            "Prices, dates and names"
+          ],
+          "correct": 0,
+          "why": "All three bullets must be answered, or one is left undone."
+        },
+        {
+          "id": "q3",
+          "stage": "Review",
+          "archetype": "Structure",
+          "question": "How is the review organised?",
+          "options": [
+            "Headline, subheadings, details in order, verdict",
+            "One long paragraph",
+            "Bullet list"
+          ],
+          "correct": 0,
+          "why": "Subheadings give the review shape and keep the reader with you."
+        },
+        {
+          "id": "q4",
+          "stage": "Review",
+          "archetype": "Feelings",
+          "question": "What does the third bullet ask for?",
+          "options": [
+            "Your feelings, in your own voice",
+            "The price list",
+            "The opening times"
+          ],
+          "correct": 0,
+          "why": "A review needs your reaction, not just facts."
         }
       ]
     }

@@ -1,0 +1,977 @@
+<!DOCTYPE html>
+<html lang="en-GB" data-theme="digital" data-tint="cream" data-level="entry-3">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Connecting to Wi-Fi and Bluetooth Networks | Entry 3 Digital Skills Revision | Master Functional Skills</title>
+  <meta name="description" content="Master Connecting to Wi-Fi and Bluetooth Networks for Entry 3 Digital Skills. Step-by-step explanations, authentic visual UI breakdowns, video walkthroughs, fluency drills, and Pearson Edexcel aligned mock questions.">
+  <link rel="icon" type="image/svg+xml" href="../../assets/img/favicon.svg">
+  <link rel="alternate icon" href="../../favicon.ico">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="../../assets/css/mfs-theme.css?v=20261122v1">
+  <link rel="stylesheet" href="../../assets/css/mfs-revision.css?v=20261122v1">
+  <link rel="stylesheet" href="../../assets/css/mfs-mobile.css?v=20261122v1">
+  <link rel="canonical" href="https://masterfunctionalskills.co.uk/digital-skills/entry-3/e3-connecting-wifi-bluetooth.html">
+  <script src="../../assets/js/mfs-pwa.js" defer></script>
+  <meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
+
+  <!-- MFS-PWA-START -->
+  <link rel="manifest" href="../../manifest.json">
+  <link rel="apple-touch-icon" href="../../assets/img/favicon-192x192.png">
+  <!-- MFS-PWA-END -->
+  <!-- MFS-OG-START -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Master Functional Skills">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:title" content="Connecting to Wi-Fi and Bluetooth Networks | Entry 3 Digital Skills Revision | Master Functional Skills">
+  <meta property="og:description" content="Master Connecting to Wi-Fi and Bluetooth Networks for Entry 3 Digital Skills. Step-by-step explanations, authentic visual UI breakdowns, video walkthroughs, fluency drills, and Pearson Edexcel aligned mock questions.">
+  <meta property="og:url" content="https://masterfunctionalskills.co.uk/digital-skills/entry-3/e3-connecting-wifi-bluetooth.html">
+  <meta property="og:image" content="https://masterfunctionalskills.co.uk/assets/img/mfs-og-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Master Functional Skills — UK Maths, English and Digital Skills Revision, Past Papers and Exams">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Connecting to Wi-Fi and Bluetooth Networks | Entry 3 Digital Skills Revision | Master Functional Skills">
+  <meta name="twitter:description" content="Master Connecting to Wi-Fi and Bluetooth Networks for Entry 3 Digital Skills. Step-by-step explanations, authentic visual UI breakdowns, video walkthroughs, fluency drills, and Pearson Edexcel aligned mock questions.">
+  <meta name="twitter:image" content="https://masterfunctionalskills.co.uk/assets/img/mfs-og-card.png">
+  <!-- MFS-OG-END -->
+</head>
+<body data-tint="cream">
+
+  <div class="mfs-top-bar">
+    <div class="mfs-container mfs-top-bar-inner">
+      <div class="top-trust-items">
+        <span class="top-trust-item"><i class="fa-solid fa-building-columns"></i> Open Awards, Pearson Edexcel &amp; City &amp; Guilds Aligned</span>
+      </div>
+      <div class="top-contacts">
+        <div class="mfs-access-bar">
+          <!-- DYSLEXIA BACKGROUND TINT PICKER -->
+          <div class="mfs-tint-dropdown-wrap">
+            <button type="button" id="tintToggle" class="btn-tint-toggle" onclick="toggleTintMenu(event)" title="Change dyslexia background tint">
+              <span class="tint-swatch-indicator" id="tintCurrentSwatch"></span>
+              <span id="tintLabel">Cream Tint</span>
+              <i class="fa-solid fa-chevron-down" style="font-size:0.62rem; opacity:0.75; margin-left:2px;"></i>
+            </button>
+            <div id="tintMenu" class="tint-picker-menu">
+              <div class="tint-picker-title"><i class="fa-solid fa-glasses"></i> Dyslexia Reading Tint</div>
+              <button type="button" class="tint-option-btn active" data-tint="cream" onclick="setSiteTint('cream', event)">
+                <span class="swatch swatch-cream"></span>
+                <span class="tint-name">Cream <small class="tint-badge-def">Default</small></span>
+                <i class="fa-solid fa-check check-icon"></i>
+              </button>
+              <button type="button" class="tint-option-btn" data-tint="peach" onclick="setSiteTint('peach', event)">
+                <span class="swatch swatch-peach"></span>
+                <span class="tint-name">Soft Peach</span>
+                <i class="fa-solid fa-check check-icon"></i>
+              </button>
+              <button type="button" class="tint-option-btn" data-tint="cool" onclick="setSiteTint('cool', event)">
+                <span class="swatch swatch-cool"></span>
+                <span class="tint-name">Cool Mist</span>
+                <i class="fa-solid fa-check check-icon"></i>
+              </button>
+              <button type="button" class="tint-option-btn" data-tint="sage" onclick="setSiteTint('sage', event)">
+                <span class="swatch swatch-sage"></span>
+                <span class="tint-name">Soft Sage</span>
+                <i class="fa-solid fa-check check-icon"></i>
+              </button>
+              <div class="tint-divider"></div>
+              <button type="button" class="tint-option-btn" data-tint="none" onclick="setSiteTint('none', event)">
+                <span class="swatch swatch-none"></span>
+                <span class="tint-name">No Tint (White)</span>
+                <i class="fa-solid fa-check check-icon"></i>
+              </button>
+            </div>
+          </div>
+          <button id="dyslexiaToggle" class="btn-dyslexia-toggle" onclick="toggleDyslexiaMode()" title="Toggle Dyslexia High-Readability Mode">
+            <i class="fa-solid fa-universal-access"></i> Dyslexia
+          </button>
+          <button id="themeToggle" class="mfs-theme-pill" onclick="toggleTheme()" title="Switch Palette: Sapphire vs Emerald">
+            <i class="fa-solid fa-palette"></i> <span id="themeLabel">Sapphire</span>
+          </button>
+        </div>
+        <a href="../../contact-us.html" class="top-contact-link"><i class="fa-solid fa-envelope"></i> <strong>Contact Us</strong></a>
+      </div>
+    </div>
+  </div>
+
+  <header class="mfs-navbar">
+    <div class="revision-page-wrapper mfs-navbar-inner">
+      <a href="../../index.html" class="mfs-brand">
+        <div class="mfs-brand-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+        <div class="mfs-brand-text">
+          <div class="mfs-brand-title">MASTER<span>FUNCTIONALSKILLS</span></div>
+          <div class="mfs-brand-subtitle">Delivering Skills • Achieving Goals</div>
+        </div>
+      </a>
+
+      <nav class="mfs-nav-wrapper">
+        <ul class="mfs-nav-menu">
+          <!-- 1. SUBJECTS (VISUAL MEGA-MENU) -->
+          <li class="mfs-nav-item">
+            <a href="../../revise.html" class="mfs-nav-link">
+              <i class="fa-solid fa-book-open-reader" style="color:#0284c7; margin-right:5px;"></i> Subjects <i class="fa-solid fa-chevron-down" style="font-size:0.72rem; margin-left:3px;"></i>
+            </a>
+            <div class="mfs-dropdown-menu mfs-dropdown-revision-hub">
+              <div class="mfs-revision-grid">
+                <!-- Maths Column -->
+                <div class="mfs-revision-col mfs-revision-col-maths">
+                  <div class="mfs-revision-col-title"><i class="fa-solid fa-calculator"></i> Maths Revision</div>
+                  <div class="mfs-revision-col-links">
+                    <a href="../../entry-level-3-maths.html" class="mfs-dropdown-item">Maths Entry 3</a>
+                    <a href="../../functional-skills-maths-level-1.html" class="mfs-dropdown-item">Maths Level 1</a>
+                    <a href="../../functional-skills-maths-level-2.html" class="mfs-dropdown-item">Maths Level 2</a>
+                  </div>
+                </div>
+                <!-- English Column -->
+                <div class="mfs-revision-col mfs-revision-col-english">
+                  <div class="mfs-revision-col-title"><i class="fa-solid fa-pen-nib"></i> English Revision</div>
+                  <div class="mfs-revision-col-links">
+                    <a href="../../entry-level-3-english.html" class="mfs-dropdown-item">English Entry 3</a>
+                    <a href="../../functional-skills-english-level-1.html" class="mfs-dropdown-item">English Level 1</a>
+                    <a href="../../functional-skills-english-level-2.html" class="mfs-dropdown-item">English Level 2</a>
+                  </div>
+                </div>
+                <!-- Digital Skills Column -->
+                <div class="mfs-revision-col mfs-revision-col-digital">
+                  <div class="mfs-revision-col-title"><i class="fa-solid fa-laptop-code"></i> Digital Skills</div>
+                  <div class="mfs-revision-col-links">
+                    <a href="../../digital-skills-basics.html" class="mfs-dropdown-item"><i class="fa-solid fa-compass" style="font-size:0.75rem; margin-right:5px; color:#0891b2;"></i> Digital Skills Basics</a>
+                    <a href="../../digital-functional-skills-entry-3.html" class="mfs-dropdown-item"><i class="fa-solid fa-seedling" style="font-size:0.75rem; margin-right:5px; color:#059669;"></i> Digital Skills Entry 3</a>
+                    <a href="../../digital-functional-skills-level-1.html" class="mfs-dropdown-item"><i class="fa-solid fa-award" style="font-size:0.75rem; margin-right:5px; color:#0284c7;"></i> Digital Skills Level 1</a>
+                    <a href="../../digital-functional-skills-past-papers.html" class="mfs-dropdown-item"><i class="fa-solid fa-file-zipper" style="font-size:0.75rem; margin-right:5px; color:#d97706;"></i> Past Papers &amp; Data Files</a>
+                    <a href="../../digital-functional-skills-mock-exam.html" class="mfs-dropdown-item"><i class="fa-solid fa-desktop" style="font-size:0.75rem; margin-right:5px; color:#7c3aed;"></i> Online Practice Mock</a>
+                    <a href="../../digital-functional-skills.html" class="mfs-dropdown-item"><i class="fa-solid fa-layer-group" style="font-size:0.75rem; margin-right:5px; color:#475569;"></i> Digital Skills Hub (E3 &amp; L1)</a>
+                  </div>
+                </div>
+              </div>
+              <!-- Course & Subject Selector Cross-link Footer inside dropdown -->
+              <div class="mfs-revision-dropdown-footer" style="margin-top:12px; padding-top:10px; border-top:1px solid #e2e8f0; display:flex; justify-content:space-between; align-items:center; font-size:0.82rem;">
+                <a href="../../revise.html" style="font-weight:700; color:var(--accent); text-decoration:none;"><i class="fa-solid fa-layer-group" style="margin-right:4px;"></i> View All Subjects &amp; Levels &rarr;</a>
+                <a href="../../courses.html" style="font-weight:700; color:#059669; text-decoration:none;"><i class="fa-solid fa-graduation-cap" style="margin-right:4px;"></i> Accredited Online Courses &rarr;</a>
+              </div>
+            </div>
+          </li>
+
+          <!-- 2. ONLINE COURSES -->
+          <li class="mfs-nav-item">
+            <a href="../../courses.html" class="mfs-nav-link">
+              <i class="fa-solid fa-graduation-cap" style="color:#0284c7; margin-right:5px;"></i> Online Courses
+            </a>
+          </li>
+
+          <!-- 3. PAST PAPERS (DIRECT ACCESS) -->
+          <li class="mfs-nav-item">
+            <a href="../../functional-skills-past-papers.html" class="mfs-nav-link">
+              <i class="fa-regular fa-file-lines" style="color:#0284c7; margin-right:5px;"></i> Past Papers
+            </a>
+          </li>
+
+          <!-- 4. WORKSHEETS DIRECTORY (CORBETT STYLE DUAL ENGINE) -->
+          <li class="mfs-nav-item">
+            <a href="../../worksheets.html" class="mfs-nav-link">
+              <i class="fa-solid fa-layer-group" style="color:#0284c7; margin-right:5px;"></i> Worksheets
+            </a>
+          </li>
+
+          <!-- 5. FREE TOOLS (COMPACT DROPDOWN) -->
+          <li class="mfs-nav-item">
+            <a href="../../tools.html" class="mfs-nav-link">
+              <i class="fa-solid fa-screwdriver-wrench" style="color:#0284c7; margin-right:5px;"></i> Free Tools <i class="fa-solid fa-chevron-down" style="font-size:0.72rem; margin-left:3px;"></i>
+            </a>
+            <div class="mfs-dropdown-menu mfs-dropdown-compact">
+              <a href="../../tools.html" class="mfs-dropdown-item" style="font-weight:700; color:var(--accent);"><i class="fa-solid fa-layer-group" style="font-size:0.85rem; margin-right:6px;"></i> All Free Tools &amp; Simulators &rarr;</a>
+              <div class="mfs-dropdown-divider" style="margin:4px 0; border-top:1px solid #e2e8f0;"></div>
+              <a href="../../pass-mark-calculator.html" class="mfs-dropdown-item"><i class="fa-solid fa-calculator" style="color:var(--accent); font-size:0.85rem; margin-right:6px;"></i> Pass Mark Calculator</a>
+              <a href="../../diagnostic-test.html" class="mfs-dropdown-item"><i class="fa-solid fa-chart-pie" style="color:#059669; font-size:0.85rem; margin-right:6px;"></i> Skills Check</a>
+              <a href="../../functional-skills-nets.html" class="mfs-dropdown-item"><i class="fa-solid fa-cube" style="color:#0284c7; font-size:0.85rem; margin-right:6px;"></i> 3D Net Folding Tool</a>
+              <a href="../../video-solution.html" class="mfs-dropdown-item"><i class="fa-brands fa-youtube" style="color:#ef4444; font-size:0.85rem; margin-right:6px;"></i> Masterclass Station</a>
+            </div>
+          </li>
+
+          <!-- 6. REVISION CARDS -->
+          <li class="mfs-nav-item">
+            <a href="../../revision-cards.html" class="mfs-nav-link mfs-nav-link-amber" style="color:#d97706; font-weight:700;">
+              <i class="fa-solid fa-layer-group" style="color:#d97706; margin-right:5px;"></i> Revision Cards
+            </a>
+          </li>
+
+          <!-- 7. SHOP -->
+          <li class="mfs-nav-item">
+            <a href="../../shop.html" class="mfs-nav-link mfs-nav-link-amber" style="color:#d97706; font-weight:700;">
+              <i class="fa-solid fa-basket-shopping" style="color:#d97706; margin-right:5px;"></i> Shop
+            </a>
+          </li>
+        </ul>
+      </nav>
+
+      <!-- 8. BOOK EXAM ACTION BUTTON -->
+      <div class="mfs-nav-actions">
+        <a href="../../exams.html" class="btn-nav-exam">
+          <i class="fa-solid fa-calendar-check"></i> Book Exam
+        </a>
+      </div>
+
+      <!-- MOBILE CONTROLS (TINT + MENU PILL) -->
+      <div class="mfs-mobile-controls" id="mfsMobileControls">
+        <button type="button" class="btn-mobile-tint-toggle" id="mfsMobileTintBtn" title="Change Reading Tint" aria-label="Reading Tint">
+          <i class="fa-solid fa-glasses"></i>
+          <span class="mobile-tint-swatch" id="mfsMobileTintSwatch"></span>
+        </button>
+        <button type="button" class="mfs-menu-pill" id="mfsMobileToggleBtn" title="Open Navigation Menu" aria-label="Toggle Menu">
+          <i class="fa-solid fa-bars"></i>
+          <span>Menu</span>
+        </button>
+      </div>
+    </div>
+    <!-- MOBILE NAVIGATION ENGINE -->
+    <script src="../../assets/js/mfs-mobile.js?v=20261121v2" defer></script>
+  </header>
+
+  <!-- BREADCRUMBS -->
+  <div class="revision-breadcrumb-bar">
+    <div class="revision-page-wrapper">
+      <div class="revision-breadcrumbs">
+        <a href="../../index.html"><i class="fa-solid fa-house"></i> Home</a>
+        <i class="fa-solid fa-chevron-right"></i>
+        <a href="../../revise.html">Revise Hub</a>
+        <i class="fa-solid fa-chevron-right"></i>
+        <a href="../../digital-functional-skills-entry-3.html">Digital Skills Entry 3</a>
+        <i class="fa-solid fa-chevron-right"></i>
+        <span class="current">Connecting to Wi-Fi and Bluetooth Networks</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- UNIFIED HERO SECTION -->
+  <section class="revision-hero-card">
+    <div class="revision-page-wrapper">
+      <div class="revision-hero-grid" style="grid-template-columns:1fr;">
+        <div class="revision-hero-content">
+          <div class="revision-hero-pill-row">
+            <span class="badge-pill-accent" style="background:#0891b2;"><i class="fa-solid fa-laptop-code"></i> DIGITAL SKILLS</span>
+            <span class="badge-pill-e3">ENTRY 3</span>
+            <span class="dfs-spec-pill">E3.1.3 &bull; 1. Using Devices and Handling Information</span>
+            <span class="badge-pill-outline">Official UK Exam Topics</span>
+          </div>
+
+          <h1 class="revision-hero-title">Connecting to Wi-Fi and Bluetooth Networks</h1>
+          <p class="revision-hero-lead" style="max-width:920px; margin-bottom:14px;">Learn how to find and connect your device to wireless internet (Wi-Fi), enter network security keys safely, and pair Bluetooth devices like wireless mice and headsets.</p>
+
+          <div class="dfs-hero-objectives"><span class="dfs-obj-tag"><i class="fa-solid fa-check"></i> Locate available Wi-Fi networks using the network icon</span><span class="dfs-obj-tag"><i class="fa-solid fa-check"></i> Connect to a secure Wi-Fi network using the correct password / security key</span><span class="dfs-obj-tag"><i class="fa-solid fa-check"></i> Pair and connect Bluetooth peripherals (wireless mouse, headphones)</span></div>
+
+          <div class="revision-hero-meta-bar" style="margin-top:18px;">
+            <div class="hero-meta-item">
+              <i class="fa-solid fa-clock"></i> <strong>Est. Study Time:</strong> 15 Mins Study Time
+            </div>
+            <div class="hero-meta-item">
+              <i class="fa-solid fa-book-open"></i> <strong>Standards:</strong> Open Awards, Pearson Edexcel &amp; City &amp; Guilds
+            </div>
+            <div class="hero-quick-actions">
+              <a href="#downloads" class="btn-hero-action">
+                <i class="fa-regular fa-file-pdf"></i> Free Worksheets &amp; Answers
+              </a>
+              <a href="#interactive-lab" class="btn-hero-action-secondary">
+                <i class="fa-solid fa-laptop"></i> Interactive Lab
+              </a>
+              <a href="#practice" class="btn-hero-action-secondary">
+                <i class="fa-solid fa-pencil"></i> Exam Practice
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MOBILE TABLE OF CONTENTS BAR -->
+  <div class="mobile-toc-bar">
+    <div style="font-weight:700; color:var(--navy-dark); font-size:0.9rem;">
+      <i class="fa-solid fa-list-check" style="color:var(--accent);"></i> Connecting to Wi-Fi and Bluetooth Networks
+    </div>
+    <button type="button" class="btn-mobile-toc" onclick="toggleMobileToc()">
+      <span>Table of Contents</span> <i class="fa-solid fa-bars"></i>
+    </button>
+  </div>
+
+  <!-- MAIN 2-COLUMN RESPONSIVE REVISION LAYOUT -->
+  <main class="revision-page-wrapper">
+    <div class="revision-layout">
+
+      <!-- LEFT COLUMN: STICKY BLUEPRINT TOC -->
+      <aside class="revision-sidebar" id="sidebarNav">
+        <div class="sidebar-toc-title">
+          <span><i class="fa-solid fa-compass-drafting" style="color:var(--accent);"></i> Topic Contents</span>
+          <span style="font-size:0.86rem; color:#64748b; font-weight:700;">9 Sections</span>
+        </div>
+
+        <ul class="sidebar-toc-list" id="tocList">
+          <li><a href="#video-station" class="sidebar-toc-link"><i class="fa-brands fa-youtube" style="color:#ef4444;"></i> Masterclass</a></li>
+          <li><a href="#golden-rules" class="sidebar-toc-link"><i class="fa-solid fa-lightbulb"></i> Golden Rules</a></li>
+          <li><a href="#teaching" class="sidebar-toc-link"><i class="fa-solid fa-book-open"></i> Key Concepts</a></li>
+          <li><a href="#interactive-lab" class="sidebar-toc-link"><i class="fa-solid fa-laptop-code"></i> Interactive Lab</a></li>
+          <li><a href="#model" class="sidebar-toc-link"><i class="fa-solid fa-graduation-cap"></i> Exam Models (&times;2)</a></li>
+          <li><a href="#examiner-traps" class="sidebar-toc-link"><i class="fa-solid fa-triangle-exclamation"></i> Common Mistakes to Watch Out For</a></li>
+          <li><a href="#drills" class="sidebar-toc-link"><i class="fa-solid fa-bolt"></i> Quick Quiz</a></li>
+          <li><a href="#practice" class="sidebar-toc-link"><i class="fa-solid fa-pencil"></i> Exam Practice</a></li>
+          <li><a href="#downloads" class="sidebar-toc-link"><i class="fa-regular fa-file-pdf"></i> Worksheets &amp; PDF</a></li>
+        </ul>
+      </aside>
+
+      <!-- RIGHT COLUMN: EXPANSIVE LEARNING CONTENT -->
+      <div class="revision-content">
+
+        <!-- TOPIC VIDEO WALKTHROUGH STATION -->
+        <section id="video-station" class="dfs-section" style="margin-bottom: 32px;">
+          <div id="videoMasterclassStation" style="position:relative; border-radius:14px; overflow:hidden; background:#070d1e; box-shadow:0 10px 30px rgba(0,0,0,0.35);">
+            <div class="mc-part-tabs-bar" style="background:#060b18; border:2px solid #0284c7; border-bottom:1px solid #1e3a8a; border-radius:14px 14px 0 0; padding:12px 18px; display:flex; align-items:center; gap:10px; flex-wrap:wrap;"><button type="button" class="mc-part-tab" data-part="0" onclick="switchMasterclassPart(0, this)" style="background:#0284c7; color:#ffffff; border:1.5px solid #38bdf8; padding:8px 14px; border-radius:8px; font-size:0.84rem; font-weight:800; cursor:pointer; display:inline-flex; align-items:center; gap:7px;"><i class="fa-solid fa-circle-play"></i> Part 1: Accessibility, Troubleshooting &amp; Software (Sonya &bull; 3m 44s)</button><button type="button" class="mc-part-tab" data-part="1" onclick="switchMasterclassPart(1, this)" style="background:#0f172a; color:#cbd5e1; border:1.5px solid #334155; padding:8px 14px; border-radius:8px; font-size:0.84rem; font-weight:800; cursor:pointer; display:inline-flex; align-items:center; gap:7px;"><i class="fa-solid fa-circle-play"></i> Part 2: Phishing, 2-Step Login (MFA), Passwords &amp; UK Data Privacy Law (Subi &bull; 3m 51s)</button></div>
+            <div class="video-exemplar-head" style="background:#070d1e; border: 2px solid #0284c7; border-top:0; border-radius:0; padding:18px 22px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px;">
+              <div style="display:flex; align-items:center; gap:14px;">
+                <div>
+                  <div id="mcVideoTitle" style="color:#ffffff; font-size:1.18rem; font-weight:800; display:flex; align-items:center; gap:8px;">
+                    <i class="fa-brands fa-youtube" style="color:#ef4444;"></i> Accessibility, Troubleshooting &amp; Software Masterclass
+                  </div>
+                  <div id="mcTutorMeta" style="color:#94a3b8; font-size:0.88rem; font-weight:600; margin-top:3px;">
+                    Tutor <strong style="color:#38bdf8;">Sonya</strong> &bull; 3m 44s
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="video-screen-wrap" style="position:relative; width:100%; aspect-ratio:16/9; background:#000; overflow:hidden; border-left:2px solid #0284c7; border-right:2px solid #0284c7;">
+              <div id="topicMasterclassIframe" class="mfs-yt-facade" role="button" tabindex="0" data-ytid="Re2-34Nk_JQ" data-title="Accessibility, Troubleshooting &amp; Software Masterclass" data-poster="../../assets/img/posters/dfs-accessibility-troubleshooting-software-poster.jpg" data-start="0" aria-label="Play YouTube video walkthrough: Accessibility, Troubleshooting &amp; Software Masterclass"><img class="mfs-yt-poster" src="../../assets/img/posters/dfs-accessibility-troubleshooting-software-poster.jpg" alt="Accessibility, Troubleshooting &amp; Software Masterclass video thumbnail" loading="lazy"><div class="mfs-yt-facade-scrim"></div><button type="button" class="mfs-yt-play-btn" aria-label="Play video masterclass"><i class="fa-solid fa-play"></i><span>Play Masterclass</span></button></div>
+            </div>
+
+            <div class="video-jump-bar" id="mcJumpBar">
+              <span class="jump-label" style="color:#94a3b8; font-size:0.82rem; font-weight:700; margin-right:6px;"><i class="fa-solid fa-forward-step" style="color:#38bdf8;"></i> Chapters:</span>
+              <button type="button" class="jump-btn" onclick="jumpMasterclassVideo(0, this)" style="background:#1e293b; color:#e2e8f0; border:1px solid #334155; border-radius:6px; padding:5px 10px; font-size:0.78rem; font-weight:700; cursor:pointer; margin:3px;">00:00 Accessibility, Troubleshooting &amp; Apps</button>
+              <button type="button" class="jump-btn" onclick="jumpMasterclassVideo(25, this)" style="background:#1e293b; color:#e2e8f0; border:1px solid #334155; border-radius:6px; padding:5px 10px; font-size:0.78rem; font-weight:700; cursor:pointer; margin:3px;">00:25 Accessibility Tools</button>
+              <button type="button" class="jump-btn" onclick="jumpMasterclassVideo(55, this)" style="background:#1e293b; color:#e2e8f0; border:1px solid #334155; border-radius:6px; padding:5px 10px; font-size:0.78rem; font-weight:700; cursor:pointer; margin:3px;">00:55 5-Step Troubleshooting</button>
+              <button type="button" class="jump-btn" onclick="jumpMasterclassVideo(91, this)" style="background:#1e293b; color:#e2e8f0; border:1px solid #334155; border-radius:6px; padding:5px 10px; font-size:0.78rem; font-weight:700; cursor:pointer; margin:3px;">01:31 Shortcuts &amp; Accessible Docs</button>
+              <button type="button" class="jump-btn" onclick="jumpMasterclassVideo(111, this)" style="background:#1e293b; color:#e2e8f0; border:1px solid #334155; border-radius:6px; padding:5px 10px; font-size:0.78rem; font-weight:700; cursor:pointer; margin:3px;">01:51 Updates, Cloud &amp; Licences</button>
+              <button type="button" class="jump-btn" onclick="jumpMasterclassVideo(192, this)" style="background:#1e293b; color:#e2e8f0; border:1px solid #334155; border-radius:6px; padding:5px 10px; font-size:0.78rem; font-weight:700; cursor:pointer; margin:3px;">03:12 Summary</button>
+            </div>
+          </div>
+
+          <script>
+            window.__mfsMasterclassParts = [{"num": 7, "slug": "dfs-accessibility-troubleshooting-software", "title": "Accessibility, Troubleshooting & Software Masterclass", "tutor": "Sonya", "role": "MFS Spreadsheets & Onscreen Assessment Specialist", "avatar": "../../assets/img/avatars/sonya-with-specs.png", "station_href": "../../video-solution.html?topic=dfs-accessibility-troubleshooting-software", "ytid": "Re2-34Nk_JQ", "runtime": "3m 44s", "benchmarks": [{"sec": 0, "text": "00:00 Accessibility, Troubleshooting & Apps"}, {"sec": 25, "text": "00:25 Accessibility Tools"}, {"sec": 55, "text": "00:55 5-Step Troubleshooting"}, {"sec": 91, "text": "01:31 Shortcuts & Accessible Docs"}, {"sec": 111, "text": "01:51 Updates, Cloud & Licences"}, {"sec": 192, "text": "03:12 Summary"}], "poster": "../../assets/img/posters/dfs-accessibility-troubleshooting-software-poster.jpg"}, {"num": 6, "slug": "dfs-phishing-mfa-passwords-gdpr", "title": "Phishing, 2-Step Login (MFA), Passwords & UK Data Privacy Law Masterclass", "tutor": "Subi", "role": "MFS Lead Examiner & Cybersecurity Specialist", "avatar": "../../assets/img/avatars/subi-tutor-portrait.png", "station_href": "../../video-solution.html?topic=dfs-phishing-mfa-passwords-gdpr", "ytid": "VAm6Mz8n5AE", "runtime": "3m 51s", "benchmarks": [{"sec": 0, "text": "00:00 Phishing, 2-Step Login & Privacy Law"}, {"sec": 25, "text": "00:25 Spotting Phishing & Smishing"}, {"sec": 52, "text": "00:52 Passphrases & 2-Step Login (MFA)"}, {"sec": 80, "text": "01:20 HTTPS & Public Wi-Fi"}, {"sec": 106, "text": "01:46 UK Data Privacy Law Basics"}, {"sec": 200, "text": "03:20 Summary"}], "poster": "../../assets/img/posters/dfs-phishing-mfa-passwords-gdpr-poster.jpg"}];
+            function jumpMasterclassVideo(seconds, btn) {
+              if (btn && btn.blur) btn.blur();
+              var iframe = document.getElementById('topicMasterclassIframe');
+              if (iframe) {
+                if (window.mfsActivateTopicVideo) {
+                  window.mfsActivateTopicVideo(iframe, seconds);
+                } else {
+                  var ytid = iframe.getAttribute('data-ytid');
+                  if (!ytid) {
+                    var m = (iframe.src || '').match(/embed[/]([a-zA-Z0-9_-]+)/);
+                    ytid = m ? m[1] : '';
+                  }
+                  if (ytid && iframe.tagName && iframe.tagName.toLowerCase() === 'iframe') {
+                    iframe.src = 'https://www.youtube-nocookie.com/embed/' + ytid + '?rel=0&autoplay=1&enablejsapi=1&start=' + seconds;
+                  }
+                }
+              }
+            }
+            function switchMasterclassPart(idx, tabBtn) {
+              var parts = window.__mfsMasterclassParts || [];
+              var p = parts[idx];
+              if (!p) return;
+              var iframe = document.getElementById('topicMasterclassIframe');
+              if (iframe) {
+                if (window.mfsUpdateTopicFacade) {
+                  window.mfsUpdateTopicFacade(p.ytid, p.title, p.poster || '', p.default_start || 0);
+                } else {
+                  iframe.setAttribute('data-ytid', p.ytid);
+                  var st = p.default_start > 0 ? '&start=' + p.default_start : '';
+                  if (iframe.tagName && iframe.tagName.toLowerCase() === 'iframe') {
+                    iframe.src = 'https://www.youtube-nocookie.com/embed/' + p.ytid + '?rel=0&autoplay=1&enablejsapi=1' + st;
+                    iframe.title = p.title;
+                  }
+                }
+              }
+              var av = document.getElementById('mcTutorAvatar');
+              if (av) av.src = p.avatar;
+              var ti = document.getElementById('mcVideoTitle');
+              if (ti) ti.innerHTML = '<i class="fa-brands fa-youtube" style="color:#ef4444;"></i> ' + p.title;
+              var me = document.getElementById('mcTutorMeta');
+              if (me) { me.innerHTML = 'Tutor <strong style="color:#38bdf8;">' + p.tutor + '</strong> &bull; ' + (p.runtime || p.dur || ''); }var sl = document.getElementById('mcStationLink');
+              if (sl) sl.href = p.station_href;
+              var yl = document.getElementById('mcYoutubeLink');
+              if (yl) yl.href = 'https://youtu.be/' + p.ytid;
+            }
+          </script>
+        </section>
+
+        <!-- 1. GOLDEN RULES -->
+        <section id="golden-rules" class="revision-section">
+          <div class="section-header-row">
+            <h2 class="section-title"><i class="fa-solid fa-lightbulb"></i> Three Non-Negotiable Exam Golden Rules</h2>
+          </div>
+                <div class="math-visual-card" style="margin-bottom:18px; border-left:6px solid #0891b2;">
+        <div class="math-visual-card-title" style="color:#0e7490;">
+          <i class="fa-solid fa-wifi"></i> Golden Rule 1: Look for the Padlock Icon (WPA2/WPA3 Password Security)
+        </div>
+        <p class="math-step-explanation" style="font-size:1.02rem; margin-bottom:12px;">
+          In the network list, a small padlock badge means Wi-Fi traffic is encrypted with a security key. An open network without a padlock lets nearby attackers snoop.
+        </p>
+        <div style="display:flex; flex-wrap:wrap; gap:12px;">
+          <div style="flex:1 1 240px; background:#fee2e2; border:1.5px solid #fca5a5; padding:10px 14px; border-radius:8px; font-weight:700; font-size:0.94rem; color:#991b1b;">
+            &cross; Joining &#x27;Free_Station_WiFi&#x27; without a padlock to enter bank or clinic passwords
+          </div>
+          <div style="flex:1 1 240px; background:#dcfce7; border:1.5px solid #86efac; padding:10px 14px; border-radius:8px; font-weight:700; font-size:0.94rem; color:#166534;">
+            &check; Join WPA2/WPA3 secured Wi-Fi with password or switch to mobile hotspot/4G/5G
+          </div>
+        </div>
+      </div>
+      <div class="math-visual-card" style="margin-bottom:18px; border-left:6px solid #0891b2;">
+        <div class="math-visual-card-title" style="color:#0e7490;">
+          <i class="fa-solid fa-bluetooth"></i> Golden Rule 2: Put Bluetooth Devices in Pairing Mode Within 10 Metres
+        </div>
+        <p class="math-step-explanation" style="font-size:1.02rem; margin-bottom:12px;">
+          Bluetooth connects short-range peripherals (headphones, mice, printers) over roughly 10 metres. Both the PC Bluetooth toggle and the headset pairing mode must be ON.
+        </p>
+        <div style="display:flex; flex-wrap:wrap; gap:12px;">
+          <div style="flex:1 1 240px; background:#fee2e2; border:1.5px solid #fca5a5; padding:10px 14px; border-radius:8px; font-weight:700; font-size:0.94rem; color:#991b1b;">
+            &cross; Expecting a printer or headset 50 metres away to pair over Bluetooth
+          </div>
+          <div style="flex:1 1 240px; background:#dcfce7; border:1.5px solid #86efac; padding:10px 14px; border-radius:8px; font-weight:700; font-size:0.94rem; color:#166534;">
+            &check; Enable Settings &gt; Bluetooth &gt; Add device inside 10m with matching PIN/passkey
+          </div>
+        </div>
+      </div>
+      <div class="math-visual-card" style="margin-bottom:18px; border-left:6px solid #0891b2;">
+        <div class="math-visual-card-title" style="color:#0e7490;">
+          <i class="fa-solid fa-eye-slash"></i> Golden Rule 3: Switch Off Bluetooth Visibility When Not Pairing
+        </div>
+        <p class="math-step-explanation" style="font-size:1.02rem; margin-bottom:12px;">
+          Once your wireless keyboard or headset is paired, turn off open discovery and disable Bluetooth in crowded places to save battery and prevent unwanted connection prompts.
+        </p>
+        <div style="display:flex; flex-wrap:wrap; gap:12px;">
+          <div style="flex:1 1 240px; background:#fee2e2; border:1.5px solid #fca5a5; padding:10px 14px; border-radius:8px; font-weight:700; font-size:0.94rem; color:#991b1b;">
+            &cross; Leaving device discoverable to &#x27;Everyone&#x27; in busy train stations
+          </div>
+          <div style="flex:1 1 240px; background:#dcfce7; border:1.5px solid #86efac; padding:10px 14px; border-radius:8px; font-weight:700; font-size:0.94rem; color:#166534;">
+            &check; Pair once cleanly, verify exact device name, and keep discovery restricted
+          </div>
+        </div>
+      </div>
+        </section>
+
+        <!-- 2. STEP-BY-STEP TEACHING & VISUAL UI MOCKUPS -->
+        <section id="teaching" class="revision-section">
+          <div class="section-header-row">
+            <h2 class="section-title"><i class="fa-solid fa-book-open"></i> Step-by-Step Teaching &amp; Key Concepts</h2>
+          </div>
+          <div class="dfs-steps-flow">
+            
+        <div class="dfs-step-card">
+          <div class="dfs-step-header">
+            <div class="dfs-step-num">1</div>
+            <div class="dfs-step-title">Connecting to a Wi-Fi Network</div>
+          </div>
+          <div class="dfs-step-body">
+            <p>Wi-Fi allows your device to connect to the internet without plugging in a physical cable:</p><ol><li>Click the <strong>Network / Wi-Fi icon</strong> in the bottom right taskbar (or top right on mobile devices).</li><li>A list of available network names (SSIDs) will appear. Click on your organisation or home network name.</li><li>Ensure <strong>'Connect automatically'</strong> is ticked if it is a trusted network.</li><li>Click <strong>Connect</strong> and type the exact <strong>Network Security Key (password)</strong>. Passwords are case-sensitive.</li></ol>
+            
+            <div class="dfs-ui-sim">
+              <div class="dfs-ui-sim-bar">
+                <div class="dfs-ui-sim-dots"><span></span><span></span><span></span></div>
+                <div>Wi-Fi Network Selection Dialogue</div>
+                <div><i class="fa-solid fa-desktop"></i></div>
+              </div>
+              <div class="dfs-ui-sim-content">
+                <div style='background:#f1f5f9; padding:12px; border-radius:6px;'><div style='display:flex; justify-content:space-between; margin-bottom:8px; font-weight:700;'><span style='color:#0f172a;'><i class='fa-solid fa-wifi' style='color:#0284c7;'></i> Clinic_Staff_Secure</span><span style='color:#0f766e;'><i class='fa-solid fa-lock'></i> Secured</span></div><div style='background:#ffffff; border:1px solid #cbd5e1; padding:8px 12px; border-radius:4px; font-size:0.9rem; margin-bottom:8px;'><i class='fa-solid fa-key' style='color:#94a3b8; margin-right:6px;'></i> Enter network security key: &bull;&bull;&bull;&bull;&bull;&bull;&bull;&bull;</div><button style='background:#0284c7; color:#ffffff; border:none; padding:6px 14px; border-radius:4px; font-weight:700; cursor:pointer;'>Connect</button></div>
+              </div>
+            </div>
+</div>
+        </div>
+        
+        <div class="dfs-step-card">
+          <div class="dfs-step-header">
+            <div class="dfs-step-num">2</div>
+            <div class="dfs-step-title">Recognising Secure vs Open Wi-Fi</div>
+          </div>
+          <div class="dfs-step-body">
+            <p>When viewing Wi-Fi networks, look closely at the symbol:</p><ul><li><strong>Padlock Icon:</strong> Indicates a <strong>Secured Network</strong>. You must enter a password. Data transmitted between your device and the router is encrypted.</li><li><strong>No Padlock / Shield Warning:</strong> Indicates an <strong>Open Public Network</strong> (e.g. at a café or train station). Anyone can connect without a password, but your data could be monitored by others.</li></ul>
+
+            
+            
+            
+            <div class="dfs-callout dfs-callout-warning">
+              <i class="fa-solid fa-triangle-exclamation"></i>
+              <div><strong>Security Golden Rule:</strong> Never carry out online banking, input credit card numbers, or view confidential medical records on an unsecured public Wi-Fi network without encryption.</div>
+            </div>
+            
+          </div>
+        </div>
+        
+        <div class="dfs-step-card">
+          <div class="dfs-step-header">
+            <div class="dfs-step-num">3</div>
+            <div class="dfs-step-title">Connecting Bluetooth Peripherals</div>
+          </div>
+          <div class="dfs-step-body">
+            <p><strong>Bluetooth</strong> is a short-range wireless technology used to connect nearby accessories (typically within 10 metres) such as wireless mice, keyboards, and headsets.</p><p>To pair a device: Turn on Bluetooth on your computer, switch your accessory into pairing mode, click <strong>Add Bluetooth Device</strong> in Settings, and choose your accessory from the list.</p>
+            
+            <div style="margin-top:10px; font-size:0.88rem; color:#475569;"><i class="fa-regular fa-keyboard" style="color:#0284c7; margin-right:4px;"></i> <strong>Quick Settings Panel:</strong> <kbd class="dfs-kbd">Win + A</kbd></div>
+</div>
+        </div>
+        
+          </div>
+        </section>
+
+        <!-- 3. INTERACTIVE DIGITAL LAB SANDBOX -->
+        <section id="interactive-lab" class="revision-section">
+          <div class="section-header-row">
+            <h2 class="section-title"><i class="fa-solid fa-laptop-code"></i> Interactive Lab: Wi-Fi Security &amp; Bluetooth Discovery Inspector</h2>
+          </div>
+          <p style="color:#475569; font-size:0.98rem; margin-bottom:14px;">Test your judgement on encrypted wireless networks, public hotspots, and safe Bluetooth peripheral pairing.</p>
+          <div class="dfs-interactive-lab" data-widget="security-inspector" data-preset="e3-wifi">
+            <noscript>Enable JavaScript to launch this interactive DFS practice simulator.</noscript>
+          </div>
+        </section>
+
+        <!-- 4. WORKED EXAM MODELS (x2) -->
+        <section id="model" class="revision-section">
+          <div class="section-header-row">
+            <h2 class="section-title"><i class="fa-solid fa-award"></i> Accredited Worked Exam Models (2 Scenarios)</h2>
+          </div>
+          <p style="color:#475569; font-size:0.98rem; margin-bottom:16px;">Study both realistic assessment scenarios below alongside official examiner mark allocations (<span class="dfs-mark-tag">[B1]</span> knowledge, <span class="dfs-mark-tag" style="background:#0891b2;">[M1]</span> process, <span class="dfs-mark-tag" style="background:#0f766e;">[A1]</span> accuracy).</p>
+          <div class="dfs-exam-model">
+      <div class="dfs-model-head"><span class="dfs-model-badge"><i class="fa-solid fa-star"></i> Worked Model 1 &bull; Core Standard</span><span style="font-size:0.84rem; font-weight:700; color:#0e7490;">Step-by-Step Accredited Guide</span></div>
+      <div class="dfs-model-stem">
+        <strong><i class="fa-solid fa-clipboard-question"></i> Exam Scenario Prompt:</strong> A community worker arrives at a new office with their work laptop. They need to connect to the office internet. The network list shows 'Office_Staff' with a padlock icon, and 'Guest_Free' with no padlock. Explain which network they should choose and what information they will need.
+      </div>
+      
+        <div class="dfs-model-step-card">
+          <div class="dfs-model-step-title">
+            <span>Step 1: Select the correct network</span>
+            <span class="dfs-mark-tag">[B1]</span>
+          </div>
+          <div class="dfs-model-solution-text">Office_Staff</div>
+          <div class="dfs-tutor-rationale">
+            <i class="fa-solid fa-circle-check"></i>
+            <div><strong>Tutor Marking Rationale:</strong> It is a secured network with a padlock icon, protecting work data from being intercepted.</div>
+          </div>
+        </div>
+        
+        <div class="dfs-model-step-card">
+          <div class="dfs-model-step-title">
+            <span>Step 2: Identify the required credential</span>
+            <span class="dfs-mark-tag">[B1]</span>
+          </div>
+          <div class="dfs-model-solution-text">Network security key / Wi-Fi password</div>
+          <div class="dfs-tutor-rationale">
+            <i class="fa-solid fa-circle-check"></i>
+            <div><strong>Tutor Marking Rationale:</strong> A secured network requires an authorized password or security key to connect.</div>
+          </div>
+        </div>
+        
+      <div class="dfs-callout dfs-callout-tutor" style="margin-top:16px;">
+        <i class="fa-solid fa-award"></i>
+        <div><strong>Tutor Abdul's Exam Golden Rule:</strong> Always look for the padlock icon in exam screenshots. Padlock means secured and encrypted.</div>
+      </div>
+    </div>
+              <div class="dfs-exam-model" style="border-color:#0f766e;">
+      <div class="dfs-model-head">
+        <span class="dfs-model-badge alt"><i class="fa-solid fa-award"></i> Worked Model 2 &bull; Applied Workplace Scenario</span>
+        <span style="font-size:0.84rem; font-weight:700; color:#0f766e;">Exam Scenario Model 2 &bull; Home-Visit Headset & Mobile Hotspot</span>
+      </div>
+      <div class="dfs-model-stem" style="background:#f0fdf4; border-left-color:#0f766e; color:#064e3b;">
+        <strong><i class="fa-solid fa-clipboard-question"></i> Exam Scenario Prompt 2:</strong> A district support worker visits a community hall where only an unsecured Wi-Fi network (&#x27;HallGuestOpen&#x27;) appears. They also need to connect a Bluetooth wireless speaker (~3m away). State how to connect safely.
+      </div>
+        <div class="dfs-model-step-card">
+          <div class="dfs-model-step-title">
+            <span>Step 1: Avoid Open Wi-Fi for sensitive logins</span>
+            <span class="dfs-mark-tag">[B1]</span>
+          </div>
+          <div class="dfs-model-solution-text">Do NOT enter account passwords on &#x27;HallGuestOpen&#x27;. Enable a password-protected personal 4G/5G Mobile Hotspot (WPA2) on the work phone and connect the laptop to that instead.</div>
+          <div class="dfs-tutor-rationale">
+            <i class="fa-solid fa-circle-check"></i>
+            <div><strong>Tutor Marking Rationale:</strong> Mobile carrier encryption + hotspot passphrase protects transmitted forms.</div>
+          </div>
+        </div>
+        <div class="dfs-model-step-card">
+          <div class="dfs-model-step-title">
+            <span>Step 2: Pair the Bluetooth speaker cleanly</span>
+            <span class="dfs-mark-tag">[M1]</span>
+          </div>
+          <div class="dfs-model-solution-text">Hold the speaker Bluetooth button until its LED flashes (pairing mode), go to Settings &gt; Bluetooth &amp; devices &gt; Add device, pick the exact speaker model name, and test sound output.</div>
+          <div class="dfs-tutor-rationale">
+            <i class="fa-solid fa-circle-check"></i>
+            <div><strong>Tutor Marking Rationale:</strong> Shows clear awareness of both pairing-mode activation and device verification.</div>
+          </div>
+        </div>
+      <div class="dfs-callout dfs-callout-tutor" style="margin-top:16px;">
+        <i class="fa-solid fa-award"></i>
+        <div><strong>Tutor Abdul's Distinction Tip:</strong> Wi-Fi connects you to an Internet router across a building; Bluetooth links accessories across a desk (usually under 10 metres). Don&#x27;t swap their roles!</div>
+      </div>
+    </div>
+        </section>
+
+        <!-- 5. EXAMINER TRAPS & PITFALLS -->
+        <section id="examiner-traps" class="revision-section">
+          <div class="section-header-row">
+            <h2 class="section-title"><i class="fa-solid fa-triangle-exclamation"></i> Common Mistakes to Watch Out For</h2>
+          </div>
+                <div class="examiner-pitfall-box" style="margin-bottom:16px;">
+        <div class="examiner-pitfall-title">
+          <i class="fa-solid fa-triangle-exclamation"></i>
+          <span>Trap 1: Trying to Connect Wi-Fi When Airplane Mode Is On</span>
+        </div>
+        <div class="examiner-pitfall-desc" style="font-size:1.0rem; line-height:1.65;">
+          Learners wonder why zero networks appear in the taskbar list when Airplane Mode disabled all wireless radios.
+        </div>
+        <div class="examiner-pitfall-fix">
+          <i class="fa-solid fa-shield-halved" style="color:#e11d48; margin-top:2px;"></i>
+          <div><strong>How to Avoid This Pitfall:</strong> Always verify Airplane Mode is OFF first if no Wi-Fi or Bluetooth signals show.</div>
+        </div>
+      </div>
+      <div class="examiner-pitfall-box" style="margin-bottom:16px;">
+        <div class="examiner-pitfall-title">
+          <i class="fa-solid fa-triangle-exclamation"></i>
+          <span>Trap 2: Clicking Unfamiliar Bluetooth Device Names</span>
+        </div>
+        <div class="examiner-pitfall-desc" style="font-size:1.0rem; line-height:1.65;">
+          Accepting a pairing popup from an unknown phone nearby named &#x27;Galaxy_921&#x27; in a public library.
+        </div>
+        <div class="examiner-pitfall-fix">
+          <i class="fa-solid fa-shield-halved" style="color:#e11d48; margin-top:2px;"></i>
+          <div><strong>How to Avoid This Pitfall:</strong> Check the exact model label printed on your own accessory before confirming any Bluetooth PIN.</div>
+        </div>
+      </div>
+      <div class="examiner-pitfall-box" style="margin-bottom:16px;">
+        <div class="examiner-pitfall-title">
+          <i class="fa-solid fa-triangle-exclamation"></i>
+          <span>Trap 3: Confusing Wi-Fi Router Loss With No Local Saving</span>
+        </div>
+        <div class="examiner-pitfall-desc" style="font-size:1.0rem; line-height:1.65;">
+          Thinking a PC stops working locally if Wi-Fi drops briefly.
+        </div>
+        <div class="examiner-pitfall-fix">
+          <i class="fa-solid fa-shield-halved" style="color:#e11d48; margin-top:2px;"></i>
+          <div><strong>How to Avoid This Pitfall:</strong> Word processors save locally to SSD without Wi-Fi; only websites, cloud sync, and emails wait until Wi-Fi reconnects.</div>
+        </div>
+      </div>
+        </section>
+
+        <!-- 6. INTERACTIVE FLUENCY DRILLS -->
+        <section id="drills" class="revision-section">
+          <div class="section-header-row">
+            <h2 class="section-title"><i class="fa-solid fa-bolt"></i> Interactive Fluency Drills</h2>
+          </div>
+          <p style="color:#475569; font-size:0.98rem; margin-bottom:14px;">Test your recall straight away. Choose an option for immediate examiner feedback and explanations.</p>
+          <div class="dfs-drill-box">
+            
+        <div class="dfs-drill-question-card">
+          <div class="dfs-drill-q-title">
+            <span class="dfs-drill-q-num">Drill 1</span>
+            <span>What does a padlock icon next to a Wi-Fi network name mean?</span>
+          </div>
+          <div class="dfs-drill-options">
+            
+            <button type="button" class="dfs-drill-opt-btn" data-correct="false" onclick="checkDrill(this, false, 'drillFeedback_e3-connecting-wifi-bluetooth_1')">
+              <span>The network is broken and cannot be used</span>
+              <i class="fa-solid fa-arrow-right" style="opacity:0.4; font-size:0.8rem;"></i>
+            </button>
+            
+            <button type="button" class="dfs-drill-opt-btn" data-correct="true" onclick="checkDrill(this, true, 'drillFeedback_e3-connecting-wifi-bluetooth_1')">
+              <span>The network is password-protected and secure</span>
+              <i class="fa-solid fa-arrow-right" style="opacity:0.4; font-size:0.8rem;"></i>
+            </button>
+            
+            <button type="button" class="dfs-drill-opt-btn" data-correct="false" onclick="checkDrill(this, false, 'drillFeedback_e3-connecting-wifi-bluetooth_1')">
+              <span>The network is only available to guests</span>
+              <i class="fa-solid fa-arrow-right" style="opacity:0.4; font-size:0.8rem;"></i>
+            </button>
+            
+            <button type="button" class="dfs-drill-opt-btn" data-correct="false" onclick="checkDrill(this, false, 'drillFeedback_e3-connecting-wifi-bluetooth_1')">
+              <span>The network has no internet connection</span>
+              <i class="fa-solid fa-arrow-right" style="opacity:0.4; font-size:0.8rem;"></i>
+            </button>
+            
+          </div>
+          <div id="drillFeedback_e3-connecting-wifi-bluetooth_1" class="dfs-drill-feedback" data-explanation="A padlock icon indicates a secured network that requires a password/key and encrypts your connection."></div>
+        </div>
+        
+        <div class="dfs-drill-question-card">
+          <div class="dfs-drill-q-title">
+            <span class="dfs-drill-q-num">Drill 2</span>
+            <span>Which wireless technology is typically used to connect a wireless mouse or headset to a laptop over short distances?</span>
+          </div>
+          <div class="dfs-drill-options">
+            
+            <button type="button" class="dfs-drill-opt-btn" data-correct="true" onclick="checkDrill(this, true, 'drillFeedback_e3-connecting-wifi-bluetooth_2')">
+              <span>Bluetooth</span>
+              <i class="fa-solid fa-arrow-right" style="opacity:0.4; font-size:0.8rem;"></i>
+            </button>
+            
+            <button type="button" class="dfs-drill-opt-btn" data-correct="false" onclick="checkDrill(this, false, 'drillFeedback_e3-connecting-wifi-bluetooth_2')">
+              <span>Satellite Broadband</span>
+              <i class="fa-solid fa-arrow-right" style="opacity:0.4; font-size:0.8rem;"></i>
+            </button>
+            
+            <button type="button" class="dfs-drill-opt-btn" data-correct="false" onclick="checkDrill(this, false, 'drillFeedback_e3-connecting-wifi-bluetooth_2')">
+              <span>Ethernet Cable</span>
+              <i class="fa-solid fa-arrow-right" style="opacity:0.4; font-size:0.8rem;"></i>
+            </button>
+            
+            <button type="button" class="dfs-drill-opt-btn" data-correct="false" onclick="checkDrill(this, false, 'drillFeedback_e3-connecting-wifi-bluetooth_2')">
+              <span>4G Mobile Data</span>
+              <i class="fa-solid fa-arrow-right" style="opacity:0.4; font-size:0.8rem;"></i>
+            </button>
+            
+          </div>
+          <div id="drillFeedback_e3-connecting-wifi-bluetooth_2" class="dfs-drill-feedback" data-explanation="Bluetooth is designed specifically for short-range cable-free connections between devices and nearby accessories."></div>
+        </div>
+        
+        <div class="dfs-drill-question-card">
+          <div class="dfs-drill-q-title">
+            <span class="dfs-drill-q-num">Drill 3</span>
+            <span>True or False: Passwords for Wi-Fi networks are case-sensitive, meaning capital letters and lowercase letters must match exactly.</span>
+          </div>
+          <div class="dfs-drill-options">
+            
+            <button type="button" class="dfs-drill-opt-btn" data-correct="true" onclick="checkDrill(this, true, 'drillFeedback_e3-connecting-wifi-bluetooth_3')">
+              <span>True</span>
+              <i class="fa-solid fa-arrow-right" style="opacity:0.4; font-size:0.8rem;"></i>
+            </button>
+            
+            <button type="button" class="dfs-drill-opt-btn" data-correct="false" onclick="checkDrill(this, false, 'drillFeedback_e3-connecting-wifi-bluetooth_3')">
+              <span>False</span>
+              <i class="fa-solid fa-arrow-right" style="opacity:0.4; font-size:0.8rem;"></i>
+            </button>
+            
+          </div>
+          <div id="drillFeedback_e3-connecting-wifi-bluetooth_3" class="dfs-drill-feedback" data-explanation="True! Network security keys treat 'Password' and 'password' as completely different words."></div>
+        </div>
+        
+          </div>
+        </section>
+
+        <!-- 7. INDEPENDENT PRACTICE TASK -->
+        <section id="practice" class="revision-section">
+          <div class="section-header-row">
+            <h2 class="section-title"><i class="fa-solid fa-pen-ruler"></i> Independent Practice Exam Task</h2>
+          </div>
+          <p style="color:#475569; font-size:0.98rem; margin-bottom:14px;">Draft your full response in the auto-saving workspace below before checking Tutor Abdul's benchmark solution.</p>
+          <div class="dfs-practice-box">
+      <div class="dfs-task-stem">
+        <div style="font-weight:700; color:#0f172a; margin-bottom:6px;"><i class="fa-solid fa-pen-to-square" style="color:#0284c7;"></i> Onscreen Assessment Task:</div>
+        <div>A student needs to connect their tablet to their home Wi-Fi. Write down the three steps they must follow using the onscreen settings menu.</div>
+      </div>
+
+      <div class="dfs-scratchpad-wrap">
+        <div class="dfs-scratchpad-label">
+          <span><i class="fa-solid fa-keyboard"></i> Your Working &amp; Answer Scratchpad:</span>
+          <span class="dfs-autosave-status"><i class="fa-solid fa-circle-check"></i> Auto-saves in browser</span>
+        </div>
+        <textarea class="dfs-scratchpad-area" data-storage-key="dfs_scratch_e3-connecting-wifi-bluetooth" placeholder="Type your step-by-step working, method, or draft response here...">Step 1: Open the Wi-Fi list by...
+Step 2: Tap on...
+Step 3: Type the...</textarea>
+      </div>
+
+      <button type="button" id="solBtn_e3-connecting-wifi-bluetooth" class="dfs-solution-toggle-btn" onclick="toggleSolutionDrawer('solDrawer_e3-connecting-wifi-bluetooth', 'solBtn_e3-connecting-wifi-bluetooth')">
+        <i class="fa-solid fa-chevron-down"></i> View Accredited Model Solution &amp; Mark Scheme
+      </button>
+
+      <div id="solDrawer_e3-connecting-wifi-bluetooth" class="dfs-solution-drawer">
+        <h4><i class="fa-solid fa-circle-check"></i> Accredited Exam Benchmark Solution</h4>
+        <div style="font-size:0.95rem; color:#14532d; line-height:1.6; margin-bottom:14px; background:#ffffff; padding:14px; border-radius:6px; border:1px solid #bbf7d0;">
+          Step 1: Tap the Wi-Fi or network icon to display available networks.
+Step 2: Select their home network name (SSID) from the list.
+Step 3: Enter the correct network security key (Wi-Fi password) and tap Connect.
+        </div>
+        <div style="font-weight:700; color:#166534; font-size:0.92rem; margin-bottom:6px;">What Marks Are Awarded For:</div>
+        <ul class="dfs-marking-criteria-list">
+          <li><i class="fa-solid fa-check"></i> <div><strong>[1 Mark]:</strong> Opening/viewing available network list.</div></li><li><i class="fa-solid fa-check"></i> <div><strong>[1 Mark]:</strong> Selecting the correct network and entering the security key/password.</div></li>
+        </ul>
+      </div>
+    </div>
+        </section>
+
+        <!-- 8. TOPIC WORKSHEETS & HANDBOOK DOWNLOADS -->
+                <section id="downloads" class="revision-section">
+          <div class="section-header-row">
+            <h2 class="section-title"><i class="fa-regular fa-file-pdf"></i> Free Revision Worksheets, Answer Keys &amp; Study Handbook</h2>
+          </div>
+          <p style="color:#475569; font-size:0.98rem; margin-bottom:16px;">Download printable Digital Skills Entry 3 fluency drills, authentic exam-style tasks, and full step-by-step mark schemes tailored specifically to <strong>Connecting to Wi-Fi and Bluetooth Networks</strong>.</p>
+
+          <div class="download-tiles-grid">
+            <!-- STYLE 1: FLUENCY DRILLS WORKOUT -->
+            <div class="download-combo-card">
+              <div class="download-combo-header">
+                <div class="download-tile-icon icon-workout"><i class="fa-solid fa-repeat"></i></div>
+                <div class="download-combo-info">
+                  <div class="tile-badge-wrap"><span class="badge-tile-type">Style 1: Fluency Drills</span></div>
+                  <strong class="download-tile-title">Connecting to Wi-Fi and Bluetooth Networks Drills</strong>
+                  <span class="download-tile-desc">Quick knowledge checks + terminology recall tasks</span>
+                </div>
+              </div>
+              <div class="download-combo-actions">
+                <a href="../../worksheets/e3-connecting-wifi-bluetooth-workout.html" target="_blank" class="download-combo-btn btn-qp">
+                  <i class="fa-regular fa-file-pdf"></i> Drill Sheet
+                </a>
+                <a href="../../worksheets/e3-connecting-wifi-bluetooth-workout-answers.html" target="_blank" class="download-combo-btn btn-ans">
+                  <i class="fa-solid fa-check-double"></i> Answer Key
+                </a>
+              </div>
+            </div>
+
+            <!-- STYLE 2: EXAM PRACTICE QUESTIONS -->
+            <div class="download-combo-card">
+              <div class="download-combo-header">
+                <div class="download-tile-icon icon-pdf"><i class="fa-regular fa-file-pdf"></i></div>
+                <div class="download-combo-info">
+                  <div class="tile-badge-wrap"><span class="badge-tile-type exam">Style 2: Exam Tasks</span></div>
+                  <strong class="download-tile-title">Connecting to Wi-Fi and Bluetooth Networks Practice Paper</strong>
+                  <span class="download-tile-desc">Open Awards / Pearson Edexcel tasks + [B1][M1][A1] mark scheme</span>
+                </div>
+              </div>
+              <div class="download-combo-actions">
+                <a href="../../worksheets/e3-connecting-wifi-bluetooth-worksheet.html" target="_blank" class="download-combo-btn btn-qp">
+                  <i class="fa-regular fa-file-pdf"></i> Practice Task
+                </a>
+                <a href="../../worksheets/e3-connecting-wifi-bluetooth-answers.html" target="_blank" class="download-combo-btn btn-ans">
+                  <i class="fa-solid fa-award"></i> Mark Scheme
+                </a>
+              </div>
+            </div>
+
+            <!-- STYLE 3: COMPLETE 88-PAGE DFS PRACTICAL HANDBOOK -->
+            <div class="download-combo-card">
+              <div class="download-combo-header">
+                <div class="download-tile-icon" style="background:#ecfeff; color:#0891b2;"><i class="fa-solid fa-book-bookmark"></i></div>
+                <div class="download-combo-info">
+                  <div class="tile-badge-wrap"><span class="badge-tile-type" style="background:#ecfeff; color:#0e7490;">Complete Course Book</span></div>
+                  <strong class="download-tile-title">Digital Skills Practical Handbook (88 Pages)</strong>
+                  <span class="download-tile-desc">Full E3 &amp; L1 visual screenshots, shortcuts &amp; model answers</span>
+                </div>
+              </div>
+              <div class="download-combo-actions">
+                <a href="../../assets/downloads/MasterFunctionalSkills_Digital_Skills_Handbook_Sample.pdf" target="_blank" class="download-combo-btn btn-qp">
+                  <i class="fa-solid fa-download"></i> Open Full Handbook PDF (88p)
+                </a>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <div class="dfs-exam-bridge-card">
+          <div class="exam-bridge-icon"><i class="fa-solid fa-desktop"></i></div>
+          <div class="exam-bridge-content">
+            <h4>Ready to test in the official Pearson exam environment?</h4>
+            <p>Put your knowledge into timed exam practice using authentic learner data files (.ZIP) in the Pearson onscreen test player.</p>
+            <div class="exam-bridge-actions">
+              <a href="../../digital-functional-skills-mock-exam.html" class="btn-exam-bridge primary" target="_blank"><i class="fa-solid fa-play"></i> Launch Online Practice Mock &rarr;</a>
+              <a href="../../digital-functional-skills-past-papers.html" class="btn-exam-bridge secondary" target="_blank"><i class="fa-solid fa-file-zipper"></i> Past Papers &amp; Data Files (.ZIP) &rarr;</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="dfs-rev-links-wrap">
+          <div class="dfs-rev-links-title"><i class="fa-solid fa-diagram-project"></i> Links to Revise &amp; Connected Topics</div>
+          <div class="dfs-pills-row">
+            <a href="e3-device-controls-navigation.html" class="dfs-pill-link"><i class="fa-solid fa-bookmark" style="font-size:0.75rem;"></i> Power & Navigation</a><a href="e3-passwords-privacy-scams.html" class="dfs-pill-link"><i class="fa-solid fa-bookmark" style="font-size:0.75rem;"></i> Online Passwords & Scams</a><a href="e3-email-attachments-contacts.html" class="dfs-pill-link"><i class="fa-solid fa-bookmark" style="font-size:0.75rem;"></i> Email Attachments</a>
+            <a href="../../assets/downloads/MasterFunctionalSkills_Digital_Skills_Handbook_Sample.pdf" class="dfs-pill-link" style="border-color:#86efac; color:#166534;"><i class="fa-solid fa-file-pdf"></i> Download Entry 3 Practical Handbook PDF (88p)</a>
+            <a href="../../digital-functional-skills-entry-3.html" class="dfs-pill-link" style="border-color:#cbd5e1; color:#475569;"><i class="fa-solid fa-table-cells"></i> View All Entry 3 Topics</a>
+          </div>
+        </div>
+
+        <div class="dfs-topic-nav-bar">
+          <div><a href="e3-device-controls-navigation.html" class="dfs-nav-btn"><i class="fa-solid fa-arrow-left"></i> Previous: Power, Login and Desktop Navigation</a></div>
+          <div><a href="e3-accessibility-display-settings.html" class="dfs-nav-btn primary">Next: Display and Accessibility Settings <i class="fa-solid fa-arrow-right"></i></a></div>
+        </div>
+
+      </div>
+    </div>
+  </main>
+
+  <footer class="mfs-footer" id="site-footer">
+    <div class="mfs-container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="mfs-brand" style="margin-bottom:16px;">
+            <div class="mfs-brand-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+            <div class="mfs-brand-text">
+              <div class="mfs-brand-title" style="color:#ffffff;">MASTER<span>FUNCTIONALSKILLS</span></div>
+              <div class="mfs-brand-subtitle" style="color:#94a3b8;">Delivering Skills • Achieving Goals</div>
+            </div>
+          </div>
+          <p style="font-size:0.88rem; line-height:1.6; margin-bottom:16px;">
+            Dedicated UK Functional Skills maths, English, and digital skills revision, mock exams, and specialist tuition.
+          </p>
+          <div style="font-size:0.85rem; color:#cbd5e1;">
+            <p><a href="https://wa.me/447564525425" target="_blank" rel="noopener" style="color:#cbd5e1; text-decoration:none;"><i class="fa-brands fa-whatsapp" style="color:var(--accent); margin-right:8px;"></i> WhatsApp: +44 (0)7564 525425</a></p>
+            <p style="margin-top:6px;"><a href="../../contact-us.html" style="color:#cbd5e1; text-decoration:none;"><i class="fa-solid fa-envelope" style="color:var(--accent); margin-right:8px;"></i> Contact Tutor Team</a></p>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Maths Revision</h4>
+          <ul class="footer-links">
+            <li><a href="../../entry-level-3-maths.html">Maths Entry 3 Revision</a></li>
+            <li><a href="../../functional-skills-maths-level-1.html">Maths Level 1 Revision</a></li>
+            <li><a href="../../functional-skills-maths-level-2.html">Maths Level 2 Revision</a></li>
+            <li><a href="../../pass-mark-calculator.html">Pass Mark Calculator</a></li>
+            <li><a href="../../functional-skills-past-papers.html">Free Maths Past Papers</a></li>
+            <li><a href="../../exam-maths-l2.html">Book Level 2 Maths Exam</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>English &amp; Digital</h4>
+          <ul class="footer-links">
+            <li><a href="../../entry-level-3-english.html">English Entry 3 Revision</a></li>
+            <li><a href="../../functional-skills-english-level-1.html">English Level 1 Revision</a></li>
+            <li><a href="../../functional-skills-english-level-2.html">English Level 2 Revision</a></li>
+            <li><a href="../../digital-skills-basics.html">Digital Skills Basics</a></li>
+            <li><a href="../../digital-functional-skills-entry-3.html">Digital Skills Entry 3</a></li>
+            <li><a href="../../digital-functional-skills-level-1.html">Digital Skills Level 1</a></li>
+            <li><a href="../../digital-functional-skills-past-papers.html">DFS Past Papers &amp; Data Files</a></li>
+            <li><a href="../../digital-functional-skills-mock-exam.html">DFS Online Practice Mock</a></li>
+            <li><a href="../../digital-functional-skills.html">Digital Skills Hub (E3 &amp; L1)</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Student Support &amp; Tools</h4>
+          <ul class="footer-links">
+            <li><a href="../../tools.html" style="color:var(--accent); font-weight:700;"><i class="fa-solid fa-screwdriver-wrench" style="margin-right:6px;"></i>All Interactive Tools Hub</a></li>
+            <li><a href="../../pass-mark-calculator.html">Pass Mark Calculator</a></li>
+            <li><a href="../../diagnostic-test.html">Skills Check</a></li>
+            <li><a href="../../functional-skills-nets.html">3D Net Folding Tool</a></li>
+            <li><a href="../../digital-functional-skills-mock-exam.html">Pearson DFS Simulator</a></li>
+            <li><a href="../../revision-cards.html">Revision Cards &amp; Flashcards</a></li>
+            <li><a href="../../shop.html">Revision Books &amp; Study Packs</a></li>
+            <li><a href="../../tutors.html">1-to-1 Specialist Tuition</a></li>
+            <li><a href="../../exams.html">Book Official Online Exam</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>&copy; 2026 Master Functional Skills. All rights reserved. Registered in England &amp; Wales. Official UK Exam Topics.</div>
+        <div style="display:flex; gap:16px; flex-wrap:wrap;">
+          <a href="../../index.html">Home</a>
+          <a href="../../tools.html" style="color:var(--accent); font-weight:700;">Tools</a>
+          <a href="../../functional-skills-past-papers.html">Past Papers</a>
+          <a href="../../revision-cards.html">Revision Cards</a>
+          <a href="../../shop.html">Study Shop</a>
+          <a href="../../tutors.html">Tutors</a>
+          <a href="../../open-awards-functional-skills.html">Open Awards Guide</a>
+          <a href="../../centre-policies.html">Policies &amp; Access</a>
+          <a href="../../contact-us.html">Contact Us</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../../assets/js/mfs-revision.js?v=20261121v2"></script>
+  <script src="../../assets/js/mfs-dfs-widgets.js?v=20261120s2"></script>
+  <script src="../../assets/js/mfs-tint.js?v=20261120v12"></script>
+</body>
+</html>

@@ -1,0 +1,105 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:04.455
+Hello, I'm Sonya, from Master Functional Skills.
+
+2
+00:00:04.455 --> 00:00:18.650
+Automate cell highlights, build =IF formulas & polish assessment charts.
+
+3
+00:00:18.650 --> 00:00:23.000
+Let's start with formatting that highlights itself.
+
+4
+00:00:23.000 --> 00:00:32.150
+Format column headings clearly and set Currency (£) to 2 decimal places.
+
+5
+00:00:32.150 --> 00:00:37.505
+Verify numeric columns display consistent pounds and pence formats.
+
+6
+00:00:37.505 --> 00:00:46.840
+Add Conditional Formatting rules to flag low values automatically.
+
+7
+00:00:46.840 --> 00:00:56.540
+=IF(test, true_text, false_text) needs three parts inside brackets.
+
+8
+00:00:56.540 --> 00:01:07.135
+Use absolute reference $D$5 before dragging an =IF formula down.
+
+9
+00:01:07.135 --> 00:01:14.840
+Excel tests each row against $D$5 accurately down the whole table.
+
+10
+00:01:14.840 --> 00:01:22.855
+Many assessments ask for charts built from two separated columns.
+
+11
+00:01:22.855 --> 00:01:27.455
+Step 1: drag smoothly across your label column including its heading.
+
+12
+00:01:27.455 --> 00:01:36.360
+Step 2: hold Ctrl while selecting the second data range neatly.
+
+13
+00:01:36.360 --> 00:01:44.715
+Replace generic titles with a clear heading stating topic & units.
+
+14
+00:01:44.715 --> 00:01:52.450
+Label both horizontal and vertical axes including measurement units.
+
+15
+00:01:52.450 --> 00:02:01.200
+Add a clean legend or data labels with zero overlapping text.
+
+16
+00:02:01.200 --> 00:02:12.155
+Your turn: Which =IF formula checks seventy OR ABOVE with text words?
+
+17
+00:02:12.155 --> 00:02:19.995
+Pause the video now and have a go.
+
+18
+00:02:19.995 --> 00:02:29.840
+Option B: >=70 includes 70, and text outputs sit inside double quotes.
+
+19
+00:02:29.840 --> 00:02:38.335
+Trap 1: missing double quotes around text outputs causes #NAME? error.
+
+20
+00:02:38.335 --> 00:02:45.525
+Trap 2: submitting charts with generic titles or missing axis units.
+
+21
+00:02:45.525 --> 00:02:53.440
+Trap 3: forgetting $ locks ($D$5) causes target cell references to shift.
+
+22
+00:02:53.440 --> 00:02:55.615
+So, remember:
+
+23
+00:02:55.615 --> 00:03:03.415
+Format currency (£) cleanly and automate alerts via Conditional Formatting.
+
+24
+00:03:03.415 --> 00:03:11.235
+Wrap =IF text outputs in quotes and lock target thresholds with $ signs.
+
+25
+00:03:11.235 --> 00:03:18.255
+Use Ctrl for separated chart columns and label titles, axes & legends.
+
+26
+00:03:18.255 --> 00:03:25.840
+Practise spreadsheets and IF logic on masterfunctionalskills.co.uk!

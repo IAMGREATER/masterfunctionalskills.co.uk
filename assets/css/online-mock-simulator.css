@@ -1,0 +1,3144 @@
+/* Master Functional Skills - Authentic Online Mock Exam Simulator Stylesheet */
+
+html {
+  overflow-y: scroll !important;
+  overflow-x: hidden !important;
+  scrollbar-gutter: stable !important;
+}
+
+body {
+  overflow-x: hidden !important;
+}
+
+:root {
+  --sim-navy: #0f172a;
+  --sim-navy-dark: #090d16;
+  --sim-blue: #0284c7;
+  --sim-blue-hover: #0369a1;
+  --sim-sky: #38bdf8;
+  --sim-emerald: #0f766e;
+  --sim-green: #16a34a;
+  --sim-green-light: #f0fdf4;
+  --sim-amber: #d97706;
+  --sim-amber-light: #fffbeb;
+  --sim-crimson: #dc2626;
+  --sim-slate-50: #f8fafc;
+  --sim-slate-100: #f1f5f9;
+  --sim-slate-200: #e2e8f0;
+  --sim-slate-300: #cbd5e1;
+  --sim-slate-600: #475569;
+  --sim-slate-700: #334155;
+  --sim-slate-900: #0f172a;
+  --sim-border: #cbd5e1;
+  --sim-card-bg: #ffffff;
+}
+
+/* Outer Simulator App Shell: Fixed height container with anchored header and footer */
+.sim-app-shell {
+  max-width: 1400px;
+  margin: 10px auto 40px auto;
+  background: var(--sim-card-bg);
+  border: 1px solid var(--sim-border);
+  border-radius: 10px;
+  box-shadow: 0 12px 40px rgba(15, 23, 42, 0.12);
+  display: flex !important;
+  flex-direction: column !important;
+  height: calc(100vh - 120px) !important;
+  min-height: 640px !important;
+  font-family: 'Lexend', system-ui, -apple-system, sans-serif;
+  overflow: hidden !important;
+  position: relative !important;
+  box-sizing: border-box !important;
+}
+
+/* Fullscreen mode: fills entire display with zero borders or page margin */
+.sim-app-shell:fullscreen,
+.sim-app-shell.fullscreen {
+  max-width: 100vw !important;
+  width: 100vw !important;
+  height: 100vh !important;
+  min-height: 100vh !important;
+  max-height: 100vh !important;
+  margin: 0 !important;
+  border-radius: 0 !important;
+  border: none !important;
+  display: flex !important;
+  flex-direction: column !important;
+  overflow: hidden !important;
+}
+
+/* Control Banner (App Titlebar) */
+.sim-control-bar {
+  background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+  color: #ffffff;
+  padding: 10px 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  border-bottom: 2px solid var(--sim-blue);
+}
+
+.sim-brand-block {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.sim-brand-badge {
+  background: var(--sim-blue);
+  color: #ffffff;
+  font-size: 0.72rem;
+  font-weight: 800;
+  padding: 4px 8px;
+  border-radius: 4px;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+
+.sim-paper-select-wrap {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.sim-select-label {
+  font-size: 0.82rem;
+  color: #94a3b8;
+  font-weight: 600;
+}
+
+.sim-paper-dropdown {
+  background: #1e293b;
+  color: #ffffff;
+  border: 1px solid #475569;
+  border-radius: 6px;
+  padding: 6px 12px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  font-family: inherit;
+  outline: none;
+  cursor: pointer;
+}
+
+.sim-paper-dropdown:focus {
+  border-color: var(--sim-sky);
+  box-shadow: 0 0 0 2px rgba(56, 189, 248, 0.3);
+}
+
+.sim-controls-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* Font Size Resizer Controls */
+.sim-font-control-group {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  background: rgba(15, 23, 42, 0.6);
+  border: 1px solid #334155;
+  border-radius: 6px;
+  padding: 3px 8px;
+}
+
+.sim-font-control-label {
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: #94a3b8;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-right: 2px;
+}
+
+.sim-font-btn {
+  background: #1e293b;
+  border: 1px solid #475569;
+  color: #f1f5f9;
+  border-radius: 4px;
+  padding: 3px 8px;
+  font-size: 0.75rem;
+  font-weight: 800;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  line-height: 1.2;
+}
+
+.sim-font-btn:hover:not(:disabled) {
+  background: var(--sim-blue);
+  border-color: #38bdf8;
+  color: #ffffff;
+}
+
+.sim-font-btn:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+  border-color: #334155;
+}
+
+.sim-font-size-badge {
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: #38bdf8;
+  padding: 0 4px;
+  min-width: 36px;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Timer Display */
+.sim-timer-box {
+  background: rgba(15, 23, 42, 0.7);
+  border: 1px solid #475569;
+  padding: 6px 14px;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  color: #38bdf8;
+}
+
+.sim-timer-box.warning {
+  border-color: #ef4444;
+  color: #ef4444;
+  animation: simPulse 1s infinite;
+}
+
+@keyframes simPulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+
+.sim-timer-btn {
+  background: transparent;
+  border: none;
+  color: #94a3b8;
+  cursor: pointer;
+  padding: 2px;
+  font-size: 0.85rem;
+  transition: color 0.15s;
+}
+
+.sim-timer-btn:hover {
+  color: #ffffff;
+}
+
+/* Save Status Indicator */
+.sim-save-status {
+  font-size: 0.76rem;
+  color: #86efac;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+/* Dual Pane Canvas: Strictly locked at exactly 50% / 50% across all questions */
+.sim-canvas,
+#simQuestionPanes {
+  display: flex;
+  flex-direction: row !important;
+  flex-wrap: nowrap !important;
+  flex: 1 1 0 !important;
+  min-height: 0 !important;
+  height: auto !important;
+  overflow: hidden !important;
+  background: var(--sim-slate-100);
+  width: 100% !important;
+  max-width: 100% !important;
+  box-sizing: border-box !important;
+}
+
+#simQuestionPanes.sim-hidden,
+.sim-canvas.sim-hidden,
+#simQuestionPanes[style*="display: none"],
+.sim-canvas[style*="display: none"] {
+  display: none !important;
+}
+
+#simCoverContainer.sim-hidden,
+.sim-cover-container.sim-hidden,
+#simCoverContainer[style*="display: none"],
+.sim-cover-container[style*="display: none"] {
+  display: none !important;
+}
+
+@media (max-width: 900px) {
+  .sim-canvas,
+  #simQuestionPanes {
+    flex-direction: column !important;
+    overflow-y: auto !important;
+  }
+}
+
+/* Left Pane: Question Scenario (Exactly 50.0% width, dead centre dividing line) */
+.sim-pane-question {
+  background: #ffffff !important;
+  padding: 24px;
+  overflow-y: scroll !important;
+  overflow-x: hidden !important;
+  scrollbar-gutter: stable;
+  border-right: 2px solid var(--sim-slate-300) !important;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  width: 50% !important;
+  min-width: 50% !important;
+  max-width: 50% !important;
+  flex: 0 0 50% !important;
+  height: 100% !important;
+  box-sizing: border-box !important;
+  word-break: break-word;
+  overflow-wrap: break-word;
+}
+
+@media (max-width: 900px) {
+  .sim-pane-question {
+    width: 100% !important;
+    min-width: 100% !important;
+    max-width: 100% !important;
+    flex: 0 0 auto !important;
+    border-right: none !important;
+    border-bottom: 2px solid var(--sim-slate-300) !important;
+  }
+}
+
+.sim-q-meta-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--sim-slate-200);
+}
+
+.sim-q-badge-group {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.sim-q-num-badge {
+  background: var(--sim-navy);
+  color: #ffffff;
+  font-weight: 800;
+  font-size: 0.82rem;
+  padding: 4px 10px;
+  border-radius: 4px;
+}
+
+.sim-q-section-tag {
+  background: #e0f2fe;
+  color: #0369a1;
+  font-weight: 700;
+  font-size: 0.78rem;
+  padding: 4px 8px;
+  border-radius: 4px;
+}
+
+.sim-q-marks-badge {
+  background: #fef3c7;
+  color: #b45309;
+  font-weight: 700;
+  font-size: 0.78rem;
+  padding: 4px 8px;
+  border-radius: 4px;
+}
+
+.sim-q-flag-btn {
+  background: transparent;
+  border: 1px solid var(--sim-slate-300);
+  border-radius: 6px;
+  padding: 5px 10px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--sim-slate-600);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  transition: all 0.15s;
+}
+
+.sim-q-flag-btn.flagged {
+  background: #fffbeb;
+  border-color: #f59e0b;
+  color: #b45309;
+}
+
+.sim-q-scenario-card {
+  background: #f8fafc;
+  border: 1px solid var(--sim-slate-200);
+  border-left: 4px solid var(--sim-blue);
+  border-radius: 6px;
+  padding: 16px;
+  font-size: 0.92rem;
+  line-height: 1.6;
+  color: var(--sim-slate-900);
+}
+
+.sim-q-scenario-title {
+  font-weight: 800;
+  color: var(--sim-navy);
+  margin-bottom: 8px;
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.sim-q-prompt-text {
+  font-size: 0.96rem;
+  font-weight: 600;
+  line-height: 1.5;
+  color: var(--sim-slate-900);
+}
+
+.sim-q-diagram-box {
+  background: #f8fafc;
+  border: 1px solid var(--sim-slate-300);
+  border-radius: 8px;
+  padding: 14px 16px;
+  text-align: center;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.03);
+  margin: 6px 0 10px 0;
+  overflow-x: auto;
+  box-sizing: border-box;
+}
+
+.sim-q-diagram-box svg {
+  max-width: 100% !important;
+  height: auto !important;
+  display: block;
+  margin: 0 auto;
+}
+
+.sim-q-diagram-box .sim-diagram-caption {
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: #64748b;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-top: 8px;
+}
+
+.sim-q-diagram-box table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.85rem;
+  margin: 4px auto;
+  font-variant-numeric: tabular-nums;
+  background: #ffffff;
+}
+
+.sim-q-diagram-box th,
+.sim-q-diagram-box td {
+  padding: 8px 10px;
+  border: 1px solid #cbd5e1;
+  text-align: center;
+}
+
+.sim-q-diagram-box th {
+  background: #f1f5f9;
+  color: var(--sim-navy);
+  font-weight: 700;
+}
+
+.sim-q-diagram-box tr:nth-child(even) td {
+  background: #f8fafc;
+}
+
+/* Right Pane: Learner Interactive Working Space (Exactly 50.0% width) */
+.sim-pane-working {
+  background: #fbfcfe !important;
+  padding: 16px 20px !important;
+  overflow-y: hidden !important;
+  overflow-x: hidden !important;
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 10px !important;
+  width: 50% !important;
+  min-width: 50% !important;
+  max-width: 50% !important;
+  flex: 0 0 50% !important;
+  height: 100% !important;
+  box-sizing: border-box !important;
+  word-break: break-word;
+  overflow-wrap: break-word;
+}
+
+.sim-pane-question img,
+.sim-pane-question svg,
+.sim-pane-question table,
+.sim-pane-question canvas,
+.sim-pane-working img,
+.sim-pane-working svg,
+.sim-pane-working table,
+.sim-pane-working canvas {
+  max-width: 100% !important;
+  box-sizing: border-box !important;
+}
+
+@media (max-width: 900px) {
+  .sim-pane-working {
+    width: 100% !important;
+    min-width: 100% !important;
+    max-width: 100% !important;
+    flex: 0 0 auto !important;
+  }
+}
+
+.sim-working-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.sim-working-title {
+  font-size: 0.95rem;
+  font-weight: 800;
+  color: var(--sim-navy);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Math Symbol Toolbar */
+.sim-math-toolbar {
+  background: #ffffff;
+  border: 1px solid var(--sim-slate-200);
+  border-radius: 6px;
+  padding: 8px 10px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+}
+
+.sim-toolbar-label {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--sim-slate-600);
+  text-transform: uppercase;
+  margin-right: 4px;
+}
+
+.sim-sym-btn {
+  background: #f1f5f9;
+  border: 1px solid var(--sim-slate-300);
+  color: var(--sim-slate-900);
+  border-radius: 4px;
+  padding: 4px 8px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.1s;
+}
+
+.sim-sym-btn:hover {
+  background: #e0f2fe;
+  border-color: var(--sim-blue);
+  color: var(--sim-blue);
+  transform: translateY(-1px);
+}
+
+.sim-template-btn {
+  background: #f8fafc;
+  border: 1px solid #cbd5e1;
+  color: var(--sim-emerald);
+  border-radius: 4px;
+  padding: 4px 10px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.1s;
+}
+
+.sim-template-btn:hover {
+  background: #f0fdf4;
+  border-color: var(--sim-green);
+  color: var(--sim-green);
+}
+
+/* Interactive Working & Calculation Workspace (Side-by-side in Section B) */
+.sim-working-workspace {
+  display: flex !important;
+  flex-direction: row !important;
+  gap: 12px !important;
+  flex: 1 1 0 !important;
+  min-height: 0 !important;
+  height: 100% !important;
+  align-items: stretch !important;
+  width: 100% !important;
+  box-sizing: border-box !important;
+  overflow: hidden !important;
+  position: relative !important;
+}
+
+.sim-working-workspace.has-shrunk-calc {
+  overflow: visible !important;
+}
+
+.sim-working-card {
+  background: #ffffff;
+  border: 1px solid var(--sim-slate-300);
+  border-radius: 8px;
+  padding: 10px;
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 6px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.03);
+  flex: 1 1 0 !important;
+  min-width: 0 !important;
+  min-height: 0 !important;
+  height: 100% !important;
+  box-sizing: border-box !important;
+  overflow: hidden !important;
+}
+
+.sim-working-textarea {
+  width: 100% !important;
+  height: 100% !important;
+  min-height: 0 !important;
+  flex: 1 1 0 !important;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+  padding: 10px 12px;
+  font-family: 'Courier New', Courier, monospace, 'Lexend';
+  font-size: calc(0.92rem * var(--sim-scale, 1));
+  line-height: 1.5;
+  color: #1e293b;
+  resize: none !important;
+  background-color: #fafbfc;
+  background-image: linear-gradient(rgba(0,0,0,0.02) 1px, transparent 1px);
+  background-size: 100% 1.5em;
+  outline: none;
+  box-sizing: border-box;
+}
+
+.sim-working-textarea:focus {
+  border-color: var(--sim-blue);
+  background-color: #ffffff;
+  box-shadow: 0 0 0 3px rgba(2, 132, 199, 0.15);
+}
+
+/* Final Answer Box - Positioned at bottom of Left Pane */
+.sim-final-ans-card {
+  background: #f8fafc;
+  border: 2px solid var(--sim-blue);
+  border-radius: 8px;
+  padding: 10px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: auto;
+  box-shadow: 0 2px 5px rgba(2, 132, 199, 0.08);
+  box-sizing: border-box;
+}
+
+.sim-final-ans-label {
+  font-size: calc(0.88rem * var(--sim-scale, 1));
+  font-weight: 800;
+  color: var(--sim-navy);
+}
+
+.sim-final-ans-input-wrap {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.sim-unit-badge {
+  background: var(--sim-slate-200);
+  color: var(--sim-slate-700);
+  padding: 5px 10px;
+  border-radius: 6px;
+  font-weight: 700;
+  font-size: calc(0.82rem * var(--sim-scale, 1));
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.sim-final-input {
+  border: 2px solid #cbd5e1;
+  border-radius: 8px;
+  min-height: 48px;
+  padding: 10px 14px;
+  font-size: max(16px, calc(1rem * var(--sim-scale, 1)));
+  font-weight: 700;
+  color: var(--sim-navy);
+  width: 100%;
+  max-width: 100%;
+  flex: 1;
+  outline: none;
+  text-align: left;
+  font-variant-numeric: tabular-nums;
+  font-family: inherit;
+  box-sizing: border-box;
+  min-width: 0;
+}
+
+.sim-final-input::placeholder {
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: #94a3b8;
+  opacity: 0.85;
+}
+
+.sim-final-input:focus {
+  border-color: var(--sim-blue);
+  box-shadow: 0 0 0 3px rgba(2, 132, 199, 0.2);
+}
+
+/* Font Scaling Variables & Dynamic Resizer Rules */
+.sim-app-shell {
+  --sim-scale: 1;
+}
+
+.sim-q-scenario-card {
+  font-size: calc(0.92rem * var(--sim-scale, 1));
+}
+
+.sim-q-scenario-title {
+  font-size: calc(1rem * var(--sim-scale, 1));
+}
+
+.sim-q-prompt-text {
+  font-size: calc(0.96rem * var(--sim-scale, 1));
+}
+
+#simPromptHeader {
+  font-size: calc(0.8rem * var(--sim-scale, 1));
+}
+
+.sim-source-content-card {
+  font-size: calc(0.92rem * var(--sim-scale, 1));
+}
+
+.sim-planning-textarea {
+  font-size: calc(0.9rem * var(--sim-scale, 1));
+}
+
+.sim-mcq-label {
+  font-size: calc(0.92rem * var(--sim-scale, 1));
+}
+
+.sim-subpart-label {
+  font-size: calc(0.88rem * var(--sim-scale, 1));
+}
+
+.sim-checklist-item {
+  font-size: calc(0.88rem * var(--sim-scale, 1));
+}
+
+/* Multi-part answer rows (e.g. Parts a, b, c) */
+.sim-subparts-container {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 100%;
+}
+
+.sim-subpart-ans-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+  padding: 6px 10px;
+  transition: all 0.2s ease;
+  box-sizing: border-box;
+}
+
+.sim-subpart-ans-row:focus-within {
+  background: #f0fdf4;
+  border-color: #86efac;
+}
+
+.sim-subpart-label {
+  font-weight: 700;
+  font-size: 0.84rem;
+  color: var(--sim-navy);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.sim-subpart-input-wrap {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: 1;
+  max-width: 440px;
+  min-width: 190px;
+}
+
+/* Built-in Onscreen Calculator: Docked at bottom right in Section B */
+.sim-calc-drawer-wrap {
+  flex: 0 0 250px !important;
+  width: 250px !important;
+  min-width: 250px !important;
+  max-width: 250px !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: stretch !important;
+  align-self: flex-end !important;
+  margin-top: auto !important;
+  margin-left: auto !important;
+  box-sizing: border-box !important;
+  position: relative !important;
+}
+
+.sim-calc-drawer-wrap.sim-hidden,
+.sim-calc-drawer-wrap[style*="display: none"] {
+  display: none !important;
+}
+
+/* Shrunk Calculator Icon Mode (On questions with grid / diagram) */
+.sim-calc-shrunk-icon-btn {
+  display: none;
+}
+
+.sim-calc-close-floating-btn {
+  display: none;
+  background: transparent;
+  border: none;
+  color: #94a3b8;
+  font-size: 0.95rem;
+  cursor: pointer;
+  padding: 2px 5px;
+  line-height: 1;
+  border-radius: 4px;
+  transition: all 0.15s ease;
+}
+
+.sim-calc-close-floating-btn:hover {
+  color: #ef4444;
+  background: rgba(239, 68, 68, 0.12);
+}
+
+.sim-calc-drawer-wrap.shrunk-to-icon {
+  flex: 0 0 auto !important;
+  width: auto !important;
+  min-width: 0 !important;
+  max-width: none !important;
+  align-self: flex-start !important;
+  margin-top: 0 !important;
+  margin-left: auto !important;
+  z-index: 110 !important;
+}
+
+.sim-calc-drawer-wrap.shrunk-to-icon .sim-calc-shrunk-icon-btn {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 7px !important;
+  padding: 6px 12px !important;
+  background: #1e293b !important;
+  color: #38bdf8 !important;
+  border: 1.5px solid #38bdf8 !important;
+  border-radius: 8px !important;
+  font-weight: 700 !important;
+  font-size: 0.8rem !important;
+  cursor: pointer !important;
+  box-shadow: 0 3px 8px rgba(15, 23, 42, 0.2) !important;
+  transition: all 0.15s ease !important;
+  user-select: none !important;
+}
+
+.sim-calc-drawer-wrap.shrunk-to-icon .sim-calc-shrunk-icon-btn:hover {
+  background: #0f172a !important;
+  border-color: #7dd3fc !important;
+  color: #ffffff !important;
+  transform: translateY(-1px) !important;
+  box-shadow: 0 5px 12px rgba(15, 23, 42, 0.3) !important;
+}
+
+.sim-calc-drawer-wrap.shrunk-to-icon:not(.floating-open) .sim-calc-drawer {
+  display: none !important;
+}
+
+.sim-calc-drawer-wrap.shrunk-to-icon.floating-open .sim-calc-drawer {
+  display: flex !important;
+  position: absolute !important;
+  top: 0 !important;
+  right: 0 !important;
+  width: 250px !important;
+  max-width: 250px !important;
+  z-index: 150 !important;
+  box-shadow: 0 14px 34px rgba(0, 0, 0, 0.45), 0 0 0 2px #38bdf8 !important;
+  border-radius: 10px !important;
+  animation: simCalcPopIn 0.15s cubic-bezier(0.16, 1, 0.3, 1) forwards !important;
+}
+
+.sim-calc-drawer-wrap.shrunk-to-icon.floating-open .sim-calc-close-floating-btn {
+  display: inline-flex !important;
+}
+
+@keyframes simCalcPopIn {
+  from {
+    opacity: 0;
+    transform: translateY(-6px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.sim-calc-drawer {
+  background: #1e293b;
+  border-radius: 8px;
+  padding: 10px;
+  color: #ffffff;
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 8px;
+  max-width: 250px;
+  width: 100%;
+  margin: 0 !important;
+  margin-top: auto !important;
+  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.2);
+}
+
+.sim-calc-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: #94a3b8;
+}
+
+.sim-calc-screen-box {
+  background: #0f172a;
+  border: 1px solid #334155;
+  border-radius: 6px;
+  padding: 4px 10px;
+  min-height: 48px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  box-sizing: border-box;
+}
+
+.sim-calc-expr {
+  font-size: 0.72rem;
+  color: #94a3b8;
+  font-family: 'Courier New', monospace;
+  text-align: right;
+  min-height: 14px;
+  line-height: 14px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.sim-calc-screen {
+  font-size: 1.15rem;
+  font-weight: 700;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  color: #38bdf8;
+  min-height: 24px;
+  line-height: 24px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  box-sizing: border-box;
+}
+
+.sim-calc-keypad {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 5px;
+}
+
+.sim-calc-key {
+  background: #334155;
+  border: none;
+  color: #ffffff;
+  border-radius: 4px;
+  padding: 6px 4px;
+  font-size: 0.9rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.1s;
+  height: 34px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+}
+
+.sim-calc-key:hover {
+  background: #475569;
+}
+
+.sim-calc-key.op {
+  background: #0284c7;
+}
+
+.sim-calc-key.op:hover {
+  background: #0369a1;
+}
+
+.sim-calc-key.eq {
+  background: #16a34a;
+}
+
+.sim-calc-key.eq:hover {
+  background: #15803d;
+}
+
+.sim-calc-locked-banner {
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  color: #991b1b;
+  padding: 8px 12px;
+  border-radius: 6px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Bottom Navigation Bar: Anchored permanently at bottom of shell in normal and fullscreen */
+.sim-bottom-bar {
+  background: #ffffff !important;
+  border-top: 2px solid var(--sim-slate-200) !important;
+  padding: 10px 24px !important;
+  display: flex !important;
+  justify-content: flex-start !important;
+  align-items: center !important;
+  flex-wrap: nowrap !important;
+  gap: 16px !important;
+  flex: 0 0 auto !important;
+  position: sticky !important;
+  bottom: 0 !important;
+  width: 100% !important;
+  z-index: 100 !important;
+  min-height: 60px !important;
+  height: 60px !important;
+  box-sizing: border-box !important;
+}
+
+#simPrevBtn {
+  flex: 0 0 140px !important;
+  width: 140px !important;
+  min-width: 140px !important;
+  max-width: 140px !important;
+  justify-content: center !important;
+  box-sizing: border-box !important;
+  white-space: nowrap !important;
+}
+
+#simPrevBtn.is-locked-btn {
+  white-space: normal !important;
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: center !important;
+  align-items: center !important;
+  padding: 3px 6px !important;
+  background: #f8fafc !important;
+  border-color: #cbd5e1 !important;
+  cursor: not-allowed !important;
+  overflow: hidden !important;
+}
+
+.sim-prev-locked-wrap {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: center !important;
+  line-height: 1.15 !important;
+  width: 100% !important;
+  text-align: center !important;
+}
+
+.sim-prev-locked-line1 {
+  display: block !important;
+  font-size: 0.74rem !important;
+  font-weight: 700 !important;
+  color: #475569 !important;
+  white-space: nowrap !important;
+  letter-spacing: -0.2px !important;
+  overflow: hidden !important;
+  text-overflow: ellipsis !important;
+  max-width: 100% !important;
+}
+
+.sim-prev-locked-line2 {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 4px !important;
+  font-size: 0.68rem !important;
+  font-weight: 800 !important;
+  color: #dc2626 !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.4px !important;
+  background: #fee2e2 !important;
+  border: 1px solid #fca5a5 !important;
+  padding: 1px 6px !important;
+  border-radius: 3px !important;
+  margin-top: 2px !important;
+}
+
+@media (max-width: 900px) {
+  .sim-bottom-bar {
+    flex-wrap: wrap !important;
+    height: auto !important;
+    min-height: 60px !important;
+    padding: 8px 14px !important;
+    gap: 8px !important;
+  }
+}
+
+.sim-nav-btn {
+  background: #f1f5f9;
+  border: 1px solid var(--sim-slate-300);
+  border-radius: 6px;
+  padding: 8px 16px;
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--sim-slate-700);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  transition: all 0.15s;
+}
+
+.sim-nav-btn:hover:not(:disabled) {
+  background: #e2e8f0;
+  color: var(--sim-navy);
+}
+
+.sim-nav-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.sim-btn-primary {
+  background: var(--sim-blue);
+  border-color: var(--sim-blue);
+  color: #ffffff;
+}
+
+.sim-btn-primary:hover:not(:disabled) {
+  background: var(--sim-blue-hover);
+  color: #ffffff;
+}
+
+.sim-btn-submit {
+  background: var(--sim-green);
+  border-color: var(--sim-green);
+  color: #ffffff;
+}
+
+.sim-btn-submit:hover {
+  background: #15803d;
+  color: #ffffff;
+}
+
+.sim-btn-download-answers {
+  background: #1e293b !important;
+  border-color: #334155 !important;
+  color: #f8fafc !important;
+}
+
+.sim-btn-download-answers:hover {
+  background: #0f172a !important;
+  border-color: #475569 !important;
+  color: #ffffff !important;
+}
+
+.sim-btn-reset-paper,
+.sim-btn-reset-top {
+  background: #fee2e2 !important;
+  border-color: #fca5a5 !important;
+  color: #991b1b !important;
+  font-weight: 700 !important;
+  transition: all 0.15s ease !important;
+}
+
+.sim-btn-reset-paper:hover,
+.sim-btn-reset-top:hover {
+  background: #fecaca !important;
+  border-color: #f87171 !important;
+  color: #7f1d1d !important;
+  transform: translateY(-1px);
+}
+
+/* 5-Minute Remaining Warning Sign Banner */
+.sim-5min-warning-banner {
+  position: fixed;
+  top: 70px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 999999;
+  background: linear-gradient(135deg, #78350f, #b45309);
+  color: #ffffff;
+  padding: 14px 20px;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px -5px rgba(0, 0, 0, 0.4), 0 0 0 2px #fde68a;
+  animation: simWarningSlideIn 0.35s cubic-bezier(0.16, 1, 0.3, 1), simWarningPulse 2s infinite ease-in-out;
+  max-width: 90vw;
+  width: 540px;
+  box-sizing: border-box;
+}
+
+@keyframes simWarningSlideIn {
+  from { opacity: 0; transform: translate(-50%, -20px); }
+  to { opacity: 1; transform: translate(-50%, 0); }
+}
+
+@keyframes simWarningPulse {
+  0%, 100% { box-shadow: 0 10px 30px -5px rgba(0, 0, 0, 0.4), 0 0 0 2px #fde68a; }
+  50% { box-shadow: 0 10px 36px -3px rgba(245, 158, 11, 0.65), 0 0 0 4px #fbbf24; }
+}
+
+.sim-5min-warning-content {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.sim-5min-warning-icon {
+  font-size: 1.8rem;
+  color: #fde68a;
+  flex-shrink: 0;
+}
+
+.sim-5min-warning-body {
+  flex: 1;
+}
+
+.sim-5min-warning-title {
+  font-weight: 800;
+  font-size: 1rem;
+  letter-spacing: 0.3px;
+  margin-bottom: 2px;
+}
+
+.sim-5min-warning-desc {
+  font-size: 0.82rem;
+  opacity: 0.95;
+  line-height: 1.35;
+}
+
+.sim-5min-warning-btn {
+  background: #ffffff;
+  color: #78350f;
+  font-weight: 800;
+  font-size: 0.82rem;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 14px;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: transform 0.15s, background 0.15s;
+}
+
+.sim-5min-warning-btn:hover {
+  background: #fef3c7;
+  transform: translateY(-1px);
+}
+
+.sim-sec-badge.locked {
+  background: #fee2e2 !important;
+  color: #991b1b !important;
+  border: 1px solid #fca5a5 !important;
+}
+
+.sim-sec-tab.locked {
+  opacity: 0.75;
+  border-color: #f87171 !important;
+}
+
+.sim-locked-notice {
+  background: #fef2f2;
+  border: 1px solid #f87171;
+  color: #991b1b;
+  border-radius: 6px;
+  padding: 8px 12px;
+  font-size: 0.84rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+/* Question & Cover Pills Container: Anchored in a completely fixed horizontal location */
+.sim-q-grid-wrap {
+  display: flex !important;
+  align-items: center !important;
+  gap: 6px !important;
+  flex-wrap: nowrap !important;
+  flex: 0 0 auto !important;
+}
+
+.sim-q-pill {
+  width: 36px !important;
+  min-width: 36px !important;
+  max-width: 36px !important;
+  height: 36px !important;
+  border-radius: 6px;
+  border: 1px solid var(--sim-slate-300);
+  background: #ffffff;
+  color: var(--sim-slate-700);
+  font-size: 0.82rem;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  position: relative;
+  transition: all 0.15s;
+  box-sizing: border-box;
+}
+
+.sim-q-pill.cover {
+  width: 78px !important;
+  min-width: 78px !important;
+  max-width: 78px !important;
+  padding: 0 8px !important;
+  font-size: 0.78rem !important;
+  letter-spacing: 0.3px;
+  gap: 4px;
+}
+
+.sim-bottom-actions {
+  display: flex !important;
+  align-items: center !important;
+  gap: 10px !important;
+  margin-left: auto !important;
+  flex: 0 0 auto !important;
+}
+
+#simNextBtn {
+  min-width: 140px !important;
+  justify-content: center !important;
+  box-sizing: border-box !important;
+  white-space: nowrap !important;
+}
+
+@media (max-width: 900px) {
+  .sim-bottom-actions {
+    margin-left: 0 !important;
+    width: 100% !important;
+    justify-content: space-between !important;
+  }
+}
+
+.sim-q-pill:hover {
+  border-color: var(--sim-blue);
+  color: var(--sim-blue);
+}
+
+.sim-q-pill.active {
+  background: var(--sim-navy);
+  color: #ffffff;
+  border-color: var(--sim-navy);
+}
+
+.sim-q-pill.answered {
+  background: #dcfce7;
+  border-color: #86efac;
+  color: #166534;
+}
+
+.sim-q-pill.flagged::after {
+  content: '';
+  position: absolute;
+  top: 2px;
+  right: 2px;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #f59e0b;
+}
+
+/* Section Switcher Tabs Bar */
+.sim-section-tabs-bar {
+  background: #0f172a;
+  border-bottom: 2px solid #334155;
+  display: flex;
+  padding: 6px 14px;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.sim-sec-tab-btn {
+  background: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 6px;
+  color: #94a3b8;
+  padding: 6px 14px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 0.82rem;
+  font-weight: 700;
+  transition: all 0.15s ease;
+}
+
+.sim-sec-tab-btn:hover {
+  background: #334155;
+  color: #ffffff;
+}
+
+.sim-sec-tab-btn.active {
+  background: #0284c7;
+  border-color: #38bdf8;
+  color: #ffffff;
+  box-shadow: 0 0 10px rgba(2, 132, 199, 0.4);
+}
+
+.sim-sec-badge {
+  background: rgba(255, 255, 255, 0.2);
+  color: #ffffff;
+  padding: 2px 7px;
+  border-radius: 4px;
+  font-size: 0.74rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+}
+
+.sim-sec-badge.calc {
+  background: rgba(16, 185, 129, 0.3);
+}
+
+.sim-sec-title {
+  font-weight: 600;
+}
+
+/* Authentic Section Cover Sheet Container & Layout */
+.sim-cover-container {
+  padding: 24px;
+  overflow-y: auto !important;
+  flex: 1 1 0 !important;
+  min-height: 0 !important;
+  background: #f8fafc;
+  box-sizing: border-box !important;
+}
+
+.sim-cover-sheet {
+  background: #ffffff;
+  border-radius: 10px;
+  padding: 28px 32px;
+  margin: 0 auto;
+  max-width: 960px;
+  box-shadow: 0 4px 16px rgba(15, 23, 42, 0.06);
+  border: 1px solid #e2e8f0;
+  box-sizing: border-box;
+}
+
+.sim-cover-header {
+  border-bottom: 2px solid #0f172a;
+  padding-bottom: 16px;
+  margin-bottom: 20px;
+}
+
+.sim-cover-top-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.sim-cover-exam-board {
+  font-size: 0.82rem;
+  font-weight: 800;
+  color: #0284c7;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+}
+
+.sim-cover-paper-title {
+  font-size: 1.45rem;
+  font-weight: 800;
+  color: #0f172a;
+  margin: 4px 0 0 0;
+  line-height: 1.25;
+}
+
+.sim-cover-code-badge {
+  background: #f1f5f9;
+  border: 1px solid #cbd5e1;
+  color: #0f172a;
+  padding: 6px 14px;
+  border-radius: 6px;
+  font-family: monospace;
+  font-weight: 800;
+  font-size: 0.95rem;
+}
+
+.sim-cover-section-banner {
+  background: #0f172a;
+  color: #ffffff;
+  padding: 14px 18px;
+  border-radius: 6px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.sim-cover-sec-title {
+  font-size: 1.15rem;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+}
+
+.sim-cover-sec-meta {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.sim-cover-body {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin-top: 18px;
+  box-sizing: border-box;
+}
+
+@media (max-width: 860px) {
+  .sim-cover-body {
+    grid-template-columns: 1fr;
+  }
+}
+
+.sim-cover-instructions-card,
+.sim-cover-candidate-card {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 18px 20px;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+}
+
+.sim-cover-card-title {
+  font-weight: 800;
+  color: #0f172a;
+  font-size: 0.95rem;
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border-bottom: 1px solid #e2e8f0;
+  padding-bottom: 8px;
+}
+
+.sim-cover-list {
+  margin: 0;
+  padding-left: 20px;
+  font-size: 0.88rem;
+  line-height: 1.7;
+  color: #334155;
+}
+
+.sim-candidate-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.86rem;
+  padding: 8px 0;
+  border-bottom: 1px dashed #e2e8f0;
+  color: #334155;
+  gap: 12px;
+  box-sizing: border-box;
+}
+
+.sim-candidate-row span {
+  flex-shrink: 0;
+  font-weight: 600;
+  color: #475569;
+  white-space: nowrap;
+}
+
+.sim-candidate-row strong {
+  text-align: right;
+  margin-left: auto;
+  font-weight: 800;
+  color: var(--sim-navy);
+  white-space: nowrap;
+}
+
+.sim-candidate-input {
+  border: 2px solid #cbd5e1;
+  border-radius: 8px;
+  min-height: 44px;
+  padding: 10px 14px;
+  font-size: 16px;
+  font-weight: 800;
+  color: var(--sim-navy);
+  text-align: left;
+  margin-left: auto;
+  width: 100%;
+  max-width: 280px;
+  background: #ffffff;
+  outline: none;
+  font-family: inherit;
+  transition: all 0.15s ease;
+  box-sizing: border-box;
+}
+
+.sim-candidate-input:focus {
+  border-color: #0284c7;
+  box-shadow: 0 0 0 2px rgba(2, 132, 199, 0.15);
+}
+
+.sim-candidate-input::placeholder {
+  color: #94a3b8;
+  font-weight: 400;
+  text-align: left;
+}
+
+.sim-cover-declaration {
+  background: #eff6ff;
+  border: 1px solid #bfdbfe;
+  padding: 10px 12px;
+  border-radius: 6px;
+  font-size: 0.78rem;
+  color: #1e40af;
+  margin: 14px 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  line-height: 1.4;
+}
+
+.sim-cover-start-btn {
+  width: 100%;
+  background: #0284c7;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  padding: 12px 18px;
+  font-size: 0.95rem;
+  font-weight: 800;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transition: all 0.2s ease;
+  box-shadow: 0 4px 8px rgba(2, 132, 199, 0.25);
+  margin-top: auto;
+}
+
+.sim-cover-start-btn:hover {
+  background: #0369a1;
+  transform: translateY(-1px);
+}
+
+/* Modal Dialog for Results & Review */
+.sim-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.7);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  z-index: 999999;
+  padding: 20px;
+  outline: none;
+}
+
+.sim-modal-overlay.open {
+  display: flex;
+}
+
+.sim-modal-card {
+  background: #ffffff;
+  border-radius: 12px;
+  max-width: 900px;
+  width: 100%;
+  max-height: 90vh;
+  overflow-y: auto;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.sim-modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 2px solid var(--sim-slate-200);
+  padding-bottom: 14px;
+}
+
+.sim-modal-title {
+  font-size: 1.35rem;
+  font-weight: 800;
+  color: var(--sim-navy);
+}
+
+.sim-review-row {
+  background: #f8fafc;
+  border: 1px solid var(--sim-slate-200);
+  border-radius: 8px;
+  padding: 16px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+@media (max-width: 768px) {
+  .sim-review-row {
+    grid-template-columns: 1fr;
+  }
+}
+
+.sim-review-col-title {
+  font-weight: 800;
+  font-size: 0.88rem;
+  margin-bottom: 8px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* ==========================================================================
+   MULTI-SUBJECT EXTENSIONS: WRITING & READING MODES
+   ========================================================================== */
+
+/* Word Counter Badge for English Writing */
+.sim-word-count-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: #f1f5f9;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  padding: 4px 10px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: #334155;
+  transition: all 0.2s ease;
+}
+.sim-word-count-badge.in-range {
+  background: #dcfce7;
+  border-color: #86efac;
+  color: #15803d;
+}
+.sim-word-count-badge.under-target {
+  background: #fef9c3;
+  border-color: #fde047;
+  color: #854d0e;
+}
+.sim-word-count-badge.over-target {
+  background: #fee2e2;
+  border-color: #fca5a5;
+  color: #b91c1c;
+}
+
+/* Planning Scratchpad (English Writing - Bottom Positioned) */
+.sim-planning-box {
+  background: #fffdf5;
+  border: 1px dashed #f59e0b;
+  border-radius: 6px;
+  padding: 4px 10px;
+  margin-top: 4px;
+  margin-bottom: 0;
+  width: 100%;
+  box-sizing: border-box;
+}
+.sim-planning-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: 700;
+  font-size: 0.74rem;
+  color: #b45309;
+  cursor: pointer;
+  user-select: none;
+  padding: 1px 0;
+}
+.sim-planning-textarea {
+  width: 100%;
+  border: 1.5px solid #fcd34d;
+  border-radius: 8px;
+  padding: 12px 14px;
+  font-size: max(16px, 1rem);
+  font-family: 'Lexend', system-ui, sans-serif;
+  background: #ffffff;
+  color: #1e293b;
+  resize: vertical;
+  min-height: 120px;
+  height: auto;
+  margin-top: 6px;
+  box-sizing: border-box;
+}
+
+/* Proofreading & Format Checklist (English Writing - Very bottom, ultra-compact) */
+.sim-checklist-card {
+  background: #f0fdf4;
+  border: 1px solid #bbf7d0;
+  border-radius: 6px;
+  padding: 4px 10px;
+  margin-top: 4px;
+  width: 100%;
+  box-sizing: border-box;
+}
+.sim-checklist-title {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: #166534;
+  margin-bottom: 3px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.sim-checklist-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 3px 10px;
+  margin: 0;
+}
+.sim-checklist-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 0.72rem;
+  color: #14532d;
+  background: #ffffff;
+  border: 1px solid #dcfce7;
+  border-radius: 3px;
+  padding: 1px 6px;
+  cursor: pointer;
+  line-height: 1.25;
+  user-select: none;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.sim-checklist-item span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.sim-checklist-item:hover {
+  background: #f0fdf4;
+  border-color: #86efac;
+}
+.sim-checklist-item input[type="checkbox"] {
+  accent-color: #16a34a;
+  width: 12px;
+  height: 12px;
+  margin: 0;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+/* Reading Source Booklet Header & Panes */
+.sim-reading-source-pane {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-height: 0;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.sim-source-booklet-header {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin-bottom: 10px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid #e2e8f0;
+}
+
+.sim-source-booklet-title {
+  font-size: calc(1rem * var(--sim-scale, 1));
+  font-weight: 800;
+  color: var(--sim-navy);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.sim-source-booklet-sub {
+  font-size: calc(0.78rem * var(--sim-scale, 1));
+  color: #64748b;
+  font-weight: 500;
+}
+
+/* Reading Source Insert Tabs & Viewer */
+.sim-source-tabs {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 10px;
+  padding-bottom: 6px;
+  flex-wrap: wrap;
+}
+.sim-source-tab-btn {
+  background: #f1f5f9;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  padding: 7px 14px;
+  font-size: calc(0.82rem * var(--sim-scale, 1));
+  font-weight: 700;
+  color: #334155;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.sim-source-tab-btn:hover {
+  background: #e2e8f0;
+  border-color: #94a3b8;
+}
+.sim-source-tab-btn.active {
+  background: #0284c7;
+  color: #ffffff;
+  border-color: #0284c7;
+  box-shadow: 0 2px 4px rgba(2, 132, 199, 0.25);
+}
+.sim-source-content-card {
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  padding: 18px 20px;
+  font-size: calc(0.94rem * var(--sim-scale, 1));
+  line-height: 1.7;
+  color: #1e293b;
+  flex: 1 1 0;
+  min-height: 280px;
+  overflow-y: auto;
+  box-shadow: inset 0 2px 4px rgba(0,0,0,0.03);
+  white-space: pre-wrap;
+  font-family: 'Lexend', system-ui, -apple-system, sans-serif;
+  box-sizing: border-box;
+}
+
+/* Reading Right-Side Question & Answer Panel */
+.sim-reading-right-pane {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  overflow-y: auto;
+  box-sizing: border-box;
+}
+
+.sim-reading-answer-area {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  flex: 1 1 0;
+  min-height: 0;
+}
+
+.sim-reading-textarea-wrap {
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 0;
+  min-height: 160px;
+  width: 100%;
+}
+
+.sim-reading-textarea-wrap textarea {
+  width: 100% !important;
+  height: 100% !important;
+  min-height: 150px !important;
+  font-family: 'Lexend', system-ui, -apple-system, sans-serif !important;
+  font-size: max(16px, calc(0.96rem * var(--sim-scale, 1))) !important;
+  line-height: 1.6 !important;
+  padding: 12px 14px !important;
+  box-sizing: border-box !important;
+}
+
+/* Mode-Specific Rules & Clutter Removal */
+.sim-mode-writing #simCalcDrawerWrap,
+.sim-mode-writing #simCalcDrawer,
+.sim-mode-writing #simCalcLockedBanner,
+.sim-mode-writing #simMathToolbar,
+.sim-mode-writing #simFinalAnsCard,
+.sim-mode-reading #simCalcDrawerWrap,
+.sim-mode-reading #simCalcDrawer,
+.sim-mode-reading #simCalcLockedBanner,
+.sim-mode-reading #simMathToolbar,
+.sim-mode-reading #simFinalAnsCard {
+  display: none !important;
+}
+
+/* =========================================================================
+   ENGLISH WRITING MODE LAYOUT (Spacious 60% writing desk, 40% stimulus)
+   ========================================================================= */
+.sim-mode-writing .sim-pane-question {
+  width: 40% !important;
+  min-width: 40% !important;
+  max-width: 40% !important;
+  flex: 0 0 40% !important;
+  box-sizing: border-box !important;
+  overflow-x: hidden !important;
+}
+
+.sim-mode-writing .sim-pane-working {
+  width: 60% !important;
+  min-width: 60% !important;
+  max-width: 60% !important;
+  flex: 0 0 60% !important;
+  box-sizing: border-box !important;
+  overflow-x: hidden !important;
+}
+
+.sim-mode-writing .sim-q-scenario-card {
+  background: #f8fafc !important;
+  border: 1.5px solid #cbd5e1 !important;
+  border-left: 5px solid #0284c7 !important;
+  border-radius: 8px !important;
+  padding: 16px 18px !important;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.03) !important;
+}
+
+.sim-mode-writing .sim-q-scenario-title {
+  font-size: 1.05rem !important;
+  font-weight: 800 !important;
+  color: #0f172a !important;
+  margin-bottom: 8px !important;
+}
+
+.sim-mode-writing #simScenarioText {
+  font-size: 0.95rem !important;
+  line-height: 1.65 !important;
+  color: #334155 !important;
+}
+
+.sim-mode-writing #simPromptWrap {
+  background: #ffffff !important;
+  border: 1.5px solid #e2e8f0 !important;
+  border-radius: 8px !important;
+  padding: 16px 18px !important;
+  margin-top: 10px !important;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.02) !important;
+}
+
+.sim-mode-writing #simPromptHeader {
+  font-size: 0.82rem !important;
+  font-weight: 800 !important;
+  color: #0284c7 !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.05em !important;
+  margin-bottom: 8px !important;
+}
+
+.sim-mode-writing .sim-q-prompt-text {
+  font-size: 0.95rem !important;
+  line-height: 1.7 !important;
+  color: #0f172a !important;
+  white-space: pre-wrap !important;
+  font-family: 'Lexend', system-ui, -apple-system, sans-serif !important;
+}
+
+.sim-mode-writing #simStandardRightPane {
+  width: 100% !important;
+  max-width: 100% !important;
+  box-sizing: border-box !important;
+  overflow-x: hidden !important;
+  gap: 6px !important;
+}
+
+.sim-mode-writing .sim-working-workspace {
+  flex-direction: column !important;
+  gap: 0 !important;
+  flex: 1 1 auto !important;
+  min-height: 520px !important;
+  height: 100% !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  box-sizing: border-box !important;
+}
+
+.sim-mode-writing .sim-working-card {
+  width: 100% !important;
+  max-width: 100% !important;
+  flex: 1 1 auto !important;
+  min-height: 500px !important;
+  height: 100% !important;
+  padding: 12px 14px !important;
+  background: #ffffff !important;
+  border: 1.5px solid #94a3b8 !important;
+  border-radius: 8px !important;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04) !important;
+  box-sizing: border-box !important;
+}
+
+.sim-mode-writing .sim-working-textarea {
+  width: 100% !important;
+  max-width: 100% !important;
+  height: 100% !important;
+  min-height: 470px !important;
+  flex: 1 1 auto !important;
+  font-family: 'Lexend', system-ui, -apple-system, sans-serif !important;
+  font-size: calc(1rem * var(--sim-scale, 1)) !important;
+  line-height: 1.8 !important;
+  padding: 14px 18px !important;
+  color: #0f172a !important;
+  background-color: #ffffff !important;
+  border: 1px solid #cbd5e1 !important;
+  border-radius: 6px !important;
+  box-sizing: border-box !important;
+  resize: vertical !important;
+}
+
+.sim-mode-writing .sim-working-textarea:focus {
+  border-color: #0284c7 !important;
+  outline: none !important;
+  box-shadow: 0 0 0 3px rgba(2, 132, 199, 0.15) !important;
+}
+
+/* =========================================================================
+   ENGLISH READING MODE LAYOUT (Dual pane: 52% source text, 48% questions)
+   ========================================================================= */
+.sim-mode-reading .sim-pane-question {
+  width: 52% !important;
+  min-width: 52% !important;
+  max-width: 52% !important;
+  flex: 0 0 52% !important;
+  box-sizing: border-box !important;
+  overflow-x: hidden !important;
+  height: 100% !important;
+}
+
+.sim-mode-reading .sim-pane-working {
+  width: 48% !important;
+  min-width: 48% !important;
+  max-width: 48% !important;
+  flex: 0 0 48% !important;
+  box-sizing: border-box !important;
+  overflow-x: hidden !important;
+  height: 100% !important;
+}
+
+.sim-source-content-card {
+  min-height: 480px !important;
+  font-size: calc(0.96rem * var(--sim-scale, 1)) !important;
+  line-height: 1.75 !important;
+  padding: 20px 24px !important;
+}
+
+
+/* Multiple Choice Option Radios (English Reading) */
+.sim-mcq-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 8px 0;
+}
+.sim-mcq-label {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  background: #f8fafc;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  padding: 10px 14px;
+  cursor: pointer;
+  font-size: 0.88rem;
+  color: #1e293b;
+  transition: all 0.2s ease;
+}
+.sim-mcq-label:hover {
+  background: #f1f5f9;
+  border-color: #94a3b8;
+}
+.sim-mcq-label.selected {
+  background: #e0f2fe;
+  border-color: #0284c7;
+  font-weight: 600;
+}
+.sim-mcq-label input[type="radio"] {
+  margin-top: 3px;
+  accent-color: #0284c7;
+}
+
+/* ==========================================================================
+   PRINT / PDF EXPORT STYLING (A4 Optimised & Clutter-Free)
+   ========================================================================== */
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 14mm 12mm 14mm 12mm;
+  }
+
+  /* Hide website chrome, headers, navbars, and interactive simulator tools */
+  header,
+  footer,
+  nav,
+  .mfs-top-bar,
+  .mfs-header,
+  .page-banner,
+  .sim-control-bar,
+  .sim-left-col,
+  .sim-bottom-actions,
+  .sim-dock-calc,
+  .sim-calc-backdrop,
+  .sim-5min-warning-banner,
+  .sim-status-chip,
+  .sim-save-status,
+  .sim-font-control-group,
+  .sim-timer-box,
+  .btn-card-action,
+  .no-print {
+    display: none !important;
+  }
+
+  body {
+    background: #ffffff !important;
+    color: #0f172a !important;
+    font-size: 10pt !important;
+    line-height: 1.45 !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  /* Expand shell and eliminate viewport scrolling boundaries */
+  .sim-app-shell {
+    height: auto !important;
+    max-height: none !important;
+    overflow: visible !important;
+    border: none !important;
+    box-shadow: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    max-width: 100% !important;
+    width: 100% !important;
+  }
+
+  .sim-body-split {
+    height: auto !important;
+    overflow: visible !important;
+    display: block !important;
+  }
+
+  .sim-right-col {
+    height: auto !important;
+    overflow: visible !important;
+    border: none !important;
+    padding: 0 !important;
+  }
+
+  .sim-panes-wrap {
+    height: auto !important;
+    overflow: visible !important;
+    display: block !important;
+  }
+
+  .sim-pane-question,
+  .sim-pane-working {
+    height: auto !important;
+    overflow: visible !important;
+    max-height: none !important;
+    border: none !important;
+    padding: 10px 0 !important;
+    page-break-inside: avoid !important;
+    break-inside: avoid !important;
+  }
+
+  /* If a modal is open when printing via Ctrl+P */
+  .sim-modal-overlay.open {
+    position: static !important;
+    inset: auto !important;
+    background: transparent !important;
+    padding: 0 !important;
+    display: block !important;
+    overflow: visible !important;
+    height: auto !important;
+    max-height: none !important;
+    z-index: auto !important;
+  }
+
+  .sim-modal-overlay.open .sim-modal-card {
+    max-width: 100% !important;
+    max-height: none !important;
+    overflow: visible !important;
+    box-shadow: none !important;
+    border: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  .sim-modal-header {
+    border-bottom: 2px solid #0284c7 !important;
+    padding-bottom: 8px !important;
+    margin-bottom: 14px !important;
+  }
+
+  .sim-modal-header button,
+  .sim-modal-card > div:last-child {
+    display: none !important;
+  }
+
+  .sim-review-row {
+    page-break-inside: avoid !important;
+    break-inside: avoid !important;
+    margin-bottom: 16px !important;
+    border: 1px solid #cbd5e1 !important;
+    border-radius: 6px !important;
+    padding: 12px !important;
+  }
+}
+
+/* ==========================================================================
+   WORKSPACE DRAWING & PLOTTING GRID (MATHS MODE - RIGHT BOTTOM PANE)
+   ========================================================================== */
+.sim-workspace-diagram-wrap {
+  background: #ffffff;
+  border: 2px solid var(--sim-slate-300);
+  border-radius: 8px;
+  padding: 12px 14px;
+  margin-top: 10px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  box-sizing: border-box;
+}
+
+.sim-workspace-diagram-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  border-bottom: 1px solid var(--sim-slate-200);
+  padding-bottom: 8px;
+}
+
+.sim-workspace-diagram-badge {
+  background: #0284c7;
+  color: #ffffff;
+  font-size: 0.76rem;
+  font-weight: 800;
+  padding: 3px 8px;
+  border-radius: 4px;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.sim-workspace-diagram-note {
+  font-size: 0.8rem;
+  color: #475569;
+  font-weight: 600;
+}
+
+.sim-draw-tools {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.sim-draw-tool-btn {
+  background: #f1f5f9;
+  border: 1px solid #cbd5e1;
+  color: #334155;
+  border-radius: 4px;
+  padding: 4px 10px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  transition: all 0.15s ease;
+}
+
+.sim-draw-tool-btn:hover {
+  background: #e2e8f0;
+}
+
+.sim-draw-tool-btn.active {
+  background: #0284c7;
+  border-color: #0284c7;
+  color: #ffffff;
+}
+
+.sim-draw-tool-btn.danger {
+  background: #fee2e2;
+  border-color: #fca5a5;
+  color: #991b1b;
+}
+
+.sim-draw-tool-btn.danger:hover {
+  background: #fecaca;
+}
+
+.sim-workspace-diagram-canvas-box {
+  position: relative;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #ffffff;
+  border: 1px solid var(--sim-slate-200);
+  border-radius: 6px;
+  overflow: hidden;
+  user-select: none;
+}
+
+.sim-workspace-diagram-svg {
+  position: relative;
+  width: 100%;
+  z-index: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.sim-workspace-diagram-svg svg {
+  width: 100% !important;
+  max-width: 100% !important;
+  height: auto !important;
+  display: block;
+}
+
+.sim-drawing-canvas {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 5;
+  cursor: crosshair;
+  touch-action: none;
+}
+
+/* ==========================================================================
+   MOCK EXAM DIAGRAM & CANVAS DRAWING COMPOSITE REVIEW / DOWNLOAD
+   ========================================================================== */
+.mfs-print-diagram-box {
+  background: #f8fafc;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  padding: 10px;
+  margin: 10px 0;
+  text-align: center;
+  box-sizing: border-box;
+}
+
+.mfs-print-diagram-box svg {
+  max-width: 100% !important;
+  height: auto !important;
+  display: block;
+  margin: 0 auto;
+}
+
+.mfs-print-diagram-box table {
+  width: 100%;
+  max-width: 500px;
+  margin: 6px auto;
+  border-collapse: collapse;
+  font-size: 0.85rem;
+  font-variant-numeric: tabular-nums;
+  background: #ffffff;
+}
+
+.mfs-print-diagram-box th,
+.mfs-print-diagram-box td {
+  border: 1px solid #cbd5e1;
+  padding: 6px 10px;
+  text-align: center;
+}
+
+.mfs-print-diagram-box th {
+  background: #0f172a;
+  color: #ffffff;
+  font-weight: 700;
+}
+
+.mfs-print-diagram-box .sim-diagram-caption {
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: #64748b;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-top: 8px;
+}
+
+.mfs-print-workspace-block {
+  margin-top: 10px;
+}
+
+.mfs-composite-diagram-wrap {
+  position: relative;
+  width: 100%;
+  max-width: 540px;
+  margin: 8px auto;
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  overflow: hidden;
+  display: block;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+}
+
+.mfs-composite-svg-underlay {
+  position: relative;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1;
+}
+
+.mfs-composite-svg-underlay svg {
+  width: 100% !important;
+  max-width: 100% !important;
+  height: auto !important;
+  display: block;
+  margin: 0 auto;
+}
+
+.mfs-composite-drawing-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  pointer-events: none;
+  z-index: 5;
+}
+
+.mfs-diagram-status-note {
+  font-size: 0.78rem;
+  margin-top: 5px;
+  text-align: center;
+}
+
+.mfs-diagram-status-note .status-drawn {
+  color: #0284c7;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.mfs-diagram-status-note .status-empty {
+  color: #94a3b8;
+  font-style: italic;
+}
+
+.mfs-diagram-status-note .status-model {
+  color: #166534;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+/* =========================================================================
+   MOBILE & PORTRAIT TABLET SIMULATOR ENGINE (<= 900px)
+   - Segmented Question / Working tabs (zero vertical ping-pong scrolling)
+   - Fixes English Reading 52%/48% narrow-column squeeze on mobile
+   - Collapsible Question Prompt reminder bar inside Working tab
+   - Floating popup Calculator overlay (never steals half the typing space)
+   - Compact 1-row Bottom Bar + Tap-to-Open Question Grid bottom sheet
+   - Desktop (> 900px) and @media print remain 100% untouched
+   ========================================================================= */
+.sim-mobile-pane-tabs,
+.sim-mobile-goto-work-btn,
+.sim-mobile-prompt-strip,
+.sim-mobile-qgrid-btn,
+.sim-mobile-calc-btn,
+.sim-mobile-exit-btn,
+.sim-mobile-tools-btn,
+.sim-mobile-tools-drawer {
+  display: none;
+}
+
+@media print {
+  .sim-mobile-pane-tabs,
+  .sim-mobile-goto-work-btn,
+  .sim-mobile-prompt-strip,
+  .sim-mobile-qgrid-btn,
+  .sim-mobile-calc-btn,
+  .sim-mobile-exit-btn,
+  .sim-mobile-tools-btn,
+  .sim-mobile-tools-drawer {
+    display: none !important;
+  }
+}
+
+@media screen and (max-width: 900px) {
+  html {
+    scrollbar-gutter: auto !important;
+    overflow-y: auto !important;
+  }
+  /* 1. Hide global site chrome & marketing hero so Simulator fills mobile screen */
+  .mfs-top-bar,
+  .mfs-navbar,
+  #simHeroContextSection {
+    display: none !important;
+  }
+  #simMainWrap {
+    padding: 0 !important;
+    max-width: 100% !important;
+  }
+  .sim-app-shell {
+    height: auto !important;
+    min-height: 100dvh !important;
+    max-height: none !important;
+    overflow: visible !important;
+    margin: 0 !important;
+    border-radius: 0 !important;
+    border: none !important;
+    box-shadow: none !important;
+  }
+
+  /* 2. Single slim 48px Mobile Control Bar: [Exit] [Paper Select] [Timer] [Calc] [Tools] */
+  .sim-control-bar {
+    position: sticky !important;
+    top: 0 !important;
+    z-index: 950 !important;
+    min-height: 48px !important;
+    padding: 6px 8px !important;
+    display: flex !important;
+    flex-wrap: nowrap !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    gap: 6px !important;
+  }
+  .sim-brand-block {
+    flex: 1 1 auto !important;
+    min-width: 0 !important;
+    display: flex !important;
+    align-items: center !important;
+    gap: 6px !important;
+    width: auto !important;
+  }
+  .sim-mobile-exit-btn {
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 4px !important;
+    padding: 6px 9px !important;
+    min-height: 36px !important;
+    border-radius: 7px !important;
+    background: #1e293b !important;
+    border: 1px solid #334155 !important;
+    color: #ffffff !important;
+    text-decoration: none !important;
+    font-size: 0.80rem !important;
+    font-weight: 700 !important;
+    white-space: nowrap !important;
+    flex-shrink: 0 !important;
+  }
+  .sim-brand-badge,
+  .sim-select-label,
+  .sim-save-status,
+  #simFontControlGroup,
+  .sim-btn-reset-top,
+  .sim-btn-fullscreen-top {
+    display: none !important;
+  }
+  .sim-paper-select-wrap {
+    flex: 1 1 auto !important;
+    min-width: 0 !important;
+    width: auto !important;
+  }
+  .sim-paper-dropdown {
+    width: 100% !important;
+    max-width: 100% !important;
+    min-height: 42px !important;
+    padding: 8px 10px !important;
+    font-size: 16px !important;
+  }
+  .sim-controls-right {
+    flex: 0 0 auto !important;
+    width: auto !important;
+    display: flex !important;
+    flex-wrap: nowrap !important;
+    align-items: center !important;
+    justify-content: flex-end !important;
+    gap: 6px !important;
+    position: relative !important;
+  }
+  .sim-timer-box {
+    padding: 5px 8px !important;
+    min-height: 36px !important;
+    font-size: 0.82rem !important;
+    flex-shrink: 0 !important;
+  }
+  .sim-mobile-calc-btn.is-available {
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 4px !important;
+    background: #0284c7 !important;
+    border: 1px solid #38bdf8 !important;
+    color: #ffffff !important;
+    padding: 6px 9px !important;
+    min-height: 36px !important;
+    font-size: 0.80rem !important;
+    font-weight: 800 !important;
+    border-radius: 7px !important;
+    white-space: nowrap !important;
+  }
+  .sim-mobile-tools-btn {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 36px !important;
+    height: 36px !important;
+    border-radius: 7px !important;
+    background: #1e293b !important;
+    border: 1px solid #334155 !important;
+    color: #ffffff !important;
+    font-size: 0.95rem !important;
+    cursor: pointer !important;
+    flex-shrink: 0 !important;
+  }
+  .sim-mobile-tools-drawer.is-open {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 6px !important;
+    position: absolute !important;
+    top: calc(100% + 8px) !important;
+    right: 0 !important;
+    min-width: 215px !important;
+    padding: 10px !important;
+    background: #0f172a !important;
+    border: 1.5px solid #0284c7 !important;
+    border-radius: 10px !important;
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.38) !important;
+    z-index: 1200 !important;
+  }
+  .sim-drawer-font-row {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    padding: 6px 8px !important;
+    color: #cbd5e1 !important;
+    font-size: 0.82rem !important;
+    font-weight: 700 !important;
+  }
+  .sim-drawer-item {
+    display: flex !important;
+    align-items: center !important;
+    gap: 8px !important;
+    width: 100% !important;
+    padding: 9px 10px !important;
+    background: #1e293b !important;
+    color: #ffffff !important;
+    border: 1px solid #334155 !important;
+    border-radius: 7px !important;
+    font-size: 0.84rem !important;
+    font-weight: 700 !important;
+    text-align: left !important;
+    cursor: pointer !important;
+  }
+  .sim-drawer-item.sim-drawer-danger {
+    background: #450a0a !important;
+    border-color: #991b1b !important;
+    color: #fecaca !important;
+  }
+
+  /* Section Switcher Tabs (Section A / Section B) */
+  .sim-section-tabs-bar {
+    padding: 6px 10px !important;
+    gap: 6px !important;
+    overflow-x: auto !important;
+    flex-wrap: nowrap !important;
+  }
+  .sim-section-tab-btn {
+    padding: 6px 10px !important;
+    font-size: 0.78rem !important;
+    white-space: nowrap !important;
+  }
+
+  /* 3. Segmented Mobile Question / Working Tab Switcher */
+  .sim-mobile-pane-tabs.is-active {
+    display: grid !important;
+    grid-template-columns: 1fr 1fr !important;
+    gap: 6px !important;
+    padding: 7px 10px !important;
+    background: #f1f5f9 !important;
+    border-bottom: 1.5px solid #cbd5e1 !important;
+  }
+  .sim-mobile-pane-tab {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 6px !important;
+    padding: 9px 10px !important;
+    border-radius: 8px !important;
+    border: 1.5px solid #cbd5e1 !important;
+    background: #ffffff !important;
+    color: #334155 !important;
+    font-size: 0.84rem !important;
+    font-weight: 800 !important;
+    cursor: pointer !important;
+    transition: all 0.15s ease !important;
+  }
+  .sim-mobile-pane-tab.active {
+    background: #0f172a !important;
+    color: #ffffff !important;
+    border-color: #0284c7 !important;
+    box-shadow: 0 2px 8px rgba(2, 132, 199, 0.22) !important;
+  }
+  .sim-mobile-pane-tab.active i {
+    color: #38bdf8 !important;
+  }
+
+  /* 4. Full-Width Single Active Pane (Overrides Reading 52%/48% & Desktop Split) */
+  .sim-canvas,
+  #simQuestionPanes {
+    display: flex !important;
+    flex-direction: column !important;
+    height: auto !important;
+    min-height: 0 !important;
+    overflow: visible !important;
+    flex: 1 1 auto !important;
+  }
+  .sim-pane-question,
+  .sim-pane-working,
+  .sim-mode-reading .sim-pane-question,
+  .sim-mode-reading .sim-pane-working,
+  .sim-mode-writing .sim-pane-question,
+  .sim-mode-writing .sim-pane-working {
+    width: 100% !important;
+    min-width: 100% !important;
+    max-width: 100% !important;
+    flex: 1 1 auto !important;
+    height: auto !important;
+    max-height: none !important;
+    overflow: visible !important;
+    padding: 12px !important;
+    border-right: none !important;
+    box-sizing: border-box !important;
+  }
+  #simQuestionPanes[data-mobile-pane="question"] .sim-pane-working {
+    display: none !important;
+  }
+  #simQuestionPanes[data-mobile-pane="working"] .sim-pane-question {
+    display: none !important;
+  }
+
+  .sim-source-content-card {
+    min-height: 260px !important;
+    padding: 14px !important;
+  }
+
+  /* Quick CTA button at bottom of Question tab to switch to Working & Answer */
+  .sim-mobile-goto-work-btn {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 8px !important;
+    width: 100% !important;
+    padding: 12px 16px !important;
+    margin-top: 8px !important;
+    background: #0284c7 !important;
+    color: #ffffff !important;
+    border: none !important;
+    border-radius: 10px !important;
+    font-size: 0.90rem !important;
+    font-weight: 800 !important;
+    cursor: pointer !important;
+    box-shadow: 0 4px 12px rgba(2, 132, 199, 0.25) !important;
+  }
+  #simLeftFooterAdvice {
+    display: none !important;
+  }
+
+  /* 5. Collapsible Question Prompt Strip inside Working Tab */
+  .sim-mobile-prompt-strip {
+    display: block !important;
+    background: #f0f9ff !important;
+    border: 1.5px solid #bae6fd !important;
+    border-radius: 9px !important;
+    overflow: hidden !important;
+    margin-bottom: 4px !important;
+  }
+  .sim-mobile-prompt-toggle {
+    width: 100% !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    gap: 8px !important;
+    padding: 8px 12px !important;
+    background: transparent !important;
+    border: none !important;
+    color: #0369a1 !important;
+    font-size: 0.81rem !important;
+    font-weight: 800 !important;
+    cursor: pointer !important;
+    text-align: left !important;
+  }
+  .sim-mobile-prompt-hint {
+    font-size: 0.74rem !important;
+    font-weight: 700 !important;
+    color: #0284c7 !important;
+    white-space: nowrap !important;
+  }
+  .sim-mobile-prompt-body {
+    padding: 8px 12px 10px !important;
+    border-top: 1px solid #bae6fd !important;
+    background: #ffffff !important;
+    font-size: 0.84rem !important;
+    line-height: 1.45 !important;
+    color: #0f172a !important;
+    white-space: pre-wrap !important;
+  }
+
+  /* Compact Horizontal Swipeable Math Symbol Bar on Mobile */
+  .sim-math-toolbar {
+    display: flex !important;
+    flex-wrap: nowrap !important;
+    overflow-x: auto !important;
+    -webkit-overflow-scrolling: touch !important;
+    scrollbar-width: none !important;
+    gap: 5px !important;
+    padding: 6px 8px !important;
+  }
+  .sim-math-toolbar::-webkit-scrollbar {
+    display: none !important;
+  }
+  .sim-toolbar-label {
+    display: none !important;
+  }
+  .sim-sym-btn,
+  .sim-template-btn {
+    flex: 0 0 auto !important;
+  }
+  .sim-subpart-ans-row {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 6px;
+  }
+  .sim-subpart-input-wrap {
+    max-width: 100%;
+    width: 100%;
+    min-width: 0;
+  }
+  .sim-working-textarea {
+    min-height: 170px !important;
+    font-size: max(16px, calc(0.98rem * var(--sim-scale, 1))) !important;
+    padding: 12px 14px !important;
+  }
+
+  /* 6. Floating Popup Calculator Overlay on Mobile (Never Squeezes Typing Area) */
+  .sim-working-workspace {
+    display: flex !important;
+    flex-direction: column !important;
+    width: 100% !important;
+  }
+  #simCalcDrawerWrap {
+    width: auto !important;
+    min-width: 0 !important;
+    max-width: none !important;
+    flex: 0 0 auto !important;
+  }
+  #simCalcShrunkIconBtn {
+    display: none !important;
+  }
+  #simCalcDrawer {
+    display: none !important;
+  }
+  #simCalcDrawerWrap.floating-open #simCalcDrawer {
+    display: flex !important;
+    position: fixed !important;
+    right: 12px !important;
+    bottom: 68px !important;
+    width: min(310px, calc(100vw - 24px)) !important;
+    z-index: 1200 !important;
+    box-shadow: 0 18px 42px rgba(15, 23, 42, 0.42) !important;
+    border: 2px solid #0284c7 !important;
+    border-radius: 14px !important;
+  }
+  #simCalcCloseFloatingBtn {
+    display: inline-flex !important;
+  }
+
+  /* Cover Sheet Mobile Ergonomics */
+  .sim-cover-container {
+    padding: 10px !important;
+    flex: 1 1 auto !important;
+    height: auto !important;
+    min-height: auto !important;
+    overflow: visible !important;
+  }
+  .sim-cover-sheet {
+    padding: 14px !important;
+  }
+  .sim-cover-paper-title {
+    font-size: 1.15rem !important;
+  }
+  .sim-cover-body {
+    grid-template-columns: 1fr !important;
+    gap: 12px !important;
+  }
+
+  /* 7. Sleek Sticky 1-Row Mobile Bottom Bar + Popup Question Grid Sheet */
+  .sim-bottom-bar {
+    position: sticky !important;
+    bottom: 0 !important;
+    z-index: 900 !important;
+    padding: 8px 10px calc(8px + env(safe-area-inset-bottom, 0px)) !important;
+    display: flex !important;
+    flex-wrap: nowrap !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    gap: 6px !important;
+    background: #ffffff !important;
+    border-top: 1.5px solid #cbd5e1 !important;
+    box-shadow: 0 -4px 14px rgba(15, 23, 42, 0.08) !important;
+  }
+  #simPrevBtn,
+  #simNextBtn {
+    min-width: 0 !important;
+    padding: 8px 11px !important;
+    font-size: 0.80rem !important;
+    flex: 0 0 auto !important;
+  }
+  .sim-mobile-qgrid-btn {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 5px !important;
+    padding: 8px 11px !important;
+    background: #f1f5f9 !important;
+    border: 1.5px solid #cbd5e1 !important;
+    border-radius: 8px !important;
+    color: #0f172a !important;
+    font-size: 0.80rem !important;
+    font-weight: 800 !important;
+    cursor: pointer !important;
+    white-space: nowrap !important;
+    flex: 1 1 auto !important;
+    max-width: 140px !important;
+  }
+  .sim-bottom-actions {
+    width: auto !important;
+    margin-left: 0 !important;
+    gap: 6px !important;
+    flex: 0 0 auto !important;
+  }
+  #simDownloadAnswersBtn {
+    display: none !important;
+  }
+  #simCheckAnswersBtn {
+    padding: 8px 10px !important;
+    font-size: 0.78rem !important;
+  }
+  #simCheckAnswersBtn .sim-check-lbl {
+    display: none !important;
+  }
+
+  /* Popup Question Pills Grid Sheet (Hidden until #simMobileQGridBtn tapped) */
+  #simPillsContainer {
+    display: none !important;
+  }
+  .sim-bottom-bar.mobile-grid-open #simPillsContainer {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    justify-content: flex-start !important;
+    gap: 8px !important;
+    position: fixed !important;
+    left: 10px !important;
+    right: 10px !important;
+    bottom: 64px !important;
+    padding: 14px !important;
+    background: #ffffff !important;
+    border: 2px solid #0f172a !important;
+    border-radius: 14px !important;
+    box-shadow: 0 -10px 30px rgba(15, 23, 42, 0.25) !important;
+    z-index: 950 !important;
+    max-height: 55vh !important;
+    overflow-y: auto !important;
+  }
+
+  .sim-section-tabs-bar {
+    flex-wrap: wrap !important;
+    max-width: 100% !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+    overflow-x: hidden !important;
+  }
+  .sim-sec-tab-btn {
+    flex: 1 1 100% !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+    white-space: normal !important;
+    flex-wrap: wrap !important;
+    justify-content: space-between !important;
+    padding: 8px 10px !important;
+    font-size: 0.80rem !important;
+    box-sizing: border-box !important;
+  }
+  .sim-sec-title {
+    white-space: normal !important;
+    min-width: 0 !important;
+    text-align: left !important;
+  }
+  .sim-cover-instructions-card,
+  .sim-cover-candidate-card {
+    min-width: 0 !important;
+    max-width: 100% !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+    padding: 14px !important;
+    overflow-wrap: anywhere !important;
+  }
+  .sim-cover-list {
+    padding-left: 16px !important;
+    overflow-wrap: anywhere !important;
+  }
+  .sim-candidate-row {
+    flex-wrap: wrap !important;
+  }
+  .sim-candidate-row span,
+  .sim-candidate-row strong {
+    white-space: normal !important;
+    min-width: 0 !important;
+    text-align: left !important;
+  }
+  .sim-candidate-input {
+    max-width: 100% !important;
+    width: 100% !important;
+    margin-left: 0 !important;
+  }
+}
+
+
+

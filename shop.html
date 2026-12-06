@@ -1,0 +1,2107 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <link rel="alternate icon" href="favicon.ico">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Pocket Revision Cards, Study Guides &amp; Companion Workbooks | Master Functional Skills</title>
+  <meta name="description" content="Order official Master Functional Skills Pocket Revision Cards for Maths, English &amp; Digital Skills (Entry 3, Level 1 &amp; Level 2). 274 dual-coded revision cards across 6 decks, study guides, and companion workbooks. Free UK delivery.">
+    <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#0b172d">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="MFS Skills">
+  <link rel="apple-touch-icon" href="assets/img/favicon-192x192.png">
+  <script src="assets/js/mfs-pwa.js" defer></script>
+  <link rel="stylesheet" href="assets/css/mfs-theme.css?v=20261122v1">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <style>
+    .shop-filter-bar {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 36px;
+      justify-content: center;
+    }
+    .shop-filter-btn {
+      padding: 9px 20px;
+      border-radius: 100px;
+      border: 1.5px solid var(--border);
+      background: #ffffff;
+      color: var(--text-secondary);
+      font-weight: 700;
+      font-size: 0.88rem;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+    .shop-filter-btn:hover, .shop-filter-btn.active {
+      background: var(--navy);
+      color: #ffffff;
+      border-color: var(--navy);
+      box-shadow: 0 4px 14px rgba(7, 13, 30, 0.15);
+    }
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 30px;
+    }
+    .product-card {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 6px 24px rgba(7, 13, 30, 0.05);
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+    }
+    .product-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 14px 34px rgba(7, 13, 30, 0.12);
+      border-color: var(--accent);
+    }
+    .product-img-wrap {
+      height: 290px;
+      background: #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 18px 20px 10px;
+      position: relative;
+      overflow: hidden;
+    }
+    .product-img-wrap img {
+      max-height: 100%;
+      max-width: 100%;
+      object-fit: contain;
+      filter: drop-shadow(0 10px 22px rgba(7, 13, 30, 0.14));
+      transition: transform 0.25s ease;
+    }
+    .product-card:hover .product-img-wrap img {
+      transform: scale(1.03);
+    }
+    .product-badge {
+      position: absolute;
+      top: 14px;
+      left: 14px;
+      padding: 5px 12px;
+      border-radius: 100px;
+      font-size: 0.74rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      z-index: 10;
+    }
+    .badge-bestseller {
+      background: #f59e0b;
+      color: #070d1e;
+      box-shadow: 0 2px 8px rgba(245, 158, 11, 0.35);
+    }
+    .badge-companion {
+      background: #003366;
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.3);
+    }
+    .badge-popular {
+      background: rgba(0, 184, 124, 0.15);
+      color: var(--accent);
+      border: 1px solid rgba(0, 184, 124, 0.3);
+    }
+    .badge-red-series {
+      background: #dc2626;
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.4);
+      box-shadow: 0 4px 12px rgba(220, 38, 38, 0.4);
+    }
+    .product-body {
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      flex-grow: 1;
+    }
+    .product-category {
+      font-size: 0.78rem;
+      font-weight: 800;
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-bottom: 6px;
+    }
+    .product-title {
+      font-size: 1.18rem;
+      font-weight: 800;
+      color: var(--navy);
+      margin: 0 0 10px 0;
+      line-height: 1.35;
+    }
+    .product-desc {
+      color: var(--text-muted);
+      font-size: 0.88rem;
+      line-height: 1.55;
+      margin-bottom: 16px;
+      flex-grow: 1;
+    }
+    .product-features {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 18px 0;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      font-size: 0.83rem;
+      color: var(--text-secondary);
+    }
+    .product-features li {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .product-features li i {
+      color: var(--accent);
+      font-size: 0.78rem;
+    }
+    .product-price {
+      font-size: 1.5rem;
+      font-weight: 800;
+      color: var(--navy);
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+      margin-bottom: 16px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+    }
+    .product-price-old {
+      font-size: 0.95rem;
+      text-decoration: line-through;
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+    .btn-buy {
+      width: 100%;
+      padding: 12px 18px;
+      border-radius: 12px;
+      background: var(--accent);
+      color: #ffffff;
+      font-weight: 700;
+      font-size: 0.92rem;
+      border: none;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      transition: all 0.2s ease;
+      text-decoration: none;
+    }
+    .btn-buy:hover {
+      background: var(--accent-hover);
+      box-shadow: 0 4px 16px var(--accent-glow);
+      color: #ffffff;
+    }
+    .shop-faq-wrap {
+      margin-top: 56px;
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 36px;
+      box-shadow: 0 6px 24px rgba(7, 13, 30, 0.05);
+    }
+  
+    /* LOOK INSIDE MODAL & BUTTONS */
+    .book-action-row {
+      display: flex;
+      gap: 8px;
+      margin-top: 10px;
+    }
+    .btn-look-inside {
+      flex: 1;
+      padding: 9px 12px;
+      background: #faf8f2;
+      border: 1.5px solid var(--border);
+      border-radius: 8px;
+      color: var(--navy);
+      font-weight: 700;
+      font-size: 0.82rem;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      transition: all 0.2s ease;
+    }
+    .btn-look-inside:hover {
+      background: var(--navy);
+      color: #ffffff;
+      border-color: var(--navy);
+    }
+    .book-modal-backdrop {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(7, 13, 30, 0.75);
+      backdrop-filter: blur(6px);
+      z-index: 10000;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .book-modal-backdrop.active {
+      display: flex;
+    }
+    .book-modal-content {
+      background: #ffffff;
+      border-radius: 20px;
+      max-width: 920px;
+      width: 100%;
+      max-height: 90vh;
+      overflow-y: auto;
+      box-shadow: 0 25px 60px rgba(0,0,0,0.3);
+      position: relative;
+      display: flex;
+      flex-direction: column;
+    }
+    .book-modal-header {
+      padding: 20px 28px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #faf8f2;
+      border-radius: 20px 20px 0 0;
+    }
+    .book-modal-title {
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: var(--navy);
+      margin: 0;
+    }
+    .book-modal-close {
+      background: none;
+      border: none;
+      font-size: 1.5rem;
+      cursor: pointer;
+      color: var(--text-muted);
+      transition: color 0.15s;
+    }
+    .book-modal-close:hover {
+      color: #ef4444;
+    }
+    .book-modal-body {
+      padding: 28px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 28px;
+    }
+    @media (max-width: 768px) {
+      .book-modal-body {
+        grid-template-columns: 1fr;
+      }
+    }
+    .modal-cover-preview {
+      text-align: center;
+    }
+    .modal-cover-img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 12px;
+      box-shadow: 0 12px 30px rgba(7, 13, 30, 0.15);
+      border: 1px solid var(--border);
+      transition: transform 0.2s;
+    }
+    .modal-tab-row {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 12px;
+      justify-content: center;
+    }
+    .modal-tab-btn {
+      padding: 6px 14px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: #ffffff;
+      font-size: 0.78rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .modal-tab-btn.active {
+      background: var(--navy);
+      color: #ffffff;
+      border-color: var(--navy);
+    }
+    .modal-book-details {
+      display: flex;
+      flex-direction: column;
+    }
+    .modal-spec-badge {
+      display: inline-block;
+      align-self: flex-start;
+      padding: 4px 10px;
+      background: rgba(0, 184, 124, 0.12);
+      color: var(--accent);
+      border-radius: 6px;
+      font-size: 0.75rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+    .modal-spec-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      background: #faf8f2;
+      padding: 16px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      margin: 16px 0;
+    }
+    .modal-spec-item strong {
+      display: block;
+      font-size: 0.74rem;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+    .modal-spec-item span {
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--navy);
+    }
+    .modal-features-list {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 20px 0;
+      font-size: 0.86rem;
+      line-height: 1.5;
+    }
+    .modal-features-list li {
+      margin-bottom: 8px;
+      display: flex;
+      gap: 8px;
+      align-items: flex-start;
+    }
+    .modal-features-list i {
+      color: var(--accent);
+      margin-top: 3px;
+    }
+
+  </style>
+  <link rel="stylesheet" href="assets/css/mfs-mobile.css?v=20261122v1">
+  <link rel="canonical" href="https://masterfunctionalskills.co.uk/shop.html">
+  <!-- MFS-OG-START -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Master Functional Skills">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:title" content="Pocket Revision Cards, Study Guides &amp; Companion Workbooks | Master Functional Skills">
+  <meta property="og:description" content="Order official Master Functional Skills Pocket Revision Cards for Maths, English &amp; Digital Skills (Entry 3, Level 1 &amp; Level 2). 274 dual-coded revision cards across 6 decks, study guides, and companion workbooks. Free UK delivery.">
+  <meta property="og:url" content="https://masterfunctionalskills.co.uk/shop.html">
+  <meta property="og:image" content="https://masterfunctionalskills.co.uk/assets/img/mfs-og-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Master Functional Skills — UK Maths, English and Digital Skills Revision, Past Papers and Exams">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Pocket Revision Cards, Study Guides &amp; Companion Workbooks | Master Functional Skills">
+  <meta name="twitter:description" content="Order official Master Functional Skills Pocket Revision Cards for Maths, English &amp; Digital Skills (Entry 3, Level 1 &amp; Level 2). 274 dual-coded revision cards across 6 decks, study guides, and companion workbooks. Free UK delivery.">
+  <meta name="twitter:image" content="https://masterfunctionalskills.co.uk/assets/img/mfs-og-card.png">
+  <!-- MFS-OG-END -->
+</head>
+<body>
+    <!-- TOP TRUST BAR WITH ACCESSIBILITY & CONTACT -->
+  <div class="mfs-top-bar">
+    <div class="mfs-container mfs-top-bar-inner">
+      <div class="top-trust-items">
+        <span class="top-trust-item"><i class="fa-solid fa-building-columns"></i> Open Awards, Pearson Edexcel &amp; City &amp; Guilds Aligned</span>
+      </div>
+      <div class="top-contacts">
+        <div class="mfs-access-bar">
+          <!-- DYSLEXIA BACKGROUND TINT PICKER -->
+          <div class="mfs-tint-dropdown-wrap">
+            <button type="button" id="tintToggle" class="btn-tint-toggle" onclick="toggleTintMenu(event)" title="Change dyslexia background tint">
+              <span class="tint-swatch-indicator" id="tintCurrentSwatch"></span>
+              <span id="tintLabel">Cream Tint</span>
+              <i class="fa-solid fa-chevron-down" style="font-size:0.62rem; opacity:0.75; margin-left:2px;"></i>
+            </button>
+            <div id="tintMenu" class="tint-picker-menu">
+              <div class="tint-picker-title"><i class="fa-solid fa-glasses"></i> Dyslexia Reading Tint</div>
+              <button type="button" class="tint-option-btn active" data-tint="cream" onclick="setSiteTint('cream', event)">
+                <span class="swatch swatch-cream"></span>
+                <span class="tint-name">Cream <small class="tint-badge-def">Default</small></span>
+                <i class="fa-solid fa-check check-icon"></i>
+              </button>
+              <button type="button" class="tint-option-btn" data-tint="peach" onclick="setSiteTint('peach', event)">
+                <span class="swatch swatch-peach"></span>
+                <span class="tint-name">Soft Peach</span>
+                <i class="fa-solid fa-check check-icon"></i>
+              </button>
+              <button type="button" class="tint-option-btn" data-tint="cool" onclick="setSiteTint('cool', event)">
+                <span class="swatch swatch-cool"></span>
+                <span class="tint-name">Cool Mist</span>
+                <i class="fa-solid fa-check check-icon"></i>
+              </button>
+              <button type="button" class="tint-option-btn" data-tint="sage" onclick="setSiteTint('sage', event)">
+                <span class="swatch swatch-sage"></span>
+                <span class="tint-name">Soft Sage</span>
+                <i class="fa-solid fa-check check-icon"></i>
+              </button>
+              <div class="tint-divider"></div>
+              <button type="button" class="tint-option-btn" data-tint="none" onclick="setSiteTint('none', event)">
+                <span class="swatch swatch-none"></span>
+                <span class="tint-name">No Tint (White)</span>
+                <i class="fa-solid fa-check check-icon"></i>
+              </button>
+            </div>
+          </div>
+          <button id="dyslexiaToggle" class="btn-dyslexia-toggle" onclick="toggleDyslexiaMode()" title="Toggle Dyslexia High-Readability Mode">
+            <i class="fa-solid fa-universal-access"></i> Dyslexia
+          </button>
+          <button id="themeToggle" class="mfs-theme-pill" onclick="toggleTheme()" title="Switch Palette: Sapphire vs Emerald">
+            <i class="fa-solid fa-palette"></i> <span id="themeLabel">Sapphire</span>
+          </button>
+        </div>
+        <a href="contact-us.html" class="top-contact-link"><i class="fa-solid fa-envelope"></i> <strong>Contact Us</strong></a>
+      </div>
+    </div>
+  </div>  <!-- MAIN NAVIGATION -->
+  <header class="mfs-navbar">
+    <div class="revision-page-wrapper mfs-navbar-inner">
+      <a href="index.html" class="mfs-brand">
+        <div class="mfs-brand-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+        <div class="mfs-brand-text">
+          <div class="mfs-brand-title">MASTER<span>FUNCTIONALSKILLS</span></div>
+          <div class="mfs-brand-subtitle">Delivering Skills • Achieving Goals</div>
+        </div>
+      </a>
+
+      <nav class="mfs-nav-wrapper">
+        <ul class="mfs-nav-menu">
+          <!-- 1. SUBJECTS (VISUAL MEGA-MENU) -->
+          <li class="mfs-nav-item">
+            <a href="revise.html" class="mfs-nav-link">
+              <i class="fa-solid fa-book-open-reader" style="color:#0284c7; margin-right:5px;"></i> Subjects <i class="fa-solid fa-chevron-down" style="font-size:0.72rem; margin-left:3px;"></i>
+            </a>
+            <div class="mfs-dropdown-menu mfs-dropdown-revision-hub">
+              <div class="mfs-revision-grid">
+                <!-- Maths Column -->
+                <div class="mfs-revision-col mfs-revision-col-maths">
+                  <div class="mfs-revision-col-title"><i class="fa-solid fa-calculator"></i> Maths Revision</div>
+                  <div class="mfs-revision-col-links">
+                    <a href="entry-level-3-maths.html" class="mfs-dropdown-item">Maths Entry 3</a>
+                    <a href="functional-skills-maths-level-1.html" class="mfs-dropdown-item">Maths Level 1</a>
+                    <a href="functional-skills-maths-level-2.html" class="mfs-dropdown-item">Maths Level 2</a>
+                  </div>
+                </div>
+                <!-- English Column -->
+                <div class="mfs-revision-col mfs-revision-col-english">
+                  <div class="mfs-revision-col-title"><i class="fa-solid fa-pen-nib"></i> English Revision</div>
+                  <div class="mfs-revision-col-links">
+                    <a href="entry-level-3-english.html" class="mfs-dropdown-item">English Entry 3</a>
+                    <a href="functional-skills-english-level-1.html" class="mfs-dropdown-item">English Level 1</a>
+                    <a href="functional-skills-english-level-2.html" class="mfs-dropdown-item">English Level 2</a>
+                  </div>
+                </div>
+                <!-- Digital Skills Column -->
+                <div class="mfs-revision-col mfs-revision-col-digital">
+                  <div class="mfs-revision-col-title"><i class="fa-solid fa-laptop-code"></i> Digital Skills</div>
+                  <div class="mfs-revision-col-links">
+                    <a href="digital-skills-basics.html" class="mfs-dropdown-item"><i class="fa-solid fa-compass" style="font-size:0.75rem; margin-right:5px; color:#0891b2;"></i> Digital Skills Basics</a>
+                    <a href="digital-functional-skills-entry-3.html" class="mfs-dropdown-item"><i class="fa-solid fa-seedling" style="font-size:0.75rem; margin-right:5px; color:#059669;"></i> Digital Skills Entry 3</a>
+                    <a href="digital-functional-skills-level-1.html" class="mfs-dropdown-item"><i class="fa-solid fa-award" style="font-size:0.75rem; margin-right:5px; color:#0284c7;"></i> Digital Skills Level 1</a>
+                    <a href="digital-functional-skills-past-papers.html" class="mfs-dropdown-item"><i class="fa-solid fa-file-zipper" style="font-size:0.75rem; margin-right:5px; color:#d97706;"></i> Past Papers &amp; Data Files</a>
+                    <a href="digital-functional-skills-mock-exam.html" class="mfs-dropdown-item"><i class="fa-solid fa-desktop" style="font-size:0.75rem; margin-right:5px; color:#7c3aed;"></i> Online Practice Mock</a>
+                    <a href="digital-functional-skills.html" class="mfs-dropdown-item"><i class="fa-solid fa-layer-group" style="font-size:0.75rem; margin-right:5px; color:#475569;"></i> Digital Skills Hub (E3 &amp; L1)</a>
+                  </div>
+                </div>
+              </div>
+              <!-- Course & Subject Selector Cross-link Footer inside dropdown -->
+              <div class="mfs-revision-dropdown-footer" style="margin-top:12px; padding-top:10px; border-top:1px solid #e2e8f0; display:flex; justify-content:space-between; align-items:center; font-size:0.82rem;">
+                <a href="revise.html" style="font-weight:700; color:var(--accent); text-decoration:none;"><i class="fa-solid fa-layer-group" style="margin-right:4px;"></i> View All Subjects &amp; Levels &rarr;</a>
+                <a href="courses.html" style="font-weight:700; color:#059669; text-decoration:none;"><i class="fa-solid fa-graduation-cap" style="margin-right:4px;"></i> Accredited Online Courses &rarr;</a>
+              </div>
+            </div>
+          </li>
+
+          <!-- 2. ONLINE COURSES -->
+          <li class="mfs-nav-item">
+            <a href="courses.html" class="mfs-nav-link">
+              <i class="fa-solid fa-graduation-cap" style="color:#0284c7; margin-right:5px;"></i> Online Courses
+            </a>
+          </li>
+
+          <!-- 3. PAST PAPERS (DIRECT ACCESS) -->
+          <li class="mfs-nav-item">
+            <a href="functional-skills-past-papers.html" class="mfs-nav-link">
+              <i class="fa-regular fa-file-lines" style="color:#0284c7; margin-right:5px;"></i> Past Papers
+            </a>
+          </li>
+
+          <!-- 4. WORKSHEETS DIRECTORY (CORBETT STYLE DUAL ENGINE) -->
+          <li class="mfs-nav-item">
+            <a href="worksheets.html" class="mfs-nav-link">
+              <i class="fa-solid fa-layer-group" style="color:#0284c7; margin-right:5px;"></i> Worksheets
+            </a>
+          </li>
+
+          <!-- 5. FREE TOOLS (COMPACT DROPDOWN) -->
+          <li class="mfs-nav-item">
+            <a href="tools.html" class="mfs-nav-link">
+              <i class="fa-solid fa-screwdriver-wrench" style="color:#0284c7; margin-right:5px;"></i> Free Tools <i class="fa-solid fa-chevron-down" style="font-size:0.72rem; margin-left:3px;"></i>
+            </a>
+            <div class="mfs-dropdown-menu mfs-dropdown-compact">
+              <a href="tools.html" class="mfs-dropdown-item" style="font-weight:700; color:var(--accent);"><i class="fa-solid fa-layer-group" style="font-size:0.85rem; margin-right:6px;"></i> All Free Tools &amp; Simulators &rarr;</a>
+              <div class="mfs-dropdown-divider" style="margin:4px 0; border-top:1px solid #e2e8f0;"></div>
+              <a href="pass-mark-calculator.html" class="mfs-dropdown-item"><i class="fa-solid fa-calculator" style="color:var(--accent); font-size:0.85rem; margin-right:6px;"></i> Pass Mark Calculator</a>
+              <a href="diagnostic-test.html" class="mfs-dropdown-item"><i class="fa-solid fa-chart-pie" style="color:#059669; font-size:0.85rem; margin-right:6px;"></i> Skills Check</a>
+              <a href="functional-skills-nets.html" class="mfs-dropdown-item"><i class="fa-solid fa-cube" style="color:#0284c7; font-size:0.85rem; margin-right:6px;"></i> 3D Net Folding Tool</a>
+              <a href="video-solution.html" class="mfs-dropdown-item"><i class="fa-brands fa-youtube" style="color:#ef4444; font-size:0.85rem; margin-right:6px;"></i> Masterclass Station</a>
+            </div>
+          </li>
+
+          <!-- 6. REVISION CARDS -->
+          <li class="mfs-nav-item">
+            <a href="revision-cards.html" class="mfs-nav-link mfs-nav-link-amber" style="color:#b45309; font-weight:700;">
+              <i class="fa-solid fa-layer-group" style="color:#b45309; margin-right:5px;"></i> Revision Cards
+            </a>
+          </li>
+
+          <!-- 7. SHOP -->
+          <li class="mfs-nav-item">
+            <a href="shop.html" class="mfs-nav-link mfs-nav-link-amber" style="color:#b45309; font-weight:700;">
+              <i class="fa-solid fa-basket-shopping" style="color:#b45309; margin-right:5px;"></i> Shop
+            </a>
+          </li>
+        </ul>
+      </nav>
+
+      <!-- 8. BOOK EXAM ACTION BUTTON -->
+      <div class="mfs-nav-actions">
+        <a href="exams.html" class="btn-nav-exam">
+          <i class="fa-solid fa-calendar-check"></i> Book Exam
+        </a>
+      </div>
+
+      <!-- MOBILE CONTROLS (TINT + MENU PILL) -->
+      <div class="mfs-mobile-controls" id="mfsMobileControls">
+        <button type="button" class="btn-mobile-tint-toggle" id="mfsMobileTintBtn" title="Change Reading Tint" aria-label="Reading Tint">
+          <i class="fa-solid fa-glasses"></i>
+          <span class="mobile-tint-swatch" id="mfsMobileTintSwatch"></span>
+        </button>
+        <button type="button" class="mfs-menu-pill" id="mfsMobileToggleBtn" title="Open Navigation Menu" aria-label="Toggle Menu">
+          <i class="fa-solid fa-bars"></i>
+          <span>Menu</span>
+        </button>
+      </div>
+    </div>
+    <!-- MOBILE NAVIGATION ENGINE -->
+    <script src="assets/js/mfs-mobile.js?v=20261121v2" defer></script>
+  </header>
+
+  <!-- PROMOTIONAL SALE ACCENT BANNER -->
+  <div class="mfs-promo-banner"><div class="mfs-container mfs-promo-inner"></div></div>
+
+  <!-- HERO SECTION: POCKET REVISION CARDS AS PRIMARY HERO -->
+  <section class="mfs-hero-section">
+    <div class="mfs-container mfs-hero-grid">
+      <div class="hero-content">
+        <span class="moat-badge" style="background:rgba(0,184,124,0.1); color:var(--accent); font-weight:800; margin-bottom:12px;">
+          <i class="fa-solid fa-layer-group"></i> #1 Flagship Study Resource
+        </span>
+        <h1 style="font-size: 2.6rem;">Pocket <span>Revision Cards</span> &amp; Study Packs</h1>
+        <p class="hero-description">
+          Our bestselling <strong>Pocket Revision Cards</strong> turn all the official UK exam topics into quick, colour-coded study flashcards. Packed with step-by-step worked examples, handy rules, and common mistake alerts, they are the single most effective way to revise on the go and pass first time.
+        </p>
+        <div class="moat-strip">
+          <span class="moat-badge"><i class="fa-solid fa-layer-group"></i> 274 Dual-Coded Revision Cards Across 6 Decks</span>
+          <span class="moat-badge"><i class="fa-solid fa-palette"></i> Color-Coded Topic Strands</span>
+          <span class="moat-badge"><i class="fa-solid fa-triangle-exclamation"></i> Common Mistake Alerts</span>
+          <span class="moat-badge"><i class="fa-solid fa-truck-fast"></i> Free Fast UK Tracked Delivery</span>
+        </div>
+      </div>
+      <div>
+        <!-- HERO SHOWCASE CARD: 3D STACK PRESENTATION -->
+        <div style="background:#ffffff; border-radius:20px; border:1px solid var(--border); padding:26px 20px 22px; box-shadow:0 14px 40px rgba(7,13,30,0.08); text-align:center;">
+          <div style="display:flex; justify-content:center; align-items:center; margin-bottom:14px;">
+            <img src="assets/img/books/flashcards_hero_stack.png" alt="Master Functional Skills Pocket Revision Cards 3D Stack" style="max-height:260px; width:auto; filter:drop-shadow(0 14px 28px rgba(7,13,30,0.25));">
+          </div>
+          <div style="font-weight:800; color:var(--navy); font-size:1.05rem;">
+            Over 35,000+ Pocket Revision Cards Packs Delivered Across the UK
+          </div>
+          <p style="color:var(--text-muted); font-size:0.86rem; margin:4px 0 0;">
+            Official Master Functional Skills 3D Revision Decks • Dispatched Same Day
+          </p>
+          <a href="revision-cards.html" class="btn-buy" style="margin-top:14px; background:var(--navy); font-size:0.86rem; padding:10px 14px;"><i class="fa-solid fa-laptop-code"></i> Launch Interactive 3D Cards App (Free)</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCTS SECTION -->
+  <section style="padding: 56px 0; background: var(--bg-page);">
+    <div class="mfs-container">
+
+      <!-- FILTER CHIPS: POCKET REVISION CARDS AT THE FRONT -->
+      <div class="shop-filter-bar">
+        <button class="shop-filter-btn active" onclick="filterShop('all', this)">All Revision Materials</button>
+        <button class="shop-filter-btn" onclick="filterShop('entry3', this)">Entry 3</button>
+        <button class="shop-filter-btn" onclick="filterShop('cards', this)">Pocket Revision Cards</button>
+        <button class="shop-filter-btn" onclick="filterShop('english', this)">English Study Guides</button>
+        <button class="shop-filter-btn" onclick="filterShop('maths', this)">Maths Study Guides</button>
+        <button class="shop-filter-btn" onclick="filterShop('bundle', this)">Complete Bundles</button>
+        <button class="shop-filter-btn" onclick="filterShop('mocks', this)">Printed Mock Packs</button>
+        <button class="shop-filter-btn" onclick="filterShop('specialist', this)">Spelling, Punctuation &amp; Grammar</button>
+      </div>
+
+      <!-- PRODUCT GRID -->
+      <div class="product-grid" id="productGrid">
+
+        <!-- PRODUCT: Maths Entry 3 Core Guide -->
+        <div class="product-card" data-cat="entry3 maths">
+          <div class="product-img-wrap">
+            <span class="product-badge badge-red-series">Entry 3 Core • Red Series</span>
+            <img src="assets/img/books/3d_maths_e3_core.png" alt="Functional Skills Maths Entry 3 Foundations Study Guide">
+          </div>
+          <div class="product-body">
+            <div class="product-category" style="color:#dc2626;">Mathematics • Entry 3</div>
+            <h3 class="product-title">Functional Skills Maths Entry 3: Foundations Study Guide</h3>
+            <p class="product-desc">
+              Friendly, confidence-building visual guide to Entry 3 Maths. Learn place value up to 1,000, addition, subtraction, times tables, division with remainders, decimal money, and clock time with step-by-step illustrations.
+            </p>
+            <ul class="product-features">
+              <li><i class="fa-solid fa-circle-check" style="color:#dc2626;"></i> <strong>Visual Step-by-Step Models:</strong> Chunked explanations with zero math jargon</li>
+              <li><i class="fa-solid fa-circle-check" style="color:#dc2626;"></i> <strong>Everyday Practical Maths:</strong> Calculating change, bus times &amp; recipes</li>
+              <li><i class="fa-solid fa-circle-check" style="color:#dc2626;"></i> <strong>Confidence Checkpoints:</strong> Progress self-checks at the end of each unit</li>
+            </ul>
+            <div class="product-price">
+              £12.99 <span class="product-price-old">£16.99</span>
+            </div>
+            <div class="book-action-row" style="margin-bottom:8px;">
+              <button type="button" class="btn-look-inside" onclick="openLookInside('maths_e3_core')"><i class="fa-solid fa-book-open"></i> Look Inside &amp; Blurb</button>
+            </div>
+            <a href="https://wa.me/447564525425?text=Hi,%20I'd%20like%20to%20order%20the%20Maths%20Entry%203%20Guide" class="btn-buy">
+              <i class="fa-solid fa-calculator"></i> Order Entry 3 Maths Guide
+            </a>
+          </div>
+        </div><!-- PRODUCT: English Entry 3 Core Guide -->
+        <div class="product-card" data-cat="entry3 english">
+          <div class="product-img-wrap">
+            <span class="product-badge badge-red-series">Entry 3 Core • Red Series</span>
+            <img src="assets/img/books/3d_english_e3_core.png" alt="Functional Skills English Entry 3 Core Guide">
+          </div>
+          <div class="product-body">
+            <div class="product-category" style="color:#dc2626;">English Literacy • Entry 3</div>
+            <h3 class="product-title">Functional Skills English Entry 3 Core Guide</h3>
+            <p class="product-desc">
+              A warm, clear guide for Entry 3 English learners. Covers joining sentences with linking words (and, but, because), everyday punctuation, common spelling words, and short workplace notes and forms.
+            </p>
+            <ul class="product-features">
+              <li><i class="fa-solid fa-circle-check" style="color:#dc2626;"></i> <strong>Step-by-Step Sentences:</strong> Joining ideas clearly with linking words</li>
+              <li><i class="fa-solid fa-circle-check" style="color:#dc2626;"></i> <strong>Workplace Reading:</strong> Finding key facts in notices, signs &amp; emails</li>
+              <li><i class="fa-solid fa-circle-check" style="color:#dc2626;"></i> <strong>100 Common Spelling Words:</strong> Everyday words for test day</li>
+            </ul>
+            <div class="product-price">
+              £12.99 <span class="product-price-old">£16.99</span>
+            </div>
+            <div class="book-action-row" style="margin-bottom:8px;">
+              <button type="button" class="btn-look-inside" onclick="openLookInside('english_e3_core')"><i class="fa-solid fa-book-open"></i> Look Inside &amp; Blurb</button>
+            </div>
+            <a href="https://wa.me/447564525425?text=Hi,%20I'd%20like%20to%20order%20the%20English%20Entry%203%20Core%20Guide" class="btn-buy">
+              <i class="fa-solid fa-book"></i> Order Entry 3 English Guide
+            </a>
+          </div>
+        </div><!-- PRODUCT 3D: Entry 3 Foundation Revision Cards (32 Cards) -->
+        <div class="product-card" data-cat="cards entry3">
+          <div class="product-img-wrap">
+            <span class="product-badge badge-red-series">Entry 3 Foundation</span>
+            <img src="assets/img/books/flashcards_hero_stack.png" alt="Entry 3 Maths, English and Digital A6 Pocket Revision Cards">
+          </div>
+          <div class="product-body">
+            <div class="product-category">A6 Pocket Cards (148mm × 105mm) • Entry 3</div>
+            <h3 class="product-title">Entry 3 Multi-Subject A6 Pocket Revision Cards (32 Cards)</h3>
+            <p class="product-desc">
+              32 step-by-step A6 revision postcards covering Entry 3 Maths, English Reading &amp; Writing, and Digital Skills basics with gentle step-by-step worked answers.
+            </p>
+            <ul class="product-features">
+              <li><i class="fa-solid fa-circle-check"></i> <strong>32 Standard A6 Cards:</strong> Maths, English &amp; Digital Skills Entry 3 strands</li>
+              <li><i class="fa-solid fa-circle-check"></i> <strong>Front Cover &amp; Contents Checklist:</strong> Built-in Entry 3 progress tracker</li>
+              <li><i class="fa-solid fa-circle-check"></i> <strong>Clear Dyslexia-Friendly Layout:</strong> Chunked steps with zero clutter</li>
+            </ul>
+            <div class="product-price">
+              £11.99 <span class="product-price-old">£15.99</span>
+            </div>
+            <a href="https://wa.me/447564525425?text=Hi,%20I'd%20like%20to%20order%20the%20Entry%203%20A6%20Revision%20Cards" class="btn-buy">
+              <i class="fa-solid fa-layer-group"></i> Order E3 A6 Cards Pack
+            </a>
+            <div style="display:flex; justify-content:space-between; margin-top:10px; font-size:0.76rem;">
+              <a href="revision-cards.html?subject=entry3" style="color:var(--navy); font-weight:700; text-decoration:none;"><i class="fa-solid fa-clone"></i> 3D App</a>
+              <a href="assets/downloads/MasterFunctionalSkills_Revision_Cards_entry_level_3_A6.pdf" download="Master Functional Skills Entry 3 Revision Cards A6.pdf" target="_blank" rel="noopener" style="color:#059669; font-weight:800; text-decoration:none;"><i class="fa-solid fa-id-card"></i> Free A6 PDF (66 pp)</a>
+              <a href="assets/downloads/MasterFunctionalSkills_Revision_Cards_entry_level_3.pdf" download="Master Functional Skills Entry 3 Revision Cards A4.pdf" target="_blank" rel="noopener" style="color:var(--accent); font-weight:700; text-decoration:none;"><i class="fa-solid fa-print"></i> A4 Sheet (18 pp)</a>
+            </div>
+          </div>
+        </div><!-- PRODUCT 3: Maths Level 1 Revision Cards -->
+        <div class="product-card" data-cat="cards maths">
+          <div class="product-img-wrap">
+            <span class="product-badge badge-popular">Level 1 Bestseller</span>
+            <img src="assets/img/books/flashcards_maths_l1.png" alt="Functional Skills Maths Level 1 A6 Pocket Revision Cards 3D Stack">
+          </div>
+          <div class="product-body">
+            <div class="product-category">A6 Pocket Cards (148mm × 105mm) • Maths Level 1</div>
+            <h3 class="product-title">Functional Skills Maths Level 1 A6 Pocket Revision Cards</h3>
+            <p class="product-desc">
+              Standard A6 visual revision postcards designed to build confidence in numerical methods. Covers fractions of amounts, decimal arithmetic, metric unit conversions, perimeter, and averages.
+            </p>
+            <ul class="product-features">
+              <li><i class="fa-solid fa-circle-check"></i> <strong>Standard A6 Postcard Size (148 × 105mm):</strong> Dyslexia-friendly dual coding</li>
+              <li><i class="fa-solid fa-circle-check"></i> <strong>Front Cover &amp; Contents Checklist:</strong> Corbettmaths-style revision tracker on back</li>
+              <li><i class="fa-solid fa-circle-check"></i> <strong>Fractions &amp; Decimals:</strong> Stepped visual methods for non-calc exams</li>
+              <li><i class="fa-solid fa-circle-check"></i> <strong>Measures &amp; Conversions:</strong> Length, weight, capacity ladder charts</li>
+            </ul>
+            <div class="product-price">
+              £12.99 <span class="product-price-old">£16.99</span>
+            </div>
+            <a href="https://wa.me/447564525425?text=Hi,%20I'd%20like%20to%20order%20the%20Maths%20Level%201%20A6%20Pocket%20Revision%20Cards" class="btn-buy">
+              <i class="fa-solid fa-layer-group"></i> Order A6 Cards Pack
+            </a>
+            <div style="display:flex; justify-content:space-between; margin-top:10px; font-size:0.76rem;">
+              <a href="revision-cards.html?subject=maths&amp;level=l1" style="color:var(--navy); font-weight:700; text-decoration:none;"><i class="fa-solid fa-clone"></i> 3D App</a>
+              <a href="assets/downloads/MasterFunctionalSkills_Revision_Cards_maths_l1_A6.pdf" download="Master Functional Skills Maths Level 1 Revision Cards A6.pdf" target="_blank" rel="noopener" style="color:#059669; font-weight:800; text-decoration:none;"><i class="fa-solid fa-id-card"></i> Free A6 PDF (86 pp)</a>
+              <a href="assets/downloads/MasterFunctionalSkills_Revision_Cards_maths_l1.pdf" download="Master Functional Skills Maths Level 1 Revision Cards A4.pdf" target="_blank" rel="noopener" style="color:var(--accent); font-weight:700; text-decoration:none;"><i class="fa-solid fa-print"></i> A4 Sheet (22 pp)</a>
+            </div>
+          </div>
+        </div><!-- PRODUCT 3B: English Level 1 Revision Cards -->
+        <div class="product-card" data-cat="cards english">
+          <div class="product-img-wrap">
+            <span class="product-badge badge-popular">English Level 1</span>
+            <img src="assets/img/books/flashcards_english_l1.png" alt="Functional Skills English Level 1 A6 Pocket Revision Cards">
+          </div>
+          <div class="product-body">
+            <div class="product-category">A6 Pocket Cards (148mm × 105mm) • English Level 1</div>
+            <h3 class="product-title">Functional Skills English Level 1 A6 Pocket Revision Cards (46 Cards)</h3>
+            <p class="product-desc">
+              Essential Level 1 reading strategies, everyday writing structures (emails, letters, articles), linking words, and spelling/punctuation golden rules with stepped challenges.
+            </p>
+            <ul class="product-features">
+              <li><i class="fa-solid fa-circle-check"></i> <strong>46 Standard A6 Cards:</strong> Complete Level 1 DfE subject content</li>
+              <li><i class="fa-solid fa-circle-check"></i> <strong>Front Cover &amp; Contents Checklist:</strong> Corbettmaths-style tracker on back</li>
+              <li><i class="fa-solid fa-circle-check"></i> <strong>Everyday Formats:</strong> Informal emails, formal letters &amp; leaflets</li>
+              <li><i class="fa-solid fa-circle-check"></i> <strong>Essential SPaG:</strong> Apostrophes, plurals, commas &amp; verb tenses</li>
+            </ul>
+            <div class="product-price">
+              £12.99 <span class="product-price-old">£16.99</span>
+            </div>
+            <a href="https://wa.me/447564525425?text=Hi,%20I'd%20like%20to%20order%20the%20English%20Level%201%20A6%20Pocket%20Revision%20Cards" class="btn-buy">
+              <i class="fa-solid fa-layer-group"></i> Order A6 Cards Pack
+            </a>
+            <div style="display:flex; justify-content:space-between; margin-top:10px; font-size:0.76rem;">
+              <a href="revision-cards.html?subject=english&amp;level=l1" style="color:var(--navy); font-weight:700; text-decoration:none;"><i class="fa-solid fa-clone"></i> 3D App</a>
+              <a href="assets/downloads/MasterFunctionalSkills_Revision_Cards_english_l1_A6.pdf" download="Master Functional Skills English Level 1 Revision Cards A6.pdf" target="_blank" rel="noopener" style="color:#059669; font-weight:800; text-decoration:none;"><i class="fa-solid fa-id-card"></i> Free A6 PDF (94 pp)</a>
+              <a href="assets/downloads/MasterFunctionalSkills_Revision_Cards_english_l1.pdf" download="Master Functional Skills English Level 1 Revision Cards A4.pdf" target="_blank" rel="noopener" style="color:var(--accent); font-weight:700; text-decoration:none;"><i class="fa-solid fa-print"></i> A4 Sheet (24 pp)</a>
+            </div>
+          </div>
+        </div><!-- PRODUCT 1: Maths Level 2 Revision Cards -->
+        <div class="product-card" data-cat="cards maths">
+          <div class="product-img-wrap">
+            <span class="product-badge badge-bestseller">#1 Bestseller • Flagship</span>
+            <img src="assets/img/books/flashcards_maths_l2.png" alt="Functional Skills Maths Level 2 A6 Pocket Revision Cards 3D Stack">
+          </div>
+          <div class="product-body">
+            <div class="product-category">A6 Pocket Cards (148mm × 105mm) • Maths Level 2</div>
+            <h3 class="product-title">Functional Skills Maths Level 2 A6 Pocket Revision Cards</h3>
+            <p class="product-desc">
+              Standard A6 landscape postcards (148 mm × 105 mm) on 350 gsm silk cardstock with rounded corners. Each card features one focused learning point, custom SVG diagram, golden formulas, common mistake alerts, and step-by-step challenges.
+            </p>
+            <ul class="product-features">
+              <li><i class="fa-solid fa-circle-check"></i> <strong>Standard A6 Postcard Size (148 × 105mm):</strong> Middle-school &amp; adult accessible</li>
+              <li><i class="fa-solid fa-circle-check"></i> <strong>Front Cover &amp; Contents Checklist:</strong> Corbettmaths-style revision tracker on back</li>
+              <li><i class="fa-solid fa-circle-check"></i> <strong>350 gsm Heavyweight Silk:</strong> Rounded corners &amp; protective coating</li>
+              <li><i class="fa-solid fa-circle-check"></i> <strong>Dual-Coded Visuals:</strong> Formulas, shapes &amp; trap warnings</li>
+              <li><i class="fa-solid fa-circle-check"></i> <strong>Double-Sided Challenges:</strong> Stepped tutor model answers on back</li>
+            </ul>
+            <div class="product-price">
+              £14.99 <span class="product-price-old">£19.99</span>
+            </div>
+            <a href="https://wa.me/447564525425?text=Hi,%20I'd%20like%20to%20order%20the%20Maths%20Level%202%20A6%20Pocket%20Revision%20Cards" class="btn-buy">
+              <i class="fa-solid fa-layer-group"></i> Order A6 Cards Pack
+            </a>
+            <div style="display:flex; justify-content:space-between; margin-top:10px; font-size:0.76rem;">
+              <a href="revision-cards.html?subject=maths&amp;level=l2" style="color:var(--navy); font-weight:700; text-decoration:none;"><i class="fa-solid fa-clone"></i> 3D App</a>
+              <a href="assets/downloads/MasterFunctionalSkills_Revision_Cards_maths_l2_A6.pdf" download="Master Functional Skills Maths Level 2 Revision Cards A6.pdf" target="_blank" rel="noopener" style="color:#059669; font-weight:800; text-decoration:none;"><i class="fa-solid fa-id-card"></i> Free A6 PDF (106 pp)</a>
+              <a href="assets/downloads/MasterFunctionalSkills_Revision_Cards_maths_l2.pdf" download="Master Functional Skills Maths Level 2 Revision Cards A4.pdf" target="_blank" rel="noopener" style="color:var(--accent); font-weight:700; text-decoration:none;"><i class="fa-solid fa-print"></i> A4 Sheet (28 pp)</a>
+            </div>
+          </div>
+        </div><!-- PRODUCT 2: English Level 2 Revision Cards -->
+        <div class="product-card" data-cat="cards english">
+          <div class="product-img-wrap">
+            <span class="product-badge badge-popular">English Bestseller</span>
+            <img src="assets/img/books/flashcards_english_l2.png" alt="Functional Skills English Level 2 A6 Pocket Revision Cards 3D Stack">
+          </div>
+          <div class="product-body">
+            <div class="product-category">A6 Pocket Cards (148mm × 105mm) • English Level 2</div>
+            <h3 class="product-title">Functional Skills English Level 2 A6 Pocket Revision Cards</h3>
+            <p class="product-desc">
+              Standard A6 landscape postcards covering Reading language techniques, organizational features, and Writing frameworks (letters, emails, reports, speeches) with SPaG checklists and exam model answers.
+            </p>
+            <ul class="product-features">
+              <li><i class="fa-solid fa-circle-check"></i> <strong>Standard A6 Postcard Size (148 × 105mm):</strong> Clear typography &amp; wireframes</li>
+              <li><i class="fa-solid fa-circle-check"></i> <strong>Front Cover &amp; Contents Checklist:</strong> Corbettmaths-style revision tracker on back</li>
+              <li><i class="fa-solid fa-circle-check"></i> <strong>Writing Frameworks:</strong> Structural wireframes for all 11 Level 2 formats</li>
+              <li><i class="fa-solid fa-circle-check"></i> <strong>Punctuation &amp; Grammar Anchors:</strong> Semicolons, colons &amp; apostrophes</li>
+              <li><i class="fa-solid fa-circle-check"></i> <strong>Free Tracked Delivery:</strong> Dispatched in sturdy pocket box</li>
+            </ul>
+            <div class="product-price">
+              £14.99 <span class="product-price-old">£19.99</span>
+            </div>
+            <a href="https://wa.me/447564525425?text=Hi,%20I'd%20like%20to%20order%20the%20English%20Level%202%20A6%20Pocket%20Revision%20Cards" class="btn-buy">
+              <i class="fa-solid fa-layer-group"></i> Order A6 Cards Pack
+            </a>
+            <div style="display:flex; justify-content:space-between; margin-top:10px; font-size:0.76rem;">
+              <a href="revision-cards.html?subject=english&amp;level=l2" style="color:var(--navy); font-weight:700; text-decoration:none;"><i class="fa-solid fa-clone"></i> 3D App</a>
+              <a href="assets/downloads/MasterFunctionalSkills_Revision_Cards_english_l2_A6.pdf" download="Master Functional Skills English Level 2 Revision Cards A6.pdf" target="_blank" rel="noopener" style="color:#059669; font-weight:800; text-decoration:none;"><i class="fa-solid fa-id-card"></i> Free A6 PDF (106 pp)</a>
+              <a href="assets/downloads/MasterFunctionalSkills_Revision_Cards_english_l2.pdf" download="Master Functional Skills English Level 2 Revision Cards A4.pdf" target="_blank" rel="noopener" style="color:var(--accent); font-weight:700; text-decoration:none;"><i class="fa-solid fa-print"></i> A4 Sheet (28 pp)</a>
+            </div>
+          </div>
+        </div><!-- PRODUCT 3C: Digital Skills Revision Cards -->
+        <div class="product-card" data-cat="cards specialist">
+          <div class="product-img-wrap">
+            <span class="product-badge badge-bestseller" style="background:#ea580c;">Digital Skills Standards</span>
+            <img src="assets/img/books/flashcards_digital_skills.png" alt="Digital Skills A6 Pocket Revision Cards">
+          </div>
+          <div class="product-body">
+            <div class="product-category">A6 Pocket Cards (148mm × 105mm) • Level 1</div>
+            <h3 class="product-title">Digital Skills A6 Pocket Revision Cards (50 Cards)</h3>
+            <p class="product-desc">
+              All 5 National Skill Areas: Devices &amp; Information, Creating Content (Spreadsheet formulas &amp; Word processing), Communicating, Online Transactions, and Cyber Safety.
+            </p>
+            <ul class="product-features">
+              <li><i class="fa-solid fa-circle-check"></i> <strong>50 Standard A6 Cards:</strong> Matches all Level 1 Digital Skills topics</li>
+              <li><i class="fa-solid fa-circle-check"></i> <strong>Front Cover &amp; Contents Checklist:</strong> 5-area progress tracker on reverse</li>
+              <li><i class="fa-solid fa-circle-check"></i> <strong>Spreadsheets &amp; Documents:</strong> =SUM, =AVERAGE, =IF formulas &amp; tables</li>
+              <li><i class="fa-solid fa-circle-check"></i> <strong>Cyber Security &amp; Safety:</strong> 2FA, phishing detection &amp; GDPR</li>
+            </ul>
+            <div class="product-price">
+              £14.99 <span class="product-price-old">£19.99</span>
+            </div>
+            <a href="https://wa.me/447564525425?text=Hi,%20I'd%20like%20to%20order%20the%20Digital%20Functional%20Skills%20A6%20Pocket%20Revision%20Cards" class="btn-buy">
+              <i class="fa-solid fa-layer-group"></i> Order A6 Cards Pack
+            </a>
+            <div style="display:flex; justify-content:space-between; margin-top:10px; font-size:0.76rem;">
+              <a href="revision-cards.html?subject=digital" style="color:var(--navy); font-weight:700; text-decoration:none;"><i class="fa-solid fa-clone"></i> 3D App</a>
+              <a href="assets/downloads/MasterFunctionalSkills_Revision_Cards_digital_skills_A6.pdf" download="Master Functional Skills Digital Skills L1 Revision Cards A6.pdf" target="_blank" rel="noopener" style="color:#059669; font-weight:800; text-decoration:none;"><i class="fa-solid fa-id-card"></i> Free A6 PDF (102 pp)</a>
+              <a href="assets/downloads/MasterFunctionalSkills_Revision_Cards_digital_skills.pdf" download="Master Functional Skills Digital Skills L1 Revision Cards A4.pdf" target="_blank" rel="noopener" style="color:var(--accent); font-weight:700; text-decoration:none;"><i class="fa-solid fa-print"></i> A4 Sheet (26 pp)</a>
+            </div>
+          </div>
+        </div><!-- PRODUCT 4: Revision Cards Twin Pack -->
+        <div class="product-card" data-cat="bundle cards">
+          <div class="product-img-wrap">
+            <span class="product-badge badge-bestseller">Save 25% • Both Subjects</span>
+            <img src="assets/img/books/bundle_ultimate_l2.png" alt="Master Functional Skills A6 Revision Cards Twin Pack">
+          </div>
+          <div class="product-body">
+            <div class="product-category">A6 Postcard Bundle • Level 2</div>
+            <h3 class="product-title">Master Level 2 A6 Revision Cards Twin Pack (Maths &amp; English)</h3>
+            <p class="product-desc">
+              Get both official Level 2 A6 Pocket Revision Card decks together in one complete study pack. Standard A6 landscape postcards (148 mm × 105 mm) on 350 gsm silk cardstock with protective box.
+            </p>
+            <ul class="product-features">
+              <li><i class="fa-solid fa-circle-check"></i> <strong>Both Complete A6 Decks:</strong> Maths Level 2 + English Level 2</li>
+              <li><i class="fa-solid fa-circle-check"></i> <strong>Front Cover Cards:</strong> Corbettmaths-style revision checklists on reverse of both decks</li>
+              <li><i class="fa-solid fa-circle-check"></i> <strong>Standard A6 Postcard Size (148 × 105mm):</strong> Rounded corners</li>
+              <li><i class="fa-solid fa-circle-check"></i> <strong>Free Tracked Delivery:</strong> Dispatched direct to your door</li>
+            </ul>
+            <div class="product-price">
+              £24.99 <span class="product-price-old">£34.98</span>
+            </div>
+            <a href="https://wa.me/447564525425?text=Hi,%20I'd%20like%20to%20order%20the%20Level%202%20A6%20Revision%20Cards%20Twin%20Pack" class="btn-buy">
+              <i class="fa-solid fa-box-open"></i> Order A6 Cards Twin Pack
+            </a>
+            <div style="display:flex; justify-content:space-between; margin-top:10px; font-size:0.76rem;">
+              <a href="revision-cards.html" style="color:var(--navy); font-weight:700; text-decoration:none;"><i class="fa-solid fa-clone"></i> 3D App</a>
+              <a href="assets/downloads/MasterFunctionalSkills_Visual_Postcard_Cards_A6.pdf" download="Master Functional Skills All Cards A6.pdf" target="_blank" rel="noopener" style="color:#059669; font-weight:800; text-decoration:none;"><i class="fa-solid fa-id-card"></i> Free Master A6 PDF</a>
+              <a href="assets/downloads/MasterFunctionalSkills_Revision_Cards_all_cards.pdf" download="Master Functional Skills All Cards A4.pdf" target="_blank" rel="noopener" style="color:var(--accent); font-weight:700; text-decoration:none;"><i class="fa-solid fa-box-archive"></i> A4 Sheets</a>
+            </div>
+          </div>
+        </div><!-- PRODUCT 4B: Master 6-Deck Complete Revision Box Set (274 Cards) -->
+        <div class="product-card" data-cat="bundle cards">
+          <div class="product-img-wrap">
+            <span class="product-badge badge-bestseller" style="background:#0f172a; color:#f8fafc;">Ultimate 6-Deck Box Set</span>
+            <img src="assets/img/books/flashcards_hero_stack.png" alt="Master Functional Skills 274 Pocket Revision Cards Complete Box Set">
+          </div>
+          <div class="product-body">
+            <div class="product-category">Complete Master Box Set • All 6 Decks (274 Cards)</div>
+            <h3 class="product-title">Master Functional Skills Complete 6-Deck Box Set (274 Cards)</h3>
+            <p class="product-desc">
+              The ultimate revision arsenal: All 6 complete A6 decks covering Entry 3 (32 cards), Maths Level 1 (42 cards), English Level 1 (46 cards), Maths Level 2 (52 cards), English Level 2 (52 cards), and Digital Skills L1 Digital Skills (50 cards).
+            </p>
+            <ul class="product-features">
+              <li><i class="fa-solid fa-circle-check"></i> <strong>All 274 Dual-Coded Cards:</strong> Covers all Entry 3, Level 1 &amp; Level 2 topics</li>
+              <li><i class="fa-solid fa-circle-check"></i> <strong>6 Independent Deck Boxes:</strong> With individual Cover Cards &amp; Checklists</li>
+              <li><i class="fa-solid fa-circle-check"></i> <strong>Standard A6 Postcard Size (148 × 105mm):</strong> 350 gsm silk cardstock</li>
+              <li><i class="fa-solid fa-circle-check"></i> <strong>Free Tracked Courier Delivery:</strong> Dispatched in presentation case</li>
+            </ul>
+            <div class="product-price">
+              £49.99 <span class="product-price-old">£74.95</span>
+            </div>
+            <a href="https://wa.me/447564525425?text=Hi,%20I'd%20like%20to%20order%20the%20Complete%206-Deck%20A6%20Revision%20Cards%20Box%20Set%20(274%20Cards)" class="btn-buy" style="background:#0f172a;">
+              <i class="fa-solid fa-boxes-stacked"></i> Order Complete 6-Deck Box Set
+            </a>
+            <div style="display:flex; justify-content:space-between; margin-top:10px; font-size:0.76rem;">
+              <a href="revision-cards.html" style="color:var(--navy); font-weight:700; text-decoration:none;"><i class="fa-solid fa-clone"></i> 3D App</a>
+              <a href="assets/downloads/MasterFunctionalSkills_Visual_Postcard_Cards_A6.pdf" download="Master Functional Skills Master Revision Cards A6.pdf" target="_blank" rel="noopener" style="color:#059669; font-weight:800; text-decoration:none;"><i class="fa-solid fa-id-card"></i> Master A6 PDF (550 pp)</a>
+              <a href="assets/downloads/MasterFunctionalSkills_Visual_Postcard_Cards.pdf" download="Master Functional Skills Master Revision Cards A4.pdf" target="_blank" rel="noopener" style="color:var(--accent); font-weight:700; text-decoration:none;"><i class="fa-solid fa-print"></i> A4 Sheets (138 pp)</a>
+            </div>
+          </div>
+        </div>
+
+
+        <!-- ============================================== -->
+        <!-- OFFICIAL ENGLISH STUDY GUIDES (WRITING, READING & SPAG) -->
+        <!-- ============================================== --><!-- PRODUCT 8: Level 1 Writing Core Guide -->
+        <div class="product-card" data-cat="english">
+          <div class="product-img-wrap">
+            <span class="product-badge badge-popular">Level 1 Core</span>
+            <img src="assets/img/books/3d_level1_core.png" alt="Functional Skills English Level 1 Writing Skills Core Revision Guide">
+          </div>
+          <div class="product-body">
+            <div class="product-category">English Writing • Level 1</div>
+            <h3 class="product-title">Functional Skills English Level 1: Writing Skills (Core Revision Guide)</h3>
+            <p class="product-desc">
+              Step-by-step master guide for Level 1 English learners. Learn how to write clear, structured formal letters, workplace emails, community articles, information leaflets, and reviews with full example answers.
+            </p>
+            <ul class="product-features">
+              <li><i class="fa-solid fa-circle-check"></i> <strong>Core Writing Formats:</strong> Formal letters, emails, articles, leaflets, reviews</li>
+              <li><i class="fa-solid fa-circle-check"></i> <strong>Step-by-Step Example Answers:</strong> Clear paragraph structure &amp; tone</li>
+              <li><i class="fa-solid fa-circle-check"></i> <strong>Core Rules:</strong> Capital letters, full stops, question marks &amp; everyday spellings</li>
+            </ul>
+            <div class="product-price">
+              £14.99 <span class="product-price-old">£19.99</span>
+            </div>
+            <div class="book-action-row" style="margin-bottom:8px;">
+              <button type="button" class="btn-look-inside" onclick="openLookInside('level1_core')"><i class="fa-solid fa-book-open"></i> Look Inside &amp; Blurb</button>
+            </div>
+            <a href="https://wa.me/447564525425?text=Hi,%20I'd%20like%20to%20order%20the%20Level%201%20Writing%20Core%20Revision%20Guide" class="btn-buy">
+              <i class="fa-solid fa-book"></i> Order Level 1 Guide
+            </a>
+          </div>
+        </div><!-- PRODUCT 8B: Level 1 Reading Core Guide -->
+        <div class="product-card" data-cat="english">
+          <div class="product-img-wrap">
+            <span class="product-badge badge-popular" style="background:#0c4e45; color:#ccfbf1;">Reading Core • Emerald Series</span>
+            <img src="assets/img/books/3d_reading_l1_core.png" alt="Functional Skills English Level 1 Reading Skills Core Revision Guide">
+          </div>
+          <div class="product-body">
+            <div class="product-category" style="color:#0c4e45;">English Reading • Level 1</div>
+            <h3 class="product-title">Functional Skills English Level 1: Reading Skills (Core Revision Guide)</h3>
+            <p class="product-desc">
+              Step-by-step guide to passing the Level 1 Reading paper. Master finding information, text purpose, organisational features, vocabulary in context, reading fact vs opinion, comparing simple texts, and completing 2 full mock papers with authentic workplace and community extracts.
+            </p>
+            <ul class="product-features">
+              <li><i class="fa-solid fa-circle-check" style="color:#0c4e45;"></i> <strong>All Level 1 Reading Standards:</strong> Main ideas, detail retrieval, layout &amp; purpose</li>
+              <li><i class="fa-solid fa-circle-check" style="color:#0c4e45;"></i> <strong>Fact vs Opinion &amp; Tone:</strong> Clear visual frameworks and dyslexia-friendly guides</li>
+              <li><i class="fa-solid fa-circle-check" style="color:#0c4e45;"></i> <strong>2 Full Authentic Mock Papers:</strong> Workplaces notices, emails, web articles &amp; keys</li>
+              <li><i class="fa-solid fa-circle-check" style="color:#0c4e45;"></i> <strong>Full Ruled Practice Spaces:</strong> Formatted response lines for realistic test practice</li>
+            </ul>
+            <div class="product-price">
+              £14.99 <span class="product-price-old">£19.99</span>
+            </div>
+            <div class="book-action-row" style="margin-bottom:8px;">
+              <button type="button" class="btn-look-inside" onclick="openLookInside('reading_l1_core')"><i class="fa-solid fa-book-open"></i> Look Inside &amp; Blurb</button>
+            </div>
+            <a href="https://wa.me/447564525425?text=Hi,%20I'd%20like%20to%20order%20the%20English%20Level%201%20Reading%20Core%20Guide" class="btn-buy" style="background:#0c4e45;">
+              <i class="fa-solid fa-book-open-reader"></i> Order Reading Core Guide
+            </a>
+          </div>
+        </div><!-- PRODUCT 9: Level 1 Writing Companion Workbook -->
+        <div class="product-card" data-cat="english">
+          <div class="product-img-wrap">
+            <span class="product-badge badge-companion">Level 1 Companion</span>
+            <img src="assets/img/books/3d_level1_companion.png" alt="Functional Skills English Level 1 Writing Companion Workbook">
+          </div>
+          <div class="product-body">
+            <div class="product-category">Companion Workbook • Level 1</div>
+            <h3 class="product-title">Functional Skills English Level 1: Writing Companion Workbook</h3>
+            <p class="product-desc">
+              Designed specifically for Level 1 learners to build sentence structure and vocabulary step-by-step. Features guided writing frames, spelling practice, punctuation worksheets, and real exam prompt workspaces.
+            </p>
+            <ul class="product-features">
+              <li><i class="fa-solid fa-circle-check"></i> <strong>Guided Writing Frames:</strong> Eliminates the blank page fear</li>
+              <li><i class="fa-solid fa-circle-check"></i> <strong>Sentence Building Workouts:</strong> Connectives, compound sentences &amp; paragraphs</li>
+              <li><i class="fa-solid fa-circle-check"></i> <strong>Real Exam Scenarios:</strong> Job application letters, customer emails, event reviews</li>
+            </ul>
+            <div class="product-price">
+              £12.99 <span class="product-price-old">£16.99</span>
+            </div>
+            <div class="book-action-row" style="margin-bottom:8px;">
+              <button type="button" class="btn-look-inside" onclick="openLookInside('level1_companion')"><i class="fa-solid fa-book-open"></i> Look Inside &amp; Blurb</button>
+            </div>
+            <a href="https://wa.me/447564525425?text=Hi,%20I'd%20like%20to%20order%20the%20Level%201%20Writing%20Companion%20Workbook" class="btn-buy">
+              <i class="fa-solid fa-pen-ruler"></i> Order Level 1 Companion
+            </a>
+          </div>
+        </div><!-- PRODUCT 5: Level 2 Writing Core Guide -->
+        <div class="product-card" data-cat="english">
+          <div class="product-img-wrap">
+            <span class="product-badge badge-bestseller">#1 Bestseller • Official</span>
+            <img src="assets/img/books/3d_level2_core.png" alt="Functional Skills English Level 2 Writing Skills Core Revision Guide">
+          </div>
+          <div class="product-body">
+            <div class="product-category">English Writing • Level 2</div>
+            <h3 class="product-title">Functional Skills English Level 2: Writing Skills (Core Revision Guide)</h3>
+            <p class="product-desc">
+              A clear, complete guide for learners aiming for a strong pass at Level 2 (GCSE grade 4/C equivalent). Learn how to organise paragraphs, write persuasively, choose the right formal or friendly tone, and vary your sentences across all 12 exam formats.
+            </p>
+            <ul class="product-features">
+              <li><i class="fa-solid fa-circle-check"></i> <strong>All 12 Level 2 Formats:</strong> Letters, Emails, Articles, Reports, Speeches, Reviews, Leaflets, Blogs</li>
+              <li><i class="fa-solid fa-circle-check"></i> <strong>24 High-Challenge Exam Tasks:</strong> Written for Pearson Edexcel &amp; City &amp; Guilds exams</li>
+              <li><i class="fa-solid fa-circle-check"></i> <strong>12 Full Example Answers:</strong> Demonstrating sophisticated vocabulary &amp; cohesion</li>
+              <li><i class="fa-solid fa-circle-check"></i> <strong>What Examiners Look For:</strong> Spelling, punctuation and grammar checklists &amp; mark guides</li>
+            </ul>
+            <div class="product-price">
+              £14.99 <span class="product-price-old">£19.99</span>
+            </div>
+            <div class="book-action-row" style="margin-bottom:8px;">
+              <button type="button" class="btn-look-inside" onclick="openLookInside('level2_core')"><i class="fa-solid fa-book-open"></i> Look Inside &amp; Blurb</button>
+            </div>
+            <a href="https://wa.me/447564525425?text=Hi,%20I'd%20like%20to%20order%20the%20Level%202%20Writing%20Core%20Revision%20Guide" class="btn-buy">
+              <i class="fa-solid fa-book"></i> Order Writing Core Guide
+            </a>
+          </div>
+        </div><!-- PRODUCT 5B: Level 2 Reading Core Guide -->
+        <div class="product-card" data-cat="english">
+          <div class="product-img-wrap">
+            <span class="product-badge badge-bestseller" style="background:#581c87; color:#f3e8ff;">Reading Core • Purple Series</span>
+            <img src="assets/img/books/3d_reading_l2_core.png" alt="Functional Skills English Level 2 Reading Skills Core Revision Guide">
+          </div>
+          <div class="product-body">
+            <div class="product-category" style="color:#581c87;">English Reading • Level 2</div>
+            <h3 class="product-title">Functional Skills English Level 2: Reading Skills (Core Revision Guide)</h3>
+            <p class="product-desc">
+              Get ready for the Level 2 Reading exam with step-by-step help across all 12 reading topics. Covers layout features, comparing texts, spotting bias, tone and style, implied meaning, language techniques, and 2 full practice papers with source booklets and mark guides.
+            </p>
+            <ul class="product-features">
+              <li><i class="fa-solid fa-circle-check" style="color:#581c87;"></i> <strong>All 12 Reading Standards:</strong> Purpose, bias, comparison, implied meaning &amp; devices</li>
+              <li><i class="fa-solid fa-circle-check" style="color:#581c87;"></i> <strong>Comparing Multiple Texts:</strong> Step-by-step help comparing Text A, B &amp; C</li>
+              <li><i class="fa-solid fa-circle-check" style="color:#581c87;"></i> <strong>2 Complete Reading Mock Exams:</strong> Real reading passages with worked answers</li>
+              <li><i class="fa-solid fa-circle-check" style="color:#581c87;"></i> <strong>Learner Ruled Practice Lines:</strong> Practice directly in the book with exam-timed drills</li>
+            </ul>
+            <div class="product-price">
+              £14.99 <span class="product-price-old">£19.99</span>
+            </div>
+            <div class="book-action-row" style="margin-bottom:8px;">
+              <button type="button" class="btn-look-inside" onclick="openLookInside('reading_l2_core')"><i class="fa-solid fa-book-open"></i> Look Inside &amp; Blurb</button>
+            </div>
+            <a href="https://wa.me/447564525425?text=Hi,%20I'd%20like%20to%20order%20the%20English%20Level%202%20Reading%20Core%20Guide" class="btn-buy" style="background:#581c87;">
+              <i class="fa-solid fa-book-open-reader"></i> Order Reading Core Guide
+            </a>
+          </div>
+        </div><!-- PRODUCT 6: Level 2 Writing Companion Workbook -->
+        <div class="product-card" data-cat="english">
+          <div class="product-img-wrap">
+            <span class="product-badge badge-companion">Essential Companion</span>
+            <img src="assets/img/books/3d_level2_companion.png" alt="Functional Skills English Level 2 Writing Companion Workbook">
+          </div>
+          <div class="product-body">
+            <div class="product-category">Companion Workbook • Level 2</div>
+            <h3 class="product-title">Functional Skills English Level 2: Writing Companion Workbook</h3>
+            <p class="product-desc">
+              The official companion workbook designed to accompany the Core Writing Guide. Provides hands-on practice workspaces, sentence variety workouts, paragraph planning templates, error-correction drills, and full exam writing frames.
+            </p>
+            <ul class="product-features">
+              <li><i class="fa-solid fa-circle-check"></i> <strong>Step-by-Step Writing Spaces:</strong> Plan-and-write layouts for every format</li>
+              <li><i class="fa-solid fa-circle-check"></i> <strong>Punctuation &amp; Grammar Drills:</strong> Colon, semicolon &amp; complex sentence workouts</li>
+              <li><i class="fa-solid fa-circle-check"></i> <strong>Error-Correction Challenges:</strong> Spot and repair typical learner mistakes</li>
+              <li><i class="fa-solid fa-circle-check"></i> <strong>Self-Assessment Checklists:</strong> Verify your writing against mark scheme thresholds</li>
+            </ul>
+            <div class="product-price">
+              £12.99 <span class="product-price-old">£16.99</span>
+            </div>
+            <div class="book-action-row" style="margin-bottom:8px;">
+              <button type="button" class="btn-look-inside" onclick="openLookInside('level2_companion')"><i class="fa-solid fa-book-open"></i> Look Inside &amp; Blurb</button>
+            </div>
+            <a href="https://wa.me/447564525425?text=Hi,%20I'd%20like%20to%20order%20the%20Level%202%20Writing%20Companion%20Workbook" class="btn-buy">
+              <i class="fa-solid fa-pen-ruler"></i> Order Companion Workbook
+            </a>
+          </div>
+        </div><!-- PRODUCT 7: Level 2 Writing & Companion Mastery Bundle -->
+        <div class="product-card" data-cat="bundle english">
+          <div class="product-img-wrap">
+            <span class="product-badge badge-bestseller">Save 30% • Best Value</span>
+            <img src="assets/img/books/3d_bundle_writing_l2.png" alt="Master Functional Skills English Level 2 Writing and Companion Bundle">
+          </div>
+          <div class="product-body">
+            <div class="product-category">Complete Package • English Level 2</div>
+            <h3 class="product-title">English Level 2 Writing &amp; Practice Bundle</h3>
+            <p class="product-desc">
+              Get both books together to prepare for your Writing exam. Includes the <strong>Core Revision Guide</strong> (with 12 full example answers), the <strong>Companion Workbook</strong> (with step-by-step planning frames and practice spaces), and the Spelling, Punctuation and Grammar practice booklet.
+            </p>
+            <ul class="product-features">
+              <li><i class="fa-solid fa-circle-check"></i> <strong>Both Volumes Included:</strong> Core Revision Guide + Companion Practice Workbook</li>
+              <li><i class="fa-solid fa-circle-check"></i> <strong>Bonus Spelling, Punctuation &amp; Grammar Drillbook:</strong> High-frequency workplace vocabulary banks</li>
+              <li><i class="fa-solid fa-circle-check"></i> <strong>Free Tracked UK Courier:</strong> Delivered within 24–48 hours</li>
+            </ul>
+            <div class="product-price">
+              £24.99 <span class="product-price-old">£36.98</span>
+            </div>
+            <a href="https://wa.me/447564525425?text=Hi,%20I'd%20like%20to%20order%20the%20Level%202%20Writing%20and%20Companion%20Bundle" class="btn-buy">
+              <i class="fa-solid fa-box-archive"></i> Order Writing Book Bundle
+            </a>
+          </div>
+        </div><!-- PRODUCT 9B: Speaking, Listening & Communicating Mastery Guide -->
+        <div class="product-card" data-cat="english entry3">
+          <div class="product-img-wrap">
+            <span class="product-badge badge-bestseller" style="background:#0f172a; color:#facc15;">New Edition • E3, L1 &amp; L2</span>
+            <img src="assets/img/books/slc_mastery_cover_page-1.png" alt="Functional Skills English Speaking Listening and Communicating Mastery Guide">
+          </div>
+          <div class="product-body">
+            <div class="product-category">English SLC • Entry 3, Level 1 &amp; Level 2</div>
+            <h3 class="product-title">Functional Skills English: Speaking, Listening &amp; Communicating Guide</h3>
+            <p class="product-desc">
+              Clear 44-page guide and printable pack covering Entry 3, Level 1, and Level 2 for Pearson Edexcel and Open Awards. Includes Task 1 talks, Task 2 group discussions, cue-card templates, listening grids, and filled-in example record sheets.
+            </p>
+            <ul class="product-features">
+              <li><i class="fa-solid fa-circle-check"></i> <strong>Multi-Board Aligned:</strong> Pearson Edexcel, Open Awards &amp; City &amp; Guilds criteria</li>
+              <li><i class="fa-solid fa-circle-check"></i> <strong>Worked &amp; Printable Toolkit:</strong> 5-card cue templates &amp; 2-column listening grids</li>
+              <li><i class="fa-solid fa-circle-check"></i> <strong>44 Illustrated Pages:</strong> Spoken phrase banks, mock briefs &amp; assessment solutions</li>
+            </ul>
+            <div class="product-price">
+              £12.99 <span class="product-price-old">£16.99</span>
+            </div>
+            <div class="book-action-row" style="margin-bottom:8px; display:flex; gap:8px; flex-wrap:wrap;">
+              <button type="button" class="btn-look-inside" onclick="openLookInside('slc_mastery')"><i class="fa-solid fa-book-open"></i> Look Inside &amp; Blurb</button>
+              <a href="assets/downloads/MasterFunctionalSkills_English_SLC_Mastery_Guide_Sample.pdf" download="Master Functional Skills English SLC Mastery Guide.pdf" target="_blank" rel="noopener" class="btn-look-inside" style="text-decoration:none;"><i class="fa-regular fa-file-pdf"></i> Free Full PDF (44 pp)</a>
+            </div>
+            <a href="https://wa.me/447564525425?text=Hi,%20I'd%20like%20to%20order%20the%20English%20SLC%20Mastery%20Guide" class="btn-buy">
+              <i class="fa-solid fa-microphone-lines"></i> Order Speaking &amp; Listening Guide
+            </a>
+          </div>
+        </div><!-- PRODUCT 10C: SPaG Entry 3 Mastery -->
+        <div class="product-card" data-cat="specialist english entry3">
+          <div class="product-img-wrap">
+            <span class="product-badge badge-red-series">SPaG • Entry 3</span>
+            <img src="assets/img/books/3d_spag_e3_mastery.png" alt="Functional Skills English SPaG Entry 3 Mastery Workbook">
+          </div>
+          <div class="product-body">
+            <div class="product-category" style="color:#dc2626;">English Language • Entry 3</div>
+            <h3 class="product-title">Spelling, Punctuation &amp; Grammar Guide (Entry 3)</h3>
+            <p class="product-desc">
+              24 step-by-step Entry 3 SPaG units covering capital letters, plurals, past tense verbs, prefixes/suffixes, essential workplace spellings, and 3 form-filling mock assessments.
+            </p>
+            <ul class="product-features">
+              <li><i class="fa-solid fa-circle-check" style="color:#dc2626;"></i> <strong>24 Clear Entry 3 Units:</strong> Dyslexia-friendly spacing &amp; anchor examples</li>
+              <li><i class="fa-solid fa-circle-check" style="color:#dc2626;"></i> <strong>3 Form-Filling Mock Tasks:</strong> Enrolment, holiday request &amp; appointment slips</li>
+            </ul>
+            <div class="product-price">
+              £11.99 <span class="product-price-old">£15.99</span>
+            </div>
+            <div class="book-action-row" style="margin-bottom:8px;">
+              <a href="assets/downloads/MasterFunctionalSkills_SPaG_Entry_Level_3_Mastery_Sample.pdf" download="Master Functional Skills SPaG Entry 3 Mastery.pdf" target="_blank" rel="noopener" class="btn-look-inside" style="text-decoration:none;"><i class="fa-regular fa-file-pdf"></i> Free Full PDF (90 pp)</a>
+            </div>
+            <a href="https://wa.me/447564525425?text=Hi,%20I'd%20like%20to%20order%20SPaG%20Entry%203%20Mastery" class="btn-buy">
+              <i class="fa-solid fa-spell-check"></i> Order Entry 3 SPaG Guide
+            </a>
+          </div>
+        </div><!-- PRODUCT 10B: SPaG Level 1 Mastery -->
+        <div class="product-card" data-cat="specialist english">
+          <div class="product-img-wrap">
+            <span class="product-badge badge-popular">SPaG • Level 1</span>
+            <img src="assets/img/books/3d_spag_l1_mastery.png" alt="Functional Skills English SPaG Level 1 Mastery Workbook">
+          </div>
+          <div class="product-body">
+            <div class="product-category">English Language • Level 1</div>
+            <h3 class="product-title">Spelling, Punctuation &amp; Grammar Guide (Level 1)</h3>
+            <p class="product-desc">
+              26 structured Level 1 units building reliable sentence punctuation, apostrophes, subject-verb agreement, paragraphs, mixed proofreading workouts, and 3 official mock writing exams.
+            </p>
+            <ul class="product-features">
+              <li><i class="fa-solid fa-circle-check"></i> <strong>26 Structured Level 1 Units:</strong> Full DfE Level 1 Spelling, Punctuation &amp; Grammar exam topics</li>
+              <li><i class="fa-solid fa-circle-check"></i> <strong>3 Proofreading &amp; Writing Mocks:</strong> Authentic workplace tasks &amp; answer keys</li>
+            </ul>
+            <div class="product-price">
+              £11.99 <span class="product-price-old">£15.99</span>
+            </div>
+            <div class="book-action-row" style="margin-bottom:8px;">
+              <a href="assets/downloads/MasterFunctionalSkills_SPaG_Level_1_Mastery_Sample.pdf" download="Master Functional Skills SPaG Level 1 Mastery.pdf" target="_blank" rel="noopener" class="btn-look-inside" style="text-decoration:none;"><i class="fa-regular fa-file-pdf"></i> Free Full PDF (94 pp)</a>
+            </div>
+            <a href="https://wa.me/447564525425?text=Hi,%20I'd%20like%20to%20order%20SPaG%20Level%201%20Mastery" class="btn-buy">
+              <i class="fa-solid fa-spell-check"></i> Order Level 1 SPaG Guide
+            </a>
+          </div>
+        </div><!-- PRODUCT 10: Spelling & Grammar Mastery Handbook -->
+        <div class="product-card" data-cat="specialist english">
+          <div class="product-img-wrap">
+            <span class="product-badge badge-popular">Spelling &amp; Grammar</span>
+            <img src="assets/img/books/3d_spag_mastery.png" alt="Master Functional Skills Spelling &amp; Grammar Mastery Handbook &amp; Drills">
+          </div>
+          <div class="product-body">
+            <div class="product-category">English Language • Level 2</div>
+            <h3 class="product-title">Spelling, Punctuation &amp; Grammar Guide (Level 2)</h3>
+            <p class="product-desc">
+              Overcome comma splices, apostrophe confusion, and homophone errors permanently. Contains 26 targeted units covering spelling patterns, punctuation accuracy, and grammatical structures with Skills Checks, workouts, and mock exams.
+            </p>
+            <ul class="product-features">
+              <li><i class="fa-solid fa-circle-check"></i> <strong>Eliminate Fatal Errors:</strong> Comma splices, run-ons &amp; misplaced apostrophes</li>
+              <li><i class="fa-solid fa-circle-check"></i> <strong>Higher-Level Punctuation:</strong> Clear guides for colons, semicolons &amp; dashes</li>
+              <li><i class="fa-solid fa-circle-check"></i> <strong>94 Illustrated Pages:</strong> 26 units, mixed workouts &amp; full solutions</li>
+            </ul>
+            <div class="product-price">
+              £11.99 <span class="product-price-old">£15.99</span>
+            </div>
+            <div class="book-action-row" style="margin-bottom:8px;">
+              <button type="button" class="btn-look-inside" onclick="openLookInside('spag_mastery')"><i class="fa-solid fa-book-open"></i> Look Inside &amp; Blurb</button>
+            </div>
+            <a href="https://wa.me/447564525425?text=Hi,%20I'd%20like%20to%20order%20the%20Spelling%20and%20Grammar%20Mastery%20Handbook" class="btn-buy">
+              <i class="fa-solid fa-spell-check"></i> Order Level 2 SPaG Guide
+            </a>
+          </div>
+        </div><!-- PRODUCT 13: Maths Level 1 Core Guide -->
+        <div class="product-card" data-cat="maths">
+          <div class="product-img-wrap">
+            <span class="product-badge badge-popular">Maths Level 1</span>
+            <img src="assets/img/books/3d_maths_l1_core.png" alt="Master Functional Skills Maths Level 1 Core Study Guide">
+          </div>
+          <div class="product-body">
+            <div class="product-category">Mathematics • Level 1</div>
+            <h3 class="product-title">Functional Skills Maths Level 1: Core Study &amp; Revision Guide</h3>
+            <p class="product-desc">
+              Build unshakable numerical foundations. Step-by-step visual models for whole numbers, decimals, basic fractions, simple percentages, ratio, perimeter, area, volume, and unit conversions.
+            </p>
+            <ul class="product-features">
+              <li><i class="fa-solid fa-circle-check"></i> <strong>Full Level 1 Syllabus:</strong> Clear, visual, dyslexia-friendly layout</li>
+              <li><i class="fa-solid fa-circle-check"></i> <strong>Non-Calc Mental Strategies:</strong> Multiplication grids, division &amp; fractions</li>
+              <li><i class="fa-solid fa-circle-check"></i> <strong>Real-Life Contexts:</strong> Budgeting, timetables, shopping, tiling &amp; fencing</li>
+            </ul>
+            <div class="product-price">
+              £14.99 <span class="product-price-old">£19.99</span>
+            </div>
+            <div class="book-action-row" style="margin-bottom:8px; display:flex; gap:8px; flex-wrap:wrap;">
+              <button type="button" class="btn-look-inside" onclick="openLookInside('maths_l1_core')"><i class="fa-solid fa-book-open"></i> Look Inside &amp; Blurb</button>
+              <a href="assets/downloads/MasterFunctionalSkills_Maths_Level_1_Core_Guide_Sample.pdf" download="Master Functional Skills Maths Level 1 Core Guide Sample.pdf" target="_blank" rel="noopener" class="btn-look-inside" style="text-decoration:none;"><i class="fa-regular fa-file-pdf"></i> Free Sample PDF (3 pp)</a>
+            </div>
+            <a href="https://wa.me/447564525425?text=Hi,%20I'd%20like%20to%20order%20the%20Maths%20Level%201%20Core%20Study%20Guide" class="btn-buy">
+              <i class="fa-solid fa-calculator"></i> Order Level 1 Maths
+            </a>
+          </div>
+        </div><!-- PRODUCT: Maths Level 1 Companion Workbook -->
+        <div class="product-card" data-cat="maths">
+          <div class="product-img-wrap">
+            <span class="product-badge badge-companion">Maths L1 Companion</span>
+            <img src="assets/img/books/3d_maths_l1_companion.png" alt="Master Functional Skills Maths Level 1 Companion Practice Workbook">
+          </div>
+          <div class="product-body">
+            <div class="product-category">Companion Workbook • Maths Level 1</div>
+            <h3 class="product-title">Functional Skills Maths Level 1: Companion Practice Workbook</h3>
+            <p class="product-desc">
+              Step-by-step calculation boxes and guided practice spaces to build everyday maths confidence. Practise real-life maths problems with helpful checkpoints along the way.
+            </p>
+            <ul class="product-features">
+              <li><i class="fa-solid fa-circle-check"></i> <strong>Step-by-Step Working Boxes:</strong> Clear layout boxes for every calculation</li>
+              <li><i class="fa-solid fa-circle-check"></i> <strong>Workplace Problem Solving:</strong> Budgeting, decorating, stock &amp; hours</li>
+              <li><i class="fa-solid fa-circle-check"></i> <strong>Full Worked Solutions:</strong> Complete answers provided in back</li>
+            </ul>
+            <div class="product-price">
+              £12.99 <span class="product-price-old">£16.99</span>
+            </div>
+            <div class="book-action-row">
+              <button type="button" class="btn-look-inside" onclick="openLookInside('maths_l1_companion')"><i class="fa-solid fa-book-open"></i> Look Inside &amp; Blurb</button>
+            </div>
+            <a href="https://wa.me/447564525425?text=Hi,%20I'd%20like%20to%20order%20the%20Maths%20Level%201%20Companion%20Workbook" class="btn-buy">
+              <i class="fa-solid fa-pen-ruler"></i> Order Maths Level 1 Companion
+            </a>
+          </div>
+        </div><!-- PRODUCT 11: Maths Level 2 Core Guide -->
+        <div class="product-card" data-cat="maths">
+          <div class="product-img-wrap">
+            <span class="product-badge badge-bestseller">Maths Level 2 Core</span>
+            <img src="assets/img/books/3d_maths_l2_core.png" alt="Master Functional Skills Maths Level 2 Core Study Guide">
+          </div>
+          <div class="product-body">
+            <div class="product-category">Mathematics • Level 2</div>
+            <h3 class="product-title">Functional Skills Maths Level 2: Core Study &amp; Revision Guide</h3>
+            <p class="product-desc">
+              Covers all 28 Level 2 spec statements across 32 step-by-step lessons, written in plain English. Practise Section A non-calculator arithmetic, long division, and fractions, plus Section B calculator word problems, percentages, shapes, and probability.
+            </p>
+            <ul class="product-features">
+              <li><i class="fa-solid fa-circle-check"></i> <strong>All 28 Spec Statements Across 32 Lessons:</strong> Number, Measure &amp; Shape, Handling Data</li>
+              <li><i class="fa-solid fa-circle-check"></i> <strong>Section A &amp; B Strategy:</strong> Worked examples showing method mark steps</li>
+              <li><i class="fa-solid fa-circle-check"></i> <strong>Common Trap Alerts:</strong> Pitfalls that cost marks in official sittings</li>
+            </ul>
+            <div class="product-price">
+              £15.99 <span class="product-price-old">£21.99</span>
+            </div>
+            <div class="book-action-row" style="margin-bottom:8px; display:flex; gap:8px; flex-wrap:wrap;">
+              <button type="button" class="btn-look-inside" onclick="openLookInside('maths_l2_core')"><i class="fa-solid fa-book-open"></i> Look Inside &amp; Blurb</button>
+              <a href="assets/downloads/MasterFunctionalSkills_Maths_Level_2_Core_Guide_Sample.pdf" download="Master Functional Skills Maths Level 2 Core Guide Sample.pdf" target="_blank" rel="noopener" class="btn-look-inside" style="text-decoration:none;"><i class="fa-regular fa-file-pdf"></i> Free Sample PDF (10 pp)</a>
+            </div>
+            <a href="https://wa.me/447564525425?text=Hi,%20I'd%20like%20to%20order%20the%20Maths%20Level%202%20Core%20Study%20Guide" class="btn-buy">
+              <i class="fa-solid fa-calculator"></i> Order Maths Core Guide
+            </a>
+          </div>
+        </div><!-- PRODUCT 12: Maths Level 2 Companion Workbook -->
+        <div class="product-card" data-cat="maths">
+          <div class="product-img-wrap">
+            <span class="product-badge badge-companion">Maths Companion</span>
+            <img src="assets/img/books/3d_maths_l2_companion.png" alt="Master Functional Skills Maths Level 2 Companion Workbook">
+          </div>
+          <div class="product-body">
+            <div class="product-category">Companion Workbook • Maths Level 2</div>
+            <h3 class="product-title">Functional Skills Maths Level 2: Companion Practice Workbook</h3>
+            <p class="product-desc">
+              Stepped problem-solving frames and dedicated calculation workspaces for every Maths topic. Includes 120+ stepped exam drill questions designed to train you to write out all intermediate working for full method marks.
+            </p>
+            <ul class="product-features">
+              <li><i class="fa-solid fa-circle-check"></i> <strong>120+ Stepped Drills:</strong> Practice multi-step workplace calculations</li>
+              <li><i class="fa-solid fa-circle-check"></i> <strong>Working Method Boxes:</strong> Guarantee every method mark on exam day</li>
+              <li><i class="fa-solid fa-circle-check"></i> <strong>Full Worked Answers:</strong> Complete step-by-step solutions included</li>
+            </ul>
+            <div class="product-price">
+              £13.99 <span class="product-price-old">£18.99</span>
+            </div>
+            <div class="book-action-row" style="margin-bottom:8px;">
+              <button type="button" class="btn-look-inside" onclick="openLookInside('maths_l2_companion')"><i class="fa-solid fa-book-open"></i> Look Inside &amp; Blurb</button>
+            </div>
+            <a href="https://wa.me/447564525425?text=Hi,%20I'd%20like%20to%20order%20the%20Maths%20Level%202%20Companion%20Workbook" class="btn-buy">
+              <i class="fa-solid fa-pen-ruler"></i> Order Maths Companion
+            </a>
+          </div>
+        </div><!-- PRODUCT: Maths Level 2 Core + Companion Bundle -->
+        <div class="product-card" data-cat="maths">
+          <div class="product-img-wrap">
+            <span class="product-badge badge-bestseller">Best Value Bundle</span>
+            <img src="assets/img/books/3d_bundle_maths_l2.png" alt="Master Functional Skills Maths Level 2 Core Guide and Companion Workbook Bundle">
+          </div>
+          <div class="product-body">
+            <div class="product-category">Bundle • Maths Level 2</div>
+            <h3 class="product-title">Functional Skills Maths Level 2: Core Guide + Companion Workbook Bundle</h3>
+            <p class="product-desc">
+              The complete Level 2 Maths package. Learn every topic in the Core Guide, then lock it in with 120+ stepped drills and 2 full practice papers in the Companion Workbook. Covers all 28 spec statements across 32 lessons.
+            </p>
+            <ul class="product-features">
+              <li><i class="fa-solid fa-circle-check"></i> <strong>Both Books:</strong> 170-page Core Guide + 120-page Companion Workbook</li>
+              <li><i class="fa-solid fa-circle-check"></i> <strong>Save £5.00:</strong> £24.99 together instead of £29.98</li>
+              <li><i class="fa-solid fa-circle-check"></i> <strong>Full Coverage:</strong> Theory, worked models, drills, checkpoints &amp; 4 mocks total</li>
+            </ul>
+            <div class="product-price">
+              £24.99 <span class="product-price-old">£29.98</span>
+            </div>
+            <div class="book-action-row" style="margin-bottom:8px; display:flex; gap:8px; flex-wrap:wrap;">
+              <button type="button" class="btn-look-inside" onclick="openLookInside('maths_l2_core')"><i class="fa-solid fa-book-open"></i> Look Inside &amp; Blurb</button>
+              <a href="assets/downloads/MasterFunctionalSkills_Maths_Level_2_Core_Guide_Sample.pdf" download="Master Functional Skills Maths Level 2 Core Guide Sample.pdf" target="_blank" rel="noopener" class="btn-look-inside" style="text-decoration:none;"><i class="fa-regular fa-file-pdf"></i> Free Sample PDF (10 pp)</a>
+            </div>
+            <a href="https://wa.me/447564525425?text=Hi,%20I'd%20like%20to%20order%20the%20Maths%20Level%202%20Core%20%2B%20Companion%20Bundle" class="btn-buy">
+              <i class="fa-solid fa-calculator"></i> Order Maths Core + Companion Bundle
+            </a>
+          </div>
+        </div><!-- PRODUCT 14: Digital Skills Practical Handbook -->
+        <div class="product-card" data-cat="specialist entry3">
+          <div class="product-img-wrap">
+            <span class="product-badge badge-popular">Digital Skills Digital Skills</span>
+            <img src="assets/img/books/3d_digital_skills.png" alt="Master Digital Skills Practical Handbook">
+          </div>
+          <div class="product-body">
+            <div class="product-category">Digital Skills • Entry 3 &amp; Level 1</div>
+            <h3 class="product-title">Digital Skills Practical Study Handbook</h3>
+            <p class="product-desc">
+              Step-by-step practical manual for Digital Skills Qualifications (Entry 3 &amp; Level 1). Covers all 5 National Skill Areas with genuine software screenshots: Using Devices, Creating &amp; Editing, Communicating, Transacting, and Being Safe &amp; Responsible Online.
+            </p>
+            <ul class="product-features">
+              <li><i class="fa-solid fa-circle-check"></i> <strong>All 5 National Skill Areas:</strong> Illustrated with real app screenshots</li>
+              <li><i class="fa-solid fa-circle-check"></i> <strong>Workplace Digital Literacy:</strong> Cloud storage, email etiquette &amp; spreadsheets</li>
+              <li><i class="fa-solid fa-circle-check"></i> <strong>Online Safety &amp; Security:</strong> Spotting scams, 2-step login checks &amp; UK data privacy law (GDPR)</li>
+            </ul>
+            <div class="product-price">
+              £14.99 <span class="product-price-old">£18.99</span>
+            </div>
+            <div class="book-action-row" style="margin-bottom:8px; display:flex; gap:8px; flex-wrap:wrap;">
+              <button type="button" class="btn-look-inside" onclick="openLookInside('digital_skills')"><i class="fa-solid fa-book-open"></i> Look Inside &amp; Blurb</button>
+              <a href="assets/downloads/MasterFunctionalSkills_Digital_Skills_Handbook_Sample.pdf" download="Master Functional Skills Digital Skills Handbook Sample.pdf" target="_blank" rel="noopener" class="btn-look-inside" style="text-decoration:none;"><i class="fa-regular fa-file-pdf"></i> Free Sample PDF (3 pp)</a>
+            </div>
+            <a href="https://wa.me/447564525425?text=Hi,%20I'd%20like%20to%20order%20the%20Digital%20Skills%20Handbook" class="btn-buy">
+              <i class="fa-solid fa-laptop-code"></i> Order Digital Handbook
+            </a>
+          </div>
+        </div><!-- PRODUCT 15: BKSB / OneAdvanced Remediation Workbook -->
+        <div class="product-card" data-cat="specialist">
+          <div class="product-img-wrap">
+            <span class="product-badge badge-popular">BKSB / OneAdvanced</span>
+            <img src="assets/img/books/3d_bksb_remediation.png" alt="BKSB / OneAdvanced Diagnostic Mastery &amp; Skill Remediation Workbook">
+          </div>
+          <div class="product-body">
+            <div class="product-category">BKSB &amp; Skills Check Practice • L1 &amp; L2</div>
+            <h3 class="product-title">BKSB / OneAdvanced Skills Gap Practice Workbook</h3>
+            <p class="product-desc">
+              Made for apprentices and adult learners preparing for or reviewing BKSB and OneAdvanced skills checks. Gives clear step-by-step examples for the Maths and English questions learners miss most often.
+            </p>
+            <ul class="product-features">
+              <li><i class="fa-solid fa-circle-check"></i> <strong>Targeted Gap Repair:</strong> Fix the specific errors flagged on BKSB / OneAdvanced</li>
+              <li><i class="fa-solid fa-circle-check"></i> <strong>Two-Stage Method:</strong> Practice retry questions before reviewing model answers</li>
+              <li><i class="fa-solid fa-circle-check"></i> <strong>Exit Milestone Drills:</strong> Verify you have achieved the Level 2 standard</li>
+            </ul>
+            <div class="product-price">
+              £16.99 <span class="product-price-old">£22.00</span>
+            </div>
+            <div class="book-action-row" style="margin-bottom:8px; display:flex; gap:8px; flex-wrap:wrap;">
+              <button type="button" class="btn-look-inside" onclick="openLookInside('bksb_remediation')"><i class="fa-solid fa-book-open"></i> Look Inside &amp; Blurb</button>
+              <a href="assets/downloads/MasterFunctionalSkills_BKSB_Remediation_Workbook_Sample.pdf" download="Master Functional Skills BKSB Remediation Workbook Sample.pdf" target="_blank" rel="noopener" class="btn-look-inside" style="text-decoration:none;"><i class="fa-regular fa-file-pdf"></i> Free Sample PDF (3 pp)</a>
+            </div>
+            <a href="https://wa.me/447564525425?text=Hi,%20I'd%20like%20to%20order%20the%20BKSB%20OneAdvanced%20Workbook" class="btn-buy">
+              <i class="fa-solid fa-list-check"></i> Order BKSB Workbook
+            </a>
+          </div>
+        </div><!-- PRODUCT 16: Maths 8-Mock Exam Pack -->
+        <div class="product-card" data-cat="mocks maths">
+          <div class="product-img-wrap">
+            <span class="product-badge badge-popular">8 Full Tests</span>
+            <img src="assets/img/books/3d_mock_pack_maths_l2.png" alt="Master Functional Skills Maths Level 2 8-Mock Exam Papers Pack">
+          </div>
+          <div class="product-body">
+            <div class="product-category">Printed Exam Booklets • Maths Level 2</div>
+            <h3 class="product-title">8-Mock Past Exam Papers &amp; Mark Schemes Pack (Maths L2)</h3>
+            <p class="product-desc">
+              8 realistic mock examination papers formatted exactly as official Pearson Edexcel and City &amp; Guilds booklets. Includes separate Section A Non-Calc and Section B Calc papers with complete model mark schemes.
+            </p>
+            <ul class="product-features">
+              <li><i class="fa-solid fa-circle-check"></i> <strong>8 Complete Exam Papers:</strong> Section A (Non-Calc) + Section B (Calculator)</li>
+              <li><i class="fa-solid fa-circle-check"></i> <strong>Full Model Solutions:</strong> Demonstrating exactly where marks are awarded</li>
+              <li><i class="fa-solid fa-circle-check"></i> <strong>Printed on Premium Paper:</strong> Realistic timed exam condition practice</li>
+            </ul>
+            <div class="product-price">
+              £19.99 <span class="product-price-old">£25.00</span>
+            </div>
+            <div class="book-action-row" style="margin-bottom:8px;">
+              <button type="button" class="btn-look-inside" onclick="openLookInside('mock_pack_maths_l2')"><i class="fa-solid fa-book-open"></i> Look Inside &amp; Blurb</button>
+            </div>
+            <a href="https://wa.me/447564525425?text=Hi,%20I'd%20like%20to%20order%20the%20Maths%208-Mock%20Papers%20Pack" class="btn-buy">
+              <i class="fa-solid fa-file-lines"></i> Order Maths 8-Mock Pack
+            </a>
+          </div>
+        </div><!-- PRODUCT 17: English 6-Mock Exam Pack -->
+        <div class="product-card" data-cat="mocks english">
+          <div class="product-img-wrap">
+            <span class="product-badge badge-popular">6 Full Tests</span>
+            <img src="assets/img/books/3d_mock_pack_english_l2.png" alt="Master Functional Skills English Level 2 6-Mock Exam Papers Pack">
+          </div>
+          <div class="product-body">
+            <div class="product-category">Printed Exam Booklets • English Level 2</div>
+            <h3 class="product-title">6-Mock Past Exam Papers &amp; Mark Schemes Pack (English L2)</h3>
+            <p class="product-desc">
+              6 full-length Reading source insert booklets, question papers, and Writing answer booklets (12 Writing tasks total) with example answers and marking guides matching Pearson Edexcel exams.
+            </p>
+            <ul class="product-features">
+              <li><i class="fa-solid fa-circle-check"></i> <strong>6 Reading Papers:</strong> Authentic multi-text source inserts and questions</li>
+              <li><i class="fa-solid fa-circle-check"></i> <strong>6 Writing Papers (12 Tasks):</strong> Authentic 2-task writing booklets with ruled pages</li>
+              <li><i class="fa-solid fa-circle-check"></i> <strong>Example Answers:</strong> Clear marking checklists so you can check your own work</li>
+            </ul>
+            <div class="product-price">
+              £19.99 <span class="product-price-old">£25.00</span>
+            </div>
+            <div class="book-action-row" style="margin-bottom:8px;">
+              <button type="button" class="btn-look-inside" onclick="openLookInside('mock_pack_english_l2')"><i class="fa-solid fa-book-open"></i> Look Inside &amp; Blurb</button>
+            </div>
+            <a href="https://wa.me/447564525425?text=Hi,%20I'd%20like%20to%20order%20the%20English%206-Mock%20Papers%20Pack" class="btn-buy">
+              <i class="fa-solid fa-file-lines"></i> Order English 6-Mock Pack
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- FAQ & BUYER GUIDE SECTION -->
+      <div class="shop-faq-wrap">
+        <h3 style="font-size: 1.35rem; color: var(--navy); margin-bottom: 8px;">
+          <i class="fa-solid fa-circle-question" style="color:var(--accent); margin-right:8px;"></i>
+          Frequently Asked Questions About Our Pocket Revision Cards &amp; Publications
+        </h3>
+        <p style="color: var(--text-muted); font-size: 0.92rem; margin-bottom: 24px;">
+          Everything you need to know about our Pocket Revision Cards, Core Revision Guides, and Fast Tracked Delivery.
+        </p>
+
+        <div style="display: grid; gap: 18px;">
+          <div style="background:#faf8f2; border:1px solid var(--border); border-radius:12px; padding:20px;">
+            <h4 style="font-size:1.05rem; color:var(--navy); margin-bottom:8px; display:flex; align-items:center; gap:8px;">
+              <i class="fa-solid fa-layer-group" style="color:var(--accent);"></i>
+              Why are Pocket Revision Cards the most effective way to revise?
+            </h4>
+            <p style="margin:0 0 8px; color:var(--text-primary); font-size:0.92rem; line-height:1.6;">
+              Our <strong>Pocket Revision Cards</strong> help you remember key facts through quick self-testing. By breaking down tricky topics (like trapezium area, percentage change, or formal letters) onto individual, double-sided cards with common mistake alerts and worked steps, you can quickly test yourself anywhere—on your commute, at lunch, or before exam day.
+            </p>
+          </div>
+
+          <div style="background:#faf8f2; border:1px solid var(--border); border-radius:12px; padding:20px;">
+            <h4 style="font-size:1.05rem; color:var(--navy); margin-bottom:8px; display:flex; align-items:center; gap:8px;">
+              <i class="fa-solid fa-book" style="color:var(--accent);"></i>
+              What is the difference between the Core Revision Guide and the Companion Workbook?
+            </h4>
+            <p style="margin:0 0 8px; color:var(--text-primary); font-size:0.92rem; line-height:1.6;">
+              The <strong>Core Revision Guide</strong> is your complete study book: it explains every format or topic in plain English, shows you what examiners look for, and includes full <strong>Example Answers</strong>.
+            </p>
+            <p style="margin:0; color:var(--text-muted); font-size:0.88rem; line-line:1.5;">
+              The <strong>Companion Workbook</strong> is your hands-on practice book: it gives you step-by-step planning boxes, sentence starters, mistake-spotting tasks, and lined exam spaces so you can practise without staring at a blank page.
+            </p>
+          </div>
+
+          <div style="background:#faf8f2; border:1px solid var(--border); border-radius:12px; padding:20px;">
+            <h4 style="font-size:1.05rem; color:var(--navy); margin-bottom:8px; display:flex; align-items:center; gap:8px;">
+              <i class="fa-solid fa-award" style="color:var(--accent);"></i>
+              Are these Pocket Revision Cards and books aligned with Pearson Edexcel?
+            </h4>
+            <p style="margin:0; color:var(--text-primary); font-size:0.92rem; line-height:1.6;">
+              Yes, 100%. Every book matches the official UK Functional Skills exam topics. Our writing guides and example answers match Pearson Edexcel exams and work just as well for City &amp; Guilds, Open Awards, NCFE, and AQA.
+            </p>
+          </div>
+
+          <div style="background:#faf8f2; border:1px solid var(--border); border-radius:12px; padding:20px;">
+            <h4 style="font-size:1.05rem; color:var(--navy); margin-bottom:8px; display:flex; align-items:center; gap:8px;">
+              <i class="fa-solid fa-truck" style="color:var(--accent);"></i>
+              How fast is delivery and can I order for my college or training provider?
+            </h4>
+            <p style="margin:0; color:var(--text-primary); font-size:0.92rem; line-height:1.6;">
+              Individual orders are dispatched via Royal Mail Tracked 24/48 with free delivery across the UK. For bulk orders for colleges, healthcare organisations, training providers, or apprenticeship cohorts, contact us via WhatsApp or phone (+44 (0)7564 525425) for institutional invoicing and bulk educational discounts.
+            </p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <script>
+    function filterShop(cat, btn) {
+      document.querySelectorAll('.shop-filter-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+
+      document.querySelectorAll('.product-card').forEach(card => {
+        const cats = (card.getAttribute('data-cat') || '').split(' ');
+        if (cat === 'all' || cats.includes(cat)) {
+          card.style.display = 'flex';
+        } else {
+          card.style.display = 'none';
+        }
+      });
+    }
+  </script>  <!-- FOOTER -->
+  <footer class="mfs-footer" id="site-footer">
+    <div class="mfs-container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="mfs-brand" style="margin-bottom:16px;">
+            <div class="mfs-brand-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+            <div class="mfs-brand-text">
+              <div class="mfs-brand-title" style="color:#ffffff;">MASTER<span>FUNCTIONALSKILLS</span></div>
+              <div class="mfs-brand-subtitle" style="color:#94a3b8;">Delivering Skills • Achieving Goals</div>
+            </div>
+          </div>
+          <p style="font-size:0.88rem; line-height:1.6; margin-bottom:16px;">
+            Dedicated UK Functional Skills maths, English, and digital skills revision, mock exams, and specialist tuition.
+          </p>
+          <div style="font-size:0.85rem; color:#cbd5e1;">
+            <p><a href="https://wa.me/447564525425" target="_blank" rel="noopener" style="color:#cbd5e1; text-decoration:none;"><i class="fa-brands fa-whatsapp" style="color:var(--accent); margin-right:8px;"></i> WhatsApp: +44 (0)7564 525425</a></p>
+            <p style="margin-top:6px;"><a href="contact-us.html" style="color:#cbd5e1; text-decoration:none;"><i class="fa-solid fa-envelope" style="color:var(--accent); margin-right:8px;"></i> Contact Tutor Team</a></p>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Maths Revision</h4>
+          <ul class="footer-links">
+            <li><a href="entry-level-3-maths.html">Maths Entry 3 Revision</a></li>
+            <li><a href="functional-skills-maths-level-1.html">Maths Level 1 Revision</a></li>
+            <li><a href="functional-skills-maths-level-2.html">Maths Level 2 Revision</a></li>
+            <li><a href="pass-mark-calculator.html">Pass Mark Calculator</a></li>
+            <li><a href="functional-skills-past-papers.html">Free Maths Past Papers</a></li>
+            <li><a href="exam-maths-l2.html">Book Level 2 Maths Exam</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>English &amp; Digital</h4>
+          <ul class="footer-links">
+            <li><a href="entry-level-3-english.html">English Entry 3 Revision</a></li>
+            <li><a href="functional-skills-english-level-1.html">English Level 1 Revision</a></li>
+            <li><a href="functional-skills-english-level-2.html">English Level 2 Revision</a></li>
+            <li><a href="digital-skills-basics.html">Digital Skills Basics</a></li>
+            <li><a href="digital-functional-skills-entry-3.html">Digital Skills Entry 3</a></li>
+            <li><a href="digital-functional-skills-level-1.html">Digital Skills Level 1</a></li>
+            <li><a href="digital-functional-skills-past-papers.html">DFS Past Papers &amp; Data Files</a></li>
+            <li><a href="digital-functional-skills-mock-exam.html">DFS Online Practice Mock</a></li>
+            <li><a href="digital-functional-skills.html">Digital Skills Hub (E3 &amp; L1)</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Student Support &amp; Tools</h4>
+          <ul class="footer-links">
+            <li><a href="tools.html" style="color:var(--accent); font-weight:700;"><i class="fa-solid fa-screwdriver-wrench" style="margin-right:6px;"></i>All Interactive Tools Hub</a></li>
+            <li><a href="pass-mark-calculator.html">Pass Mark Calculator</a></li>
+            <li><a href="diagnostic-test.html">Skills Check</a></li>
+            <li><a href="functional-skills-nets.html">3D Net Folding Tool</a></li>
+            <li><a href="digital-functional-skills-mock-exam.html">Pearson DFS Simulator</a></li>
+            <li><a href="revision-cards.html">Revision Cards &amp; Flashcards</a></li>
+            <li><a href="shop.html">Revision Books &amp; Study Packs</a></li>
+            <li><a href="tutors.html">1-to-1 Specialist Tuition</a></li>
+            <li><a href="exams.html">Book Official Online Exam</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>&copy; 2026 Master Functional Skills. All rights reserved. Registered in England &amp; Wales. Official UK Exam Topics.</div>
+        <div style="display:flex; gap:16px; flex-wrap:wrap;">
+          <a href="index.html">Home</a>
+          <a href="tools.html" style="color:var(--accent); font-weight:700;">Tools</a>
+          <a href="functional-skills-past-papers.html">Past Papers</a>
+          <a href="revision-cards.html">Revision Cards</a>
+          <a href="shop.html">Study Shop</a>
+          <a href="tutors.html">Tutors</a>
+          <a href="open-awards-functional-skills.html">Open Awards Guide</a>
+          <a href="centre-policies.html">Policies &amp; Access</a>
+          <a href="contact-us.html">Contact Us</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- DYSLEXIA TINT ENGINE -->
+  <script src="assets/js/mfs-tint.js?v=20261120v12"></script>
+
+  <!-- INTERACTIVE LOOK INSIDE BOOK PREVIEW MODAL -->
+  <div class="book-modal-backdrop" id="bookModalBackdrop" onclick="if(event.target===this) closeLookInside()">
+    <div class="book-modal-content">
+      <div class="book-modal-header">
+        <div>
+          <span class="modal-spec-badge" id="modalBadge">OFFICIAL UK EXAM TOPICS</span>
+          <h3 class="book-modal-title" id="modalTitle">Book Title</h3>
+        </div>
+        <button class="book-modal-close" onclick="closeLookInside()">&times;</button>
+      </div>
+      <div class="book-modal-body">
+        <div class="modal-cover-preview">
+          <div class="modal-tab-row">
+            <button class="modal-tab-btn active" id="tabFront" onclick="switchModalCover('front')">Front Cover</button>
+            <button class="modal-tab-btn" id="tabBack" onclick="switchModalCover('back')">Back Cover &amp; Blurb</button>
+          </div>
+          <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="Book Cover" class="modal-cover-img" id="modalCoverImg">
+        </div>
+        <div class="modal-book-details">
+          <h4 style="margin:0 0 8px; color:var(--navy); font-size:1.1rem;" id="modalSubtitle">Subtitle</h4>
+          <p style="color:var(--text-secondary); font-size:0.88rem; line-height:1.55; margin-bottom:14px;" id="modalDesc">Description</p>
+          
+          <div class="modal-spec-grid">
+            <div class="modal-spec-item">
+              <strong>Curriculum Alignment</strong>
+              <span id="modalSpecAlign">Official UK Exam Topics (DfE 2026/27)</span>
+            </div>
+            <div class="modal-spec-item">
+              <strong>Official ISBN</strong>
+              <span id="modalSpecIsbn">978-1-912345-XX-X</span>
+            </div>
+            <div class="modal-spec-item">
+              <strong>Format &amp; Binding</strong>
+              <span>A4 Full Colour &bull; Premium Gloss</span>
+            </div>
+            <div class="modal-spec-item">
+              <strong>Delivery</strong>
+              <span>Free Tracked UK Courier (24-48h)</span>
+            </div>
+          </div>
+
+          <h5 style="margin:0 0 10px; color:var(--navy); font-size:0.92rem;">Key Learning Features Inside:</h5>
+          <ul class="modal-features-list" id="modalFeatures"></ul>
+
+          <div style="margin-top:auto; padding-top:16px; border-top:1px solid var(--border); display:flex; flex-wrap:wrap; gap:10px;">
+            <a href="#" id="modalOrderBtn" class="btn-buy" style="margin-top:0; flex:1; min-width:180px;">
+              <i class="fa-solid fa-cart-shopping"></i> Order This Book
+            </a>
+            <a href="#" id="modalPdfBtn" download class="btn-buy" style="margin-top:0; background:#10b981; flex:1; min-width:180px;">
+              <i class="fa-regular fa-file-pdf"></i> Download PDF
+            </a>
+            <a href="https://wa.me/447564525425?text=Hi,%20I'd%20like%20to%20enquire%20about%20bulk%20orders%20for%20colleges/centres" class="btn-buy" style="margin-top:0; background:#003366; flex:1; min-width:180px;">
+              <i class="fa-solid fa-graduation-cap"></i> Bulk Orders
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const BOOK_DATA = {
+      "maths_e3_core": {
+        "title": "Functional Skills Maths Entry 3: Foundations Study Guide",
+        "badge": "Entry 3 Core • Red Series",
+        "subtitle": "Step-by-Step Visual Maths Basics for Entry 3 Learners",
+        "desc": "Made for adult learners, apprentices, and students building everyday maths confidence. Takes you step-by-step through numbers up to 1,000, adding, taking away, times tables, sharing with remainders, money, and telling the time.",
+        "align": "Official UK Maths Entry 3",
+        "isbn": "978-1-912345-78-4",
+        "front": "assets/img/books/maths_e3_core_cover_page-1.png",
+        "back": "assets/img/books/maths_e3_core_cover_page-2.png",
+        "pdf": "assets/downloads/MasterFunctionalSkills_Maths_Entry_Level_3_Core_Guide_Sample.pdf",
+        "order": "https://wa.me/447564525425?text=Hi,%20I'd%20like%20to%20order%20the%20Maths%20Entry%203%20Guide",
+        "features": [
+          "High-contrast visual models with chunked explanations and generous font spacing",
+          "Whole numbers up to 1000: place value charts and number line jumps",
+          "Everyday arithmetic: calculating change, bus timetables, and recipes",
+          "Confidence-building checkpoints at the end of each unit"
+        ]
+      },
+      "english_e3_core": {
+        "title": "Functional Skills English Entry 3 Core Guide",
+        "badge": "Entry 3 Core • Red Series",
+        "subtitle": "Clear Sentence Building, Workplace Reading, and Basic Writing Guide",
+        "desc": "A warm, clear guide for Entry 3 English learners. Covers joining sentences with linking words (and, but, because), everyday punctuation, common spelling words, and simple workplace emails, notes, and forms.",
+        "align": "Official UK English Entry 3",
+        "isbn": "978-1-912345-79-1",
+        "front": "assets/img/books/english_e3_core_cover_page-1.png",
+        "back": "assets/img/books/english_e3_core_cover_page-2.png",
+        "pdf": "assets/downloads/MasterFunctionalSkills_English_Entry_3_Core_Guide_Sample.pdf",
+        "order": "https://wa.me/447564525425?text=Hi,%20I'd%20like%20to%20order%20the%20English%20Entry%203%20Core%20Guide",
+        "features": [
+          "Guided sentence building with connectives and compound structures",
+          "Extracting key information from notices, signs, schedules, and instructions",
+          "Essential punctuation: capital letters, full stops, question marks, and commas",
+          "100 common test spelling words with easy memory tips"
+        ]
+      },
+      "maths_l2_core": {
+        "title": "Functional Skills Maths Level 2: Core Study & Revision Guide",
+        "badge": "Level 2 Core • Official UK Topics",
+        "subtitle": "All 28 Spec Statements Across 32 Lessons with Section A & B Model Solutions",
+        "desc": "A clear, complete guide for learners aiming to pass Level 2 Maths (GCSE grade 4/C equivalent). Practise non-calculator arithmetic, multi-step word problems, fractions, decimals, percentages, perimeter, area, volume, scatter graphs, and probability.",
+        "align": "Pearson Edexcel & City & Guilds L2",
+        "isbn": "978-1-912345-80-7",
+        "front": "assets/img/books/maths_l2_core_cover_page-1.png",
+        "back": "assets/img/books/maths_l2_core_cover_page-2.png",
+        "pdf": "assets/downloads/MasterFunctionalSkills_Maths_Level_2_Core_Guide_Sample.pdf",
+        "order": "https://wa.me/447564525425?text=Hi,%20I'd%20like%20to%20order%20the%20Maths%20Level%202%20Core%20Study%20Guide",
+        "features": [
+          "Covers all 28 spec statements across 32 lessons (Number, Shapes & Data)",
+          "Section A Non-Calculator mental arithmetic & fast recall strategies",
+          "Section B Multi-Step stepped solutions showing method mark allocation",
+          "Common Mistake Alerts so you do not drop easy calculation marks"
+        ]
+      },
+      "maths_l2_companion": {
+        "title": "Functional Skills Maths Level 2: Companion Practice Workbook",
+        "badge": "Level 2 Companion • Stepped Workspaces",
+        "subtitle": "120+ Stepped Exam Drills with Dedicated Method Mark Workspaces",
+        "desc": "The hands-on exercise book designed to accompany the Core Study Guide. Provides targeted problem-solving frames and dedicated calculation workspaces for every syllabus topic, training learners to write down all workings for maximum method marks.",
+        "align": "Official UK Maths Level 2",
+        "isbn": "978-1-912345-81-4",
+        "front": "assets/img/books/maths_l2_companion_cover_page-1.png",
+        "back": "assets/img/books/maths_l2_companion_cover_page-2.png",
+        "pdf": "assets/downloads/MasterFunctionalSkills_Maths_Level_2_Companion_Workbook_Sample.pdf",
+        "order": "https://wa.me/447564525425?text=Hi,%20I'd%20like%20to%20order%20the%20Maths%20Level%202%20Companion%20Workbook",
+        "features": [
+          "120+ stepped practice questions matched to Level 2 exams",
+          "Dedicated method working boxes to guarantee every method mark",
+          "Targeted drills for percentages, ratio, compound interest & volume",
+          "Complete worked step-by-step solutions key included"
+        ]
+      },
+      "maths_l1_core": {
+        "title": "Functional Skills Maths Level 1: Core Study & Revision Guide",
+        "badge": "Level 1 Core • Visual Foundations",
+        "subtitle": "Step-by-Step Visual Foundations for Whole Numbers, Fractions, Decimals & Measures",
+        "desc": "Build solid numerical confidence. Designed specifically for Level 1 learners with chunked explanations, color-coded arithmetic steps, and friendly visual diagrams covering numbers, measurements, shapes, and charts.",
+        "align": "Official UK Maths Level 1",
+        "isbn": "978-1-912345-82-1",
+        "front": "assets/img/books/maths_l1_core_cover_page-1.png",
+        "back": "assets/img/books/maths_l1_core_cover_page-2.png",
+        "pdf": "assets/downloads/MasterFunctionalSkills_Maths_Level_1_Core_Guide_Sample.pdf",
+        "order": "https://wa.me/447564525425?text=Hi,%20I'd%20like%20to%20order%20the%20Maths%20Level%201%20Core%20Study%20Guide",
+        "features": [
+          "Visual, dyslexia-friendly layout with clear step-by-step models",
+          "Non-calculator mental strategies: multiplication grids & division",
+          "Practical contexts: budgeting, timetables, shopping deals & tiling",
+          "Quick-recall metric conversion charts for length, weight & capacity"
+        ]
+      },
+      "maths_l1_companion": {
+        "title": "Functional Skills Maths Level 1: Companion Practice Workbook",
+        "badge": "Level 1 Companion • Guided Frames",
+        "subtitle": "Guided Calculation Frames & Real-Life Workplace Maths Scenarios",
+        "desc": "Builds maths confidence with guided calculation boxes and step-by-step practice. Helps you practise on your own and build speed and accuracy before your Level 1 test.",
+        "align": "Official UK Maths Level 1",
+        "isbn": "978-1-912345-83-8",
+        "front": "assets/img/books/maths_l1_companion_cover_page-1.png",
+        "back": "assets/img/books/maths_l1_companion_cover_page-2.png",
+        "pdf": "assets/downloads/MasterFunctionalSkills_Maths_Level_1_Companion_Workbook_Sample.pdf",
+        "order": "https://wa.me/447564525425?text=Hi,%20I'd%20like%20to%20order%20the%20Maths%20Level%201%20Companion%20Workbook",
+        "features": [
+          "Step-by-step calculation boxes so you always know how to start",
+          "Real-life workplace tasks: hours & pay, bills, stock & decorating",
+          "Core arithmetic workouts: addition, subtraction, times tables & fractions",
+          "Full answer key included for self-checking and tutor feedback"
+        ]
+      },
+      "level2_core": {
+        "title": "Functional Skills English Level 2: Writing Skills (Core Revision Guide)",
+        "badge": "English L2 Core • Model Answers",
+        "subtitle": "Clear Layout Guides & 12 Full Example Answers for Level 2 Writing",
+        "desc": "A clear, complete guide for learners aiming for a strong pass at Level 2 (GCSE grade 4/C equivalent). Learn how to organise paragraphs, write persuasively, choose the right formal or friendly tone, and vary your sentences across all 12 exam formats.",
+        "align": "Pearson Edexcel Level 2 Topics",
+        "isbn": "978-1-912345-71-5",
+        "front": "assets/img/books/level2_core_cover_page-1.png",
+        "back": "assets/img/books/level2_core_cover_page-2.png",
+        "pdf": "assets/downloads/MasterFunctionalSkills_English_Writing_Level_2_Core_Guide_Sample.pdf",
+        "order": "https://wa.me/447564525425?text=Hi,%20I'd%20like%20to%20order%20the%20Level%202%20Writing%20Core%20Revision%20Guide",
+        "features": [
+          "All 12 Level 2 formats: Letters, Emails, Articles, Reports, Speeches, Reviews, Leaflets, Blogs",
+          "24 exam-style writing tasks matched to Pearson Edexcel exams",
+          "12 Full Example Answers with clear examiner notes",
+          "Official mark scheme breakdowns: Composition (21 marks) + SPaG (15 marks)"
+        ]
+      },
+      "reading_l2_core": {
+        "title": "Functional Skills English Level 2: Reading Skills (Core Revision Guide)",
+        "badge": "Reading L2 Core • Purple Series",
+        "subtitle": "Complete 12-Topic Reading Guide, Multi-Text Comparison, and 2 Full Mocks",
+        "desc": "Get ready for the Level 2 Reading exam with step-by-step help across all 12 reading topics. Covers layout features, comparing texts, spotting bias, tone and style, implied meaning, language techniques, and 2 full practice papers with source booklets and mark guides.",
+        "align": "Pearson Edexcel Level 2 Reading Topics",
+        "isbn": "978-1-912345-73-9",
+        "front": "assets/img/books/reading_l2_core_cover_page-1.png",
+        "back": "assets/img/books/reading_l2_core_cover_page-2.png",
+        "pdf": "assets/downloads/MasterFunctionalSkills_English_Reading_Level_2_Core_Guide_Sample.pdf",
+        "order": "https://wa.me/447564525425?text=Hi,%20I'd%20like%20to%20order%20the%20English%20Level%202%20Reading%20Core%20Guide",
+        "features": [
+          "All 12 Reading Standards: Purpose, bias, comparison, implied meaning & devices",
+          "Comparing Multiple Texts: Step-by-step help comparing Text A, B & C",
+          "2 Complete Reading Mock Exams: Real reading passages with worked answers",
+          "Ruled Practice Lines: Write your answers straight into the book with timed practice"
+        ]
+      },
+      "level2_companion": {
+        "title": "Functional Skills English Level 2: Writing Companion Workbook",
+        "badge": "English L2 Companion • Practice Tasks",
+        "subtitle": "22 Exam Practice Tasks & Step-by-Step Planning Spaces",
+        "desc": "The official companion workbook to the Core Writing Guide. Contains 22 unseen exam-standard writing tasks across all 11 formats with zero model answers—ideal for timed practice, homework, and mock assessments.",
+        "align": "Pearson Edexcel Level 2 Topics",
+        "isbn": "978-1-912345-72-2",
+        "front": "assets/img/books/level2_companion_cover_page-1.png",
+        "back": "assets/img/books/level2_companion_cover_page-2.png",
+        "pdf": "assets/downloads/MasterFunctionalSkills_English_Writing_Level_2_Companion_Workbook_Sample.pdf",
+        "order": "https://wa.me/447564525425?text=Hi,%20I'd%20like%20to%20order%20the%20Level%202%20Writing%20Companion%20Workbook",
+        "features": [
+          "22 unseen exam tasks with authentic workplace and civic stimuli",
+          "Audience & purpose planning boxes and persuasive writing checklists",
+          "Punctuation workouts: colons, semicolons & complex sentence variation",
+          "Final proofreading checklists to catch common spelling and punctuation slips"
+        ]
+      },
+      "level1_core": {
+        "title": "Functional Skills English Level 1: Writing Skills (Core Revision Guide)",
+        "badge": "English L1 Core • Step-by-Step",
+        "subtitle": "Step-by-Step Guide to Formal Letters, Emails, Articles & Reviews",
+        "desc": "Learn how to write clear, structured formal letters, workplace emails, community articles, and information leaflets. Includes 11 full example answers and clear grammar rules.",
+        "align": "Pearson Edexcel Level 1 Topics",
+        "isbn": "978-1-912345-67-8",
+        "front": "assets/img/books/level1_core_cover_page-1.png",
+        "back": "assets/img/books/level1_core_cover_page-2.png",
+        "pdf": "assets/downloads/MasterFunctionalSkills_English_Writing_Level_1_Core_Guide_Sample.pdf",
+        "order": "https://wa.me/447564525425?text=Hi,%20I'd%20like%20to%20order%20the%20Level%201%20Writing%20Core%20Revision%20Guide",
+        "features": [
+          "Core formats covered: Formal letters, emails, articles, leaflets, reviews",
+          "11 full example answers showing clear paragraphs and tone",
+          "Foundational grammar rules: capital letters, punctuation & spellings",
+          "How marks are awarded: Composition (15 marks) + SPaG (10 marks)"
+        ]
+      },
+      "reading_l1_core": {
+        "title": "Functional Skills English Level 1: Reading Skills (Core Revision Guide)",
+        "badge": "Reading L1 Core • Emerald Series",
+        "subtitle": "Step-by-Step Retrieval, Organizational Features, and 2 Full Reading Mocks",
+        "desc": "Step-by-step guide to passing the Level 1 Reading paper. Master finding information, text purpose, organisational features, vocabulary in context, reading fact vs opinion, comparing simple texts, and completing 2 full mock papers with authentic workplace and community extracts.",
+        "align": "Pearson Edexcel Level 1 Reading Topics",
+        "isbn": "978-1-912345-74-6",
+        "front": "assets/img/books/reading_l1_core_cover_page-1.png",
+        "back": "assets/img/books/reading_l1_core_cover_page-2.png",
+        "pdf": "assets/downloads/MasterFunctionalSkills_English_Reading_Level_1_Core_Guide_Sample.pdf",
+        "order": "https://wa.me/447564525425?text=Hi,%20I'd%20like%20to%20order%20the%20English%20Level%201%20Reading%20Core%20Guide",
+        "features": [
+          "All Level 1 Reading Standards: Main ideas, detail retrieval, layout & purpose",
+          "Fact vs Opinion & Tone: Clear visual frameworks and dyslexia-friendly guides",
+          "2 Full Authentic Mock Papers: Workplaces notices, emails, web articles & keys",
+          "Full Ruled Practice Spaces: Formatted response lines for realistic test practice"
+        ]
+      },
+      "level1_companion": {
+        "title": "Functional Skills English Level 1: Writing Companion Workbook",
+        "badge": "English L1 Companion • Guided Frames",
+        "subtitle": "22 Exam Practice Tasks with Step-by-Step Writing Frames",
+        "desc": "Made to build sentence and paragraph confidence for Level 1 learners. Includes clear planning grids and real exam-style prompts without example answers.",
+        "align": "Pearson Edexcel Level 1 Topics",
+        "isbn": "978-1-912345-68-5",
+        "front": "assets/img/books/level1_companion_cover_page-1.png",
+        "back": "assets/img/books/level1_companion_cover_page-2.png",
+        "pdf": "assets/downloads/MasterFunctionalSkills_English_Writing_Level_1_Companion_Workbook_Sample.pdf",
+        "order": "https://wa.me/447564525425?text=Hi,%20I'd%20like%20to%20order%20the%20Level%201%20Writing%20Companion%20Workbook",
+        "features": [
+          "Guided writing frames that break writing into manageable steps",
+          "Connectives and sentence-building drills for compound structures",
+          "Real exam scenarios: job applications, customer emails & reviews",
+          "Self-checklists matched to how marks are awarded"
+        ]
+      },
+      "spag_mastery": {
+        "title": "Spelling, Punctuation & Grammar Guide (Level 2)",
+        "badge": "Level 2 Guide • 25 Units",
+        "subtitle": "Fix Common Mistakes, Use Punctuation Clearly, and Write with Confidence",
+        "desc": "Up to 42% of marks in English Writing depend on SPaG accuracy. Contains 25 targeted units covering comma splices, apostrophes, homophones, colon/semicolon usage, and 150+ rapid practice sentences.",
+        "align": "Official UK Exam Topics (L1 & L2)",
+        "isbn": "978-1-912345-85-2",
+        "front": "assets/img/books/spag_l2_mastery_cover-01.png",
+        "back": "assets/img/books/spag_l2_mastery_cover-02.png",
+        "pdf": "assets/downloads/MasterFunctionalSkills_SPaG_Level_2_Mastery_Sample.pdf",
+        "order": "https://wa.me/447564525425?text=Hi,%20I'd%20like%20to%20order%20the%20Spelling%20and%20Grammar%20Mastery%20Handbook",
+        "features": [
+          "25 targeted units fixing the most common error patterns",
+          "Master high-level punctuation: colons, semicolons & brackets",
+          "150+ rapid correction drills with before-and-after solutions",
+          "Everyday and workplace word lists to improve your tone"
+        ]
+      },
+      "digital_skills": {
+        "title": "Digital Skills Practical Study Handbook",
+        "badge": "Digital Skills Specialist • 5 Skill Areas",
+        "subtitle": "Complete Practical Handbook for Entry 3 & Level 1 Digital Skills Qualifications",
+        "desc": "Step-by-step visual handbook mapped to the 5 National Skill Areas: Using Devices, Creating & Editing, Communicating, Transacting, and Being Safe & Responsible Online.",
+        "align": "DfE National Digital Standards",
+        "isbn": "978-1-912345-86-9",
+        "front": "assets/img/books/digital_skills_cover_page-1.png",
+        "back": "assets/img/books/digital_skills_cover_page-2.png",
+        "pdf": "assets/downloads/MasterFunctionalSkills_Digital_Skills_Handbook_Sample.pdf",
+        "order": "https://wa.me/447564525425?text=Hi,%20I'd%20like%20to%20order%20the%20Digital%20Skills%20Handbook",
+        "features": [
+          "All 5 UK Digital Skill Areas shown with real screenshots",
+          "Workplace digital skills: file management, cloud storage & spreadsheets",
+          "Online safety: spotting scams, 2-step login checks & UK data privacy law (GDPR)",
+          "Practice exam tasks matched to Pearson Edexcel & Open Awards"
+        ]
+      },
+      "bksb_remediation": {
+        "title": "BKSB / OneAdvanced Skills Gap Practice Workbook",
+        "badge": "Skills Gap Bridge • Two-Stage",
+        "subtitle": "The Two-Stage Gap Repair Bridge for Apprentices & College Learners",
+        "desc": "Made for learners who have taken BKSB or OneAdvanced checks and want to fix weak areas. Includes Stage 1 retry sheets to try yourself and Stage 2 step-by-step tutor answers.",
+        "align": "BKSB & OneAdvanced Skills Check Support",
+        "isbn": "978-1-912345-87-6",
+        "front": "assets/img/books/bksb_remediation_cover_page-1.png",
+        "back": "assets/img/books/bksb_remediation_cover_page-2.png",
+        "pdf": "assets/downloads/MasterFunctionalSkills_BKSB_Remediation_Workbook_Sample.pdf",
+        "order": "https://wa.me/447564525425?text=Hi,%20I'd%20like%20to%20order%20the%20BKSB%20OneAdvanced%20Workbook",
+        "features": [
+          "Focused practice on the skills check questions learners miss most often",
+          "Two-Stage Method: practice retry questions before viewing tutor models",
+          "Covers both Maths calculations and English formatting criteria",
+          "Exit milestone drills to verify Level 2 readiness"
+        ]
+      },
+      "mock_pack_maths_l2": {
+        "title": "8-Mock Past Exam Papers & Mark Schemes Pack (Maths L2)",
+        "badge": "Exam Simulation • 8 Full Tests",
+        "subtitle": "8 Authentic Section A (Non-Calc) & Section B (Calc) Booklets with Mark Schemes",
+        "desc": "8 realistic mock examination papers formatted identically to official Pearson Edexcel and City & Guilds booklets. Includes separate Section A Non-Calc and Section B Calc papers with complete model mark schemes.",
+        "align": "Pearson Edexcel & C&G Standards",
+        "isbn": "978-1-912345-88-3",
+        "front": "assets/img/books/mock_pack_maths_l2_cover_page-1.png",
+        "back": "assets/img/books/mock_pack_maths_l2_cover_page-2.png",
+        "pdf": "assets/downloads/MasterFunctionalSkills_Mock_Pack_Maths_L2_Sample.pdf",
+        "order": "https://wa.me/447564525425?text=Hi,%20I'd%20like%20to%20order%20the%20Maths%208-Mock%20Papers%20Pack",
+        "features": [
+          "8 complete exam papers: Section A (Non-Calc) + Section B (Calculator)",
+          "Full model mark schemes detailing Method (M) and Accuracy (A) marks",
+          "Realistic timed exam condition practice booklets",
+          "Pass mark grade boundaries and examiner tips"
+        ]
+      },
+      "mock_pack_english_l2": {
+        "title": "6-Mock Past Exam Papers & Mark Schemes Pack (English L2)",
+        "badge": "Exam Simulation • 6 Full Tests",
+        "subtitle": "6 Full Reading Source Booklets & Writing Answer Booklets (12 Tasks) with Mark Guides",
+        "desc": "Full-length Reading source insert booklets, question papers, and Writing answer booklets (12 Writing tasks) with example answers and marking guides matching Pearson Edexcel exams.",
+        "align": "Pearson Edexcel & C&G Standards",
+        "isbn": "978-1-912345-89-0",
+        "front": "assets/img/books/mock_pack_english_l2_cover_page-1.png",
+        "back": "assets/img/books/mock_pack_english_l2_cover_page-2.png",
+        "pdf": "assets/downloads/MasterFunctionalSkills_Mock_Pack_English_L2_Sample.pdf",
+        "order": "https://wa.me/447564525425?text=Hi,%20I'd%20like%20to%20order%20the%20English%206-Mock%20Papers%20Pack",
+        "features": [
+          "6 Reading papers with authentic multi-text source inserts",
+          "6 Writing papers (12 tasks) with authentic ruled writing booklets",
+          "Example answers showing what a strong pass looks like",
+          "Clear marking checklists for self-checking or tutor marking"
+        ]
+      },
+      "slc_mastery": {
+        "title": "Functional Skills English: Speaking, Listening & Communicating Guide",
+        "badge": "New Edition • E3, L1 & L2",
+        "subtitle": "Complete Presentation, Q&A & Group Discussion Toolkit (Pearson Edexcel & Open Awards)",
+        "desc": "Clear 44-page guide and printable pack covering Entry 3, Level 1, and Level 2, with filled-in and blank 5-card cue templates, listening grids, topic planning sheets, and example examiner record sheets.",
+        "align": "Pearson Edexcel & Open Awards E3–L2",
+        "isbn": "978-1-912345-90-6",
+        "front": "assets/img/books/slc_mastery_cover_page-1.png",
+        "back": "assets/img/books/slc_mastery_cover_page-2.png",
+        "pdf": "assets/downloads/MasterFunctionalSkills_English_SLC_Mastery_Guide_Sample.pdf",
+        "order": "https://wa.me/447564525425?text=Hi,%20I'd%20like%20to%20order%20the%20English%20SLC%20Mastery%20Guide",
+        "features": [
+          "Entry 3 (E3.1–E3.7), Level 1 (L1.1–L1.8), and Level 2 (L2.1–L2.10) criteria",
+          "Worked & printable 5-card presentation cue templates & 2-column listening grids",
+          "Pre-discussion research sheets and Assessor Record Sheet deconstruction",
+          "Authentic workplace mock scenarios, spoken phrase banks & solutions"
+        ]
+      }
+    };
+
+    let currentBookId = 'maths_l2_core';
+
+    function openLookInside(bookId) {
+      const data = BOOK_DATA[bookId];
+      if (!data) return;
+      currentBookId = bookId;
+
+      document.getElementById('modalTitle').textContent = data.title;
+      document.getElementById('modalBadge').textContent = data.badge;
+      document.getElementById('modalSubtitle').textContent = data.subtitle;
+      document.getElementById('modalDesc').textContent = data.desc;
+      document.getElementById('modalSpecAlign').textContent = data.align;
+      document.getElementById('modalSpecIsbn').textContent = data.isbn;
+      document.getElementById('modalOrderBtn').href = data.order;
+      const pdfBtn = document.getElementById('modalPdfBtn');
+      if (pdfBtn && data.pdf) { pdfBtn.href = data.pdf; pdfBtn.download = data.pdf.split('/').pop().replace(/_/g, ' ').replace(/Entry 3/gi, 'Entry 3'); pdfBtn.style.display = 'inline-flex'; } else if (pdfBtn) { pdfBtn.style.display = 'none'; }
+
+      const featList = document.getElementById('modalFeatures');
+      featList.innerHTML = data.features.map(f => `<li><i class="fa-solid fa-circle-check"></i> <span>${f}</span></li>`).join('');
+
+      switchModalCover('front');
+      document.getElementById('bookModalBackdrop').classList.add('active');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function switchModalCover(tab) {
+      const data = BOOK_DATA[currentBookId];
+      if (!data) return;
+      const img = document.getElementById('modalCoverImg');
+      const tabF = document.getElementById('tabFront');
+      const tabB = document.getElementById('tabBack');
+
+      if (tab === 'front') {
+        img.src = data.front;
+        tabF.classList.add('active');
+        tabB.classList.remove('active');
+      } else {
+        img.src = data.back;
+        tabB.classList.add('active');
+        tabF.classList.remove('active');
+      }
+    }
+
+    function closeLookInside() {
+      document.getElementById('bookModalBackdrop').classList.remove('active');
+      document.body.style.overflow = '';
+    }
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeLookInside();
+    });
+  </script>
+
+</body>
+</html>

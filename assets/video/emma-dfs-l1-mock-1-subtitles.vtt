@@ -1,0 +1,165 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:10.795
+Welcome to Digital Functional Skills Level 1 Mock 1 with Emma!
+
+2
+00:00:10.795 --> 00:00:25.165
+Cover Section A (Q1–Q10) and practical Section B Tasks A to E.
+
+3
+00:00:25.165 --> 00:00:29.520
+Let's check our golden assessment checklist first.
+
+4
+00:00:29.520 --> 00:00:37.725
+Section A tests online safety, GDPR, storage units & wildcards.
+
+5
+00:00:37.725 --> 00:00:49.440
+Follow every constraint strictly: London, leading zeros & exact folders.
+
+6
+00:00:49.440 --> 00:00:58.040
+Always build dynamic =SUM and =AVERAGE spreadsheet formulas.
+
+7
+00:00:58.040 --> 00:01:05.965
+Q1: Sponsored search ads appear at the top above organic results.
+
+8
+00:01:05.965 --> 00:01:14.065
+Q2: Excess screen time causes eyestrain — take regular eye breaks.
+
+9
+00:01:14.065 --> 00:01:22.020
+Q3: Private browsing avoids saving local history, cookies & forms.
+
+10
+00:01:22.020 --> 00:01:30.165
+Q4: Look for the padlock icon and https:// before typing logins.
+
+11
+00:01:30.165 --> 00:01:41.400
+Q5: Right to be forgotten equals requesting deletion of unneeded data.
+
+12
+00:01:41.400 --> 00:01:50.000
+Q6: Install and regularly update reputable anti-virus software.
+
+13
+00:01:50.000 --> 00:01:59.015
+Q7: File compression reduces size so uploads & transfers run faster.
+
+14
+00:01:59.015 --> 00:02:08.125
+Q8: 50000 bytes equals 50 KB — easily fits inside 5000 KB.
+
+15
+00:02:08.125 --> 00:02:16.615
+Q9: '?' represents 1 single character; '*' matches multiple characters.
+
+16
+00:02:16.615 --> 00:02:26.720
+Q10: Protect confidential files inside a password-protected attachment.
+
+17
+00:02:26.720 --> 00:02:43.350
+Find FSA London: Clive House, 70 Petty France, SW1H 9EX (not York!).
+
+18
+00:02:43.350 --> 00:02:53.985
+Set automated signature ('Kind regards, Name') & paste screenshots.
+
+19
+00:02:53.985 --> 00:03:06.360
+Compose email to sam@pearson.com with clear subject, greeting & close.
+
+20
+00:03:06.360 --> 00:03:18.775
+Switch SANDWICH FLYER.docx to Landscape & insert 2x3 AutoFit table.
+
+21
+00:03:18.775 --> 00:03:28.530
+Use headers Sandwich | Offer price; Cheese £3.95 & Egg mayo £4.25.
+
+22
+00:03:28.530 --> 00:03:43.015
+Wrap Square right, crop margins, resize 5 cm height & +30% contrast.
+
+23
+00:03:43.015 --> 00:03:53.200
+Contrast-highlight title, add Box border & check zero overlap.
+
+24
+00:03:53.200 --> 00:04:04.145
+Merge & Centre A1:H1 at 24 pt with Light Green background shading.
+
+25
+00:04:04.145 --> 00:04:21.115
+Type =SUM(C4:F4) in G4 & =G4*B4 in H4, then fill down to Row 11.
+
+26
+00:04:21.115 --> 00:04:34.520
+Type =AVERAGE(C4:C11) in C12 and replicate across D12:F12.
+
+27
+00:04:34.520 --> 00:04:46.325
+Format ONLY B4:B11 and H4:H11 as Currency (£) to 2 decimal places.
+
+28
+00:04:46.325 --> 00:04:55.655
+Sort A3:F11 (excluding Row 12 Average!) smallest to largest by Price.
+
+29
+00:04:55.655 --> 00:05:07.750
+Select A4:A11 + Ctrl + G4:G11 -> Bar/Column chart with Data Labels.
+
+30
+00:05:07.750 --> 00:05:17.480
+Add title & axis titles, remove bar legend & move chart to new sheet.
+
+31
+00:05:17.480 --> 00:05:36.500
+Enter R753197, house 36, NT25 3BG, 01632 960455 & sam@pearson.com.
+
+32
+00:05:36.500 --> 00:05:47.410
+Choose Electricity, enter 032075 (keep leading zero!) & upload photo.
+
+33
+00:05:47.410 --> 00:05:56.400
+Tick Email and Text ONLY, review details & submit/save copy.
+
+34
+00:05:56.400 --> 00:06:07.695
+Create folder Devices inside SAMS DFS LEVEL 1, then Printer inside Devices.
+
+35
+00:06:07.695 --> 00:06:19.145
+Open an official https:// fix showing practical steps & recent date.
+
+36
+00:06:19.145 --> 00:06:30.120
+Save screenshots as Wireless Printer Fix.docx inside Devices\Printer.
+
+37
+00:06:30.120 --> 00:06:32.240
+So, remember:
+
+38
+00:06:32.240 --> 00:06:40.800
+Verify brief constraints: London addresses, 032075 & nested folders.
+
+39
+00:06:40.800 --> 00:06:49.650
+Build =SUM/=AVERAGE formulas & keep Row 12 outside Price sorts.
+
+40
+00:06:49.650 --> 00:06:58.060
+Keep URLs, signatures & paths readable across all final screenshots.
+
+41
+00:06:58.060 --> 00:07:06.440
+Practise DFS mocks & workbooks on masterfunctionalskills.co.uk!

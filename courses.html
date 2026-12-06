@@ -1,0 +1,2449 @@
+<!DOCTYPE html>
+<html lang="en-GB" data-theme="sapphire" data-tint="cream">
+<head>
+  <meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <link rel="alternate icon" href="favicon.ico">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Accredited Functional Skills Online Courses (Maths, English &amp; Digital) | Master Functional Skills</title>
+  <meta name="description" content="Accredited Functional Skills Maths, English, and Digital Skills online courses for Level 1, Level 2, and Entry 3. Self-paced video tutorials, adaptive diagnostics, dynamic learning plans, and AI-marked mock exams.">
+  <link rel="manifest" href="manifest.json">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="MFS Skills">
+  <link rel="apple-touch-icon" href="assets/img/favicon-192x192.png">
+  <meta name="theme-color" content="#0b172d">
+  <link rel="stylesheet" href="assets/css/mfs-theme.css?v=20261122v1">
+<link rel="stylesheet" href="assets/css/mfs-video-modal.css?v=20261122v1">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <script src="assets/js/mfs-pwa.js" defer></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "ItemList",
+        "name": "Ofqual Regulated Functional Skills Online Courses",
+        "itemListElement": [
+          {
+            "@type": "Course",
+            "name": "Functional Skills Maths Level 2 Online Course",
+            "description": "Comprehensive self-paced online course covering Number, Measures, and Handling Data aligned with Pearson Edexcel standards. Includes diagnostic assessments and mock exams.",
+            "provider": {
+              "@type": "EducationalOrganization",
+              "name": "Master Functional Skills",
+              "url": "https://masterfunctionalskills.co.uk"
+            },
+            "educationalCredentialAwarded": "Functional Skills Mathematics Level 2 (GCSE Grade 4/C Equivalent)"
+          },
+          {
+            "@type": "Course",
+            "name": "Functional Skills English Level 2 Online Course",
+            "description": "Complete online preparation for Reading, Writing, and Speaking & Listening components. Features interactive model texts, grammar drills, and exam-style tasks.",
+            "provider": {
+              "@type": "EducationalOrganization",
+              "name": "Master Functional Skills",
+              "url": "https://masterfunctionalskills.co.uk"
+            },
+            "educationalCredentialAwarded": "Functional Skills English Level 2 (GCSE Grade 4/C Equivalent)"
+          },
+          {
+            "@type": "Course",
+            "name": "Digital Skills (DFS) Level 1 Online Course",
+            "description": "Essential workplace computer skills, digital communication, cybersecurity, spreadsheets, and file management course aligned with the reformed DFS specification.",
+            "provider": {
+              "@type": "EducationalOrganization",
+              "name": "Master Functional Skills",
+              "url": "https://masterfunctionalskills.co.uk"
+            },
+            "educationalCredentialAwarded": "Digital Skills Level 1"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    /* ==========================================================================
+       COURSES HUB ENHANCED STYLING
+       ========================================================================== */
+    .courses-hero {
+      padding: 56px 0 44px;
+      background: var(--bg-hero, #fcfbf7);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .hero-badge-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: #ecfdf5;
+      color: #059669;
+      font-size: 0.82rem;
+      font-weight: 800;
+      padding: 6px 14px;
+      border-radius: var(--radius-full);
+      border: 1px solid #a7f3d0;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      margin-bottom: 16px;
+    }
+
+    .hero-badge-tag i {
+      font-size: 0.95rem;
+    }
+
+    /* Course Filter Tabs */
+    .course-filter-container {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin: 32px 0 40px;
+    }
+
+    .course-filter-btn {
+      padding: 10px 22px;
+      border-radius: var(--radius-full);
+      border: 1.5px solid var(--border);
+      background: #ffffff;
+      color: var(--text-secondary);
+      font-family: var(--font-heading);
+      font-weight: 700;
+      font-size: 0.9rem;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      transition: all 0.2s ease;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .course-filter-btn:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+      background: var(--accent-light);
+      transform: translateY(-1px);
+    }
+
+    .course-filter-btn.active {
+      background: var(--navy-dark);
+      color: #ffffff;
+      border-color: var(--navy-dark);
+      box-shadow: 0 4px 14px rgba(11, 23, 45, 0.2);
+    }
+
+    /* ==========================================================================
+       PREMIUM COURSE BOXES ARCHITECTURE & DESIGN
+       ========================================================================== */
+    .courses-grid-enhanced {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+      gap: 32px;
+      margin-bottom: 50px;
+    }
+
+    .course-card-enhanced {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      position: relative;
+      transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+      box-shadow: 0 4px 18px rgba(11, 23, 45, 0.05), 0 0 1px rgba(11, 23, 45, 0.1);
+    }
+
+    .course-card-enhanced:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 20px 40px -10px rgba(11, 23, 45, 0.14), 0 0 1px rgba(11, 23, 45, 0.2);
+    }
+
+    .course-card-enhanced.featured {
+      border: 2px solid var(--accent);
+      box-shadow: 0 8px 30px -4px rgba(37, 99, 235, 0.2), 0 0 1px rgba(37, 99, 235, 0.25);
+    }
+
+    /* Top Card Hero Banner */
+    .card-hero-banner {
+      padding: 24px 24px 20px;
+      position: relative;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+      background-size: 100% 100%;
+    }
+
+    .card-hero-banner::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      right: 0;
+      bottom: 0;
+      width: 45%;
+      background: radial-gradient(circle at top right, rgba(255, 255, 255, 0.18), transparent 70%);
+      pointer-events: none;
+    }
+
+    .banner-maths {
+      background: linear-gradient(135deg, #0b1e3f 0%, #1e40af 55%, #2563eb 100%);
+      color: #ffffff;
+    }
+
+    .banner-english {
+      background: linear-gradient(135deg, #240b49 0%, #5b21b6 55%, #7c3aed 100%);
+      color: #ffffff;
+    }
+
+    .banner-bundle {
+      background: linear-gradient(135deg, #063d2f 0%, #047857 50%, #0284c7 100%);
+      color: #ffffff;
+    }
+
+    .banner-level1 {
+      background: linear-gradient(135deg, #6c240c 0%, #b43403 55%, #ea580c 100%);
+      color: #ffffff;
+    }
+
+    .banner-entry3 {
+      background: linear-gradient(135deg, #700d33 0%, #9f1239 55%, #e11d48 100%);
+      color: #ffffff;
+    }
+
+    .banner-digital {
+      background: linear-gradient(135deg, #062b3a 0%, #0e7490 55%, #06b6d4 100%);
+      color: #ffffff;
+    }
+
+    .banner-top-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 16px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .banner-level-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.76rem;
+      font-weight: 800;
+      background: rgba(255, 255, 255, 0.2);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      color: #ffffff;
+      padding: 4px 11px;
+      border-radius: var(--radius-full);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+    }
+
+    .banner-tag-badge {
+      font-size: 0.72rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 5px 12px;
+      border-radius: var(--radius-full);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    }
+
+    .badge-popular {
+      background: #f59e0b;
+      color: #000000;
+    }
+
+    .badge-nursing {
+      background: #ffffff;
+      color: #6b21a8;
+    }
+
+    .badge-bundle {
+      background: #fde047;
+      color: #000000;
+    }
+
+    .badge-stepping {
+      background: #ffffff;
+      color: #9a3412;
+    }
+
+    .badge-confidence {
+      background: #ffffff;
+      color: #9f1239;
+    }
+
+    .badge-digital {
+      background: #ffffff;
+      color: #0e7490;
+    }
+
+    .banner-center-content {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .banner-icon-circle {
+      width: 52px;
+      height: 52px;
+      border-radius: 14px;
+      background: rgba(255, 255, 255, 0.18);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.45rem;
+      color: #ffffff;
+      border: 1.5px solid rgba(255, 255, 255, 0.28);
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12);
+      flex-shrink: 0;
+    }
+
+    .banner-title-area {
+      flex-grow: 1;
+    }
+
+    .banner-category-name {
+      display: block;
+      font-size: 0.74rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: rgba(255, 255, 255, 0.85);
+      margin-bottom: 3px;
+    }
+
+    .banner-course-title {
+      font-family: var(--font-heading);
+      font-size: 1.32rem;
+      font-weight: 800;
+      color: #ffffff;
+      margin: 0;
+      line-height: 1.25;
+    }
+
+    /* Card Main Body */
+    .card-main-body {
+      padding: 22px 24px 16px;
+      flex-grow: 1;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .card-meta-bar {
+      display: flex;
+      gap: 7px;
+      flex-wrap: wrap;
+      margin-bottom: 14px;
+    }
+
+    .meta-chip {
+      background: #f1f5f9;
+      color: var(--navy-dark);
+      font-size: 0.76rem;
+      font-weight: 700;
+      padding: 4px 9px;
+      border-radius: 6px;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      border: 1px solid #e2e8f0;
+    }
+
+    .meta-chip i {
+      color: var(--text-muted);
+      font-size: 0.74rem;
+    }
+
+    .card-pitch-text {
+      font-size: 0.88rem;
+      color: var(--text-secondary);
+      line-height: 1.5;
+      margin: 0 0 16px 0;
+    }
+
+    .card-features-section {
+      margin-top: auto;
+      padding-top: 14px;
+      border-top: 1px dashed var(--border-light);
+    }
+
+    .features-section-title {
+      font-size: 0.76rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-muted);
+      margin-bottom: 10px;
+    }
+
+    .card-checklist {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+
+    .card-checklist li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 0.86rem;
+      color: var(--text-primary);
+      line-height: 1.4;
+    }
+
+    .card-checklist li i {
+      color: #10b981;
+      font-size: 0.95rem;
+      margin-top: 2px;
+      flex-shrink: 0;
+    }
+
+    /* Card Bottom Actions & Pricing */
+    .card-bottom-actions {
+      padding: 18px 24px 22px;
+      background: #fafaf9;
+      border-top: 1px solid var(--border-light);
+      border-radius: 0 0 22px 22px;
+    }
+
+    .card-pricing-box {
+      margin-bottom: 16px;
+    }
+
+    .pricing-primary-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .price-figure-wrap {
+      display: flex;
+      align-items: baseline;
+    }
+
+    .price-symbol {
+      font-size: 1.4rem;
+      font-weight: 800;
+      color: var(--navy-dark);
+      font-family: var(--font-heading);
+    }
+
+    .price-number {
+      font-size: 2.35rem;
+      font-weight: 900;
+      color: var(--navy-dark);
+      font-family: var(--font-heading);
+      line-height: 1;
+      letter-spacing: -0.02em;
+    }
+
+    .price-tenure {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      font-weight: 600;
+      margin-left: 5px;
+    }
+
+    .price-discount-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #dcfce7;
+      color: #166534;
+      font-size: 0.8rem;
+      font-weight: 800;
+      padding: 3px 9px;
+      border-radius: 6px;
+      border: 1px solid #bbf7d0;
+    }
+
+    .strikethrough-was {
+      color: #64748b;
+      text-decoration: line-through;
+      font-weight: 600;
+      font-size: 0.78rem;
+    }
+
+    .pricing-subtext {
+      font-size: 0.78rem;
+      color: var(--text-secondary);
+      margin-top: 6px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-weight: 500;
+    }
+
+    .pricing-subtext i {
+      color: #10b981;
+    }
+
+    .card-buttons-group {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .btn-card-enrol {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 8px;
+      width: 100%;
+      padding: 13px 20px;
+      border-radius: 12px;
+      background: var(--navy-dark);
+      color: #ffffff;
+      font-family: var(--font-heading);
+      font-weight: 700;
+      font-size: 0.95rem;
+      text-decoration: none;
+      transition: all 0.22s ease;
+      box-shadow: 0 4px 12px rgba(11, 23, 45, 0.12);
+      box-sizing: border-box;
+    }
+
+    .btn-card-enrol:hover {
+      background: var(--accent);
+      color: #ffffff;
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-accent);
+    }
+
+    .btn-card-enrol.featured-accent-btn {
+      background: var(--accent);
+      box-shadow: 0 4px 14px rgba(37, 99, 235, 0.3);
+    }
+
+    .btn-card-enrol.featured-accent-btn:hover {
+      background: var(--accent-hover);
+      box-shadow: 0 8px 24px rgba(37, 99, 235, 0.45);
+    }
+
+    .btn-card-syllabus {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 6px;
+      width: 100%;
+      padding: 10px 16px;
+      border-radius: 10px;
+      background: #ffffff;
+      border: 1.5px solid var(--border);
+      color: var(--text-secondary);
+      font-family: var(--font-heading);
+      font-weight: 700;
+      font-size: 0.85rem;
+      text-decoration: none;
+      transition: all 0.2s ease;
+      box-sizing: border-box;
+    }
+
+    .btn-card-syllabus:hover {
+      background: #f1f5f9;
+      color: var(--navy-dark);
+      border-color: var(--border-hover);
+      transform: translateY(-1px);
+    }
+
+    /* Feature Pillars Strip */
+    .feature-strip-section {
+      background: #ffffff;
+      border-bottom: 1px solid var(--border);
+      padding: 34px 0;
+    }
+
+    .feature-strip-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 24px;
+    }
+
+    .feature-strip-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+      padding: 14px 18px;
+      background: #fcfbf7;
+      border: 1px solid var(--border-light);
+      border-radius: 14px;
+      transition: all 0.2s ease;
+    }
+
+    .feature-strip-item:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-sm);
+      border-color: var(--border);
+    }
+
+    .feature-strip-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.25rem;
+      flex-shrink: 0;
+    }
+
+    .feature-strip-text h4 {
+      margin: 0 0 4px;
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--navy-dark);
+    }
+
+    .feature-strip-text p {
+      margin: 0;
+      font-size: 0.85rem;
+      color: var(--text-secondary);
+      line-height: 1.45;
+    }
+
+    /* 4-Step Pathway Section */
+    .pathway-section {
+      padding: 64px 0;
+      background: var(--bg-card);
+      border-top: 1px solid var(--border-light);
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .pathway-grid-4 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 22px;
+      margin-top: 36px;
+    }
+
+    .pathway-card {
+      background: #ffffff;
+      border: 1.5px solid var(--border);
+      border-radius: 16px;
+      padding: 26px 22px;
+      position: relative;
+      transition: all 0.22s ease;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .pathway-card:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-md);
+      border-color: var(--accent);
+    }
+
+    .pathway-step-num {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: var(--navy-dark);
+      color: #ffffff;
+      font-family: var(--font-heading);
+      font-weight: 800;
+      font-size: 1rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 16px;
+    }
+
+    .pathway-card h3 {
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: var(--navy-dark);
+      margin: 0 0 8px;
+    }
+
+    .pathway-card p {
+      font-size: 0.88rem;
+      color: var(--text-secondary);
+      line-height: 1.55;
+      margin: 0;
+    }
+
+    /* Comparison Table */
+    .comparison-section {
+      padding: 64px 0;
+      background: #faf8f2;
+    }
+
+    .comparison-table-container {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      overflow-x: auto;
+      box-shadow: var(--shadow-md);
+      margin-top: 36px;
+    }
+
+    .course-compare-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.9rem;
+      text-align: left;
+    }
+
+    .course-compare-table th {
+      background: #f8fafc;
+      padding: 16px 20px;
+      font-family: var(--font-heading);
+      font-weight: 800;
+      color: var(--navy-dark);
+      border-bottom: 2px solid var(--border);
+    }
+
+    .course-compare-table td {
+      padding: 16px 20px;
+      border-bottom: 1px solid var(--border-light);
+      color: var(--text-secondary);
+      vertical-align: middle;
+    }
+
+    .course-compare-table tr:last-child td {
+      border-bottom: none;
+    }
+
+    .course-compare-table tr:hover td {
+      background: #fafafa;
+    }
+
+    .compare-level-pill {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 6px;
+      font-weight: 800;
+      font-size: 0.78rem;
+    }
+
+    @media (max-width: 768px) {
+      .comparison-table-container {
+        background: transparent;
+        border: none;
+        box-shadow: none;
+        overflow-x: visible;
+        margin-top: 20px;
+      }
+    }
+
+    /* Syllabus Accordion */
+    .syllabus-preview-section {
+      padding: 64px 0;
+      background: #ffffff;
+      border-top: 1px solid var(--border);
+    }
+
+    .syllabus-accordion-wrap {
+      max-width: 900px;
+      margin: 32px auto 0;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .syllabus-item {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+      transition: border-color 0.2s ease;
+    }
+
+    .syllabus-header {
+      padding: 18px 24px;
+      background: #fcfbf7;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      user-select: none;
+    }
+
+    .syllabus-header:hover {
+      background: #f8f6ee;
+    }
+
+    .syllabus-title-wrap {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .syllabus-title-wrap h4 {
+      margin: 0;
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--navy-dark);
+    }
+
+    .syllabus-icon-badge {
+      width: 34px;
+      height: 34px;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1rem;
+    }
+
+    .syllabus-body {
+      padding: 20px 24px;
+      border-top: 1px solid var(--border-light);
+      display: none;
+    }
+
+    .syllabus-body.show {
+      display: block;
+    }
+
+    .syllabus-topic-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 10px;
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .syllabus-topic-list li {
+      font-size: 0.88rem;
+      color: var(--text-primary);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .syllabus-topic-list li i {
+      color: var(--accent);
+      font-size: 0.8rem;
+    }
+
+    /* FAQ Section */
+    .faq-section {
+      padding: 64px 0;
+      background: #faf8f2;
+      border-top: 1px solid var(--border);
+    }
+
+    .faq-accordion-wrap {
+      max-width: 860px;
+      margin: 32px auto 0;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .faq-item-enhanced {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+    }
+
+    .faq-question-btn {
+      width: 100%;
+      padding: 18px 22px;
+      background: none;
+      border: none;
+      font-family: var(--font-heading);
+      font-weight: 700;
+      font-size: 1.02rem;
+      color: var(--navy-dark);
+      text-align: left;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      transition: background 0.2s ease;
+    }
+
+    .faq-question-btn:hover {
+      background: #fcfbf7;
+    }
+
+    .faq-answer-pane {
+      padding: 0 22px 18px;
+      font-size: 0.92rem;
+      color: var(--text-secondary);
+      line-height: 1.6;
+      display: none;
+    }
+
+    .faq-answer-pane.show {
+      display: block;
+    }
+
+    /* Bottom CTA Card */
+    .cta-consult-banner {
+      background: linear-gradient(135deg, var(--navy-dark) 0%, var(--navy-soft) 100%);
+      border-radius: 20px;
+      padding: 44px 36px;
+      color: #ffffff;
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 32px;
+      align-items: center;
+      margin: 60px 0;
+      box-shadow: var(--shadow-xl);
+    }
+
+    .cta-consult-banner h3 {
+      font-size: 2rem;
+      color: #ffffff;
+      margin: 0 0 10px;
+      font-family: var(--font-heading);
+    }
+
+    .cta-consult-banner p {
+      font-size: 1.05rem;
+      color: #cbd5e1;
+      line-height: 1.55;
+      margin: 0;
+    }
+
+    .cta-banner-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .btn-cta-green {
+      background: #10b981;
+      color: #ffffff;
+      padding: 14px 24px;
+      border-radius: var(--radius-full);
+      font-family: var(--font-heading);
+      font-weight: 700;
+      font-size: 1rem;
+      text-align: center;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      transition: all 0.2s ease;
+    }
+
+    .btn-cta-green:hover {
+      background: #059669;
+      transform: translateY(-2px);
+      box-shadow: 0 10px 20px rgba(16, 185, 129, 0.35);
+      color: #ffffff;
+    }
+
+    .btn-cta-light {
+      background: #ffffff;
+      color: var(--navy-dark);
+      padding: 13px 24px;
+      border-radius: var(--radius-full);
+      font-family: var(--font-heading);
+      font-weight: 700;
+      font-size: 0.95rem;
+      text-align: center;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      transition: all 0.2s ease;
+    }
+
+    .btn-cta-light:hover {
+      background: #f1f5f9;
+      transform: translateY(-2px);
+      color: var(--navy-dark);
+    }
+
+    @media (max-width: 900px) {
+      .cta-consult-banner {
+        grid-template-columns: 1fr;
+        padding: 32px 24px;
+        text-align: center;
+      }
+      .cta-banner-actions {
+        width: 100%;
+      }
+    }
+
+    @media (max-width: 540px) {
+      .courses-grid-enhanced {
+        grid-template-columns: 1fr;
+        gap: 22px;
+      }
+      .card-hero-banner {
+        padding: 20px 18px 18px;
+      }
+      .banner-center-content {
+        gap: 12px;
+      }
+      .banner-icon-circle {
+        width: 44px;
+        height: 44px;
+        font-size: 1.25rem;
+      }
+      .banner-course-title {
+        font-size: 1.18rem;
+      }
+      .card-main-body {
+        padding: 18px 18px 14px;
+      }
+      .card-bottom-actions {
+        padding: 16px 18px 18px;
+      }
+      .price-number {
+        font-size: 2.1rem;
+      }
+    }
+  </style>
+  <link rel="stylesheet" href="assets/css/mfs-mobile.css?v=20261122v1">
+  <link rel="canonical" href="https://masterfunctionalskills.co.uk/courses.html">
+  <!-- MFS-OG-START -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Master Functional Skills">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:title" content="Accredited Functional Skills Online Courses (Maths, English &amp; Digital) | Master Functional Skills">
+  <meta property="og:description" content="Accredited Functional Skills Maths, English, and Digital Skills online courses for Level 1, Level 2, and Entry 3. Self-paced video tutorials, adaptive diagnostics, dynamic learning plans, and AI-marked mock exams.">
+  <meta property="og:url" content="https://masterfunctionalskills.co.uk/courses.html">
+  <meta property="og:image" content="https://masterfunctionalskills.co.uk/assets/img/mfs-og-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Master Functional Skills — UK Maths, English and Digital Skills Revision, Past Papers and Exams">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Accredited Functional Skills Online Courses (Maths, English &amp; Digital) | Master Functional Skills">
+  <meta name="twitter:description" content="Accredited Functional Skills Maths, English, and Digital Skills online courses for Level 1, Level 2, and Entry 3. Self-paced video tutorials, adaptive diagnostics, dynamic learning plans, and AI-marked mock exams.">
+  <meta name="twitter:image" content="https://masterfunctionalskills.co.uk/assets/img/mfs-og-card.png">
+  <!-- MFS-OG-END -->
+</head>
+<body>
+
+  <!-- TOP TRUST BAR WITH ACCESSIBILITY & CONTACT -->
+  <div class="mfs-top-bar">
+    <div class="mfs-container mfs-top-bar-inner">
+      <div class="top-trust-items">
+        <span class="top-trust-item"><i class="fa-solid fa-building-columns"></i> Open Awards, Pearson Edexcel &amp; City &amp; Guilds Aligned</span>
+      </div>
+      <div class="top-contacts">
+        <div class="mfs-access-bar">
+          <!-- DYSLEXIA BACKGROUND TINT PICKER -->
+          <div class="mfs-tint-dropdown-wrap">
+            <button type="button" id="tintToggle" class="btn-tint-toggle" onclick="toggleTintMenu(event)" title="Change dyslexia background tint">
+              <span class="tint-swatch-indicator" id="tintCurrentSwatch"></span>
+              <span id="tintLabel">Cream Tint</span>
+              <i class="fa-solid fa-chevron-down" style="font-size:0.62rem; opacity:0.75; margin-left:2px;"></i>
+            </button>
+            <div id="tintMenu" class="tint-picker-menu">
+              <div class="tint-picker-title"><i class="fa-solid fa-glasses"></i> Dyslexia Reading Tint</div>
+              <button type="button" class="tint-option-btn active" data-tint="cream" onclick="setSiteTint('cream', event)">
+                <span class="swatch swatch-cream"></span>
+                <span class="tint-name">Cream <small class="tint-badge-def">Default</small></span>
+                <i class="fa-solid fa-check check-icon"></i>
+              </button>
+              <button type="button" class="tint-option-btn" data-tint="peach" onclick="setSiteTint('peach', event)">
+                <span class="swatch swatch-peach"></span>
+                <span class="tint-name">Soft Peach</span>
+                <i class="fa-solid fa-check check-icon"></i>
+              </button>
+              <button type="button" class="tint-option-btn" data-tint="cool" onclick="setSiteTint('cool', event)">
+                <span class="swatch swatch-cool"></span>
+                <span class="tint-name">Cool Mist</span>
+                <i class="fa-solid fa-check check-icon"></i>
+              </button>
+              <button type="button" class="tint-option-btn" data-tint="sage" onclick="setSiteTint('sage', event)">
+                <span class="swatch swatch-sage"></span>
+                <span class="tint-name">Soft Sage</span>
+                <i class="fa-solid fa-check check-icon"></i>
+              </button>
+              <div class="tint-divider"></div>
+              <button type="button" class="tint-option-btn" data-tint="none" onclick="setSiteTint('none', event)">
+                <span class="swatch swatch-none"></span>
+                <span class="tint-name">No Tint (White)</span>
+                <i class="fa-solid fa-check check-icon"></i>
+              </button>
+            </div>
+          </div>
+          <button id="dyslexiaToggle" class="btn-dyslexia-toggle" onclick="toggleDyslexiaMode()" title="Toggle Dyslexia High-Readability Mode">
+            <i class="fa-solid fa-universal-access"></i> Dyslexia
+          </button>
+          <button id="themeToggle" class="mfs-theme-pill" onclick="toggleTheme()" title="Switch Palette: Sapphire vs Emerald">
+            <i class="fa-solid fa-palette"></i> <span id="themeLabel">Sapphire</span>
+          </button>
+        </div>
+        <a href="contact-us.html" class="top-contact-link"><i class="fa-solid fa-envelope"></i> <strong>Contact Us</strong></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- MAIN NAVIGATION -->
+  <header class="mfs-navbar">
+    <div class="revision-page-wrapper mfs-navbar-inner">
+      <a href="index.html" class="mfs-brand">
+        <div class="mfs-brand-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+        <div class="mfs-brand-text">
+          <div class="mfs-brand-title">MASTER<span>FUNCTIONALSKILLS</span></div>
+          <div class="mfs-brand-subtitle">Delivering Skills • Achieving Goals</div>
+        </div>
+      </a>
+
+      <nav class="mfs-nav-wrapper">
+        <ul class="mfs-nav-menu">
+          <!-- 1. SUBJECTS (VISUAL MEGA-MENU) -->
+          <li class="mfs-nav-item">
+            <a href="revise.html" class="mfs-nav-link">
+              <i class="fa-solid fa-book-open-reader" style="color:#0284c7; margin-right:5px;"></i> Subjects <i class="fa-solid fa-chevron-down" style="font-size:0.72rem; margin-left:3px;"></i>
+            </a>
+            <div class="mfs-dropdown-menu mfs-dropdown-revision-hub">
+              <div class="mfs-revision-grid">
+                <!-- Maths Column -->
+                <div class="mfs-revision-col mfs-revision-col-maths">
+                  <div class="mfs-revision-col-title"><i class="fa-solid fa-calculator"></i> Maths Revision</div>
+                  <div class="mfs-revision-col-links">
+                    <a href="entry-level-3-maths.html" class="mfs-dropdown-item">Maths Entry 3</a>
+                    <a href="functional-skills-maths-level-1.html" class="mfs-dropdown-item">Maths Level 1</a>
+                    <a href="functional-skills-maths-level-2.html" class="mfs-dropdown-item">Maths Level 2</a>
+                  </div>
+                </div>
+                <!-- English Column -->
+                <div class="mfs-revision-col mfs-revision-col-english">
+                  <div class="mfs-revision-col-title"><i class="fa-solid fa-pen-nib"></i> English Revision</div>
+                  <div class="mfs-revision-col-links">
+                    <a href="entry-level-3-english.html" class="mfs-dropdown-item">English Entry 3</a>
+                    <a href="functional-skills-english-level-1.html" class="mfs-dropdown-item">English Level 1</a>
+                    <a href="functional-skills-english-level-2.html" class="mfs-dropdown-item">English Level 2</a>
+                  </div>
+                </div>
+                <!-- Digital Skills Column -->
+                <div class="mfs-revision-col mfs-revision-col-digital">
+                  <div class="mfs-revision-col-title"><i class="fa-solid fa-laptop-code"></i> Digital Skills</div>
+                  <div class="mfs-revision-col-links">
+                    <a href="digital-skills-basics.html" class="mfs-dropdown-item"><i class="fa-solid fa-compass" style="font-size:0.75rem; margin-right:5px; color:#0891b2;"></i> Digital Skills Basics</a>
+                    <a href="digital-functional-skills-entry-3.html" class="mfs-dropdown-item"><i class="fa-solid fa-seedling" style="font-size:0.75rem; margin-right:5px; color:#059669;"></i> Digital Skills Entry 3</a>
+                    <a href="digital-functional-skills-level-1.html" class="mfs-dropdown-item"><i class="fa-solid fa-award" style="font-size:0.75rem; margin-right:5px; color:#0284c7;"></i> Digital Skills Level 1</a>
+                    <a href="digital-functional-skills-past-papers.html" class="mfs-dropdown-item"><i class="fa-solid fa-file-zipper" style="font-size:0.75rem; margin-right:5px; color:#d97706;"></i> Past Papers &amp; Data Files</a>
+                    <a href="digital-functional-skills-mock-exam.html" class="mfs-dropdown-item"><i class="fa-solid fa-desktop" style="font-size:0.75rem; margin-right:5px; color:#7c3aed;"></i> Online Practice Mock</a>
+                    <a href="digital-functional-skills.html" class="mfs-dropdown-item"><i class="fa-solid fa-layer-group" style="font-size:0.75rem; margin-right:5px; color:#475569;"></i> Digital Skills Hub (E3 &amp; L1)</a>
+                  </div>
+                </div>
+              </div>
+              <!-- Course & Subject Selector Cross-link Footer inside dropdown -->
+              <div class="mfs-revision-dropdown-footer" style="margin-top:12px; padding-top:10px; border-top:1px solid #e2e8f0; display:flex; justify-content:space-between; align-items:center; font-size:0.82rem;">
+                <a href="revise.html" style="font-weight:700; color:var(--accent); text-decoration:none;"><i class="fa-solid fa-layer-group" style="margin-right:4px;"></i> View All Subjects &amp; Levels &rarr;</a>
+                <a href="courses.html" style="font-weight:700; color:#059669; text-decoration:none;"><i class="fa-solid fa-graduation-cap" style="margin-right:4px;"></i> Accredited Online Courses &rarr;</a>
+              </div>
+            </div>
+          </li>
+
+          <!-- 2. ONLINE COURSES -->
+          <li class="mfs-nav-item">
+            <a href="courses.html" class="mfs-nav-link">
+              <i class="fa-solid fa-graduation-cap" style="color:#0284c7; margin-right:5px;"></i> Online Courses
+            </a>
+          </li>
+
+          <!-- 3. PAST PAPERS (DIRECT ACCESS) -->
+          <li class="mfs-nav-item">
+            <a href="functional-skills-past-papers.html" class="mfs-nav-link">
+              <i class="fa-regular fa-file-lines" style="color:#0284c7; margin-right:5px;"></i> Past Papers
+            </a>
+          </li>
+
+          <!-- 4. WORKSHEETS DIRECTORY (CORBETT STYLE DUAL ENGINE) -->
+          <li class="mfs-nav-item">
+            <a href="worksheets.html" class="mfs-nav-link">
+              <i class="fa-solid fa-layer-group" style="color:#0284c7; margin-right:5px;"></i> Worksheets
+            </a>
+          </li>
+
+          <!-- 5. FREE TOOLS (COMPACT DROPDOWN) -->
+          <li class="mfs-nav-item">
+            <a href="tools.html" class="mfs-nav-link">
+              <i class="fa-solid fa-screwdriver-wrench" style="color:#0284c7; margin-right:5px;"></i> Free Tools <i class="fa-solid fa-chevron-down" style="font-size:0.72rem; margin-left:3px;"></i>
+            </a>
+            <div class="mfs-dropdown-menu mfs-dropdown-compact">
+              <a href="tools.html" class="mfs-dropdown-item" style="font-weight:700; color:var(--accent);"><i class="fa-solid fa-layer-group" style="font-size:0.85rem; margin-right:6px;"></i> All Free Tools &amp; Simulators &rarr;</a>
+              <div class="mfs-dropdown-divider" style="margin:4px 0; border-top:1px solid #e2e8f0;"></div>
+              <a href="pass-mark-calculator.html" class="mfs-dropdown-item"><i class="fa-solid fa-calculator" style="color:var(--accent); font-size:0.85rem; margin-right:6px;"></i> Pass Mark Calculator</a>
+              <a href="diagnostic-test.html" class="mfs-dropdown-item"><i class="fa-solid fa-chart-pie" style="color:#059669; font-size:0.85rem; margin-right:6px;"></i> Skills Check</a>
+              <a href="functional-skills-nets.html" class="mfs-dropdown-item"><i class="fa-solid fa-cube" style="color:#0284c7; font-size:0.85rem; margin-right:6px;"></i> 3D Net Folding Tool</a>
+              <a href="video-solution.html" class="mfs-dropdown-item"><i class="fa-brands fa-youtube" style="color:#ef4444; font-size:0.85rem; margin-right:6px;"></i> Masterclass Station</a>
+            </div>
+          </li>
+
+          <!-- 6. REVISION CARDS -->
+          <li class="mfs-nav-item">
+            <a href="revision-cards.html" class="mfs-nav-link mfs-nav-link-amber" style="color:#b45309; font-weight:700;">
+              <i class="fa-solid fa-layer-group" style="color:#b45309; margin-right:5px;"></i> Revision Cards
+            </a>
+          </li>
+
+          <!-- 7. SHOP -->
+          <li class="mfs-nav-item">
+            <a href="shop.html" class="mfs-nav-link mfs-nav-link-amber" style="color:#b45309; font-weight:700;">
+              <i class="fa-solid fa-basket-shopping" style="color:#b45309; margin-right:5px;"></i> Shop
+            </a>
+          </li>
+        </ul>
+      </nav>
+
+      <!-- 8. BOOK EXAM ACTION BUTTON -->
+      <div class="mfs-nav-actions">
+        <a href="exams.html" class="btn-nav-exam">
+          <i class="fa-solid fa-calendar-check"></i> Book Exam
+        </a>
+      </div>
+
+      <!-- MOBILE CONTROLS (TINT + MENU PILL) -->
+      <div class="mfs-mobile-controls" id="mfsMobileControls">
+        <button type="button" class="btn-mobile-tint-toggle" id="mfsMobileTintBtn" title="Change Reading Tint" aria-label="Reading Tint">
+          <i class="fa-solid fa-glasses"></i>
+          <span class="mobile-tint-swatch" id="mfsMobileTintSwatch"></span>
+        </button>
+        <button type="button" class="mfs-menu-pill" id="mfsMobileToggleBtn" title="Open Navigation Menu" aria-label="Toggle Menu">
+          <i class="fa-solid fa-bars"></i>
+          <span>Menu</span>
+        </button>
+      </div>
+    </div>
+    <!-- MOBILE NAVIGATION ENGINE -->
+    <script src="assets/js/mfs-mobile.js?v=20261121v2" defer></script>
+  </header>
+
+  <!-- PROMOTIONAL SALE ACCENT BANNER -->
+  <div class="mfs-promo-banner"><div class="mfs-container mfs-promo-inner"></div></div>
+
+  <!-- HERO SECTION -->
+  <section class="mfs-hero-section courses-hero">
+    <div class="mfs-container mfs-hero-grid">
+      <div class="hero-content">
+        <div class="hero-badge-tag">
+          <i class="fa-solid fa-certificate"></i> 100% Online • Ofqual Regulated • GCSE Grade 4/C Equivalent
+        </div>
+        <h1>Accredited Functional Skills <span>Online Courses</span></h1>
+        <p class="hero-description">
+          Get your GCSE equivalent qualification from home, at your own speed. Master Functional Skills gives you simple online courses in <strong>Maths</strong>, <strong>English</strong>, and <strong>Digital Skills</strong>. Start with a quick skills check, watch clear video lessons, and practice with real exam questions that give you instant feedback.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#courses-catalogue" class="btn-hero-accent"><i class="fa-solid fa-book-open"></i> Browse All Courses</a>
+          <a href="diagnostic-test.html" class="btn-hero-navy"><i class="fa-solid fa-chart-pie"></i> Free Skills Check</a>
+          <a href="exams.html" class="btn-hero-outline"><i class="fa-solid fa-calendar-check"></i> Book Official Exam</a>
+        </div>
+      </div>
+
+      <!-- Right Column: Visual & Trust Badge Card -->
+      <div style="display:flex; flex-direction:column; gap:20px;">
+        <div class="real-photo-card" style="box-shadow:var(--shadow-lg);">
+          <img src="assets/img/student-learning-online.jpg" alt="Learner studying Functional Skills online course" style="height:220px; object-fit:cover;">
+          <div class="real-photo-overlay">
+            <div style="font-size:1.6rem; color:var(--accent);"><i class="fa-solid fa-trophy"></i></div>
+            <div>
+              <strong>94.8% Pass Rate First Time</strong>
+              <span>With personalised study plans &amp; friendly practice tests</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Qualifications & Pathways Overview Card -->
+        <div style="background:#ffffff; border:1px solid var(--border); border-radius:18px; padding:22px; box-shadow:var(--shadow-md);">
+          <div style="display:flex; align-items:center; justify-content:space-between; margin-bottom:14px;">
+            <div style="display:flex; align-items:center; gap:10px;">
+              <div style="width:36px; height:36px; border-radius:10px; background:#eff6ff; color:var(--accent); display:flex; align-items:center; justify-content:center; font-size:1.1rem;">
+                <i class="fa-solid fa-award"></i>
+              </div>
+              <div>
+                <h4 style="margin:0; font-size:1.02rem; font-weight:800; color:var(--navy-dark);">Official GCSE Equivalent</h4>
+                <span style="font-size:0.75rem; color:var(--text-muted); font-weight:600;">Accepted Across the UK</span>
+              </div>
+            </div>
+            <span style="background:#ecfdf5; color:#059669; font-size:0.72rem; font-weight:800; padding:4px 10px; border-radius:999px;">RQF Accredited</span>
+          </div>
+
+          <div style="display:flex; flex-direction:column; gap:8px; font-size:0.82rem; color:var(--text-secondary); font-weight:600;">
+            <div style="display:flex; align-items:center; gap:8px;"><i class="fa-solid fa-check text-success" style="color:#10b981;"></i> Accepted for Nursing, Midwifery &amp; UK Universities</div>
+            <div style="display:flex; align-items:center; gap:8px;"><i class="fa-solid fa-check text-success" style="color:#10b981;"></i> Meets requirements for Apprenticeships and Police recruitment</div>
+            <div style="display:flex; align-items:center; gap:8px;"><i class="fa-solid fa-check text-success" style="color:#10b981;"></i> Full 12-month access with free tutor support whenever you need help</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REPUTABLE AWARDING BODIES ACCREDITATION SECTION -->
+  <section class="awarding-bodies-section" style="background:#ffffff; border-top:1px solid var(--border); border-bottom:1px solid var(--border); padding:38px 0;">
+    <div class="mfs-container">
+      <div style="text-align:center; max-width:760px; margin:0 auto 24px;">
+        <span style="font-size:0.82rem; font-weight:800; text-transform:uppercase; letter-spacing:0.06em; color:var(--accent); display:inline-flex; align-items:center; gap:8px;">
+          <i class="fa-solid fa-building-columns"></i> Official UK Exam Boards
+        </span>
+        <h2 style="font-size:1.55rem; font-weight:800; color:var(--navy-dark); margin:6px 0 4px;">Courses Matched to Real Exam Standards</h2>
+        <p style="font-size:0.9rem; color:var(--text-secondary); margin:0;">
+          Every lesson and practice question is based on official UK exam requirements.
+        </p>
+      </div>
+
+      <!-- 6-Board Logos Grid -->
+      <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(150px, 1fr)); gap:16px; align-items:center;">
+        <div style="background:#f8fafc; border:1px solid #e2e8f0; border-radius:12px; padding:16px 12px; text-align:center; display:flex; align-items:center; justify-content:center; height:80px;">
+          <img src="assets/img/boards/edexcel.png" alt="Pearson Edexcel Logo" style="max-height:44px; max-width:100%; object-fit:contain;">
+        </div>
+        <div style="background:#f8fafc; border:1px solid #e2e8f0; border-radius:12px; padding:16px 12px; text-align:center; display:flex; align-items:center; justify-content:center; height:80px;">
+          <img src="assets/img/boards/city-and-guilds.png" alt="City & Guilds Logo" style="max-height:44px; max-width:100%; object-fit:contain;">
+        </div>
+        <div style="background:#f8fafc; border:1px solid #e2e8f0; border-radius:12px; padding:16px 12px; text-align:center; display:flex; align-items:center; justify-content:center; height:80px;">
+          <img src="assets/img/boards/open-awards.png" alt="Open Awards Logo" style="max-height:44px; max-width:100%; object-fit:contain;">
+        </div>
+        <div style="background:#f8fafc; border:1px solid #e2e8f0; border-radius:12px; padding:16px 12px; text-align:center; display:flex; align-items:center; justify-content:center; height:80px;">
+          <img src="assets/img/boards/ncfe.png" alt="NCFE Logo" style="max-height:44px; max-width:100%; object-fit:contain;">
+        </div>
+        <div style="background:#f8fafc; border:1px solid #e2e8f0; border-radius:12px; padding:16px 12px; text-align:center; display:flex; align-items:center; justify-content:center; height:80px;">
+          <img src="assets/img/boards/tquk.png" alt="TQUK Logo" style="max-height:44px; max-width:100%; object-fit:contain;">
+        </div>
+        <div style="background:#f8fafc; border:1px solid #e2e8f0; border-radius:12px; padding:16px 12px; text-align:center; display:flex; align-items:center; justify-content:center; height:80px;">
+          <img src="assets/img/boards/aqa.png" alt="AQA Logo" style="max-height:44px; max-width:100%; object-fit:contain;">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES STRIP -->
+  <section class="feature-strip-section">
+    <div class="mfs-container">
+      <div class="feature-strip-grid">
+        <div class="feature-strip-item">
+          <div class="feature-strip-icon" style="background:#eff6ff; color:#2563eb;">
+            <i class="fa-solid fa-brain"></i>
+          </div>
+          <div class="feature-strip-text">
+            <h4>Quick Skills Check</h4>
+            <p>Finds out what you already know and builds a study plan just for you.</p>
+          </div>
+        </div>
+
+        <div class="feature-strip-item">
+          <div class="feature-strip-icon" style="background:#ecfdf5; color:#059669;">
+            <i class="fa-solid fa-circle-play"></i>
+          </div>
+          <div class="feature-strip-text">
+            <h4>80+ Video Lessons</h4>
+            <p>Step-by-step videos that explain tricky topics in calm, plain English.</p>
+          </div>
+        </div>
+
+        <div class="feature-strip-item">
+          <div class="feature-strip-icon" style="background:#f5f3ff; color:#7c3aed;">
+            <i class="fa-solid fa-robot"></i>
+          </div>
+          <div class="feature-strip-text">
+            <h4>Instant Practice Marking</h4>
+            <p>Helpful feedback on your practice answers so you learn how to gain extra marks.</p>
+          </div>
+        </div>
+
+        <div class="feature-strip-item">
+          <div class="feature-strip-icon" style="background:#fff7ed; color:#ea580c;">
+            <i class="fa-solid fa-chart-line"></i>
+          </div>
+          <div class="feature-strip-text">
+            <h4>Ready-to-Pass Score</h4>
+            <p>Tracks your practice scores so you know exactly when you are ready to pass.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COURSES CATALOGUE -->
+  <section class="mfs-section" id="courses-catalogue" style="padding: 60px 0;">
+    <div class="mfs-container">
+      <div class="section-head text-center" style="max-width: 760px; margin: 0 auto 30px;">
+        <span class="section-tag" style="background:#e0f2fe; color:#0369a1; font-weight:800;">CHOOSE YOUR COURSE</span>
+        <h2 style="font-size: 2.3rem; color: var(--navy-dark); margin: 12px 0 10px; font-family: var(--font-heading);">
+          Functional Skills Course Packages
+        </h2>
+        <p style="color: var(--text-secondary); font-size: 1.05rem; line-height: 1.6;">
+          Study at your own speed with tutor support, or choose a package that includes your official online exam.
+        </p>
+
+        <!-- Course Category Filter Tabs -->
+        <div class="course-filter-container">
+          <button class="course-filter-btn active" data-filter="all">
+            <i class="fa-solid fa-layer-group"></i> All Courses (6)
+          </button>
+          <button class="course-filter-btn" data-filter="maths">
+            <i class="fa-solid fa-calculator"></i> Maths
+          </button>
+          <button class="course-filter-btn" data-filter="english">
+            <i class="fa-solid fa-pen-nib"></i> English
+          </button>
+          <button class="course-filter-btn" data-filter="bundle">
+            <i class="fa-solid fa-sparkles"></i> Both Together (Save £49)
+          </button>
+          <button class="course-filter-btn" data-filter="foundation">
+            <i class="fa-solid fa-seedling"></i> Entry 3 &amp; Level 1
+          </button>
+          <button class="course-filter-btn" data-filter="digital">
+            <i class="fa-solid fa-laptop-code"></i> Digital Skills
+          </button>
+        </div>
+      </div>
+
+      <!-- COURSE CARDS GRID -->
+      <div class="courses-grid-enhanced">
+
+        <!-- 5. Entry 3 -->
+        <div class="course-card-enhanced" data-category="foundation">
+          <div class="card-hero-banner banner-entry3">
+            <div class="banner-top-row">
+              <span class="banner-level-chip"><i class="fa-solid fa-graduation-cap"></i> Entry 3 • Foundation</span>
+              <span class="banner-tag-badge badge-confidence"><i class="fa-solid fa-heart"></i> Calm &amp; Friendly</span>
+            </div>
+            <div class="banner-center-content">
+              <div class="banner-icon-circle">
+                <i class="fa-solid fa-heart-pulse"></i>
+              </div>
+              <div class="banner-title-area">
+                <span class="banner-category-name">Beginner Confidence</span>
+                <h3 class="banner-course-title">Entry 3 Foundation Courses</h3>
+              </div>
+            </div>
+          </div>
+
+          <div class="card-main-body">
+            <div class="card-meta-bar">
+              <div class="meta-chip"><i class="fa-regular fa-clock"></i> Gentle Pace</div>
+              <div class="meta-chip"><i class="fa-solid fa-layer-group"></i> 20 Simple Lessons</div>
+              <div class="meta-chip"><i class="fa-solid fa-shield"></i> Zero Pressure</div>
+            </div>
+
+            <p class="card-pitch-text">
+              Start from the beginning with simple, step-by-step help. Built for anyone returning to learning who wants a calm, supportive place to build confidence.
+            </p>
+
+            <div class="card-features-section">
+              <div class="features-section-title">What's Included:</div>
+              <ul class="card-checklist">
+                <li><i class="fa-solid fa-circle-check"></i> <span><strong>Reading &amp; Spelling:</strong> Build confidence word by word at your own speed</span></li>
+                <li><i class="fa-solid fa-circle-check"></i> <span><strong>Everyday Numbers:</strong> Times tables, simple sums, and everyday money skills</span></li>
+                <li><i class="fa-solid fa-circle-check"></i> <span><strong>Dyslexia-Friendly Layout:</strong> Clear fonts, calm colours, and large text</span></li>
+                <li><i class="fa-solid fa-circle-check"></i> <span><strong>Untimed Practice:</strong> Try questions as many times as you like with no timer</span></li>
+                <li><i class="fa-solid fa-circle-check"></i> <span><strong>Step Towards Level 1:</strong> Prepares you gently for higher qualifications</span></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="card-bottom-actions">
+            <div class="card-pricing-box">
+              <div class="pricing-primary-row">
+                <div class="price-figure-wrap">
+                  <span class="price-symbol">£</span><span class="price-number">149</span>
+                  <span class="price-tenure">/ 12-Month Access</span>
+                </div>
+                <div class="price-discount-pill">
+                  <span class="strikethrough-was">£199</span>
+                  <span class="savings-amount">Save £50.00</span>
+                </div>
+              </div>
+              <div class="pricing-subtext">
+                <i class="fa-solid fa-circle-info"></i> Friendly tutor support whenever you need help
+              </div>
+            </div>
+
+            <div class="card-buttons-group">
+              <a href="https://wa.me/447564525425?text=Hello,%20I%20would%20like%20to%20enrol%20in%20the%20Entry%203%20Course%20(£149)" target="_blank" rel="noopener" class="btn-card-enrol">
+                <span>Enrol in Entry 3 (£149)</span> <i class="fa-solid fa-arrow-right"></i>
+              </a>
+              <a href="entry-level-3-maths.html" class="btn-card-syllabus">
+                <i class="fa-solid fa-book-open"></i> View Entry 3 Topics
+              </a>
+            </div>
+          </div>
+        </div><!-- 4. Functional Skills Level 1 -->
+        <div class="course-card-enhanced" data-category="foundation">
+          <div class="card-hero-banner banner-level1">
+            <div class="banner-top-row">
+              <span class="banner-level-chip"><i class="fa-solid fa-graduation-cap"></i> Level 1 • GCSE Grades 2–3</span>
+              <span class="banner-tag-badge badge-stepping"><i class="fa-solid fa-stairs"></i> Apprenticeship Step</span>
+            </div>
+            <div class="banner-center-content">
+              <div class="banner-icon-circle">
+                <i class="fa-solid fa-seedling"></i>
+              </div>
+              <div class="banner-title-area">
+                <span class="banner-category-name">Step Towards Level 2</span>
+                <h3 class="banner-course-title">Functional Skills Level 1 Courses</h3>
+              </div>
+            </div>
+          </div>
+
+          <div class="card-main-body">
+            <div class="card-meta-bar">
+              <div class="meta-chip"><i class="fa-regular fa-clock"></i> Maths or English</div>
+              <div class="meta-chip"><i class="fa-solid fa-layer-group"></i> 30 Short Lessons</div>
+              <div class="meta-chip"><i class="fa-solid fa-check"></i> Unlimited Practice</div>
+            </div>
+
+            <p class="card-pitch-text">
+              The ideal starting point to build your confidence before Level 2. Learn everyday fractions, decimals, percentages, and practical writing skills.
+            </p>
+
+            <div class="card-features-section">
+              <div class="features-section-title">What's Included:</div>
+              <ul class="card-checklist">
+                <li><i class="fa-solid fa-circle-check"></i> <span><strong>Quick Skills Check:</strong> Finds out where to start so you don't repeat what you know</span></li>
+                <li><i class="fa-solid fa-circle-check"></i> <span><strong>Everyday Maths:</strong> Clear practice with fractions, percentages, money, and time</span></li>
+                <li><i class="fa-solid fa-circle-check"></i> <span><strong>Everyday Writing:</strong> Simple sentences, punctuation, and clear workplace emails</span></li>
+                <li><i class="fa-solid fa-circle-check"></i> <span><strong>Dyslexia-Friendly Lessons:</strong> Calm, visual explanations that are easy to follow</span></li>
+                <li><i class="fa-solid fa-circle-check"></i> <span><strong>Pathway to Level 2:</strong> Prepares you to move smoothly up to Level 2 when you pass</span></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="card-bottom-actions">
+            <div class="card-pricing-box">
+              <div class="pricing-primary-row">
+                <div class="price-figure-wrap">
+                  <span class="price-symbol">£</span><span class="price-number">199</span>
+                  <span class="price-tenure">/ 12-Month Access</span>
+                </div>
+                <div class="price-discount-pill">
+                  <span class="strikethrough-was">£249</span>
+                  <span class="savings-amount">Save £50.00</span>
+                </div>
+              </div>
+              <div class="pricing-subtext">
+                <i class="fa-solid fa-user-check"></i> Choose Maths or English when you enrol
+              </div>
+            </div>
+
+            <div class="card-buttons-group">
+              <a href="https://wa.me/447564525425?text=Hello,%20I%20would%20like%20to%20enrol%20in%20the%20Functional%20Skills%20Level%201%20Course%20(£199)" target="_blank" rel="noopener" class="btn-card-enrol">
+                <span>Enrol in Level 1 (£199)</span> <i class="fa-solid fa-arrow-right"></i>
+              </a>
+              <a href="course-maths-l1.html" class="btn-card-syllabus">
+                <i class="fa-solid fa-book-open"></i> View L1 Maths Course
+              </a>
+              <a href="course-english-l1.html" class="btn-card-syllabus" style="margin-top:6px;">
+                <i class="fa-solid fa-pen-nib"></i> View L1 English Course
+              </a>
+            </div>
+          </div>
+        </div><!-- 1. Maths L2 Course -->
+        <div class="course-card-enhanced featured" data-category="maths">
+          <div class="card-hero-banner banner-maths">
+            <div class="banner-top-row">
+              <span class="banner-level-chip"><i class="fa-solid fa-graduation-cap"></i> Level 2 • GCSE Grade 4/C</span>
+              <span class="banner-tag-badge badge-popular"><i class="fa-solid fa-fire"></i> Most Popular</span>
+            </div>
+            <div class="banner-center-content">
+              <div class="banner-icon-circle">
+                <i class="fa-solid fa-calculator"></i>
+              </div>
+              <div class="banner-title-area">
+                <span class="banner-category-name">Maths Course</span>
+                <h3 class="banner-course-title">Maths Level 2 Complete Course</h3>
+              </div>
+            </div>
+          </div>
+
+          <div class="card-main-body">
+            <div class="card-meta-bar">
+              <div class="meta-chip"><i class="fa-regular fa-clock"></i> Learn At Your Own Pace</div>
+              <div class="meta-chip"><i class="fa-solid fa-layer-group"></i> 44 Short Lessons</div>
+              <div class="meta-chip"><i class="fa-solid fa-robot"></i> 10 Practice Exams</div>
+            </div>
+
+            <p class="card-pitch-text">
+              Everything you need to pass your Level 2 Maths (equal to a GCSE Grade 4 or C). Perfect for nursing, university, apprenticeships, and jobs.
+            </p>
+
+            <div class="card-features-section">
+              <div class="features-section-title">What's Included:</div>
+              <ul class="card-checklist">
+                <li><i class="fa-solid fa-circle-check"></i> <span><strong>Quick Skills Check:</strong> Finds out what you know and what to practice</span></li>
+                <li><i class="fa-solid fa-circle-check"></i> <span><strong>44 Video Lessons:</strong> Simple step-by-step videos covering numbers, fractions, shapes, and data</span></li>
+                <li><i class="fa-solid fa-circle-check"></i> <span><strong>500+ Practice Questions:</strong> Clear worked examples showing you how to get full marks</span></li>
+                <li><i class="fa-solid fa-circle-check"></i> <span><strong>10 Practice Mock Exams:</strong> Marked instantly so you can see your score and when you're ready</span></li>
+                <li><i class="fa-solid fa-circle-check"></i> <span><strong>Non-Calculator Tips:</strong> Simple tricks to solve calculations quickly without a calculator</span></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="card-bottom-actions">
+            <div class="card-pricing-box">
+              <div class="pricing-primary-row">
+                <div class="price-figure-wrap">
+                  <span class="price-symbol">£</span><span class="price-number">199</span>
+                  <span class="price-tenure">/ 12-Month Access</span>
+                </div>
+                <div class="price-discount-pill">
+                  <span class="strikethrough-was">£249</span>
+                  <span class="savings-amount">Save £50.00</span>
+                </div>
+              </div>
+              <div class="pricing-subtext">
+                <i class="fa-solid fa-shield-halved"></i> Free exam resit included if you choose the exam bundle
+              </div>
+            </div>
+
+            <div class="card-buttons-group">
+              <a href="https://wa.me/447564525425?text=Hello,%20I%20would%20like%20to%20enrol%20in%20the%20Maths%20Level%202%20Online%20Course%20(£199)" target="_blank" rel="noopener" class="btn-card-enrol featured-accent-btn">
+                <span>Enrol in Maths L2 (£199)</span> <i class="fa-solid fa-arrow-right"></i>
+              </a>
+              <a href="course-maths-l2.html" class="btn-card-syllabus">
+                <i class="fa-solid fa-book-open"></i> View Full Course Topics
+              </a>
+            </div>
+          </div>
+        </div><!-- 2. English L2 Course -->
+        <div class="course-card-enhanced featured" data-category="english">
+          <div class="card-hero-banner banner-english">
+            <div class="banner-top-row">
+              <span class="banner-level-chip"><i class="fa-solid fa-graduation-cap"></i> Level 2 • GCSE Grade 4/C</span>
+              <span class="banner-tag-badge badge-nursing"><i class="fa-solid fa-user-doctor"></i> Popular for Nursing</span>
+            </div>
+            <div class="banner-center-content">
+              <div class="banner-icon-circle">
+                <i class="fa-solid fa-pen-nib"></i>
+              </div>
+              <div class="banner-title-area">
+                <span class="banner-category-name">English Course</span>
+                <h3 class="banner-course-title">English Level 2 Complete Course</h3>
+              </div>
+            </div>
+          </div>
+
+          <div class="card-main-body">
+            <div class="card-meta-bar">
+              <div class="meta-chip"><i class="fa-regular fa-clock"></i> Reading, Writing &amp; Speaking</div>
+              <div class="meta-chip"><i class="fa-solid fa-layer-group"></i> 25 Short Lessons</div>
+              <div class="meta-chip"><i class="fa-solid fa-pen-fancy"></i> Spelling &amp; Grammar Help</div>
+            </div>
+
+            <p class="card-pitch-text">
+              Pass all 3 parts of your Level 2 English: Reading, Writing, and Speaking &amp; Listening. Includes helpful writing examples and instant feedback on your practice work.
+            </p>
+
+            <div class="card-features-section">
+              <div class="features-section-title">What's Included:</div>
+              <ul class="card-checklist">
+                <li><i class="fa-solid fa-circle-check"></i> <span><strong>Initial Skills Check:</strong> See where your reading, spelling, and grammar stand</span></li>
+                <li><i class="fa-solid fa-circle-check"></i> <span><strong>All 3 Exam Parts Covered:</strong> Step-by-step help for Reading, Writing, and Speaking &amp; Listening</span></li>
+                <li><i class="fa-solid fa-circle-check"></i> <span><strong>All 11 Writing Types:</strong> Easy templates for letters, emails, articles, reports, and leaflets</span></li>
+                <li><i class="fa-solid fa-circle-check"></i> <span><strong>Clear Writing Models:</strong> Learn how to fix simple punctuation and spelling mistakes</span></li>
+                <li><i class="fa-solid fa-circle-check"></i> <span><strong>Instant Writing Feedback:</strong> Shows you how examiners mark and where you can gain marks</span></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="card-bottom-actions">
+            <div class="card-pricing-box">
+              <div class="pricing-primary-row">
+                <div class="price-figure-wrap">
+                  <span class="price-symbol">£</span><span class="price-number">199</span>
+                  <span class="price-tenure">/ 12-Month Access</span>
+                </div>
+                <div class="price-discount-pill">
+                  <span class="strikethrough-was">£249</span>
+                  <span class="savings-amount">Save £50.00</span>
+                </div>
+              </div>
+              <div class="pricing-subtext">
+                <i class="fa-solid fa-shield-halved"></i> Free exam resit included if you choose the exam bundle
+              </div>
+            </div>
+
+            <div class="card-buttons-group">
+              <a href="https://wa.me/447564525425?text=Hello,%20I%20would%20like%20to%20enrol%20in%20the%20English%20Level%202%20Online%20Course%20(£199)" target="_blank" rel="noopener" class="btn-card-enrol" style="background:#7c3aed;">
+                <span>Enrol in English L2 (£199)</span> <i class="fa-solid fa-arrow-right"></i>
+              </a>
+              <a href="course-english-l2.html" class="btn-card-syllabus">
+                <i class="fa-solid fa-book-open"></i> View Full Course Topics
+              </a>
+            </div>
+          </div>
+        </div><!-- 3. Dual Maths & English Bundle -->
+        <div class="course-card-enhanced" data-category="bundle">
+          <div class="card-hero-banner banner-bundle">
+            <div class="banner-top-row">
+              <span class="banner-level-chip"><i class="fa-solid fa-graduation-cap"></i> Two Qualifications • 2x GCSE Grade 4/C</span>
+              <span class="banner-tag-badge badge-bundle"><i class="fa-solid fa-tags"></i> Best Value • Save £49</span>
+            </div>
+            <div class="banner-center-content">
+              <div class="banner-icon-circle">
+                <i class="fa-solid fa-sparkles"></i>
+              </div>
+              <div class="banner-title-area">
+                <span class="banner-category-name">Both Subjects Together</span>
+                <h3 class="banner-course-title">Maths &amp; English L2 Dual Course</h3>
+              </div>
+            </div>
+          </div>
+
+          <div class="card-main-body">
+            <div class="card-meta-bar">
+              <div class="meta-chip"><i class="fa-regular fa-clock"></i> Maths + English</div>
+              <div class="meta-chip"><i class="fa-solid fa-layer-group"></i> 64 Short Lessons</div>
+              <div class="meta-chip"><i class="fa-solid fa-robot"></i> 20 Practice Exams</div>
+            </div>
+
+            <p class="card-pitch-text">
+              Pass both Maths and English together and save £49. Get full 12-month access to both courses, tutor support, and practice mock exams.
+            </p>
+
+            <div class="card-features-section">
+              <div class="features-section-title">What's Included:</div>
+              <ul class="card-checklist">
+                <li><i class="fa-solid fa-circle-check"></i> <span><strong>Full Access to Both Courses:</strong> Everything included for Maths L2 and English L2</span></li>
+                <li><i class="fa-solid fa-circle-check"></i> <span><strong>Flexible Study Plans:</strong> Study at your own pace around work and family life</span></li>
+                <li><i class="fa-solid fa-circle-check"></i> <span><strong>80+ Video Lessons:</strong> Friendly, easy-to-follow videos covering every exam topic</span></li>
+                <li><i class="fa-solid fa-circle-check"></i> <span><strong>20 Practice Mock Exams:</strong> Practice with real exam-style questions marked instantly</span></li>
+                <li><i class="fa-solid fa-circle-check"></i> <span><strong>Free Revision Flashcards:</strong> Physical flashcard revision pack delivered to your door</span></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="card-bottom-actions">
+            <div class="card-pricing-box">
+              <div class="pricing-primary-row">
+                <div class="price-figure-wrap">
+                  <span class="price-symbol">£</span><span class="price-number">349</span>
+                  <span class="price-tenure">/ 12-Month Access for Both</span>
+                </div>
+                <div class="price-discount-pill">
+                  <span class="strikethrough-was">£398</span>
+                  <span class="savings-amount">Save £49.00</span>
+                </div>
+              </div>
+              <div class="pricing-subtext">
+                <i class="fa-solid fa-check-double"></i> Meets university and job entry requirements for both subjects
+              </div>
+            </div>
+
+            <div class="card-buttons-group">
+              <a href="https://wa.me/447564525425?text=Hello,%20I%20would%20like%20to%20enrol%20in%20the%20Dual%20Maths%20and%20English%20Level%202%20Course%20(£349)" target="_blank" rel="noopener" class="btn-card-enrol" style="background:#0284c7;">
+                <span>Enrol in Both Subjects (£349)</span> <i class="fa-solid fa-arrow-right"></i>
+              </a>
+              <a href="https://wa.me/447564525425?text=Hello,%20I%20would%20like%20to%20ask%20a%20question%20about%20the%20Dual%20Course" target="_blank" rel="noopener" class="btn-card-syllabus">
+                <i class="fa-solid fa-comments"></i> Chat with a Friendly Tutor
+              </a>
+            </div>
+          </div>
+        </div><!-- 6. Digital Skills (Level 1) -->
+        <div class="course-card-enhanced" data-category="digital">
+          <div class="card-hero-banner banner-digital">
+            <div class="banner-top-row">
+              <span class="banner-level-chip"><i class="fa-solid fa-laptop"></i> Level 1 • Computer Skills</span>
+              <span class="banner-tag-badge badge-digital"><i class="fa-solid fa-bolt"></i> 2-Week Fast Track</span>
+            </div>
+            <div class="banner-center-content">
+              <div class="banner-icon-circle">
+                <i class="fa-solid fa-laptop-code"></i>
+              </div>
+              <div class="banner-title-area">
+                <span class="banner-category-name">Everyday Computer Skills</span>
+                <h3 class="banner-course-title">Digital Skills (Level 1)</h3>
+              </div>
+            </div>
+          </div>
+
+          <div class="card-main-body">
+            <div class="card-meta-bar">
+              <div class="meta-chip"><i class="fa-regular fa-clock"></i> 2-Week Course</div>
+              <div class="meta-chip"><i class="fa-solid fa-layer-group"></i> 15 Short Lessons</div>
+              <div class="meta-chip"><i class="fa-solid fa-desktop"></i> Real Exam Practice</div>
+            </div>
+
+            <p class="card-pitch-text">
+              Learn the essential computer skills needed for everyday jobs and modern life. Covers emails, files, basic spreadsheets, and staying safe online.
+            </p>
+
+            <div class="card-features-section">
+              <div class="features-section-title">What's Included:</div>
+              <ul class="card-checklist">
+                <li><i class="fa-solid fa-circle-check"></i> <span><strong>Files &amp; Folders:</strong> Saving work, organising folders, and using cloud storage</span></li>
+                <li><i class="fa-solid fa-circle-check"></i> <span><strong>Everyday Programs:</strong> Writing documents, simple spreadsheets, and presentation slides</span></li>
+                <li><i class="fa-solid fa-circle-check"></i> <span><strong>Staying Safe Online:</strong> Spotting scam emails and protecting your passwords</span></li>
+                <li><i class="fa-solid fa-circle-check"></i> <span><strong>Workplace Communication:</strong> Writing professional emails and using video calls</span></li>
+                <li><i class="fa-solid fa-circle-check"></i> <span><strong>Exam Practice Simulator:</strong> Practice in a screen that looks just like the real exam</span></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="card-bottom-actions">
+            <div class="card-pricing-box">
+              <div class="pricing-primary-row">
+                <div class="price-figure-wrap">
+                  <span class="price-symbol">£</span><span class="price-number">99</span>
+                  <span class="price-tenure">/ 12-Month Access</span>
+                </div>
+                <div class="price-discount-pill">
+                  <span class="strikethrough-was">£124</span>
+                  <span class="savings-amount">Save £25.00</span>
+                </div>
+              </div>
+              <div class="pricing-subtext">
+                <i class="fa-solid fa-award"></i> Official UK qualification recognized by employers
+              </div>
+            </div>
+
+            <div class="card-buttons-group">
+              <a href="https://wa.me/447564525425?text=Hello,%20I%20would%20like%20to%20enrol%20in%20the%20Digital%20Functional%20Skills%20Level%201%20Course%20(£99)" target="_blank" rel="noopener" class="btn-card-enrol" style="background:#0891b2;">
+                <span>Enrol in Digital Skills (£99)</span> <i class="fa-solid fa-arrow-right"></i>
+              </a>
+              <a href="digital-functional-skills.html" class="btn-card-syllabus">
+                <i class="fa-solid fa-book-open"></i> Explore Digital Skills Hub
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 4-STEP MASTER FUNCTIONAL SKILLS METHOD -->
+  <section class="pathway-section">
+    <div class="mfs-container">
+      <div style="text-align:center; max-width:760px; margin:0 auto;">
+        <span style="color:var(--accent); font-weight:800; font-size:0.85rem; text-transform:uppercase; letter-spacing:0.06em;">Our Proven System</span>
+        <h2 style="font-size:2.2rem; color:var(--navy-dark); margin:8px 0 12px; font-family:var(--font-heading);">
+          How the Online Course Works Step-by-Step
+        </h2>
+        <p style="color:var(--text-secondary); font-size:1rem; line-height:1.6;">
+          A simple, stress-free way to learn that takes away exam worry and helps you pass first time.
+        </p>
+      </div>
+
+      <div class="pathway-grid-4">
+        <!-- Step 1 -->
+        <div class="pathway-card">
+          <div class="pathway-step-num">1</div>
+          <h3>Quick 20-Minute Skills Check</h3>
+          <p>
+            A short check that finds out what you already know, so you only study the topics you actually need to practice.
+          </p>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="pathway-card">
+          <div class="pathway-step-num">2</div>
+          <h3>Your Personal Study Plan</h3>
+          <p>
+            Get a simple checklist showing you exactly which short lessons to watch each week, keeping you organized and on track.
+          </p>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="pathway-card">
+          <div class="pathway-step-num">3</div>
+          <h3>Short Video Lessons &amp; Practice</h3>
+          <p>
+            Watch clear 5-to-10 minute videos that explain things simply, then try practice questions with step-by-step model answers.
+          </p>
+        </div>
+
+        <!-- Step 4 -->
+        <div class="pathway-card">
+          <div class="pathway-step-num">4</div>
+          <h3>Practice Exams &amp; Passing</h3>
+          <p>
+            Take realistic practice exams that mark your work right away. Once your score is high, book your real exam and pass with confidence!
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SYLLABUS & MODULE PREVIEWS ACCORDION -->
+  <section class="syllabus-preview-section">
+    <div class="mfs-container">
+      <div style="text-align:center; max-width:760px; margin:0 auto 10px;">
+        <span style="color:var(--accent); font-weight:800; font-size:0.85rem; text-transform:uppercase; letter-spacing:0.06em;">Comprehensive Curriculum</span>
+        <h2 style="font-size:2.2rem; color:var(--navy-dark); margin:8px 0 12px; font-family:var(--font-heading);">
+          Explore Course Syllabuses
+        </h2>
+        <p style="color:var(--text-secondary); font-size:1rem; line-height:1.6;">
+          Inspect the full topic coverage across our Maths, English, and Digital qualifications.
+        </p>
+      </div>
+
+      <div class="syllabus-accordion-wrap">
+
+        <!-- Maths Syllabus -->
+        <div class="syllabus-item">
+          <div class="syllabus-header" onclick="toggleSyllabus(this)">
+            <div class="syllabus-title-wrap">
+              <div class="syllabus-icon-badge" style="background:#eff6ff; color:#2563eb;">
+                <i class="fa-solid fa-calculator"></i>
+              </div>
+              <div>
+                <h4>Maths Level 2: Complete 44-Topic Curriculum</h4>
+                <span style="font-size:0.82rem; color:var(--text-muted);">Number Systems • Measures, Shape &amp; Space • Data &amp; Statistics</span>
+              </div>
+            </div>
+            <i class="fa-solid fa-chevron-down chevron-indicator"></i>
+          </div>
+          <div class="syllabus-body show">
+            <div style="margin-bottom:14px;">
+              <strong style="color:var(--navy-dark); font-size:0.92rem;"><i class="fa-solid fa-circle-dot" style="color:var(--accent); font-size:0.75rem;"></i> Standard 1: Using Numbers &amp; The Number System (14 Topics)</strong>
+            </div>
+            <ul class="syllabus-topic-list" style="margin-bottom:20px;">
+              <li><i class="fa-solid fa-check"></i> Positive and negative numbers in context</li>
+              <li><i class="fa-solid fa-check"></i> Fractions of amounts, addition &amp; mixed numbers</li>
+              <li><i class="fa-solid fa-check"></i> Percentages, percentage change &amp; reverse percentages</li>
+              <li><i class="fa-solid fa-check"></i> Ratio sharing and direct/inverse proportion</li>
+              <li><i class="fa-solid fa-check"></i> Compound interest, AER loans &amp; personal finance</li>
+              <li><i class="fa-solid fa-check"></i> Estimation, rounding &amp; order of operations (BIDMAS)</li>
+            </ul>
+
+            <div style="margin-bottom:14px;">
+              <strong style="color:var(--navy-dark); font-size:0.92rem;"><i class="fa-solid fa-circle-dot" style="color:#059669; font-size:0.75rem;"></i> Standard 2: Measures, Shape &amp; Space (15 Topics)</strong>
+            </div>
+            <ul class="syllabus-topic-list" style="margin-bottom:20px;">
+              <li><i class="fa-solid fa-check"></i> Perimeter, circumference &amp; compound 2D area</li>
+              <li><i class="fa-solid fa-check"></i> Volume and surface area of prisms and cylinders</li>
+              <li><i class="fa-solid fa-check"></i> Scale drawings, floor plans &amp; 3-figure bearings</li>
+              <li><i class="fa-solid fa-check"></i> Metric and imperial unit conversions</li>
+              <li><i class="fa-solid fa-check"></i> Compound measures: Speed, density &amp; pressure</li>
+            </ul>
+
+            <div style="margin-bottom:14px;">
+              <strong style="color:var(--navy-dark); font-size:0.92rem;"><i class="fa-solid fa-circle-dot" style="color:#d97706; font-size:0.75rem;"></i> Standard 3: Handling Information &amp; Data (10 Topics)</strong>
+            </div>
+            <ul class="syllabus-topic-list">
+              <li><i class="fa-solid fa-check"></i> Mean, median, mode and range comparisons</li>
+              <li><i class="fa-solid fa-check"></i> Estimated mean from grouped frequency tables</li>
+              <li><i class="fa-solid fa-check"></i> Scatter graphs, correlation &amp; lines of best fit</li>
+              <li><i class="fa-solid fa-check"></i> Probability outcomes, sample space &amp; tree diagrams</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- English Syllabus -->
+        <div class="syllabus-item">
+          <div class="syllabus-header" onclick="toggleSyllabus(this)">
+            <div class="syllabus-title-wrap">
+              <div class="syllabus-icon-badge" style="background:#f5f3ff; color:#7c3aed;">
+                <i class="fa-solid fa-pen-nib"></i>
+              </div>
+              <div>
+                <h4>English Level 2: Reading, Writing &amp; SLC</h4>
+                <span style="font-size:0.82rem; color:var(--text-muted);">Textual Comparison • 11 Workplace Writing Formats • Speaking &amp; Listening</span>
+              </div>
+            </div>
+            <i class="fa-solid fa-chevron-down chevron-indicator"></i>
+          </div>
+          <div class="syllabus-body">
+            <div style="margin-bottom:14px;">
+              <strong style="color:var(--navy-dark); font-size:0.92rem;"><i class="fa-solid fa-circle-dot" style="color:#7c3aed; font-size:0.75rem;"></i> Component 1: Reading Comprehension (12 Topics)</strong>
+            </div>
+            <ul class="syllabus-topic-list" style="margin-bottom:20px;">
+              <li><i class="fa-solid fa-check"></i> Identifying implicit meaning, bias, tone and style</li>
+              <li><i class="fa-solid fa-check"></i> Multi-text comparison (pulling points together from Text A, B &amp; C)</li>
+              <li><i class="fa-solid fa-check"></i> Organisational features (headings, subheadings, bullet points)</li>
+              <li><i class="fa-solid fa-check"></i> Language devices (rhetorical questions, rule of three, metaphors)</li>
+            </ul>
+
+            <div style="margin-bottom:14px;">
+              <strong style="color:var(--navy-dark); font-size:0.92rem;"><i class="fa-solid fa-circle-dot" style="color:#7c3aed; font-size:0.75rem;"></i> Component 2: Writing Composition &amp; SPaG (11 Formats)</strong>
+            </div>
+            <ul class="syllabus-topic-list" style="margin-bottom:20px;">
+              <li><i class="fa-solid fa-check"></i> Formal letters, professional workplace emails, and incident reports</li>
+              <li><i class="fa-solid fa-check"></i> Articles, informational leaflets, speeches, and persuasive reviews</li>
+              <li><i class="fa-solid fa-check"></i> SPaG mastery: Colons, semicolons, apostrophes &amp; sentence variation</li>
+              <li><i class="fa-solid fa-check"></i> Proofreading tips to avoid losing easy marks on spelling and punctuation</li>
+            </ul>
+
+            <div style="margin-bottom:14px;">
+              <strong style="color:var(--navy-dark); font-size:0.92rem;"><i class="fa-solid fa-circle-dot" style="color:#7c3aed; font-size:0.75rem;"></i> Component 3: Speaking, Listening &amp; Communicating (SLC)</strong>
+            </div>
+            <ul class="syllabus-topic-list">
+              <li><i class="fa-solid fa-check"></i> Formal presentation preparation with visual slides &amp; handouts</li>
+              <li><i class="fa-solid fa-check"></i> Group discussions, asking clarifying questions &amp; active listening</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Digital Skills Syllabus -->
+        <div class="syllabus-item">
+          <div class="syllabus-header" onclick="toggleSyllabus(this)">
+            <div class="syllabus-title-wrap">
+              <div class="syllabus-icon-badge" style="background:#ecfeff; color:#0891b2;">
+                <i class="fa-solid fa-laptop-code"></i>
+              </div>
+              <div>
+                <h4>Digital Skills Level 1: 5 Core Standards</h4>
+                <span style="font-size:0.82rem; color:var(--text-muted);">Devices &amp; Files • Digital Content • Communication • Safety &amp; Problem Solving</span>
+              </div>
+            </div>
+            <i class="fa-solid fa-chevron-down chevron-indicator"></i>
+          </div>
+          <div class="syllabus-body">
+            <ul class="syllabus-topic-list">
+              <li><i class="fa-solid fa-check"></i> <strong>Using Devices &amp; Handling Information:</strong> File management, folders, searching and downloading files safely.</li>
+              <li><i class="fa-solid fa-check"></i> <strong>Creating &amp; Editing:</strong> Word processing layouts, spreadsheet formulas (SUM, AVERAGE), and slide decks.</li>
+              <li><i class="fa-solid fa-check"></i> <strong>Communicating:</strong> Workplace emails, attachments, calendar invites, and video meeting etiquette.</li>
+              <li><i class="fa-solid fa-check"></i> <strong>Transacting:</strong> Online shopping, secure account logins, two-factor authentication, and digital forms.</li>
+              <li><i class="fa-solid fa-check"></i> <strong>Being Safe &amp; Responsible Online:</strong> Phishing detection, strong passwords, data privacy, and digital well-being.</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- COURSE COMPARISON MATRIX -->
+  <section class="comparison-section">
+    <div class="mfs-container">
+      <div style="text-align:center; max-width:760px; margin:0 auto;">
+        <span style="color:var(--accent); font-weight:800; font-size:0.85rem; text-transform:uppercase; letter-spacing:0.06em;">Clear Guidance</span>
+        <h2 style="font-size:2.2rem; color:var(--navy-dark); margin:8px 0 12px; font-family:var(--font-heading);">
+          Compare Qualification Levels
+        </h2>
+        <p style="color:var(--text-secondary); font-size:1rem; line-height:1.6;">
+          Not sure which level matches your goals? Review the comparison below or take our free Skills Check.
+        </p>
+      </div>
+
+      <div class="comparison-table-container">
+        <table class="course-compare-table table-stack-mobile">
+          <thead>
+            <tr>
+              <th>Feature</th>
+              <th>Entry 3</th>
+              <th>Level 1</th>
+              <th style="background:#eff6ff; color:#1d4ed8;">Level 2 (Most Popular)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td data-label="Feature"><strong>GCSE Comparison</strong></td>
+              <td data-label="Entry 3">Beginner (step before GCSE)</td>
+              <td data-label="Level 1">GCSE Grades 2–3 (Grades E–D)</td>
+              <td data-label="Level 2 (Most Popular)" style="background:#f8fafc; font-weight:700; color:var(--navy-dark);">GCSE Grade 4 / C Equivalent (Pass)</td>
+            </tr>
+            <tr>
+              <td data-label="Feature"><strong>Who is it for?</strong></td>
+              <td data-label="Entry 3">Learners returning to study who want to build basic confidence in numbers and reading</td>
+              <td data-label="Level 1">Apprentices and learners wanting to build confidence before taking Level 2</td>
+              <td data-label="Level 2 (Most Popular)" style="background:#f8fafc; font-weight:700; color:#059669;">Anyone needing a GCSE Grade 4/C for University, Nursing, Teaching, Police, or Jobs</td>
+            </tr>
+            <tr>
+              <td data-label="Feature"><strong>How long does it take?</strong></td>
+              <td data-label="Entry 3">2 to 6 weeks at your own pace</td>
+              <td data-label="Level 1">3 to 8 weeks at your own pace</td>
+              <td data-label="Level 2 (Most Popular)" style="background:#f8fafc;">4 to 12 weeks at your own pace (or faster if you have an urgent deadline)</td>
+            </tr>
+            <tr>
+              <td data-label="Feature"><strong>Exam Format</strong></td>
+              <td data-label="Entry 3">Untimed paper or flexible assessment</td>
+              <td data-label="Level 1">Online exam from home (Non-calculator &amp; calculator)</td>
+              <td data-label="Level 2 (Most Popular)" style="background:#f8fafc;">Online exam from home with an online invigilator</td>
+            </tr>
+            <tr>
+              <td data-label="Feature"><strong>Practice Test Marking</strong></td>
+              <td data-label="Entry 3"><i class="fa-solid fa-check text-success" style="color:#10b981;"></i> Instant feedback</td>
+              <td data-label="Level 1"><i class="fa-solid fa-check text-success" style="color:#10b981;"></i> Instant feedback</td>
+              <td data-label="Level 2 (Most Popular)" style="background:#f8fafc;"><i class="fa-solid fa-check text-success" style="color:#10b981;"></i> Instant step-by-step marking &amp; score tracker</td>
+            </tr>
+            <tr>
+              <td data-label="Feature"><strong>Free Resit Guarantee</strong></td>
+              <td data-label="Entry 3">Available with exam package</td>
+              <td data-label="Level 1">Available with exam package</td>
+              <td data-label="Level 2 (Most Popular)" style="background:#f8fafc;"><i class="fa-solid fa-shield" style="color:#10b981;"></i> Included with Premium Exam Bundle</td>
+            </tr>
+            <tr>
+              <td data-label="Feature"><strong>Action</strong></td>
+              <td data-label="Entry 3"><a href="#courses-catalogue" class="compare-level-pill" style="background:#fed7aa; color:#9a3412;">Enrol in Entry 3</a></td>
+              <td data-label="Level 1"><a href="#courses-catalogue" class="compare-level-pill" style="background:#bbf7d0; color:#166534;">Enrol in Level 1</a></td>
+              <td data-label="Level 2 (Most Popular)" style="background:#f8fafc;"><a href="#courses-catalogue" class="compare-level-pill" style="background:#2563eb; color:#ffffff;">Enrol in Level 2 &rarr;</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS / LEARNER REVIEWS -->
+  <section style="padding:64px 0; background:#ffffff; border-top:1px solid var(--border);">
+    <div class="mfs-container">
+      <div style="text-align:center; max-width:760px; margin:0 auto 36px;">
+        <span style="color:var(--accent); font-weight:800; font-size:0.85rem; text-transform:uppercase; letter-spacing:0.06em;">Success Stories</span>
+        <h2 style="font-size:2.2rem; color:var(--navy-dark); margin:8px 0 12px; font-family:var(--font-heading);">
+          Real Learners, Real GCSE Equivalent Passes
+        </h2>
+        <p style="color:var(--text-secondary); font-size:1rem; line-height:1.6;">
+          See how our online courses helped learners achieve their qualifications and progress into university, healthcare, and higher apprenticeships.
+        </p>
+      </div>
+
+      <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(300px, 1fr)); gap:24px;">
+        <!-- Review 1 -->
+        <div style="background:#fcfbf7; border:1px solid var(--border); border-radius:16px; padding:24px; box-shadow:var(--shadow-sm);">
+          <div class="star-rating" style="margin-bottom:12px; font-size:0.95rem;">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <p style="font-size:0.92rem; color:var(--text-secondary); line-height:1.6; margin-bottom:16px; font-style:italic;">
+            "I needed Maths Level 2 to start my Nursing degree in September. After being out of school for 14 years, I was terrified of numbers. The video lessons broke down fractions, ratios, and formulas step-by-step. Passed my exam first time with 82%!"
+          </p>
+          <div style="display:flex; align-items:center; gap:12px;">
+            <div style="width:40px; height:40px; border-radius:50%; background:#eff6ff; color:#2563eb; display:flex; align-items:center; justify-content:center; font-weight:800; font-size:0.95rem;">
+              SC
+            </div>
+            <div>
+              <div style="font-weight:700; color:var(--navy-dark); font-size:0.92rem;">Sarah C.</div>
+              <div style="font-size:0.78rem; color:#059669; font-weight:600;"><i class="fa-solid fa-circle-check"></i> Passed Maths Level 2 • Now at University of Hertfordshire</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Review 2 -->
+        <div style="background:#fcfbf7; border:1px solid var(--border); border-radius:16px; padding:24px; box-shadow:var(--shadow-sm);">
+          <div class="star-rating" style="margin-bottom:12px; font-size:0.95rem;">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <p style="font-size:0.92rem; color:var(--text-secondary); line-height:1.6; margin-bottom:16px; font-style:italic;">
+            "The AI mock marking on the English course is unmatched. It showed me exactly where I lost marks on punctuation and organisational features in my articles. Completed the dual bundle in 6 weeks and sat both exams online from my dining room table."
+          </p>
+          <div style="display:flex; align-items:center; gap:12px;">
+            <div style="width:40px; height:40px; border-radius:50%; background:#f5f3ff; color:#7c3aed; display:flex; align-items:center; justify-content:center; font-weight:800; font-size:0.95rem;">
+              MD
+            </div>
+            <div>
+              <div style="font-weight:700; color:var(--navy-dark); font-size:0.92rem;">Marcus D.</div>
+              <div style="font-size:0.78rem; color:#059669; font-weight:600;"><i class="fa-solid fa-circle-check"></i> Passed Dual Maths &amp; English L2 • Senior Healthcare Assistant</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Review 3 -->
+        <div style="background:#fcfbf7; border:1px solid var(--border); border-radius:16px; padding:24px; box-shadow:var(--shadow-sm);">
+          <div class="star-rating" style="margin-bottom:12px; font-size:0.95rem;">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <p style="font-size:0.92rem; color:var(--text-secondary); line-height:1.6; margin-bottom:16px; font-style:italic;">
+            "My apprenticeship gateway was blocked until I passed Level 2 Maths. Master Functional Skills gave me a clear, daily plan that fit around my 40-hour work week. The mock papers were identical in format to the real Pearson Edexcel exam."
+          </p>
+          <div style="display:flex; align-items:center; gap:12px;">
+            <div style="width:40px; height:40px; border-radius:50%; background:#ecfdf5; color:#059669; display:flex; align-items:center; justify-content:center; font-weight:800; font-size:0.95rem;">
+              JR
+            </div>
+            <div>
+              <div style="font-weight:700; color:var(--navy-dark); font-size:0.92rem;">James R.</div>
+              <div style="font-size:0.78rem; color:#059669; font-weight:600;"><i class="fa-solid fa-circle-check"></i> Passed Maths Level 2 • Completed Electrical Engineering Apprenticeship</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FREQUENTLY ASKED QUESTIONS SECTION -->
+  <section class="faq-section" id="faqs">
+    <div class="mfs-container">
+      <div style="text-align:center; max-width:760px; margin:0 auto;">
+        <span style="color:var(--accent); font-weight:800; font-size:0.85rem; text-transform:uppercase; letter-spacing:0.06em;">Got Questions?</span>
+        <h2 style="font-size:2.2rem; color:var(--navy-dark); margin:8px 0 12px; font-family:var(--font-heading);">
+          Frequently Asked Questions
+        </h2>
+        <p style="color:var(--text-secondary); font-size:1rem; line-height:1.6;">
+          Everything you need to know about our accredited Functional Skills online courses.
+        </p>
+      </div>
+
+      <div class="faq-accordion-wrap">
+
+        <div class="faq-item-enhanced">
+          <button class="faq-question-btn" onclick="toggleFaq(this)">
+            <span>Are these Functional Skills qualifications officially recognized?</span>
+            <i class="fa-solid fa-chevron-down"></i>
+          </button>
+          <div class="faq-answer-pane">
+            Yes, 100%. All qualifications are regulated by Ofqual, the UK government exams regulator. Level 2 is officially recognized across the UK by universities, healthcare employers, colleges, employers, and apprenticeships as equal to a GCSE Grade 4 or C.
+          </div>
+        </div>
+
+        <div class="faq-item-enhanced">
+          <button class="faq-question-btn" onclick="toggleFaq(this)">
+            <span>How long does the course take to complete?</span>
+            <i class="fa-solid fa-chevron-down"></i>
+          </button>
+          <div class="faq-answer-pane">
+            You can study at whatever pace works for you. Most learners finish in 4 to 8 weeks by doing a few hours a week. If you need your qualification urgently for a job or university place, you can finish faster in 2 to 3 weeks. You also get full 12-month access, so there is never any rush.
+          </div>
+        </div>
+
+        <div class="faq-item-enhanced">
+          <button class="faq-question-btn" onclick="toggleFaq(this)">
+            <span>Can I sit the official exam online from home?</span>
+            <i class="fa-solid fa-chevron-down"></i>
+          </button>
+          <div class="faq-answer-pane">
+            Yes! You can sit your official exam from home on your computer. An online exam invigilator will guide you through the process. All you need is a computer or laptop with a webcam, microphone, and internet. Exam slots run 6 days a week, and results arrive in just 2 to 6 working days.
+          </div>
+        </div>
+
+        <div class="faq-item-enhanced">
+          <button class="faq-question-btn" onclick="toggleFaq(this)">
+            <span>How does the practice test marking work?</span>
+            <i class="fa-solid fa-chevron-down"></i>
+          </button>
+          <div class="faq-answer-pane">
+            When you complete a practice test, the system marks your calculations and writing right away against real exam mark schemes. It shows you exactly where you earned marks, points out any spelling or calculation slips, and gives you a clear model answer so you learn how to improve.
+          </div>
+        </div>
+
+        <div class="faq-item-enhanced">
+          <button class="faq-question-btn" onclick="toggleFaq(this)">
+            <span>Do I need to buy any physical textbooks?</span>
+            <i class="fa-solid fa-chevron-down"></i>
+          </button>
+          <div class="faq-answer-pane">
+            No textbooks needed! Everything—video lessons, practice questions, worksheets, and mock exams—is included in your course. If you prefer studying on paper, you can also grab our printed revision flashcard packs in our <a href="shop.html" style="color:var(--accent); font-weight:700;">Study Shop</a>.
+          </div>
+        </div>
+
+        <div class="faq-item-enhanced">
+          <button class="faq-question-btn" onclick="toggleFaq(this)">
+            <span>What is the 100% Free Resit guarantee?</span>
+            <i class="fa-solid fa-chevron-down"></i>
+          </button>
+          <div class="faq-answer-pane">
+            If you choose the Premium Exam package and do not pass your exam on the first try, don't worry. We will rebook and pay for your second official exam sitting completely free of charge.
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- BOTTOM CONSULTATION & CTA BANNER -->
+  <div class="mfs-container">
+    <div class="cta-consult-banner">
+      <div>
+        <span style="background:rgba(255,255,255,0.15); color:#6ee7b7; font-weight:800; font-size:0.8rem; padding:4px 12px; border-radius:999px; text-transform:uppercase;">
+          <i class="fa-solid fa-headset"></i> Expert Course Guidance
+        </span>
+        <h3 style="margin-top:12px;">Not sure which course or level is right for you?</h3>
+        <p>
+          Take our quick 5-minute skills check to find your starting level, or send a quick message to our friendly tutor team on WhatsApp for free advice.
+        </p>
+      </div>
+      <div class="cta-banner-actions">
+        <a href="diagnostic-test.html" class="btn-cta-green">
+          <i class="fa-solid fa-chart-pie"></i> Free 5-Min Skills Check
+        </a>
+        <a href="https://wa.me/447564525425?text=Hello,%20I%20would%20like%20guidance%20on%20choosing%20the%20right%20Functional%20Skills%20course" target="_blank" rel="noopener" class="btn-cta-light">
+          <i class="fa-brands fa-whatsapp" style="color:#25d366; font-size:1.15rem;"></i> WhatsApp Tutor Team
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="mfs-footer" id="site-footer">
+    <div class="mfs-container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="mfs-brand" style="margin-bottom:16px;">
+            <div class="mfs-brand-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+            <div class="mfs-brand-text">
+              <div class="mfs-brand-title" style="color:#ffffff;">MASTER<span>FUNCTIONALSKILLS</span></div>
+              <div class="mfs-brand-subtitle" style="color:#94a3b8;">Delivering Skills • Achieving Goals</div>
+            </div>
+          </div>
+          <p style="font-size:0.88rem; line-height:1.6; margin-bottom:16px;">
+            Dedicated UK Functional Skills maths, English, and digital skills revision, mock exams, and specialist tuition.
+          </p>
+          <div style="font-size:0.85rem; color:#cbd5e1;">
+            <p><a href="https://wa.me/447564525425" target="_blank" rel="noopener" style="color:#cbd5e1; text-decoration:none;"><i class="fa-brands fa-whatsapp" style="color:var(--accent); margin-right:8px;"></i> WhatsApp: +44 (0)7564 525425</a></p>
+            <p style="margin-top:6px;"><a href="contact-us.html" style="color:#cbd5e1; text-decoration:none;"><i class="fa-solid fa-envelope" style="color:var(--accent); margin-right:8px;"></i> Contact Tutor Team</a></p>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Maths Revision</h4>
+          <ul class="footer-links">
+            <li><a href="entry-level-3-maths.html">Maths Entry 3 Revision</a></li>
+            <li><a href="functional-skills-maths-level-1.html">Maths Level 1 Revision</a></li>
+            <li><a href="functional-skills-maths-level-2.html">Maths Level 2 Revision</a></li>
+            <li><a href="pass-mark-calculator.html">Pass Mark Calculator</a></li>
+            <li><a href="functional-skills-past-papers.html">Free Maths Past Papers</a></li>
+            <li><a href="exam-maths-l2.html">Book Level 2 Maths Exam</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>English &amp; Digital</h4>
+          <ul class="footer-links">
+            <li><a href="entry-level-3-english.html">English Entry 3 Revision</a></li>
+            <li><a href="functional-skills-english-level-1.html">English Level 1 Revision</a></li>
+            <li><a href="functional-skills-english-level-2.html">English Level 2 Revision</a></li>
+            <li><a href="digital-skills-basics.html">Digital Skills Basics</a></li>
+            <li><a href="digital-functional-skills-entry-3.html">Digital Skills Entry 3</a></li>
+            <li><a href="digital-functional-skills-level-1.html">Digital Skills Level 1</a></li>
+            <li><a href="digital-functional-skills-past-papers.html">DFS Past Papers &amp; Data Files</a></li>
+            <li><a href="digital-functional-skills-mock-exam.html">DFS Online Practice Mock</a></li>
+            <li><a href="digital-functional-skills.html">Digital Skills Hub (E3 &amp; L1)</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Student Support &amp; Tools</h4>
+          <ul class="footer-links">
+            <li><a href="tools.html" style="color:var(--accent); font-weight:700;"><i class="fa-solid fa-screwdriver-wrench" style="margin-right:6px;"></i>All Interactive Tools Hub</a></li>
+            <li><a href="pass-mark-calculator.html">Pass Mark Calculator</a></li>
+            <li><a href="diagnostic-test.html">Skills Check</a></li>
+            <li><a href="functional-skills-nets.html">3D Net Folding Tool</a></li>
+            <li><a href="digital-functional-skills-mock-exam.html">Pearson DFS Simulator</a></li>
+            <li><a href="revision-cards.html">Revision Cards &amp; Flashcards</a></li>
+            <li><a href="shop.html">Revision Books &amp; Study Packs</a></li>
+            <li><a href="tutors.html">1-to-1 Specialist Tuition</a></li>
+            <li><a href="exams.html">Book Official Online Exam</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>&copy; 2026 Master Functional Skills. All rights reserved. Registered in England &amp; Wales. Official UK Exam Topics.</div>
+        <div style="display:flex; gap:16px; flex-wrap:wrap;">
+          <a href="index.html">Home</a>
+          <a href="courses.html">Courses</a>
+          <a href="tools.html" style="color:var(--accent); font-weight:700;">Tools</a>
+          <a href="functional-skills-past-papers.html">Past Papers</a>
+          <a href="revision-cards.html">Revision Cards</a>
+          <a href="shop.html">Study Shop</a>
+          <a href="tutors.html">Tutors</a>
+          <a href="open-awards-functional-skills.html">Open Awards Guide</a>
+          <a href="centre-policies.html">Policies &amp; Access</a>
+          <a href="contact-us.html">Contact Us</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- DYSLEXIA TINT ENGINE -->
+  <script src="assets/js/mfs-tint.js?v=20261120v12"></script>
+
+  <!-- INTERACTIVE CONTROLLERS -->
+  <script>
+    // Dyslexia & Theme Toggles
+    function toggleDyslexiaMode() {
+      const isDys = document.body.classList.toggle('dyslexia-mode');
+      localStorage.setItem('mfs_dyslexia', isDys ? '1' : '0');
+      localStorage.setItem('mfs_dyslexia_mode', isDys ? 'true' : 'false');
+      const btn = document.getElementById('dyslexiaToggle');
+      if (btn) btn.classList.toggle('active', isDys);
+    }
+
+    function toggleTheme() {
+      const current = document.documentElement.getAttribute('data-theme') || 'sapphire';
+      const next = current === 'emerald' ? 'sapphire' : 'emerald';
+      document.documentElement.setAttribute('data-theme', next);
+      localStorage.setItem('mfs_theme', next);
+      const lbl = document.getElementById('themeLabel');
+      if (lbl) lbl.textContent = next === 'emerald' ? 'Emerald' : 'Sapphire';
+    }
+
+    (function() {
+      if (localStorage.getItem('mfs_dyslexia') === '1' || localStorage.getItem('mfs_dyslexia_mode') === 'true') {
+        document.body.classList.add('dyslexia-mode');
+        const btn = document.getElementById('dyslexiaToggle');
+        if (btn) btn.classList.add('active', true);
+      }
+      const th = localStorage.getItem('mfs_theme') || 'sapphire';
+      document.documentElement.setAttribute('data-theme', th);
+      const lbl = document.getElementById('themeLabel');
+      if (lbl) lbl.textContent = th === 'emerald' ? 'Emerald' : 'Sapphire';
+    })();
+
+    // Course Category Filter Tabs
+    document.addEventListener("DOMContentLoaded", function() {
+      const filterBtns = document.querySelectorAll('.course-filter-btn');
+      const courseCards = document.querySelectorAll('.course-card-enhanced');
+
+      filterBtns.forEach(btn => {
+        btn.addEventListener('click', function() {
+          filterBtns.forEach(b => b.classList.remove('active'));
+          this.classList.add('active');
+
+          const filter = this.getAttribute('data-filter');
+
+          courseCards.forEach(card => {
+            const cat = card.getAttribute('data-category');
+            if (filter === 'all' || cat === filter) {
+              card.style.display = 'flex';
+            } else {
+              card.style.display = 'none';
+            }
+          });
+        });
+      });
+
+      // Smooth scroll for hash links
+      document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener("click", function(e) {
+          const targetId = this.getAttribute("href").substring(1);
+          if (!targetId) return;
+          const targetEl = document.getElementById(targetId);
+          if (targetEl) {
+            e.preventDefault();
+            targetEl.scrollIntoView({ behavior: "smooth" });
+          }
+        });
+      });
+    });
+
+    // Syllabus Accordion Toggle
+    function toggleSyllabus(headerEl) {
+      const body = headerEl.nextElementSibling;
+      const chevron = headerEl.querySelector('.chevron-indicator');
+      const isVisible = body.classList.contains('show');
+
+      if (isVisible) {
+        body.classList.remove('show');
+        if (chevron) chevron.style.transform = 'rotate(0deg)';
+      } else {
+        body.classList.add('show');
+        if (chevron) chevron.style.transform = 'rotate(180deg)';
+      }
+    }
+
+    // FAQ Accordion Toggle
+    function toggleFaq(btnEl) {
+      const answer = btnEl.nextElementSibling;
+      const icon = btnEl.querySelector('i');
+      const isOpen = answer.classList.contains('show');
+
+      if (isOpen) {
+        answer.classList.remove('show');
+        if (icon) icon.style.transform = 'rotate(0deg)';
+      } else {
+        answer.classList.add('show');
+        if (icon) icon.style.transform = 'rotate(180deg)';
+      }
+    }
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,1151 @@
+<!DOCTYPE html>
+<html lang="en-GB" data-theme="maths" data-tint="cream">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Online Mock Exam Simulator | Master Functional Skills</title>
+  <meta name="description" content="Experience authentic Functional Skills online mock examinations in your browser. Type your step-by-step working directly into dedicated exam spaces, use the onscreen math keypad and calculator, and compare against accredited model solutions.">
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <link rel="alternate icon" href="favicon.ico">
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#0f172a">
+  
+  <!-- Fonts & Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  
+  <!-- Core Stylesheets -->
+  <link rel="stylesheet" href="assets/css/mfs-theme.css?v=20261122v1">
+  <link rel="stylesheet" href="assets/css/mfs-revision.css?v=20261122v1">
+  <link rel="stylesheet" href="assets/css/mfs-mobile.css?v=20261122v1">
+  <link rel="stylesheet" href="assets/css/online-mock-simulator.css?v=20261122v1">
+  <style>html, body { overflow-x: hidden; max-width: 100%; }</style>
+  <link rel="canonical" href="https://masterfunctionalskills.co.uk/online-mock-simulator.html">
+  <script src="assets/js/mfs-pwa.js" defer></script>
+  <meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
+
+  <!-- MFS-PWA-START -->
+  <link rel="apple-touch-icon" href="assets/img/favicon-192x192.png">
+  <!-- MFS-PWA-END -->
+  <!-- MFS-OG-START -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Master Functional Skills">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:title" content="Online Mock Exam Simulator | Master Functional Skills">
+  <meta property="og:description" content="Experience authentic Functional Skills online mock examinations in your browser. Type your step-by-step working directly into dedicated exam spaces, use the onscreen math keypad and calculator, and compare against accredited model solutions.">
+  <meta property="og:url" content="https://masterfunctionalskills.co.uk/online-mock-simulator.html">
+  <meta property="og:image" content="https://masterfunctionalskills.co.uk/assets/img/mfs-og-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Master Functional Skills — UK Maths, English and Digital Skills Revision, Past Papers and Exams">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Online Mock Exam Simulator | Master Functional Skills">
+  <meta name="twitter:description" content="Experience authentic Functional Skills online mock examinations in your browser. Type your step-by-step working directly into dedicated exam spaces, use the onscreen math keypad and calculator, and compare against accredited model solutions.">
+  <meta name="twitter:image" content="https://masterfunctionalskills.co.uk/assets/img/mfs-og-card.png">
+  <!-- MFS-OG-END -->
+</head>
+<body>
+
+  <!-- TOP TRUST BAR WITH ACCESSIBILITY & CONTACT -->
+  <div class="mfs-top-bar">
+    <div class="mfs-container mfs-top-bar-inner">
+      <div class="top-trust-items">
+        <span class="top-trust-item"><i class="fa-solid fa-building-columns"></i> Open Awards, Pearson Edexcel &amp; City &amp; Guilds Aligned</span>
+      </div>
+      <div class="top-contacts">
+        <div class="mfs-access-bar">
+          <!-- DYSLEXIA BACKGROUND TINT PICKER -->
+          <div class="mfs-tint-dropdown-wrap">
+            <button type="button" id="tintToggle" class="btn-tint-toggle" onclick="toggleTintMenu(event)" title="Change dyslexia background tint">
+              <span class="tint-swatch-indicator" id="tintCurrentSwatch"></span>
+              <span id="tintLabel">Cream Tint</span>
+              <i class="fa-solid fa-chevron-down" style="font-size:0.62rem; opacity:0.75; margin-left:2px;"></i>
+            </button>
+            <div id="tintMenu" class="tint-picker-menu">
+              <div class="tint-picker-title"><i class="fa-solid fa-glasses"></i> Dyslexia Reading Tint</div>
+              <button type="button" class="tint-option-btn active" data-tint="cream" onclick="setSiteTint('cream', event)">
+                <span class="swatch swatch-cream"></span>
+                <span class="tint-name">Cream <small class="tint-badge-def">Default</small></span>
+                <i class="fa-solid fa-check check-icon"></i>
+              </button>
+              <button type="button" class="tint-option-btn" data-tint="peach" onclick="setSiteTint('peach', event)">
+                <span class="swatch swatch-peach"></span>
+                <span class="tint-name">Soft Peach</span>
+                <i class="fa-solid fa-check check-icon"></i>
+              </button>
+              <button type="button" class="tint-option-btn" data-tint="cool" onclick="setSiteTint('cool', event)">
+                <span class="swatch swatch-cool"></span>
+                <span class="tint-name">Cool Mist</span>
+                <i class="fa-solid fa-check check-icon"></i>
+              </button>
+              <button type="button" class="tint-option-btn" data-tint="sage" onclick="setSiteTint('sage', event)">
+                <span class="swatch swatch-sage"></span>
+                <span class="tint-name">Soft Sage</span>
+                <i class="fa-solid fa-check check-icon"></i>
+              </button>
+              <div class="tint-divider"></div>
+              <button type="button" class="tint-option-btn" data-tint="none" onclick="setSiteTint('none', event)">
+                <span class="swatch swatch-none"></span>
+                <span class="tint-name">No Tint (White)</span>
+                <i class="fa-solid fa-check check-icon"></i>
+              </button>
+            </div>
+          </div>
+          <button id="dyslexiaToggle" class="btn-dyslexia-toggle" onclick="toggleDyslexiaMode()" title="Toggle Dyslexia High-Readability Mode">
+            <i class="fa-solid fa-universal-access"></i> Dyslexia
+          </button>
+          <button id="themeToggle" class="mfs-theme-pill" onclick="toggleTheme()" title="Switch Palette: Sapphire vs Emerald">
+            <i class="fa-solid fa-palette"></i> <span id="themeLabel">Sapphire</span>
+          </button>
+        </div>
+        <a href="contact-us.html" class="top-contact-link"><i class="fa-solid fa-envelope"></i> <strong>Contact Us</strong></a>
+      </div>
+    </div>
+  </div>  <!-- MAIN NAVIGATION -->
+  <header class="mfs-navbar">
+    <div class="revision-page-wrapper mfs-navbar-inner">
+      <a href="index.html" class="mfs-brand">
+        <div class="mfs-brand-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+        <div class="mfs-brand-text">
+          <div class="mfs-brand-title">MASTER<span>FUNCTIONALSKILLS</span></div>
+          <div class="mfs-brand-subtitle">Delivering Skills • Achieving Goals</div>
+        </div>
+      </a>
+
+      <nav class="mfs-nav-wrapper">
+        <ul class="mfs-nav-menu">
+          <!-- 1. SUBJECTS (VISUAL MEGA-MENU) -->
+          <li class="mfs-nav-item">
+            <a href="revise.html" class="mfs-nav-link">
+              <i class="fa-solid fa-book-open-reader" style="color:#0284c7; margin-right:5px;"></i> Subjects <i class="fa-solid fa-chevron-down" style="font-size:0.72rem; margin-left:3px;"></i>
+            </a>
+            <div class="mfs-dropdown-menu mfs-dropdown-revision-hub">
+              <div class="mfs-revision-grid">
+                <!-- Maths Column -->
+                <div class="mfs-revision-col mfs-revision-col-maths">
+                  <div class="mfs-revision-col-title"><i class="fa-solid fa-calculator"></i> Maths Revision</div>
+                  <div class="mfs-revision-col-links">
+                    <a href="entry-level-3-maths.html" class="mfs-dropdown-item">Maths Entry 3</a>
+                    <a href="functional-skills-maths-level-1.html" class="mfs-dropdown-item">Maths Level 1</a>
+                    <a href="functional-skills-maths-level-2.html" class="mfs-dropdown-item">Maths Level 2</a>
+                  </div>
+                </div>
+                <!-- English Column -->
+                <div class="mfs-revision-col mfs-revision-col-english">
+                  <div class="mfs-revision-col-title"><i class="fa-solid fa-pen-nib"></i> English Revision</div>
+                  <div class="mfs-revision-col-links">
+                    <a href="entry-level-3-english.html" class="mfs-dropdown-item">English Entry 3</a>
+                    <a href="functional-skills-english-level-1.html" class="mfs-dropdown-item">English Level 1</a>
+                    <a href="functional-skills-english-level-2.html" class="mfs-dropdown-item">English Level 2</a>
+                  </div>
+                </div>
+                <!-- Digital Skills Column -->
+                <div class="mfs-revision-col mfs-revision-col-digital">
+                  <div class="mfs-revision-col-title"><i class="fa-solid fa-laptop-code"></i> Digital Skills</div>
+                  <div class="mfs-revision-col-links">
+                    <a href="digital-skills-basics.html" class="mfs-dropdown-item"><i class="fa-solid fa-compass" style="font-size:0.75rem; margin-right:5px; color:#0891b2;"></i> Digital Skills Basics</a>
+                    <a href="digital-functional-skills-entry-3.html" class="mfs-dropdown-item"><i class="fa-solid fa-seedling" style="font-size:0.75rem; margin-right:5px; color:#059669;"></i> Digital Skills Entry 3</a>
+                    <a href="digital-functional-skills-level-1.html" class="mfs-dropdown-item"><i class="fa-solid fa-award" style="font-size:0.75rem; margin-right:5px; color:#0284c7;"></i> Digital Skills Level 1</a>
+                    <a href="digital-functional-skills-past-papers.html" class="mfs-dropdown-item"><i class="fa-solid fa-file-zipper" style="font-size:0.75rem; margin-right:5px; color:#d97706;"></i> Past Papers &amp; Data Files</a>
+                    <a href="digital-functional-skills-mock-exam.html" class="mfs-dropdown-item"><i class="fa-solid fa-desktop" style="font-size:0.75rem; margin-right:5px; color:#7c3aed;"></i> Online Practice Mock</a>
+                    <a href="digital-functional-skills.html" class="mfs-dropdown-item"><i class="fa-solid fa-layer-group" style="font-size:0.75rem; margin-right:5px; color:#475569;"></i> Digital Skills Hub (E3 &amp; L1)</a>
+                  </div>
+                </div>
+              </div>
+              <!-- Course & Subject Selector Cross-link Footer inside dropdown -->
+              <div class="mfs-revision-dropdown-footer" style="margin-top:12px; padding-top:10px; border-top:1px solid #e2e8f0; display:flex; justify-content:space-between; align-items:center; font-size:0.82rem;">
+                <a href="revise.html" style="font-weight:700; color:var(--accent); text-decoration:none;"><i class="fa-solid fa-layer-group" style="margin-right:4px;"></i> View All Subjects &amp; Levels &rarr;</a>
+                <a href="courses.html" style="font-weight:700; color:#059669; text-decoration:none;"><i class="fa-solid fa-graduation-cap" style="margin-right:4px;"></i> Accredited Online Courses &rarr;</a>
+              </div>
+            </div>
+          </li>
+
+          <!-- 2. ONLINE COURSES -->
+          <li class="mfs-nav-item">
+            <a href="courses.html" class="mfs-nav-link">
+              <i class="fa-solid fa-graduation-cap" style="color:#0284c7; margin-right:5px;"></i> Online Courses
+            </a>
+          </li>
+
+          <!-- 3. PAST PAPERS (DIRECT ACCESS) -->
+          <li class="mfs-nav-item">
+            <a href="functional-skills-past-papers.html" class="mfs-nav-link">
+              <i class="fa-regular fa-file-lines" style="color:#0284c7; margin-right:5px;"></i> Past Papers
+            </a>
+          </li>
+
+          <!-- 4. WORKSHEETS DIRECTORY (CORBETT STYLE DUAL ENGINE) -->
+          <li class="mfs-nav-item">
+            <a href="worksheets.html" class="mfs-nav-link">
+              <i class="fa-solid fa-layer-group" style="color:#0284c7; margin-right:5px;"></i> Worksheets
+            </a>
+          </li>
+
+          <!-- 5. FREE TOOLS (COMPACT DROPDOWN) -->
+          <li class="mfs-nav-item">
+            <a href="tools.html" class="mfs-nav-link">
+              <i class="fa-solid fa-screwdriver-wrench" style="color:#0284c7; margin-right:5px;"></i> Free Tools <i class="fa-solid fa-chevron-down" style="font-size:0.72rem; margin-left:3px;"></i>
+            </a>
+            <div class="mfs-dropdown-menu mfs-dropdown-compact">
+              <a href="tools.html" class="mfs-dropdown-item" style="font-weight:700; color:var(--accent);"><i class="fa-solid fa-layer-group" style="font-size:0.85rem; margin-right:6px;"></i> All Free Tools &amp; Simulators &rarr;</a>
+              <div class="mfs-dropdown-divider" style="margin:4px 0; border-top:1px solid #e2e8f0;"></div>
+              <a href="pass-mark-calculator.html" class="mfs-dropdown-item"><i class="fa-solid fa-calculator" style="color:var(--accent); font-size:0.85rem; margin-right:6px;"></i> Pass Mark Calculator</a>
+              <a href="diagnostic-test.html" class="mfs-dropdown-item"><i class="fa-solid fa-chart-pie" style="color:#059669; font-size:0.85rem; margin-right:6px;"></i> Skills Check</a>
+              <a href="functional-skills-nets.html" class="mfs-dropdown-item"><i class="fa-solid fa-cube" style="color:#0284c7; font-size:0.85rem; margin-right:6px;"></i> 3D Net Folding Tool</a>
+              <a href="video-solution.html" class="mfs-dropdown-item"><i class="fa-brands fa-youtube" style="color:#ef4444; font-size:0.85rem; margin-right:6px;"></i> Masterclass Station</a>
+            </div>
+          </li>
+
+          <!-- 6. REVISION CARDS -->
+          <li class="mfs-nav-item">
+            <a href="revision-cards.html" class="mfs-nav-link mfs-nav-link-amber" style="color:#b45309; font-weight:700;">
+              <i class="fa-solid fa-layer-group" style="color:#b45309; margin-right:5px;"></i> Revision Cards
+            </a>
+          </li>
+
+          <!-- 7. SHOP -->
+          <li class="mfs-nav-item">
+            <a href="shop.html" class="mfs-nav-link mfs-nav-link-amber" style="color:#b45309; font-weight:700;">
+              <i class="fa-solid fa-basket-shopping" style="color:#b45309; margin-right:5px;"></i> Shop
+            </a>
+          </li>
+        </ul>
+      </nav>
+
+      <!-- 8. BOOK EXAM ACTION BUTTON -->
+      <div class="mfs-nav-actions">
+        <a href="exams.html" class="btn-nav-exam">
+          <i class="fa-solid fa-calendar-check"></i> Book Exam
+        </a>
+      </div>
+
+      <!-- MOBILE CONTROLS (TINT + MENU PILL) -->
+      <div class="mfs-mobile-controls" id="mfsMobileControls">
+        <button type="button" class="btn-mobile-tint-toggle" id="mfsMobileTintBtn" title="Change Reading Tint" aria-label="Reading Tint">
+          <i class="fa-solid fa-glasses"></i>
+          <span class="mobile-tint-swatch" id="mfsMobileTintSwatch"></span>
+        </button>
+        <button type="button" class="mfs-menu-pill" id="mfsMobileToggleBtn" title="Open Navigation Menu" aria-label="Toggle Menu">
+          <i class="fa-solid fa-bars"></i>
+          <span>Menu</span>
+        </button>
+      </div>
+    </div>
+    <!-- MOBILE NAVIGATION ENGINE -->
+    <script src="assets/js/mfs-mobile.js?v=20261121v2" defer></script>
+  </header>
+
+  <!-- HERO TITLE & SIMULATOR CONTEXT -->
+  <section id="simHeroContextSection" style="background:linear-gradient(180deg, #f8fafc 0%, #edf2f7 100%); padding:18px 0 12px; border-bottom:1px solid #cbd5e1;">
+    <div class="mfs-container">
+      <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px;">
+        <div>
+          <span class="promo-badge" style="background:#0284c7; color:#ffffff; margin-bottom:4px; font-size:0.72rem; padding:3px 8px; display:inline-block; border-radius:4px; font-weight:800;">
+            AUTHENTIC EXAM SIMULATOR • TYPED WORKING WORKSPACE
+          </span>
+          <h1 id="simPaperTitleDisplay" style="font-size:1.6rem; font-weight:800; color:var(--navy-dark); margin:0 0 4px 0;">
+            Online Mock Exam Simulator
+          </h1>
+          <p style="font-size:0.88rem; color:#475569; margin:0; max-width:850px; line-height:1.4;">
+            Sit your Functional Skills mock exam in real time. Type your calculation steps and formulas directly into the interactive working space, use the built-in math keypad and exam calculator, and review against accredited model benchmarks upon completion.
+          </p>
+        </div>
+
+        <div style="display:flex; gap:10px; align-items:center; flex-wrap:wrap;">
+          <button type="button" class="btn-hero-action" style="background:#0284c7; color:#ffffff; padding:8px 14px; font-size:0.82rem; font-weight:700; border-radius:6px; border:none; cursor:pointer; display:inline-flex; align-items:center; gap:6px;" onclick="toggleSimFullscreen()">
+            <i class="fa-solid fa-expand"></i> <span>Fill Screen</span>
+          </button>
+          <a href="functional-skills-past-papers.html" class="btn-card-action" style="padding:8px 14px; font-size:0.82rem; text-decoration:none;">
+            <i class="fa-solid fa-arrow-left"></i> All Mock Papers
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AUTHENTIC EXAM SIMULATOR APP CONTAINER -->
+  <main class="mfs-container" id="simMainWrap" style="padding: 10px 0 30px 0;">
+
+    <div class="sim-app-shell" id="simAppShell">
+
+      <!-- 1. Top Simulator Control Bar -->
+      <div class="sim-control-bar">
+        <div class="sim-brand-block">
+          <a href="functional-skills-past-papers.html" class="sim-mobile-exit-btn" title="Exit Mock Simulator">
+            <i class="fa-solid fa-arrow-left"></i> <span>Exit</span>
+          </a>
+          <span class="sim-brand-badge">MFS Simulator</span>
+          <div class="sim-paper-select-wrap">
+            <span class="sim-select-label">Select Mock Paper:</span>
+            <select class="sim-paper-dropdown" id="simPaperSelector" onchange="handlePaperChange(this.value)">
+        <optgroup label="Pearson Edexcel Maths Level 1 (Ordered 1 to 10)">
+          <option value="edexcel-maths-l1-paper-1" selected>Edexcel Maths Level 1 — Past Paper 1</option>
+          <option value="edexcel-maths-l1-paper-2">Edexcel Maths Level 1 — Past Paper 2</option>
+          <option value="edexcel-maths-l1-paper-3">Edexcel Maths Level 1 — Past Paper 3</option>
+          <option value="edexcel-maths-l1-paper-4">Edexcel Maths Level 1 — Past Paper 4</option>
+          <option value="edexcel-maths-l1-paper-5">Edexcel Maths Level 1 — Past Paper 5</option>
+          <option value="edexcel-maths-l1-paper-6">Edexcel Maths Level 1 — Past Paper 6</option>
+          <option value="edexcel-maths-l1-paper-7">Edexcel Maths Level 1 — Past Paper 7</option>
+          <option value="edexcel-maths-l1-paper-8">Edexcel Maths Level 1 — Past Paper 8</option>
+          <option value="edexcel-maths-l1-paper-9">Edexcel Maths Level 1 — Past Paper 9</option>
+          <option value="edexcel-maths-l1-paper-10">Edexcel Maths Level 1 — Past Paper 10</option>
+          <option value="edexcel-maths-l1-practice-1">Edexcel Maths Level 1 — Practice Paper 1</option>
+          <option value="edexcel-maths-l1-practice-2">Edexcel Maths Level 1 — Practice Paper 2</option>
+          <option value="edexcel-maths-l1-practice-3">Edexcel Maths Level 1 — Practice Paper 3</option>
+        </optgroup>
+        <optgroup label="Pearson Edexcel Maths Level 2 (Ordered 1 to 10)">
+          <option value="edexcel-maths-l2-paper-1">Edexcel Maths Level 2 — Past Paper 1</option>
+          <option value="edexcel-maths-l2-paper-2">Edexcel Maths Level 2 — Past Paper 2</option>
+          <option value="edexcel-maths-l2-paper-3">Edexcel Maths Level 2 — Past Paper 3</option>
+          <option value="edexcel-maths-l2-paper-4">Edexcel Maths Level 2 — Past Paper 4</option>
+          <option value="edexcel-maths-l2-paper-5">Edexcel Maths Level 2 — Past Paper 5</option>
+          <option value="edexcel-maths-l2-paper-6">Edexcel Maths Level 2 — Past Paper 6</option>
+          <option value="edexcel-maths-l2-paper-7">Edexcel Maths Level 2 — Past Paper 7</option>
+          <option value="edexcel-maths-l2-paper-8">Edexcel Maths Level 2 — Past Paper 8</option>
+          <option value="edexcel-maths-l2-paper-9">Edexcel Maths Level 2 — Past Paper 9</option>
+          <option value="edexcel-maths-l2-paper-10">Edexcel Maths Level 2 — Past Paper 10</option>
+          <option value="edexcel-maths-l2-practice-1">Edexcel Maths Level 2 — Practice Paper 1</option>
+          <option value="edexcel-maths-l2-practice-2">Edexcel Maths Level 2 — Practice Paper 2</option>
+          <option value="edexcel-maths-l2-practice-3">Edexcel Maths Level 2 — Practice Paper 3</option>
+        </optgroup>
+        <optgroup label="Pearson Edexcel English Writing Level 1 (Ordered 1 to 10)">
+          <option value="edexcel-english-writing-l1-paper-1">Edexcel English Writing L1 — Past Paper 1</option>
+          <option value="edexcel-english-writing-l1-paper-2">Edexcel English Writing L1 — Past Paper 2</option>
+          <option value="edexcel-english-writing-l1-paper-3">Edexcel English Writing L1 — Past Paper 3</option>
+          <option value="edexcel-english-writing-l1-paper-4">Edexcel English Writing L1 — Past Paper 4</option>
+          <option value="edexcel-english-writing-l1-paper-5">Edexcel English Writing L1 — Past Paper 5</option>
+          <option value="edexcel-english-writing-l1-paper-6">Edexcel English Writing L1 — Past Paper 6</option>
+          <option value="edexcel-english-writing-l1-paper-7">Edexcel English Writing L1 — Past Paper 7</option>
+          <option value="edexcel-english-writing-l1-paper-8">Edexcel English Writing L1 — Past Paper 8</option>
+          <option value="edexcel-english-writing-l1-paper-9">Edexcel English Writing L1 — Past Paper 9</option>
+          <option value="edexcel-english-writing-l1-paper-10">Edexcel English Writing L1 — Past Paper 10</option>
+          <option value="edexcel-english-writing-l1-practice-1">Edexcel English Writing L1 — Practice Paper 1</option>
+          <option value="edexcel-english-writing-l1-practice-2">Edexcel English Writing L1 — Practice Paper 2</option>
+          <option value="edexcel-english-writing-l1-practice-3">Edexcel English Writing L1 — Practice Paper 3</option>
+        </optgroup>
+        <optgroup label="Pearson Edexcel English Reading Level 1 (Ordered 1 to 10)">
+          <option value="edexcel-english-reading-l1-paper-1">Edexcel English Reading L1 — Past Paper 1</option>
+          <option value="edexcel-english-reading-l1-paper-2">Edexcel English Reading L1 — Past Paper 2</option>
+          <option value="edexcel-english-reading-l1-paper-3">Edexcel English Reading L1 — Past Paper 3</option>
+          <option value="edexcel-english-reading-l1-paper-4">Edexcel English Reading L1 — Past Paper 4</option>
+          <option value="edexcel-english-reading-l1-paper-5">Edexcel English Reading L1 — Past Paper 5</option>
+          <option value="edexcel-english-reading-l1-paper-6">Edexcel English Reading L1 — Past Paper 6</option>
+          <option value="edexcel-english-reading-l1-paper-7">Edexcel English Reading L1 — Past Paper 7</option>
+          <option value="edexcel-english-reading-l1-paper-8">Edexcel English Reading L1 — Past Paper 8</option>
+          <option value="edexcel-english-reading-l1-paper-9">Edexcel English Reading L1 — Past Paper 9</option>
+          <option value="edexcel-english-reading-l1-paper-10">Edexcel English Reading L1 — Past Paper 10</option>
+          <option value="edexcel-english-reading-l1-practice-1">Edexcel English Reading L1 — Practice Paper 1</option>
+          <option value="edexcel-english-reading-l1-practice-2">Edexcel English Reading L1 — Practice Paper 2</option>
+          <option value="edexcel-english-reading-l1-practice-3">Edexcel English Reading L1 — Practice Paper 3</option>
+        </optgroup>
+        <optgroup label="Pearson Edexcel English Writing Level 2 (Ordered 1 to 10)">
+          <option value="edexcel-english-writing-l2-paper-1">Edexcel English Writing L2 — Past Paper 1</option>
+          <option value="edexcel-english-writing-l2-paper-2">Edexcel English Writing L2 — Past Paper 2</option>
+          <option value="edexcel-english-writing-l2-paper-3">Edexcel English Writing L2 — Past Paper 3</option>
+          <option value="edexcel-english-writing-l2-paper-4">Edexcel English Writing L2 — Past Paper 4</option>
+          <option value="edexcel-english-writing-l2-paper-5">Edexcel English Writing L2 — Past Paper 5</option>
+          <option value="edexcel-english-writing-l2-paper-6">Edexcel English Writing L2 — Past Paper 6</option>
+          <option value="edexcel-english-writing-l2-paper-7">Edexcel English Writing L2 — Past Paper 7</option>
+          <option value="edexcel-english-writing-l2-paper-8">Edexcel English Writing L2 — Past Paper 8</option>
+          <option value="edexcel-english-writing-l2-paper-9">Edexcel English Writing L2 — Past Paper 9</option>
+          <option value="edexcel-english-writing-l2-paper-10">Edexcel English Writing L2 — Past Paper 10</option>
+          <option value="edexcel-english-writing-l2-practice-1">Edexcel English Writing L2 — Practice Paper 1</option>
+          <option value="edexcel-english-writing-l2-practice-2">Edexcel English Writing L2 — Practice Paper 2</option>
+          <option value="edexcel-english-writing-l2-practice-3">Edexcel English Writing L2 — Practice Paper 3</option>
+          <option value="edexcel-english-writing-l2-practice-4">Edexcel English Writing L2 — Practice Paper 4</option>
+          <option value="edexcel-english-writing-l2-practice-5">Edexcel English Writing L2 — Practice Paper 5</option>
+        </optgroup>
+        <optgroup label="Pearson Edexcel English Reading Level 2 (Ordered 1 to 10)">
+          <option value="edexcel-english-reading-l2-paper-1">Edexcel English Reading L2 — Past Paper 1</option>
+          <option value="edexcel-english-reading-l2-paper-2">Edexcel English Reading L2 — Past Paper 2</option>
+          <option value="edexcel-english-reading-l2-paper-3">Edexcel English Reading L2 — Past Paper 3</option>
+          <option value="edexcel-english-reading-l2-paper-4">Edexcel English Reading L2 — Past Paper 4</option>
+          <option value="edexcel-english-reading-l2-paper-5">Edexcel English Reading L2 — Past Paper 5</option>
+          <option value="edexcel-english-reading-l2-paper-6">Edexcel English Reading L2 — Past Paper 6</option>
+          <option value="edexcel-english-reading-l2-paper-7">Edexcel English Reading L2 — Past Paper 7</option>
+          <option value="edexcel-english-reading-l2-paper-8">Edexcel English Reading L2 — Past Paper 8</option>
+          <option value="edexcel-english-reading-l2-paper-9">Edexcel English Reading L2 — Past Paper 9</option>
+          <option value="edexcel-english-reading-l2-paper-10">Edexcel English Reading L2 — Past Paper 10</option>
+          <option value="edexcel-english-reading-l2-practice-1">Edexcel English Reading L2 — Practice Paper 1</option>
+          <option value="edexcel-english-reading-l2-practice-2">Edexcel English Reading L2 — Practice Paper 2</option>
+          <option value="edexcel-english-reading-l2-practice-3">Edexcel English Reading L2 — Practice Paper 3</option>
+          <option value="edexcel-english-reading-l2-practice-4">Edexcel English Reading L2 — Practice Paper 4</option>
+          <option value="edexcel-english-reading-l2-practice-5">Edexcel English Reading L2 — Practice Paper 5</option>
+        </optgroup>
+        <optgroup label="City &amp; Guilds Functional Skills Maths (Ordered 1 to 4)">
+          <option value="city-and-guilds-maths-l1-sample-1">City &amp; Guilds Maths L1 — Sample 1</option>
+          <option value="city-and-guilds-maths-l1-sample-2">City &amp; Guilds Maths L1 — Sample 2</option>
+          <option value="city-and-guilds-maths-l1-sample-3">City &amp; Guilds Maths L1 — Sample 3</option>
+          <option value="city-and-guilds-maths-l1-sample-4">City &amp; Guilds Maths L1 — Sample 4</option>
+          <option value="city-and-guilds-maths-l2-sample-1">City &amp; Guilds Maths L2 — Sample 1</option>
+          <option value="city-and-guilds-maths-l2-sample-2">City &amp; Guilds Maths L2 — Sample 2</option>
+          <option value="city-and-guilds-maths-l2-sample-3">City &amp; Guilds Maths L2 — Sample 3</option>
+          <option value="city-and-guilds-maths-l2-sample-4">City &amp; Guilds Maths L2 — Sample 4</option>
+        </optgroup>
+        <optgroup label="City &amp; Guilds Functional Skills English (Ordered 1 to 4)">
+          <option value="city-and-guilds-english-writing-l1-sample-1">City &amp; Guilds English Writing L1 — Sample 1</option>
+          <option value="city-and-guilds-english-writing-l1-sample-2">City &amp; Guilds English Writing L1 — Sample 2</option>
+          <option value="city-and-guilds-english-writing-l1-sample-3">City &amp; Guilds English Writing L1 — Sample 3</option>
+          <option value="city-and-guilds-english-writing-l1-sample-4">City &amp; Guilds English Writing L1 — Sample 4</option>
+          <option value="city-and-guilds-english-writing-l2-sample-1">City &amp; Guilds English Writing L2 — Sample 1</option>
+          <option value="city-and-guilds-english-writing-l2-sample-2">City &amp; Guilds English Writing L2 — Sample 2</option>
+          <option value="city-and-guilds-english-writing-l2-sample-3">City &amp; Guilds English Writing L2 — Sample 3</option>
+          <option value="city-and-guilds-english-writing-l2-sample-4">City &amp; Guilds English Writing L2 — Sample 4</option>
+          <option value="city-and-guilds-english-reading-l1-sample-1">City &amp; Guilds English Reading L1 — Sample 1</option>
+          <option value="city-and-guilds-english-reading-l1-sample-2">City &amp; Guilds English Reading L1 — Sample 2</option>
+          <option value="city-and-guilds-english-reading-l1-sample-3">City &amp; Guilds English Reading L1 — Sample 3</option>
+          <option value="city-and-guilds-english-reading-l1-sample-4">City &amp; Guilds English Reading L1 — Sample 4</option>
+          <option value="city-and-guilds-english-reading-l2-sample-1">City &amp; Guilds English Reading L2 — Sample 1</option>
+          <option value="city-and-guilds-english-reading-l2-sample-2">City &amp; Guilds English Reading L2 — Sample 2</option>
+          <option value="city-and-guilds-english-reading-l2-sample-3">City &amp; Guilds English Reading L2 — Sample 3</option>
+          <option value="city-and-guilds-english-reading-l2-sample-4">City &amp; Guilds English Reading L2 — Sample 4</option>
+        </optgroup>
+        <optgroup label="Open Awards Functional Skills Maths (Ordered 1 to 3)">
+          <option value="open-awards-maths-l1-practice-1">Open Awards Maths L1 — Practice Paper 1</option>
+          <option value="open-awards-maths-l1-practice-2">Open Awards Maths L1 — Practice Paper 2</option>
+          <option value="open-awards-maths-l1-practice-3">Open Awards Maths L1 — Practice Paper 3</option>
+          <option value="open-awards-maths-l1-sample-2020">Open Awards Maths L1 — Sample Assessment (2020)</option>
+          <option value="open-awards-maths-l2-practice-1">Open Awards Maths L2 — Practice Paper 1</option>
+          <option value="open-awards-maths-l2-practice-2">Open Awards Maths L2 — Practice Paper 2</option>
+          <option value="open-awards-maths-l2-practice-3">Open Awards Maths L2 — Practice Paper 3</option>
+          <option value="open-awards-maths-l2-sample-2020">Open Awards Maths L2 — Sample Assessment (2020)</option>
+        </optgroup>
+        <optgroup label="Open Awards Functional Skills English (Ordered 1 to 4)">
+          <option value="open-awards-english-writing-l1-practice-1">Open Awards English Writing L1 — Practice 1</option>
+          <option value="open-awards-english-writing-l1-practice-2">Open Awards English Writing L1 — Practice 2</option>
+          <option value="open-awards-english-writing-l1-practice-3">Open Awards English Writing L1 — Practice 3</option>
+          <option value="open-awards-english-writing-l2-practice-1">Open Awards English Writing L2 — Practice 1</option>
+          <option value="open-awards-english-writing-l2-practice-2">Open Awards English Writing L2 — Practice 2</option>
+          <option value="open-awards-english-writing-l2-practice-3">Open Awards English Writing L2 — Practice 3</option>
+          <option value="open-awards-english-writing-l2-practice-4">Open Awards English Writing L2 — Practice 4</option>
+          <option value="open-awards-english-reading-l1-practice-1">Open Awards English Reading L1 — Practice 1</option>
+          <option value="open-awards-english-reading-l1-practice-2">Open Awards English Reading L1 — Practice 2</option>
+          <option value="open-awards-english-reading-l1-practice-3">Open Awards English Reading L1 — Practice 3</option>
+          <option value="open-awards-english-reading-l2-practice-1">Open Awards English Reading L2 — Practice 1</option>
+          <option value="open-awards-english-reading-l2-practice-2">Open Awards English Reading L2 — Practice 2</option>
+          <option value="open-awards-english-reading-l2-practice-3">Open Awards English Reading L2 — Practice 3</option>
+          <option value="open-awards-english-reading-l2-practice-4">Open Awards English Reading L2 — Practice 4</option>
+        </optgroup>
+        <optgroup label="AQA Functional Skills Maths (Ordered 1 to 3)">
+          <option value="aqa-maths-l1-paper-1">AQA Maths L1 — Paper 1</option>
+          <option value="aqa-maths-l1-paper-2">AQA Maths L1 — Paper 2</option>
+          <option value="aqa-maths-l1-paper-3">AQA Maths L1 — Paper 3</option>
+          <option value="aqa-maths-l1-paper-specimen">AQA Maths L1 — Specimen Paper</option>
+          <option value="aqa-maths-l2-paper-1">AQA Maths L2 — Paper 1</option>
+          <option value="aqa-maths-l2-paper-2">AQA Maths L2 — Paper 2</option>
+          <option value="aqa-maths-l2-paper-3">AQA Maths L2 — Paper 3</option>
+          <option value="aqa-maths-l2-paper-specimen">AQA Maths L2 — Specimen Paper</option>
+        </optgroup>
+        <optgroup label="AQA Functional Skills English (Ordered 1 to 2)">
+          <option value="aqa-english-writing-l1-paper-1">AQA English Writing L1 — Paper 1</option>
+          <option value="aqa-english-writing-l1-paper-2">AQA English Writing L1 — Paper 2</option>
+          <option value="aqa-english-writing-l1-specimen">AQA English Writing L1 — Specimen</option>
+          <option value="aqa-english-writing-l2-paper-1">AQA English Writing L2 — Paper 1</option>
+          <option value="aqa-english-writing-l2-paper-2">AQA English Writing L2 — Paper 2</option>
+          <option value="aqa-english-writing-l2-specimen">AQA English Writing L2 — Specimen</option>
+          <option value="aqa-english-reading-l1-paper-1">AQA English Reading L1 — Paper 1</option>
+          <option value="aqa-english-reading-l1-paper-2">AQA English Reading L1 — Paper 2</option>
+          <option value="aqa-english-reading-l1-specimen">AQA English Reading L1 — Specimen</option>
+          <option value="aqa-english-reading-l2-paper-1">AQA English Reading L2 — Paper 1</option>
+          <option value="aqa-english-reading-l2-paper-2">AQA English Reading L2 — Paper 2</option>
+          <option value="aqa-english-reading-l2-specimen">AQA English Reading L2 — Specimen</option>
+        </optgroup>
+        <optgroup label="NCFE Functional Skills (Maths &amp; English)">
+          <option value="ncfe-maths-l1-practice-1">NCFE Maths L1 — Practice Paper 1</option>
+          <option value="ncfe-maths-l1-practice-2">NCFE Maths L1 — Practice Paper 2</option>
+          <option value="ncfe-maths-l1-practice-3">NCFE Maths L1 — Practice Paper 3</option>
+          <option value="ncfe-maths-l2-practice-1">NCFE Maths L2 — Practice Paper 1</option>
+          <option value="ncfe-maths-l2-practice-2">NCFE Maths L2 — Practice Paper 2</option>
+          <option value="ncfe-maths-l2-practice-3">NCFE Maths L2 — Practice Paper 3</option>
+          <option value="ncfe-english-writing-l1-practice-1">NCFE English Writing L1 — Practice 1</option>
+          <option value="ncfe-english-writing-l2-practice-1">NCFE English Writing L2 — Practice 1</option>
+          <option value="ncfe-english-reading-l1-practice-1">NCFE English Reading L1 — Practice 1</option>
+          <option value="ncfe-english-reading-l2-practice-1">NCFE English Reading L2 — Practice 1</option>
+        </optgroup>
+        <optgroup label="NOCN Functional Skills (Maths &amp; English)">
+          <option value="nocn-maths-l1-sample-1">NOCN Maths L1 — Sample 1</option>
+          <option value="nocn-maths-l1-sample-2">NOCN Maths L1 — Sample 2</option>
+          <option value="nocn-maths-l2-sample-1">NOCN Maths L2 — Sample 1</option>
+          <option value="nocn-maths-l2-sample-2">NOCN Maths L2 — Sample 2</option>
+          <option value="nocn-english-writing-l1-sample-1">NOCN English Writing L1 — Sample 1</option>
+          <option value="nocn-english-writing-l2-sample-1">NOCN English Writing L2 — Sample 1</option>
+          <option value="nocn-english-reading-l1-sample-1">NOCN English Reading L1 — Sample 1</option>
+          <option value="nocn-english-reading-l2-sample-1">NOCN English Reading L2 — Sample 1</option>
+        </optgroup>
+        <optgroup label="TQUK Functional Skills (Maths &amp; English)">
+          <option value="tquk-maths-l1-sample-1">TQUK Maths L1 — Sample 1</option>
+          <option value="tquk-maths-l1-sample-2">TQUK Maths L1 — Sample 2</option>
+          <option value="tquk-maths-l2-sample-1">TQUK Maths L2 — Sample 1</option>
+          <option value="tquk-maths-l2-sample-2">TQUK Maths L2 — Sample 2</option>
+          <option value="tquk-english-writing-l1-sample-1">TQUK English Writing L1 — Sample 1</option>
+          <option value="tquk-english-writing-l2-sample-1">TQUK English Writing L2 — Sample 1</option>
+          <option value="tquk-english-reading-l1-sample-1">TQUK English Reading L1 — Sample 1</option>
+          <option value="tquk-english-reading-l2-sample-1">TQUK English Reading L2 — Sample 1</option>
+        </optgroup>
+        <optgroup label="Highfield Functional Skills (Maths &amp; English)">
+          <option value="highfield-maths-l1-sample-1">Highfield Maths L1 — Sample 1</option>
+          <option value="highfield-maths-l1-sample-2">Highfield Maths L1 — Sample 2</option>
+          <option value="highfield-maths-l2-sample-1">Highfield Maths L2 — Sample 1</option>
+          <option value="highfield-maths-l2-sample-2">Highfield Maths L2 — Sample 2</option>
+          <option value="highfield-english-writing-l1-sample-1">Highfield English Writing L1 — Sample 1</option>
+          <option value="highfield-english-writing-l2-sample-1">Highfield English Writing L2 — Sample 1</option>
+          <option value="highfield-english-reading-l1-sample-1">Highfield English Reading L1 — Sample 1</option>
+          <option value="highfield-english-reading-l2-sample-1">Highfield English Reading L2 — Sample 1</option>
+        </optgroup>
+        <optgroup label="Digital Skills (Dedicated Simulator)">
+          <option value="dfs-mock">Digital Skills Mock Exam (Dedicated Online Mock)</option>
+        </optgroup>
+      </select>
+          </div>
+        </div>
+
+        <div class="sim-controls-right">
+          <!-- Save status indicator -->
+          <div class="sim-save-status" id="simSaveStatus">
+            <i class="fa-solid fa-circle" style="font-size:0.5rem; color:#86efac;"></i> Autosaved
+          </div>
+
+          <!-- Font Size Resizer (A- / A+) -->
+          <div class="sim-font-control-group" id="simFontControlGroup" title="Adjust simulator font size">
+            <span class="sim-font-control-label"><i class="fa-solid fa-text-height"></i> Font:</span>
+            <button type="button" class="sim-font-btn" id="simFontDecBtn" onclick="changeFontSize(-1)" title="Decrease font size (Minimum limit: Current standard size)" disabled>
+              <i class="fa-solid fa-minus"></i> A
+            </button>
+            <span class="sim-font-size-badge" id="simFontSizeBadge">100%</span>
+            <button type="button" class="sim-font-btn" id="simFontIncBtn" onclick="changeFontSize(1)" title="Increase font size (Maximum limit: 136%)">
+              A <i class="fa-solid fa-plus"></i>
+            </button>
+          </div>
+
+          <!-- Countdown Timer -->
+          <div class="sim-timer-box" id="simTimerBox">
+            <i class="fa-regular fa-clock"></i>
+            <span id="simTimerDisplay">25:00</span>
+            <button type="button" class="sim-timer-btn" onclick="toggleTimerPause()" title="Pause/Resume Exam Timer">
+              <i class="fa-solid fa-pause" id="simTimerPauseIcon"></i>
+            </button>
+          </div>
+
+          <!-- Mobile Quick Calculator Toggle (Section B / Calc Permitted) -->
+          <button type="button" class="sim-nav-btn sim-mobile-calc-btn" id="simMobileCalcBtn" onclick="toggleSimFloatingCalc(event)" title="Open Exam Calculator" style="display:none;">
+            <i class="fa-solid fa-calculator"></i> <span>Calc</span>
+          </button>
+
+          <button type="button" class="sim-nav-btn sim-btn-reset-top" style="background:#fee2e2; border-color:#fca5a5; color:#991b1b; padding:6px 12px; font-size:0.8rem; font-weight:700;" onclick="promptResetPaper()" title="Reset whole paper (clears all answers and timers for this mock)">
+            <i class="fa-solid fa-rotate-left"></i> <span class="sim-reset-lbl">Reset Paper</span>
+          </button>
+
+          <button type="button" class="sim-nav-btn sim-btn-fullscreen-top" style="background:#334155; border-color:#475569; color:#ffffff; padding:6px 12px; font-size:0.8rem;" onclick="toggleSimFullscreen()" title="Fill Screen">
+            <i class="fa-solid fa-expand"></i>
+          </button>
+
+          <button type="button" class="sim-mobile-tools-btn" id="simMobileToolsBtn" onclick="toggleSimMobileTools(event)" aria-label="Simulator Tools Menu" aria-expanded="false">
+            <i class="fa-solid fa-ellipsis-vertical"></i>
+          </button>
+          <div class="sim-mobile-tools-drawer" id="simMobileToolsDrawer" aria-hidden="true">
+            <div class="sim-drawer-font-row">
+              <span><i class="fa-solid fa-text-height"></i> Text Size</span>
+              <div style="display:flex; gap:6px; align-items:center;">
+                <button type="button" class="sim-font-btn" onclick="changeFontSize(-1)">A-</button>
+                <button type="button" class="sim-font-btn" onclick="changeFontSize(1)">A+</button>
+              </div>
+            </div>
+            <button type="button" class="sim-drawer-item" onclick="handleDownloadAnswersClick(); closeSimMobileTools();">
+              <i class="fa-solid fa-file-arrow-down"></i> Download Answers
+            </button>
+            <button type="button" class="sim-drawer-item" onclick="toggleSimFullscreen(); closeSimMobileTools();">
+              <i class="fa-solid fa-expand"></i> Fill Screen
+            </button>
+            <button type="button" class="sim-drawer-item sim-drawer-danger" onclick="promptResetPaper(); closeSimMobileTools();">
+              <i class="fa-solid fa-rotate-left"></i> Reset Paper
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Section Switcher Tabs Bar (Split Papers: Section A Non-Calc & Section B Calc) -->
+      <div class="sim-section-tabs-bar" id="simSectionTabsBar" style="display:none;"></div>
+
+      <!-- Mobile & Portrait Tablet Segmented Pane Switcher (Hidden on Desktop & Cover Page) -->
+      <div class="sim-mobile-pane-tabs" id="simMobilePaneTabs" style="display:none;">
+        <button type="button" class="sim-mobile-pane-tab active" id="simMobileTabLeft" onclick="setSimMobilePane('question')">
+          <i class="fa-solid fa-book-open"></i> <span id="simMobileTabLeftLabel">Question</span>
+        </button>
+        <button type="button" class="sim-mobile-pane-tab" id="simMobileTabRight" onclick="setSimMobilePane('working')">
+          <i class="fa-solid fa-pen-to-square"></i> <span id="simMobileTabRightLabel">Working &amp; Answer</span>
+        </button>
+      </div>
+
+      <!-- Section Front Cover Sheet Container -->
+      <div class="sim-cover-container" id="simCoverContainer" style="display:none;"></div>
+
+      <!-- 2. Dual Pane Interactive Simulator Canvas -->
+      <div class="sim-canvas" id="simQuestionPanes" data-mobile-pane="question">
+
+        <!-- Left Pane: Question Scenario & Booklet -->
+        <div class="sim-pane-question" id="simPaneQuestion">
+          <!-- Simulator View Mode Bar (Interactive Questions vs Official Exam Paper PDF) -->
+          <div class="sim-pane-mode-tabs" id="simPaneModeTabs" style="display:flex; align-items:center; justify-content:space-between; gap:8px; padding:6px 12px; background:#e2e8f0; border-radius:8px; margin-bottom:10px;">
+            <div style="display:flex; gap:6px;">
+              <button type="button" class="sim-mode-tab active" id="simModeInteractiveBtn" onclick="setSimQuestionViewMode('interactive')" style="font-size:0.8rem; font-weight:700; padding:5px 12px; border-radius:6px; border:none; cursor:pointer; background:var(--sim-blue); color:#fff;">
+                <i class="fa-solid fa-pen-to-square"></i> Questions
+              </button>
+              <button type="button" class="sim-mode-tab" id="simModePdfBtn" onclick="setSimQuestionViewMode('pdf')" style="font-size:0.8rem; font-weight:700; padding:5px 12px; border-radius:6px; border:none; cursor:pointer; background:#fff; color:#334155;">
+                <i class="fa-solid fa-file-pdf"></i> Official Exam Paper
+              </button>
+            </div>
+            <a href="#" id="simOpenPdfExternalBtn" target="_blank" rel="noopener" style="font-size:0.75rem; font-weight:700; color:var(--sim-blue); text-decoration:none; display:inline-flex; align-items:center; gap:4px;">
+              <i class="fa-solid fa-arrow-up-right-from-square"></i> Open Original Paper PDF ↗
+            </a>
+          </div>
+
+          <!-- Embedded Official PDF Viewer -->
+          <div id="simPdfViewerWrap" style="display:none; width:100%; height:calc(100% - 50px); min-height:550px; flex:1;">
+            <iframe id="simPdfIframe" src="" style="width:100%; height:100%; min-height:550px; border:1px solid #cbd5e1; border-radius:8px; background:#fff;"></iframe>
+          </div>
+
+          <!-- Meta Bar (Maths & Writing) -->
+          <div class="sim-q-meta-bar" id="simLeftMetaBar">
+            <div class="sim-q-badge-group">
+              <span class="sim-q-num-badge" id="simQNumBadge">Question 1 of 6</span>
+              <span class="sim-q-section-tag" id="simQSectionTag">Section A: Non-Calculator</span>
+              <span class="sim-q-marks-badge" id="simQMarksBadge">3 Marks • [M1, A1, B1]</span>
+            </div>
+            <button type="button" class="sim-q-flag-btn" id="simFlagBtn" onclick="toggleFlag()">
+              <i class="fa-regular fa-flag"></i> Flag Question
+            </button>
+          </div>
+
+          <!-- English Reading Source Insert Pane (Visible in Reading Mode) -->
+          <div id="simReadingSourcePane" class="sim-reading-source-pane" style="display:none;">
+            <div class="sim-source-booklet-header">
+              <div class="sim-source-booklet-title">
+                <i class="fa-solid fa-book-open" style="color:var(--sim-blue);"></i> Reading Source Booklet
+              </div>
+              <div class="sim-source-booklet-sub">Refer to the relevant source text below to answer each question:</div>
+            </div>
+            <div class="sim-source-tabs" id="simSourceTabs">
+              <!-- Dynamically rendered tabs: Text A, Text B, Text C -->
+            </div>
+            <div class="sim-source-content-card" id="simSourceContentCard">
+              <!-- Dynamically populated source text -->
+            </div>
+          </div>
+
+          <!-- Maths & Writing Left Content Card (Hidden in Reading mode) -->
+          <div id="simLeftQuestionContent" style="display:flex; flex-direction:column; gap:14px; flex:1;">
+            <!-- Scenario Card -->
+            <div class="sim-q-scenario-card" id="simScenarioCard">
+              <div class="sim-q-scenario-title" id="simScenarioTitle">
+                <i class="fa-solid fa-file-circle-check" style="color:var(--sim-blue);"></i> Healthcare Facility Logistics: Cold Storage Monitoring
+              </div>
+              <div id="simScenarioText">
+                A healthcare logistics coordinator monitors clinical freezers for temperature-sensitive medications. At 07:00, the temperature in Freezer A is -18 °C. During morning inventory maintenance, the temperature rises by 5 °C. Later, cooling is boosted, dropping the temperature by a further 4 °C.
+              </div>
+            </div>
+
+            <!-- Question Visual Diagram / Number Line / Graph / Table (Rendered dynamically when present) -->
+            <div class="sim-q-diagram-box" id="simDiagramBox" style="display:none;"></div>
+
+            <!-- Specific Question Prompt -->
+            <div id="simPromptWrap">
+              <div style="font-size:0.8rem; font-weight:800; color:var(--sim-blue); text-transform:uppercase; margin-bottom:4px;" id="simPromptHeader">
+                Your Task:
+              </div>
+              <div class="sim-q-prompt-text" id="simPromptText" style="white-space:pre-wrap;">
+(a) Work out the temperature after the 5 °C rise.
+(b) Work out the final temperature after the 4 °C drop.
+(c) A standard vaccine fridge is kept at +4 °C. Calculate the difference between +4 °C and the original -18 °C.
+              </div>
+            </div>
+
+            <!-- Official Final Answer Box (Positioned at bottom of Left Pane for Maths) -->
+            <div class="sim-final-ans-card" id="simFinalAnsCard" style="margin-top:auto;">
+              <div>
+                <div class="sim-final-ans-label">Final Answer:</div>
+                <div style="font-size:0.75rem; color:#64748b;" id="simFinalAnsSublabel">Record your conclusive value below</div>
+              </div>
+              <div id="simFinalAnsContainer" class="sim-subparts-container">
+                <div class="sim-final-ans-input-wrap">
+                  <input type="text" class="sim-final-input" id="simFinalInput" oninput="handleAnswerInput(this.value)" placeholder="Enter value">
+                  <span class="sim-unit-badge" id="simUnitBadge">°C</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Optional Notes and Planning (Writing Mode - Positioned at bottom of Left Pane) -->
+            <div class="sim-planning-box" id="simPlanningBox" style="display:none; margin-top:auto;">
+              <div class="sim-planning-header" onclick="togglePlanningBox()">
+                <span id="simPlanningToggleText"><i class="fa-solid fa-lightbulb"></i> Optional Planning Notes &amp; Brainstorming (Click to expand)</span>
+                <i class="fa-solid fa-chevron-down" id="simPlanningIcon"></i>
+              </div>
+              <textarea class="sim-planning-textarea" id="simPlanningTextarea" placeholder="Jot down bullet points, key vocabulary, or paragraph plan here..." oninput="handlePlanningInput(this.value)" style="display:none;"></textarea>
+            </div>
+
+            <!-- Mobile Quick Jump CTA to Working & Final Answer -->
+            <button type="button" class="sim-mobile-goto-work-btn" id="simMobileGotoWorkBtn" onclick="setSimMobilePane('working')">
+              <i class="fa-solid fa-pen-to-square"></i> Go to Working &amp; Answer Space &rarr;
+            </button>
+
+            <div id="simLeftFooterAdvice" style="padding-top:14px; border-top:1px dashed var(--sim-slate-200); font-size:0.8rem; color:var(--sim-slate-600); display:flex; justify-content:space-between; align-items:center;">
+              <span><i class="fa-solid fa-shield-halved" style="color:var(--sim-blue);"></i> Pearson Edexcel Reform Standard</span>
+              <span style="font-weight:700;" id="simFooterAdvice">Show all working clearly</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Pane: Learner Interactive Working Space & Reading Question Area -->
+        <div class="sim-pane-working" id="simPaneWorking">
+
+          <!-- Reading Mode Question & Answer Area (Shown only in Reading mode) -->
+          <div id="simReadingRightPane" class="sim-reading-right-pane" style="display:none;">
+            <!-- Meta Bar for Reading Question -->
+            <div class="sim-q-meta-bar" id="simReadingMetaBar">
+              <div class="sim-q-badge-group">
+                <span class="sim-q-num-badge" id="simReadingQNumBadge">Question 1 of 15</span>
+                <span class="sim-q-section-tag" id="simReadingQSectionTag">Text A Comprehension</span>
+                <span class="sim-q-marks-badge" id="simReadingQMarksBadge">2 Marks</span>
+              </div>
+              <button type="button" class="sim-q-flag-btn" id="simReadingFlagBtn" onclick="toggleFlag()">
+                <i class="fa-regular fa-flag"></i> Flag Question
+              </button>
+            </div>
+
+            <!-- Reading Question Card -->
+            <div class="sim-q-scenario-card" id="simReadingQuestionCard">
+              <div class="sim-q-scenario-title" id="simReadingQuestionTitle">
+                <i class="fa-solid fa-circle-question" style="color:var(--sim-blue);"></i> <span id="simReadingQuestionTitleText">Question Context</span>
+              </div>
+              <div id="simReadingScenarioText" style="font-size:0.92rem; line-height:1.55; color:#334155; margin-bottom:10px;"></div>
+              <div style="font-size:0.8rem; font-weight:800; color:var(--sim-blue); text-transform:uppercase; margin-bottom:4px;" id="simReadingPromptHeader">
+                Question:
+              </div>
+              <div class="sim-q-prompt-text" id="simReadingPromptText" style="white-space:pre-wrap; font-weight:600; color:#0f172a;"></div>
+            </div>
+
+            <!-- Reading Answer Container -->
+            <div class="sim-reading-answer-area" id="simReadingAnswerArea">
+              <div class="sim-working-header" style="margin-bottom:8px;">
+                <div class="sim-working-title">
+                  <i class="fa-solid fa-pen-to-square" style="color:var(--sim-blue);"></i> <span>Record Your Answer Below:</span>
+                </div>
+              </div>
+
+              <!-- MCQ Options (if expectedType === 'multiple-choice') -->
+              <div id="simReadingMcqContainer" class="sim-mcq-group" style="display:none;"></div>
+
+              <!-- Labeled Subpart Inputs (if parts exist) -->
+              <div id="simReadingSubpartsContainer" class="sim-subparts-container" style="display:none;"></div>
+
+              <!-- Text Response Area (for written/explanation questions) -->
+              <div id="simReadingTextareaWrap" class="sim-reading-textarea-wrap" style="display:none;">
+                <textarea class="sim-working-textarea" id="simReadingTextarea" oninput="handleReadingTextInput(this.value)" placeholder="Type your answer, quotation, or explanation here..."></textarea>
+              </div>
+            </div>
+          </div>
+
+          <!-- Standard Maths & Writing Working Pane (Hidden in Reading mode) -->
+          <div id="simStandardRightPane" style="display:flex; flex-direction:column; gap:8px; width:100%; height:100%;">
+            <!-- Mobile Collapsible Question Prompt Reminder Strip -->
+            <div class="sim-mobile-prompt-strip" id="simMobilePromptStrip">
+              <button type="button" class="sim-mobile-prompt-toggle" id="simMobilePromptToggle" onclick="toggleSimMobilePrompt()">
+                <span id="simMobilePromptBadge"><i class="fa-solid fa-circle-question"></i> Question Prompt</span>
+                <span class="sim-mobile-prompt-hint"><span id="simMobilePromptHintText">Tap to peek</span> <i class="fa-solid fa-chevron-down" id="simMobilePromptChevron"></i></span>
+              </button>
+              <div class="sim-mobile-prompt-body" id="simMobilePromptBody" style="display:none;"></div>
+            </div>
+
+            <div class="sim-working-header">
+              <div class="sim-working-title" id="simWorkingTitle">
+                <i class="fa-solid fa-pen-to-square" style="color:var(--sim-blue);"></i> <span id="simWorkingTitleText">Type Your Working &amp; Calculations in the Spaces</span>
+              </div>
+              <!-- Live Word Count Badge (Writing Mode) -->
+              <div class="sim-word-count-badge" id="simWordCountBadge" style="display:none;">
+                <i class="fa-solid fa-file-word"></i> Words: <span id="simWordCountNumber">0</span>
+                <span id="simWordTargetNotice" style="font-size:0.75rem; opacity:0.85;">(Target: 200–250)</span>
+              </div>
+            </div>
+
+            <!-- Maths Symbol Inserter Toolbar -->
+            <div class="sim-math-toolbar" id="simMathToolbar">
+              <span class="sim-toolbar-label">Maths Symbols:</span>
+              <button type="button" class="sim-sym-btn" onclick="insertSymbol('+')">+</button>
+              <button type="button" class="sim-sym-btn" onclick="insertSymbol('−')">−</button>
+              <button type="button" class="sim-sym-btn" onclick="insertSymbol('×')">×</button>
+              <button type="button" class="sim-sym-btn" onclick="insertSymbol('÷')">÷</button>
+              <button type="button" class="sim-sym-btn" onclick="insertSymbol('=')">=</button>
+              <button type="button" class="sim-sym-btn" onclick="insertSymbol('±')">±</button>
+              <button type="button" class="sim-sym-btn" onclick="insertSymbol('√')">√</button>
+              <button type="button" class="sim-sym-btn" onclick="insertSymbol('π')">π</button>
+              <button type="button" class="sim-sym-btn" onclick="insertSymbol('²')">²</button>
+              <button type="button" class="sim-sym-btn" onclick="insertSymbol('³')">³</button>
+              <button type="button" class="sim-sym-btn" onclick="insertSymbol('°C')">°C</button>
+              <button type="button" class="sim-sym-btn" onclick="insertSymbol('£')">£</button>
+              <button type="button" class="sim-sym-btn" onclick="insertSymbol('m²')">m²</button>
+              <button type="button" class="sim-sym-btn" onclick="insertSymbol('km')">km</button>
+              <button type="button" class="sim-sym-btn" onclick="insertSymbol('%')">%</button>
+              <button type="button" class="sim-sym-btn" onclick="insertSymbol('≈')">≈</button>
+              <button type="button" class="sim-template-btn" onclick="insertPlaceValueGrid()" title="Insert 7-Digit Place Value Columns"><i class="fa-solid fa-table-columns"></i> Place Value</button>
+              <button type="button" class="sim-template-btn" onclick="insertFractionTemplate()" title="Insert Stacked Fraction Template"><i class="fa-solid fa-divide"></i> Fraction</button>
+              <button type="button" class="sim-sym-btn" style="background:#fee2e2; border-color:#fca5a5; color:#991b1b; margin-left:auto;" onclick="clearWorkingSpace()" title="Clear Working"><i class="fa-solid fa-eraser"></i> Clear</button>
+            </div>
+
+            <!-- Multiple Choice Container (Reading Mode) -->
+            <div id="simMcqContainer" class="sim-mcq-group" style="display:none;"></div>
+
+            <!-- Working & Calculator Workspace (Side-by-side in Section B, Full-width in Section A & Writing Mode) -->
+            <div class="sim-working-workspace" id="simWorkingWorkspace">
+              <!-- Main Typed Working Box -->
+              <div class="sim-working-card" id="simWorkingCard">
+                <textarea class="sim-working-textarea" id="simWorkingTextarea" oninput="handleWorkingInput(this.value)" placeholder="Type your working steps, calculations, and intermediate methods here..."></textarea>
+              </div>
+
+              <!-- Built-in Onscreen Calculator (Docked Side-by-Side in Section B) -->
+              <div id="simCalcDrawerWrap" class="sim-calc-drawer-wrap" style="display:none;">
+                <!-- Shrunk Calculator Icon Button (Active on questions with grid / diagram) -->
+                <button type="button" id="simCalcShrunkIconBtn" class="sim-calc-shrunk-icon-btn" onclick="toggleSimFloatingCalc(event)" title="Open Exam Calculator">
+                  <i class="fa-solid fa-calculator"></i>
+                  <span class="sim-calc-shrunk-label">Calculator</span>
+                </button>
+
+                <div id="simCalcLockedBanner" class="sim-calc-locked-banner" style="display:none;">
+                  <i class="fa-solid fa-lock" style="font-size:0.95rem;"></i>
+                  <div>
+                    <strong>Section A:</strong> Non-calculator section.
+                  </div>
+                </div>
+
+                <div id="simCalcDrawer" class="sim-calc-drawer">
+                  <div class="sim-calc-header">
+                    <span><i class="fa-solid fa-calculator" style="color:var(--sim-sky);"></i> Exam Calculator</span>
+                    <div style="display:flex; align-items:center; gap:6px;">
+                      <span style="font-size:0.72rem; color:#94a3b8;">Section B</span>
+                      <button type="button" id="simCalcCloseFloatingBtn" class="sim-calc-close-floating-btn" onclick="closeSimFloatingCalc(event)" title="Minimise to icon" style="display:none;">
+                        <i class="fa-solid fa-xmark"></i>
+                      </button>
+                    </div>
+                  </div>
+                  <div class="sim-calc-screen-box">
+                    <div class="sim-calc-expr" id="simCalcExpr"></div>
+                    <div class="sim-calc-screen" id="simCalcScreen">0</div>
+                  </div>
+                  <div class="sim-calc-keypad">
+                    <button type="button" class="sim-calc-key" onclick="calcClear()">C</button>
+                    <button type="button" class="sim-calc-key" onclick="calcSqrt()">√</button>
+                    <button type="button" class="sim-calc-key op" onclick="calcOp('÷')">÷</button>
+                    <button type="button" class="sim-calc-key op" onclick="calcOp('×')">×</button>
+
+                    <button type="button" class="sim-calc-key" onclick="calcDigit(7)">7</button>
+                    <button type="button" class="sim-calc-key" onclick="calcDigit(8)">8</button>
+                    <button type="button" class="sim-calc-key" onclick="calcDigit(9)">9</button>
+                    <button type="button" class="sim-calc-key op" onclick="calcOp('−')">−</button>
+
+                    <button type="button" class="sim-calc-key" onclick="calcDigit(4)">4</button>
+                    <button type="button" class="sim-calc-key" onclick="calcDigit(5)">5</button>
+                    <button type="button" class="sim-calc-key" onclick="calcDigit(6)">6</button>
+                    <button type="button" class="sim-calc-key op" onclick="calcOp('+')">+</button>
+
+                    <button type="button" class="sim-calc-key" onclick="calcDigit(1)">1</button>
+                    <button type="button" class="sim-calc-key" onclick="calcDigit(2)">2</button>
+                    <button type="button" class="sim-calc-key" onclick="calcDigit(3)">3</button>
+                    <button type="button" class="sim-calc-key eq" onclick="calcCalculate()" style="grid-row: span 2;">=</button>
+
+                    <button type="button" class="sim-calc-key" onclick="calcDigit(0)" style="grid-column: span 2;">0</button>
+                    <button type="button" class="sim-calc-key" onclick="calcDecimal()">.</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Workspace Answer Grid / Graph (Maths Mode - when question requires drawing/plotting) -->
+            <div class="sim-workspace-diagram-wrap" id="simWorkspaceDiagramWrap" style="display:none;">
+              <div class="sim-workspace-diagram-header">
+                <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
+                  <span class="sim-workspace-diagram-badge"><i class="fa-solid fa-pen-ruler"></i> Drawing &amp; Answer Grid</span>
+                  <span class="sim-workspace-diagram-note" id="simWorkspaceDiagramNote">Official Exam Answer Grid — Reference, sketch, or plot directly below:</span>
+                </div>
+                <div class="sim-draw-tools" id="simDrawTools">
+                  <button type="button" class="sim-draw-tool-btn active" id="simDrawToolPen" onclick="setSimDrawTool('pen')" title="Freehand Pen"><i class="fa-solid fa-pencil"></i> Draw</button>
+                  <button type="button" class="sim-draw-tool-btn" id="simDrawToolLine" onclick="setSimDrawTool('line')" title="Straight Line / Ruler"><i class="fa-solid fa-ruler-horizontal"></i> Line</button>
+                  <button type="button" class="sim-draw-tool-btn danger" onclick="clearSimDrawing()" title="Clear Drawing"><i class="fa-solid fa-eraser"></i> Clear Drawing</button>
+                </div>
+              </div>
+              <div class="sim-workspace-diagram-canvas-box" id="simWorkspaceDiagramCanvasBox">
+                <div id="simWorkspaceDiagramSvg" class="sim-workspace-diagram-svg"></div>
+                <canvas id="simDrawingCanvas" class="sim-drawing-canvas"></canvas>
+              </div>
+            </div>
+
+            <!-- Proofreading Checklist (Writing Mode - At the very bottom, ultra-compact) -->
+            <div class="sim-checklist-card" id="simWritingChecklist" style="display:none;">
+              <div class="sim-checklist-title">
+                <i class="fa-solid fa-clipboard-check"></i> Proofreading &amp; Format Checklist:
+              </div>
+              <div id="simChecklistItems" class="sim-checklist-grid"></div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- 3. Bottom Simulator Navigation Bar -->
+      <div class="sim-bottom-bar" id="simBottomBar">
+        <button type="button" class="sim-nav-btn" id="simPrevBtn" onclick="prevQuestion()">
+          <i class="fa-solid fa-arrow-left"></i> Previous
+        </button>
+
+        <!-- Mobile Question Grid Sheet Trigger -->
+        <button type="button" class="sim-mobile-qgrid-btn" id="simMobileQGridBtn" onclick="toggleSimMobileQGrid(event)">
+          <span id="simMobileQGridLabel">Cover</span> <i class="fa-solid fa-chevron-up"></i>
+        </button>
+
+        <!-- Question Pills Grid (Desktop inline / Mobile bottom-sheet popup) -->
+        <div class="sim-q-grid-wrap" id="simPillsContainer">
+          <!-- Rendered dynamically -->
+        </div>
+
+        <div class="sim-bottom-actions">
+          <button type="button" class="sim-nav-btn sim-btn-primary" id="simNextBtn" onclick="nextQuestion()">
+            Next <i class="fa-solid fa-arrow-right"></i>
+          </button>
+          <button type="button" class="sim-nav-btn sim-btn-download-answers" id="simDownloadAnswersBtn" onclick="handleDownloadAnswersClick()">
+            <i class="fa-solid fa-file-arrow-down"></i> Download All Answers
+          </button>
+          <button type="button" class="sim-nav-btn sim-btn-submit" id="simCheckAnswersBtn" onclick="handleCheckAnswersClick()">
+            <i class="fa-solid fa-check-double"></i> <span class="sim-check-lbl">Check Answers</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- CANDIDATE ANSWERS REVIEW & DOWNLOAD MODAL (Nested inside shell so it renders in fullscreen) -->
+      <div class="sim-modal-overlay" id="simCandidateAnswersModal" tabindex="-1">
+        <div class="sim-modal-card">
+          <div class="sim-modal-header">
+            <div>
+              <div class="sim-modal-title">
+                <i class="fa-solid fa-file-lines" style="color:var(--sim-blue);"></i> Your Exam Answers Record
+              </div>
+              <div style="font-size:0.85rem; color:#64748b;" id="simCandidateAnswersSubtitle">
+                Review your recorded typed working and concluded answers across all sections.
+              </div>
+            </div>
+            <button type="button" class="sim-nav-btn" onclick="closeCandidateAnswersModal()" style="padding:6px 12px;">✕ Close</button>
+          </div>
+
+          <!-- Question-by-Question Candidate Responses List -->
+          <div id="simCandidateReviewList" style="display:flex; flex-direction:column; gap:16px;">
+            <!-- Rendered dynamically -->
+          </div>
+
+          <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; margin-top:10px; padding-top:14px; border-top:1px solid #e2e8f0;">
+            <button type="button" class="sim-nav-btn sim-btn-primary" onclick="downloadCandidateAnswersFile()">
+              <i class="fa-solid fa-download"></i> Download All Answers (.html)
+            </button>
+            <button type="button" class="sim-nav-btn" onclick="printMockDocument('candidate')">
+              <i class="fa-solid fa-print"></i> Print / Save as PDF
+            </button>
+            <button type="button" class="sim-nav-btn sim-btn-submit" onclick="closeCandidateAnswersModal(); handleCheckAnswersClick();">
+              <i class="fa-solid fa-check-double"></i> Check Against Model Answers
+            </button>
+            <button type="button" class="sim-nav-btn" onclick="closeCandidateAnswersModal()">
+              Return to Simulator
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- SUBMIT & MODEL SOLUTION COMPARISON MODAL (Nested inside shell so it renders in fullscreen) -->
+      <div class="sim-modal-overlay" id="simSubmitModal" tabindex="-1">
+        <div class="sim-modal-card">
+          <div class="sim-modal-header">
+            <div>
+              <div class="sim-modal-title">
+                <i class="fa-solid fa-graduation-cap" style="color:var(--sim-blue);"></i> Mock Exam Diagnostic Review &amp; Model Benchmark
+              </div>
+              <div style="font-size:0.85rem; color:#64748b;">
+                Compare your typed working step-by-step against accredited Master Functional Skills solutions.
+              </div>
+            </div>
+            <button type="button" class="sim-nav-btn" onclick="closeSubmitModal()" style="padding:6px 12px;">✕ Close</button>
+          </div>
+
+          <!-- Question-by-Question Review List -->
+          <div id="simReviewList" style="display:flex; flex-direction:column; gap:16px;">
+            <!-- Rendered dynamically -->
+          </div>
+
+          <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; margin-top:10px; padding-top:14px; border-top:1px solid #e2e8f0;">
+            <a id="simModalWatchVideoBtn" href="video-solution.html" target="_blank" class="sim-nav-btn sim-btn-primary" style="text-decoration:none;">
+              <i class="fa-solid fa-circle-play"></i> Watch Step-by-Step Video Walkthrough
+            </a>
+            <button type="button" class="sim-nav-btn" style="background:#0f766e; border-color:#0f766e; color:#ffffff;" onclick="downloadMarkedReviewFile()">
+              <i class="fa-solid fa-download"></i> Download Marked Review (.html)
+            </button>
+            <button type="button" class="sim-nav-btn" onclick="printMockDocument('marked')">
+              <i class="fa-solid fa-print"></i> Print / Save as PDF
+            </button>
+            <button type="button" class="sim-nav-btn sim-btn-submit" onclick="closeSubmitModal()">
+              Return to Simulator
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- SECTION LOCK WARNING MODAL (Nested inside shell so it renders in fullscreen) -->
+      <div class="sim-modal-overlay" id="simSectionLockModal" tabindex="-1">
+        <div class="sim-modal-card" style="max-width:540px; text-align:center; padding:28px 24px;">
+          <div style="font-size:3.2rem; color:#f59e0b; margin-bottom:12px; line-height:1;">
+            <i class="fa-solid fa-triangle-exclamation"></i>
+          </div>
+          <div style="font-size:1.3rem; font-weight:800; color:var(--sim-navy); margin-bottom:10px;" id="simLockModalTitle">
+            End of Section
+          </div>
+          <div style="font-size:0.98rem; color:#334155; line-height:1.55; margin-bottom:24px;" id="simLockModalMessage">
+            This will be the end of this section and you cannot return once you proceed.
+          </div>
+          <div style="display:flex; justify-content:center; gap:12px; flex-wrap:wrap;">
+            <button type="button" class="sim-nav-btn" onclick="cancelSectionLock()" style="padding:10px 18px; font-weight:700;">
+              <i class="fa-solid fa-arrow-left"></i> Return &amp; Check Working
+            </button>
+            <button type="button" class="sim-nav-btn" id="simConfirmLockBtn" onclick="confirmSectionLock()" style="padding:10px 18px; background:#dc2626; border-color:#dc2626; color:#ffffff; font-weight:800;">
+              <i class="fa-solid fa-lock"></i> Confirm &amp; Leave Section
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- RESET WHOLE PAPER CONFIRMATION MODAL (Nested inside shell so it renders in fullscreen) -->
+      <div class="sim-modal-overlay" id="simResetConfirmModal" tabindex="-1">
+        <div class="sim-modal-card" style="max-width:540px; text-align:center; padding:28px 24px;">
+          <div style="font-size:3.2rem; color:#dc2626; margin-bottom:12px; line-height:1;">
+            <i class="fa-solid fa-rotate-left"></i>
+          </div>
+          <div style="font-size:1.3rem; font-weight:800; color:var(--sim-navy); margin-bottom:10px;">
+            Reset Whole Mock Paper?
+          </div>
+          <div style="font-size:0.96rem; color:#334155; line-height:1.55; margin-bottom:24px;">
+            Are you sure you want to reset this paper? All your recorded working, concluded answers, section locks, and timer progress will be cleared so you can re-attempt the exam fresh.
+          </div>
+          <div style="display:flex; justify-content:center; gap:12px; flex-wrap:wrap;">
+            <button type="button" class="sim-nav-btn" onclick="closeResetModal()" style="padding:10px 18px; font-weight:700;">
+              Cancel &bull; Keep My Work
+            </button>
+            <button type="button" class="sim-nav-btn" onclick="confirmResetPaper()" style="padding:10px 18px; background:#dc2626; border-color:#dc2626; color:#ffffff; font-weight:800;">
+              <i class="fa-solid fa-trash-can"></i> Yes, Reset Whole Paper
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 5-MINUTE REMAINING WARNING SIGN (Nested inside shell so it renders in fullscreen) -->
+      <div class="sim-5min-warning-banner" id="sim5MinWarningBanner" style="display:none;">
+        <div class="sim-5min-warning-content">
+          <div class="sim-5min-warning-icon">
+            <i class="fa-solid fa-triangle-exclamation"></i>
+          </div>
+          <div class="sim-5min-warning-body">
+            <div class="sim-5min-warning-title">5 Minutes Remaining!</div>
+            <div class="sim-5min-warning-desc" id="sim5MinWarningDesc">
+              There are 5 minutes left to complete this section. Please conclude your answers and check your working.
+            </div>
+          </div>
+          <button type="button" class="sim-5min-warning-btn" onclick="dismiss5MinWarning()">
+            <i class="fa-solid fa-check"></i> I Understand
+          </button>
+        </div>
+      </div>
+
+    </div>
+
+  </main>
+
+  <!-- SITE FOOTER -->
+  <footer class="mfs-footer" id="site-footer">
+    <div class="mfs-container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="mfs-brand" style="margin-bottom:16px;">
+            <div class="mfs-brand-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+            <div class="mfs-brand-text">
+              <div class="mfs-brand-title" style="color:#ffffff;">MASTER<span>FUNCTIONALSKILLS</span></div>
+              <div class="mfs-brand-subtitle" style="color:#94a3b8;">Delivering Skills • Achieving Goals</div>
+            </div>
+          </div>
+          <p style="font-size:0.88rem; line-height:1.6; margin-bottom:16px;">
+            Dedicated UK Functional Skills maths, English, and digital skills revision, mock exams, and specialist tuition.
+          </p>
+          <div style="font-size:0.85rem; color:#cbd5e1;">
+            <p><a href="https://wa.me/447564525425" target="_blank" rel="noopener" style="color:#cbd5e1; text-decoration:none;"><i class="fa-brands fa-whatsapp" style="color:var(--accent); margin-right:8px;"></i> WhatsApp: +44 (0)7564 525425</a></p>
+            <p style="margin-top:6px;"><a href="contact-us.html" style="color:#cbd5e1; text-decoration:none;"><i class="fa-solid fa-envelope" style="color:var(--accent); margin-right:8px;"></i> Contact Tutor Team</a></p>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Maths Revision</h4>
+          <ul class="footer-links">
+            <li><a href="entry-level-3-maths.html">Maths Entry 3 Revision</a></li>
+            <li><a href="functional-skills-maths-level-1.html">Maths Level 1 Revision</a></li>
+            <li><a href="functional-skills-maths-level-2.html">Maths Level 2 Revision</a></li>
+            <li><a href="pass-mark-calculator.html">Pass Mark Calculator</a></li>
+            <li><a href="functional-skills-past-papers.html">Free Maths Past Papers</a></li>
+            <li><a href="exam-maths-l2.html">Book Level 2 Maths Exam</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>English &amp; Digital</h4>
+          <ul class="footer-links">
+            <li><a href="entry-level-3-english.html">English Entry 3 Revision</a></li>
+            <li><a href="functional-skills-english-level-1.html">English Level 1 Revision</a></li>
+            <li><a href="functional-skills-english-level-2.html">English Level 2 Revision</a></li>
+            <li><a href="digital-skills-basics.html">Digital Skills Basics</a></li>
+            <li><a href="digital-functional-skills-entry-3.html">Digital Skills Entry 3</a></li>
+            <li><a href="digital-functional-skills-level-1.html">Digital Skills Level 1</a></li>
+            <li><a href="digital-functional-skills-past-papers.html">DFS Past Papers &amp; Data Files</a></li>
+            <li><a href="digital-functional-skills-mock-exam.html">DFS Online Practice Mock</a></li>
+            <li><a href="digital-functional-skills.html">Digital Skills Hub (E3 &amp; L1)</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Student Support &amp; Tools</h4>
+          <ul class="footer-links">
+            <li><a href="tools.html" style="color:var(--accent); font-weight:700;"><i class="fa-solid fa-screwdriver-wrench" style="margin-right:6px;"></i>All Interactive Tools Hub</a></li>
+            <li><a href="pass-mark-calculator.html">Pass Mark Calculator</a></li>
+            <li><a href="diagnostic-test.html">Skills Check</a></li>
+            <li><a href="functional-skills-nets.html">3D Net Folding Tool</a></li>
+            <li><a href="digital-functional-skills-mock-exam.html">Pearson DFS Simulator</a></li>
+            <li><a href="revision-cards.html">Revision Cards &amp; Flashcards</a></li>
+            <li><a href="shop.html">Revision Books &amp; Study Packs</a></li>
+            <li><a href="tutors.html">1-to-1 Specialist Tuition</a></li>
+            <li><a href="exams.html">Book Official Online Exam</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>&copy; 2026 Master Functional Skills. All rights reserved. Registered in England &amp; Wales. Official UK Exam Topics.</div>
+        <div style="display:flex; gap:16px; flex-wrap:wrap;">
+          <a href="index.html">Home</a>
+          <a href="tools.html" style="color:var(--accent); font-weight:700;">Tools</a>
+          <a href="functional-skills-past-papers.html">Past Papers</a>
+          <a href="revision-cards.html">Revision Cards</a>
+          <a href="shop.html">Study Shop</a>
+          <a href="tutors.html">Tutors</a>
+          <a href="open-awards-functional-skills.html">Open Awards Guide</a>
+          <a href="centre-policies.html">Policies &amp; Access</a>
+          <a href="contact-us.html">Contact Us</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="assets/js/mfs-tint.js?v=20261120v12"></script>
+  <script src="assets/js/online-mock-simulator.js?v=20261121v1"></script>
+  <script src="assets/js/mfs-mobile.js?v=20261121v2" defer></script>
+</body>
+</html>

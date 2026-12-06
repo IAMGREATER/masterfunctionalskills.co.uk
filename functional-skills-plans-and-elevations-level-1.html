@@ -1,0 +1,882 @@
+<!DOCTYPE html>
+<html lang="en-GB" data-theme="sapphire" data-tint="cream" data-level="level-1">
+<head>
+  <meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>2D Views of 3D Shapes (Top, Front &amp; Side Views) (Level 1) | Functional Skills Maths Level 1 Revision</title>
+  <meta name="description" content="Free Ofqual Level 1 revision guide (L1.M.25): Plan view, front elevation, and side elevation of cuboids, L-blocks, and simple sheds on scale grids.">
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/img/favicon-192x192.png">
+  <link rel="apple-touch-icon" href="assets/img/favicon-192x192.png">
+  <link rel="shortcut icon" href="favicon.ico">
+    <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#0b172d">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="MFS Skills">
+  <link rel="apple-touch-icon" href="assets/img/favicon-192x192.png">
+  <script src="assets/js/mfs-pwa.js" defer></script>
+  <link rel="stylesheet" href="assets/css/mfs-theme.css?v=20261122v1">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="assets/css/mfs-revision.css?v=20261122v1">
+  <link rel="stylesheet" href="assets/css/mfs-mobile.css?v=20261122v1">
+  <link rel="canonical" href="https://masterfunctionalskills.co.uk/functional-skills-plans-and-elevations-level-1.html">
+  <!-- MFS-OG-START -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Master Functional Skills">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:title" content="2D Representations of 3D Cuboids &amp; Buildings — Plans &amp; Elevations (Level 1) | Functional Skills Maths Level 1 Revision (Open Awards, Edexcel &amp; C&amp;G)">
+  <meta property="og:description" content="Free Ofqual Level 1 revision guide (L1.M.25): Plan view, front elevation, and side elevation of cuboids, L-blocks, and simple sheds on scale grids.">
+  <meta property="og:url" content="https://masterfunctionalskills.co.uk/functional-skills-plans-and-elevations-level-1.html">
+  <meta property="og:image" content="https://masterfunctionalskills.co.uk/assets/img/mfs-og-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Master Functional Skills — UK Maths, English and Digital Skills Revision, Past Papers and Exams">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="2D Representations of 3D Cuboids &amp; Buildings — Plans &amp; Elevations (Level 1) | Functional Skills Maths Level 1 Revision (Open Awards, Edexcel &amp; C&amp;G)">
+  <meta name="twitter:description" content="Free Ofqual Level 1 revision guide (L1.M.25): Plan view, front elevation, and side elevation of cuboids, L-blocks, and simple sheds on scale grids.">
+  <meta name="twitter:image" content="https://masterfunctionalskills.co.uk/assets/img/mfs-og-card.png">
+  <!-- MFS-OG-END -->
+</head>
+<body>
+
+    <!-- TOP TRUST BAR WITH ACCESSIBILITY & CONTACT -->
+  <div class="mfs-top-bar">
+    <div class="mfs-container mfs-top-bar-inner">
+      <div class="top-trust-items">
+        <span class="top-trust-item"><i class="fa-solid fa-building-columns"></i> Open Awards, Pearson Edexcel &amp; City &amp; Guilds Aligned</span>
+      </div>
+      <div class="top-contacts">
+        <div class="mfs-access-bar">
+          <!-- DYSLEXIA BACKGROUND TINT PICKER -->
+          <div class="mfs-tint-dropdown-wrap">
+            <button type="button" id="tintToggle" class="btn-tint-toggle" onclick="toggleTintMenu(event)" title="Change dyslexia background tint">
+              <span class="tint-swatch-indicator" id="tintCurrentSwatch"></span>
+              <span id="tintLabel">Cream Tint</span>
+              <i class="fa-solid fa-chevron-down" style="font-size:0.62rem; opacity:0.75; margin-left:2px;"></i>
+            </button>
+            <div id="tintMenu" class="tint-picker-menu">
+              <div class="tint-picker-title"><i class="fa-solid fa-glasses"></i> Dyslexia Reading Tint</div>
+              <button type="button" class="tint-option-btn active" data-tint="cream" onclick="setSiteTint('cream', event)">
+                <span class="swatch swatch-cream"></span>
+                <span class="tint-name">Cream <small class="tint-badge-def">Default</small></span>
+                <i class="fa-solid fa-check check-icon"></i>
+              </button>
+              <button type="button" class="tint-option-btn" data-tint="peach" onclick="setSiteTint('peach', event)">
+                <span class="swatch swatch-peach"></span>
+                <span class="tint-name">Soft Peach</span>
+                <i class="fa-solid fa-check check-icon"></i>
+              </button>
+              <button type="button" class="tint-option-btn" data-tint="cool" onclick="setSiteTint('cool', event)">
+                <span class="swatch swatch-cool"></span>
+                <span class="tint-name">Cool Mist</span>
+                <i class="fa-solid fa-check check-icon"></i>
+              </button>
+              <button type="button" class="tint-option-btn" data-tint="sage" onclick="setSiteTint('sage', event)">
+                <span class="swatch swatch-sage"></span>
+                <span class="tint-name">Soft Sage</span>
+                <i class="fa-solid fa-check check-icon"></i>
+              </button>
+              <div class="tint-divider"></div>
+              <button type="button" class="tint-option-btn" data-tint="none" onclick="setSiteTint('none', event)">
+                <span class="swatch swatch-none"></span>
+                <span class="tint-name">No Tint (White)</span>
+                <i class="fa-solid fa-check check-icon"></i>
+              </button>
+            </div>
+          </div>
+          <button id="dyslexiaToggle" class="btn-dyslexia-toggle" onclick="toggleDyslexiaMode()" title="Toggle Dyslexia High-Readability Mode">
+            <i class="fa-solid fa-universal-access"></i> Dyslexia
+          </button>
+          <button id="themeToggle" class="mfs-theme-pill" onclick="toggleTheme()" title="Switch Palette: Sapphire vs Emerald">
+            <i class="fa-solid fa-palette"></i> <span id="themeLabel">Sapphire</span>
+          </button>
+        </div>
+        <a href="contact-us.html" class="top-contact-link"><i class="fa-solid fa-envelope"></i> <strong>Contact Us</strong></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- NAVIGATION -->  <!-- MAIN NAVIGATION -->
+  <header class="mfs-navbar">
+    <div class="revision-page-wrapper mfs-navbar-inner">
+      <a href="index.html" class="mfs-brand">
+        <div class="mfs-brand-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+        <div class="mfs-brand-text">
+          <div class="mfs-brand-title">MASTER<span>FUNCTIONALSKILLS</span></div>
+          <div class="mfs-brand-subtitle">Delivering Skills • Achieving Goals</div>
+        </div>
+      </a>
+
+      <nav class="mfs-nav-wrapper">
+        <ul class="mfs-nav-menu">
+          <!-- 1. SUBJECTS (VISUAL MEGA-MENU) -->
+          <li class="mfs-nav-item">
+            <a href="revise.html" class="mfs-nav-link">
+              <i class="fa-solid fa-book-open-reader" style="color:#0284c7; margin-right:5px;"></i> Subjects <i class="fa-solid fa-chevron-down" style="font-size:0.72rem; margin-left:3px;"></i>
+            </a>
+            <div class="mfs-dropdown-menu mfs-dropdown-revision-hub">
+              <div class="mfs-revision-grid">
+                <!-- Maths Column -->
+                <div class="mfs-revision-col mfs-revision-col-maths">
+                  <div class="mfs-revision-col-title"><i class="fa-solid fa-calculator"></i> Maths Revision</div>
+                  <div class="mfs-revision-col-links">
+                    <a href="entry-level-3-maths.html" class="mfs-dropdown-item">Maths Entry 3</a>
+                    <a href="functional-skills-maths-level-1.html" class="mfs-dropdown-item">Maths Level 1</a>
+                    <a href="functional-skills-maths-level-2.html" class="mfs-dropdown-item">Maths Level 2</a>
+                  </div>
+                </div>
+                <!-- English Column -->
+                <div class="mfs-revision-col mfs-revision-col-english">
+                  <div class="mfs-revision-col-title"><i class="fa-solid fa-pen-nib"></i> English Revision</div>
+                  <div class="mfs-revision-col-links">
+                    <a href="entry-level-3-english.html" class="mfs-dropdown-item">English Entry 3</a>
+                    <a href="functional-skills-english-level-1.html" class="mfs-dropdown-item">English Level 1</a>
+                    <a href="functional-skills-english-level-2.html" class="mfs-dropdown-item">English Level 2</a>
+                  </div>
+                </div>
+                <!-- Digital Skills Column -->
+                <div class="mfs-revision-col mfs-revision-col-digital">
+                  <div class="mfs-revision-col-title"><i class="fa-solid fa-laptop-code"></i> Digital Skills</div>
+                  <div class="mfs-revision-col-links">
+                    <a href="digital-skills-basics.html" class="mfs-dropdown-item"><i class="fa-solid fa-compass" style="font-size:0.75rem; margin-right:5px; color:#0891b2;"></i> Digital Skills Basics</a>
+                    <a href="digital-functional-skills-entry-3.html" class="mfs-dropdown-item"><i class="fa-solid fa-seedling" style="font-size:0.75rem; margin-right:5px; color:#059669;"></i> Digital Skills Entry 3</a>
+                    <a href="digital-functional-skills-level-1.html" class="mfs-dropdown-item"><i class="fa-solid fa-award" style="font-size:0.75rem; margin-right:5px; color:#0284c7;"></i> Digital Skills Level 1</a>
+                    <a href="digital-functional-skills-past-papers.html" class="mfs-dropdown-item"><i class="fa-solid fa-file-zipper" style="font-size:0.75rem; margin-right:5px; color:#d97706;"></i> Past Papers &amp; Data Files</a>
+                    <a href="digital-functional-skills-mock-exam.html" class="mfs-dropdown-item"><i class="fa-solid fa-desktop" style="font-size:0.75rem; margin-right:5px; color:#7c3aed;"></i> Online Practice Mock</a>
+                    <a href="digital-functional-skills.html" class="mfs-dropdown-item"><i class="fa-solid fa-layer-group" style="font-size:0.75rem; margin-right:5px; color:#475569;"></i> Digital Skills Hub (E3 &amp; L1)</a>
+                  </div>
+                </div>
+              </div>
+              <!-- Course & Subject Selector Cross-link Footer inside dropdown -->
+              <div class="mfs-revision-dropdown-footer" style="margin-top:12px; padding-top:10px; border-top:1px solid #e2e8f0; display:flex; justify-content:space-between; align-items:center; font-size:0.92rem;">
+                <a href="revise.html" style="font-weight:700; color:var(--accent); text-decoration:none;"><i class="fa-solid fa-layer-group" style="margin-right:4px;"></i> View All Subjects &amp; Levels &rarr;</a>
+                <a href="courses.html" style="font-weight:700; color:#059669; text-decoration:none;"><i class="fa-solid fa-graduation-cap" style="margin-right:4px;"></i> Accredited Online Courses &rarr;</a>
+              </div>
+            </div>
+          </li>
+
+          <!-- 2. ONLINE COURSES -->
+          <li class="mfs-nav-item">
+            <a href="courses.html" class="mfs-nav-link">
+              <i class="fa-solid fa-graduation-cap" style="color:#0284c7; margin-right:5px;"></i> Online Courses
+            </a>
+          </li>
+
+          <!-- 3. PAST PAPERS (DIRECT ACCESS) -->
+          <li class="mfs-nav-item">
+            <a href="functional-skills-past-papers.html" class="mfs-nav-link">
+              <i class="fa-regular fa-file-lines" style="color:#0284c7; margin-right:5px;"></i> Past Papers
+            </a>
+          </li>
+
+          <!-- 4. WORKSHEETS DIRECTORY (CORBETT STYLE DUAL ENGINE) -->
+          <li class="mfs-nav-item">
+            <a href="worksheets.html" class="mfs-nav-link">
+              <i class="fa-solid fa-layer-group" style="color:#0284c7; margin-right:5px;"></i> Worksheets
+            </a>
+          </li>
+
+          <!-- 5. FREE TOOLS (COMPACT DROPDOWN) -->
+          <li class="mfs-nav-item">
+            <a href="tools.html" class="mfs-nav-link">
+              <i class="fa-solid fa-screwdriver-wrench" style="color:#0284c7; margin-right:5px;"></i> Free Tools <i class="fa-solid fa-chevron-down" style="font-size:0.72rem; margin-left:3px;"></i>
+            </a>
+            <div class="mfs-dropdown-menu mfs-dropdown-compact">
+              <a href="tools.html" class="mfs-dropdown-item" style="font-weight:700; color:var(--accent);"><i class="fa-solid fa-layer-group" style="font-size:0.85rem; margin-right:6px;"></i> All Free Tools &amp; Simulators &rarr;</a>
+              <div class="mfs-dropdown-divider" style="margin:4px 0; border-top:1px solid #e2e8f0;"></div>
+              <a href="pass-mark-calculator.html" class="mfs-dropdown-item"><i class="fa-solid fa-calculator" style="color:var(--accent); font-size:0.85rem; margin-right:6px;"></i> Pass Mark Calculator</a>
+              <a href="diagnostic-test.html" class="mfs-dropdown-item"><i class="fa-solid fa-chart-pie" style="color:#059669; font-size:0.85rem; margin-right:6px;"></i> Skills Check</a>
+              <a href="functional-skills-nets.html" class="mfs-dropdown-item"><i class="fa-solid fa-cube" style="color:#0284c7; font-size:0.85rem; margin-right:6px;"></i> 3D Net Folding Tool</a>
+              <a href="video-solution.html" class="mfs-dropdown-item"><i class="fa-brands fa-youtube" style="color:#ef4444; font-size:0.85rem; margin-right:6px;"></i> Masterclass Station</a>
+            </div>
+          </li>
+
+          <!-- 6. REVISION CARDS -->
+          <li class="mfs-nav-item">
+            <a href="revision-cards.html" class="mfs-nav-link mfs-nav-link-amber" style="color:#b45309; font-weight:700;">
+              <i class="fa-solid fa-layer-group" style="color:#b45309; margin-right:5px;"></i> Revision Cards
+            </a>
+          </li>
+
+          <!-- 7. SHOP -->
+          <li class="mfs-nav-item">
+            <a href="shop.html" class="mfs-nav-link mfs-nav-link-amber" style="color:#b45309; font-weight:700;">
+              <i class="fa-solid fa-basket-shopping" style="color:#b45309; margin-right:5px;"></i> Shop
+            </a>
+          </li>
+        </ul>
+      </nav>
+
+      <!-- 8. BOOK EXAM ACTION BUTTON -->
+      <div class="mfs-nav-actions">
+        <a href="exams.html" class="btn-nav-exam">
+          <i class="fa-solid fa-calendar-check"></i> Book Exam
+        </a>
+      </div>
+
+      <!-- MOBILE CONTROLS (TINT + MENU PILL) -->
+      <div class="mfs-mobile-controls" id="mfsMobileControls">
+        <button type="button" class="btn-mobile-tint-toggle" id="mfsMobileTintBtn" title="Change Reading Tint" aria-label="Reading Tint">
+          <i class="fa-solid fa-glasses"></i>
+          <span class="mobile-tint-swatch" id="mfsMobileTintSwatch"></span>
+        </button>
+        <button type="button" class="mfs-menu-pill" id="mfsMobileToggleBtn" title="Open Navigation Menu" aria-label="Toggle Menu">
+          <i class="fa-solid fa-bars"></i>
+          <span>Menu</span>
+        </button>
+      </div>
+    </div>
+    <!-- MOBILE NAVIGATION ENGINE -->
+    <script src="assets/js/mfs-mobile.js?v=20261121v2" defer></script>
+  </header>
+
+  <!-- BREADCRUMBS -->
+  <div class="revision-breadcrumb-bar">
+    <div class="revision-page-wrapper">
+      <div class="revision-breadcrumbs">
+        <a href="index.html"><i class="fa-solid fa-house"></i> Home</a>
+        <i class="fa-solid fa-chevron-right"></i>
+        <a href="revise.html">Revise Hub</a>
+        <i class="fa-solid fa-chevron-right"></i>
+        <a href="functional-skills-maths-level-1.html">Mathematics Level 1</a>
+        <i class="fa-solid fa-chevron-right"></i>
+        <span class="current">2D Views of 3D Shapes (Top, Front &amp; Side) Level 1</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- HERO SECTION -->
+  <section class="revision-hero-card">
+    <div class="revision-page-wrapper">
+      <div class="revision-hero-grid">
+        <div class="revision-hero-content">
+          <div class="revision-hero-pill-row">
+            <span class="badge-pill-accent"><i class="fa-solid fa-calculator"></i> MATHEMATICS</span>
+            <span class="badge-pill-l1">LEVEL 1 REVISION</span>
+            <span class="badge-pill-outline">Official UK Exam Topics</span>
+          </div>
+
+          <h1 class="revision-hero-title">
+            2D Views of 3D Shapes (Top, Front &amp; Side Views) (Level 1): <span>Rules, Worked Model &amp; Exam Practice</span>
+          </h1>
+
+          <p class="revision-hero-desc">
+            Calibrated strictly to Ofqual <strong>Level 1 (L1.M.25)</strong> standards across Open Awards, Pearson Edexcel, City &amp; Guilds, NCFE &amp; AQA: Plan view, front elevation, and side elevation of cuboids, L-blocks, and simple sheds on scale grids.
+          </p>
+
+          <div class="mfs-level-switch-bar" style="margin:12px 0 16px; display:inline-flex; align-items:center; gap:8px; background:rgba(15,23,42,0.55); border:1px solid rgba(56,189,248,0.4); padding:6px 10px; border-radius:999px; font-size:0.84rem; flex-wrap:wrap;">
+            <span style="background:#16a34a; color:#ffffff; font-weight:800; padding:3px 10px; border-radius:999px;"><i class="fa-solid fa-check"></i> Level 1 Guide (L1.M.25)</span>
+            <a href="functional-skills-plans-and-elevations.html" style="color:#bae6fd; font-weight:700; text-decoration:none; padding:3px 8px;">Need Level 2 instead? Switch to Level 2 &rarr;</a>
+          </div>
+          <div class="revision-hero-meta-bar">
+            <div class="hero-meta-item">
+              <i class="fa-solid fa-clock"></i> <strong>Est. Study Time:</strong> 25-35 Mins
+            </div>
+            <div class="hero-meta-item">
+              <i class="fa-solid fa-book-open"></i> <strong>Curriculum Standards:</strong> Open Awards, Pearson Edexcel &amp; City &amp; Guilds
+            </div>
+            <div class="hero-meta-item">
+              <i class="fa-solid fa-circle-check"></i> <strong>Interactive Practice Tasks Included</strong>
+            </div>
+
+            <div class="hero-quick-actions">
+              <a href="#downloads" class="btn-hero-action">
+                <i class="fa-regular fa-file-pdf"></i> Free Worksheet &amp; Answers (PDF)
+              </a>
+              <a href="#practice-questions" class="btn-hero-action-secondary">
+                <i class="fa-solid fa-pencil"></i> Start Practice Tasks
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="revision-hero-visual-card">
+          <div class="revision-hero-img-wrap">
+            <img src="assets/img/book_photos/construction_trades/blueprints_plans.jpg" alt="Plans, Elevations & Front/Side Views Workplace Application" loading="lazy" />
+          </div>
+          <div class="revision-hero-caption-bar">
+            <strong><i class="fa-solid fa-shapes"></i> Key Visual Concept</strong>
+            Architectural construction drawings showing plan view, front elevation, and side elevation.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MOBILE TABLE OF CONTENTS BAR -->
+  <div class="mobile-toc-bar">
+    <div style="font-weight:700; color:var(--navy-dark); font-size:0.9rem;">
+      <i class="fa-solid fa-list-check" style="color:var(--accent);"></i> 2D Views of 3D Shapes (Level 1)
+    </div>
+    <button type="button" class="btn-mobile-toc" onclick="toggleMobileToc()">
+      <span>Table of Contents</span> <i class="fa-solid fa-bars"></i>
+    </button>
+  </div>
+
+  <!-- MAIN 2-COLUMN RESPONSIVE LAYOUT -->
+  <main class="revision-page-wrapper">
+    <div class="revision-layout">
+
+      <!-- LEFT COLUMN: STICKY BLUEPRINT TOC -->
+      <aside class="revision-sidebar" id="sidebarNav">
+        <div class="sidebar-toc-title">
+          <span><i class="fa-solid fa-compass-drafting" style="color:var(--accent);"></i> Topic Contents</span>
+          <span style="font-size:0.90rem; color:#64748b; font-weight:700;">9 Sections</span>
+        </div>
+
+        <ul class="sidebar-toc-list" id="tocList">
+          <li><a href="#video-station" class="toc-link">Video Masterclass</a></li>
+          <li><a href="#specification" class="toc-link">Level 1 Topics</a></li>
+          <li><a href="#golden-rules" class="toc-link">Golden Rules</a></li>
+          <li><a href="#skill-1" class="toc-link">1. Matching 3D Dimensions to Plan,...</a></li>
+          <li><a href="#worked-exam-models" class="toc-link">Worked Exam Model</a></li>
+          <li><a href="#examiner-traps" class="toc-link">Common Mistakes to Watch Out For</a></li>
+          <li><a href="#practice-questions" class="toc-link">Exam Practice</a></li>
+          <li><a href="#downloads" class="toc-link">Downloads (PDF)</a></li>
+        </ul>
+      </aside>
+
+      <!-- RIGHT COLUMN: MAIN LEARNING CONTENT -->
+      <div class="revision-content">
+        
+            <!-- SUBI ASSESSOR BLUEPRINT WELCOME -->
+        <div class="tutor-pro-callout" style="margin-bottom: 28px; background: linear-gradient(135deg, #f0fdf4 0%, #e0f2fe 100%); border-left: 5px solid #0284c7; padding: 20px; border-radius: 12px; display: flex; gap: 18px; align-items: flex-start; box-shadow: 0 4px 14px rgba(0,0,0,0.05);">
+          <img src="assets/img/avatars/subi.png" alt="Subi Lead Assessor and Specialist Tutor" style="width: 68px; height: 68px; border-radius: 50%; border: 3px solid #0284c7; flex-shrink: 0; object-fit: cover;">
+          <div style="flex: 1;">
+            <div style="display: flex; align-items: center; gap: 8px; margin-bottom: 6px;">
+              <span style="font-weight: 700; color: #0f172a; font-size: 1.05rem;">Subi &mdash; Lead Examiner &amp; Specialist Tutor</span>
+              <span style="background: #0284c7; color: #fff; font-size:0.92rem; font-weight:800; padding:5px 12px; border-radius:12px; text-transform:uppercase;">Examiner Guidance</span>
+            </div>
+            <p style="margin: 0; color: #334155; font-size: 0.95rem; line-height: 1.6;">
+              Welcome to the <strong>2D Views of 3D Shapes (Top, Front &amp; Side Views)</strong> guide. At Level 1, practise matching simple cuboids and sheds to their <strong>Top View</strong>, <strong>Front View</strong>, and <strong>Side View</strong> on a square grid.
+            </p>
+          </div>
+        </div>
+
+    <!-- SPECIFICATION -->
+            <!-- TOPIC VIDEO WALKTHROUGH STATION -->
+        <nav class="mfs-learner-loop" aria-label="6-Step Maths Learning Loop">
+  <span class="mfs-learner-loop-title"><i class="fa-solid fa-route"></i> 6-Step Loop:</span>
+  <a href="#specification" class="mfs-loop-step"><span class="mfs-loop-num">1</span> Concept</a>
+  <a href="#skill-1" class="mfs-loop-step"><span class="mfs-loop-num">2</span> Visual Rule</a>
+  <a href="#worked-exam-models" class="mfs-loop-step"><span class="mfs-loop-num">3</span> Worked Model</a>
+  <a href="#practice-questions" class="mfs-loop-step"><span class="mfs-loop-num">4</span> Interactive Practice</a>
+  <a href="#downloads" class="mfs-loop-step"><span class="mfs-loop-num">5</span> Worksheet</a>
+  <a href="functional-skills-past-papers.html" class="mfs-loop-step"><span class="mfs-loop-num">6</span> Mock Check</a>
+</nav>
+        <!-- TOPIC VIDEO WALKTHROUGH STATION -->
+        <section id="video-station" class="revision-section" style="margin-bottom: 32px;">
+          <div id="videoMasterclassStation" style="position:relative; border-radius:14px; overflow:hidden; background:#070d1e; box-shadow:0 10px 30px rgba(0,0,0,0.35);">
+            
+            <div class="video-exemplar-head" style="background:#070d1e; border: 2px solid #0284c7;  border-radius:14px 14px 0 0; padding:18px 22px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px;">
+              <div style="display:flex; align-items:center; gap:14px;">
+                <img id="mcTutorAvatar" src="assets/img/avatars/sonya-with-specs.png" alt="Sonya MFS Specialist Tutor" style="width:52px; height:52px; border-radius:50%; border:2px solid #38bdf8; object-fit:cover;">
+                <div>
+                  <div id="mcVideoTitle" style="color:#ffffff; font-size:1.18rem; font-weight:800; display:flex; align-items:center; gap:8px;">
+                    <i class="fa-brands fa-youtube" style="color:#ef4444;"></i> 3D Shapes, Nets &amp; 2D Views Masterclass
+                  </div>
+                  <div id="mcTutorMeta" style="color:#94a3b8; font-size:0.88rem; font-weight:600; margin-top:3px;">
+                    Presented by <strong style="color:#38bdf8;">Sonya</strong> (MFS Lead Mathematics Specialist) &bull; 1080p Studio Walkthrough (6m 53s)
+                  </div>
+                </div>
+              </div>
+              <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <span class="mfs-pill-l1">Level 1 &amp; 2</span>
+                <span class="mfs-pill-board">Open Awards &bull; Edexcel &bull; C&amp;G</span>
+                <span class="mfs-pill-board" style="background:#059669; color:#fff;">HD 1080p</span>
+              </div>
+            </div>
+
+            <div class="video-screen-wrap" style="position:relative; width:100%; aspect-ratio:16/9; background:#000; overflow:hidden; border-left:2px solid #0284c7; border-right:2px solid #0284c7; border-radius:0; margin-bottom:0;">
+              <iframe id="topicMasterclassIframe" data-ytid="rWreCK8LeV0" style="position:absolute; top:0; left:0; width:100%; height:100%; border:0; display:block;" src="https://www.youtube-nocookie.com/embed/rWreCK8LeV0?rel=0&amp;enablejsapi=1&amp;start=127" title="3D Shapes, Nets &amp; 2D Views Masterclass" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+            </div>
+
+            <!-- JUMP BENCHMARKS BAR -->
+            <div class="video-jump-bar" id="mcJumpBar" style="background:#0f172a; border:2px solid #0284c7; border-top:1px solid #1e3a8a; border-radius:0; padding:12px 18px; margin-bottom:0;">
+              <span class="jump-label" style="color:#94a3b8;"><i class="fa-solid fa-forward-step" style="color:#38bdf8;"></i> Chapters:</span>
+              <button type="button" class="jump-btn" onclick="jumpMasterclassVideo(0, this)">0:00 Briefing &amp; Objectives</button>
+              <button type="button" class="jump-btn" onclick="jumpMasterclassVideo(24, this)">0:24 3D Solids: Faces, Edges, Vertices</button>
+              <button type="button" class="jump-btn" onclick="jumpMasterclassVideo(77, this)">1:17 Unfolding 3D Solids into 2D Nets</button>
+              <button type="button" class="jump-btn" onclick="jumpMasterclassVideo(127, this)">2:07 Top, Front &amp; Side Views</button>
+              <button type="button" class="jump-btn" onclick="jumpMasterclassVideo(183, this)">3:03 Worked Exam Question</button>
+              <button type="button" class="jump-btn" onclick="jumpMasterclassVideo(280, this)">4:40 Your Turn! Practice Challenge</button>
+              <button type="button" class="jump-btn" onclick="jumpMasterclassVideo(328, this)">5:28 Watch Out! Common Mistakes to Watch Out For</button>
+            </div>
+
+            <!-- PLAYER FOOTER & EXTERNAL LINKS -->
+            <div style="background:#070d1e; border:2px solid #0284c7; border-top:1px solid #1e3a8a; border-radius:0 0 14px 14px; padding:10px 18px; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:10px;">
+              <span style="font-size:0.82rem; color:#94a3b8;"><i class="fa-solid fa-shield-halved" style="color:#38bdf8;"></i> Open Awards, Pearson Edexcel &amp; City &amp; Guilds Level 1 &amp; 2 Aligned</span>
+              <div style="display:flex; gap:12px; align-items:center; flex-wrap:wrap;">
+                <a id="mcStationLink" href="video-solution.html?topic=3d-shapes-and-nets" target="_blank" rel="noopener" style="font-size:0.82rem; color:#38bdf8; text-decoration:none; font-weight:700;"><i class="fa-solid fa-up-right-from-square"></i> Open in Video Station</a>
+                <a id="mcYoutubeLink" href="https://youtu.be/rWreCK8LeV0" target="_blank" rel="noopener" style="font-size:0.82rem; color:#ef4444; text-decoration:none; font-weight:700;"><i class="fa-brands fa-youtube"></i> Watch on YouTube</a>
+              </div>
+            </div>
+          </div>
+
+          <script>
+            window.__mfsMasterclassParts = [{"num": 27, "slug": "3d-shapes-and-nets", "title": "3D Solids, Nets & Plans/Elevations Masterclass", "tutor": "Sonya", "role": "MFS Lead Mathematics Specialist", "avatar": "assets/img/avatars/sonya-with-specs.png", "ytid": "rWreCK8LeV0", "runtime": "6m 53s", "default_start": 127, "benchmarks": [{"sec": 0, "text": "0:00 Briefing & Objectives"}, {"sec": 24, "text": "0:24 3D Solids: Faces, Edges, Vertices"}, {"sec": 77, "text": "1:17 Unfolding 3D Solids into 2D Nets"}, {"sec": 127, "text": "2:07 Plans & Elevations (Front/Side/Plan)"}, {"sec": 183, "text": "3:03 Worked Exam Question"}, {"sec": 280, "text": "4:40 Your Turn! Practice Challenge"}, {"sec": 328, "text": "5:28 Watch Out! Examiner Traps"}]}];
+            function jumpMasterclassVideo(seconds, btn) {
+              if (btn && btn.blur) btn.blur();
+              var iframe = document.getElementById('topicMasterclassIframe');
+              if (iframe) {
+                var ytid = iframe.getAttribute('data-ytid');
+                if (!ytid) {
+                  var m = (iframe.src || '').match(/embed[/]([a-zA-Z0-9_-]+)/);
+                  ytid = m ? m[1] : '';
+                }
+                if (ytid) {
+                  iframe.src = 'https://www.youtube-nocookie.com/embed/' + ytid + '?rel=0&autoplay=1&enablejsapi=1&start=' + seconds;
+                }
+              }
+              var btns = document.querySelectorAll('#videoMasterclassStation .video-jump-bar .jump-btn');
+              btns.forEach(function(b) {
+                if (b === btn) {
+                  b.style.borderColor = '#38bdf8';
+                  b.style.background = '#0284c7';
+                  b.style.color = '#ffffff';
+                  b.style.fontWeight = '800';
+                } else {
+                  b.style.borderColor = '';
+                  b.style.background = '';
+                  b.style.color = '';
+                  b.style.fontWeight = '';
+                }
+              });
+            }
+            function switchMasterclassPart(idx, tabBtn) {
+              var parts = window.__mfsMasterclassParts || [];
+              var p = parts[idx];
+              if (!p) return;
+              var iframe = document.getElementById('topicMasterclassIframe');
+              if (iframe) {
+                iframe.setAttribute('data-ytid', p.ytid);
+                var st = p.default_start > 0 ? '&start=' + p.default_start : '';
+                iframe.src = 'https://www.youtube-nocookie.com/embed/' + p.ytid + '?rel=0&autoplay=1&enablejsapi=1' + st;
+                iframe.title = p.title;
+              }
+              var av = document.getElementById('mcTutorAvatar');
+              if (av) { av.src = p.avatar; av.alt = p.tutor + ' MFS Specialist Tutor'; }
+              var ti = document.getElementById('mcVideoTitle');
+              if (ti) { ti.innerHTML = '<i class="fa-brands fa-youtube" style="color:#ef4444;"></i> ' + p.title; }
+              var me = document.getElementById('mcTutorMeta');
+              if (me) { me.innerHTML = 'Presented by <strong style="color:#38bdf8;">' + p.tutor + '</strong> (' + p.role + ') &bull; 1080p Studio Walkthrough (' + p.runtime + ')'; }
+              var sl = document.getElementById('mcStationLink');
+              if (sl) sl.href = 'video-solution.html?topic=' + p.slug;
+              var yl = document.getElementById('mcYoutubeLink');
+              if (yl) yl.href = 'https://youtu.be/' + p.ytid;
+              var jb = document.getElementById('mcJumpBar');
+              if (jb) {
+                var h = '<span class="jump-label" style="color:#94a3b8;"><i class="fa-solid fa-forward-step" style="color:#38bdf8;"></i> Lesson Benchmarks:</span> ';
+                (p.benchmarks || []).forEach(function(b) {
+                  h += '<button type="button" class="jump-btn" onclick="jumpMasterclassVideo(' + b.sec + ', this)">' + b.text + '</button> ';
+                });
+                jb.innerHTML = h;
+              }
+              document.querySelectorAll('#videoMasterclassStation .mc-part-tab').forEach(function(tb, i) {
+                if (i === idx) {
+                  tb.style.background = '#0284c7';
+                  tb.style.color = '#ffffff';
+                  tb.style.borderColor = '#38bdf8';
+                } else {
+                  tb.style.background = '#0f172a';
+                  tb.style.color = '#cbd5e1';
+                  tb.style.borderColor = '#334155';
+                }
+              });
+            }
+          </script>
+        </section>
+
+        <section id="specification" class="revision-section">
+      <div class="section-header-row">
+        <h2 class="section-title"><i class="fa-solid fa-clipboard-check"></i> Official Level 1 Exam Topics (L1.M.25)</h2>
+      </div>
+      <div class="skill-card-container">
+        <p style="margin-bottom:10px; color:#1e293b; font-weight:600;">Official UK Mathematics Level 1 exam topics (Open Awards, Pearson Edexcel, City &amp; Guilds, NCFE &amp; AQA):</p>
+        <ul style="padding-left:20px; line-height:1.8; color:#334155; margin-bottom:18px;">
+          <li>Interpret and draw <strong>plan views</strong> (bird's-eye top view), <strong>front elevations</strong>, and <strong>side elevations</strong> of simple cuboid blocks and sheds.</li>
+          <li>Translate 3D dimensions onto a 2D centimetre/square grid using a given scale (e.g. <strong>1 square = 0.5 m</strong>).</li>
+          <li>Mark internal step lines as solid lines where surface height changes.</li>
+        </ul>
+        <div class="l1-scope-compare-grid" style="display:grid; grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); gap:14px; margin-top:12px;">
+          <div style="background:#f0fdf4; border:1.5px solid #86efac; border-radius:10px; padding:14px 16px;">
+            <div style="font-weight:800; color:#166534; font-size:0.95rem; margin-bottom:6px;"><i class="fa-solid fa-circle-check"></i> Included at Level 1</div>
+            <div style="font-size:0.95rem; line-height:1.65; color:#14532d;">Plan view, front elevation, and side elevation of cuboids, L-blocks, and simple sheds on scale grids.</div>
+          </div>
+          <div style="background:#f8fafc; border:1.5px solid #cbd5e1; border-radius:10px; padding:14px 16px;">
+            <div style="font-weight:800; color:#475569; font-size:0.95rem; margin-bottom:6px;"><i class="fa-solid fa-layer-group" style="color:#0284c7;"></i> Saved for Level 2 (Not Tested Here)</div>
+            <div style="font-size:0.95rem; line-height:1.65; color:#334155;">Complex multi-tier architectural roofs, cylinders/prisms in elevation, and 3D coordinate projections. <a href="functional-skills-plans-and-elevations.html" style="color:#0284c7; font-weight:700; text-decoration:underline; margin-left:4px;">View Level 2 Guide &rarr;</a></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="revision-section mfs-visual-master-board" data-mfs-visual-board="sprint6" aria-label="Level 1 Plans &amp; Elevations 2D Views Master Board">
+      <div class="math-visual-card" style="border-color:#86efac;">
+        <div class="math-visual-card-header">
+          <div class="math-visual-title"><i class="fa-solid fa-cubes"></i> Level 1 Plans &amp; Elevations 2D Views Master Board</div>
+          <span class="math-visual-badge math-visual-badge-l1">Level 1 Visual Board</span>
+        </div>
+<div class="math-master-table-wrap">
+  <table class="math-master-table">
+    <thead><tr><th style="background:#15803d;">View Name</th><th style="background:#15803d;">Camera Position</th><th style="background:#15803d;">Example: 5 &times; 3 &times; 2 Block</th></tr></thead>
+    <tbody><tr><td><strong>Plan View</strong></td><td>Looking straight DOWN from above</td><td><strong>5 wide &times; 3 deep</strong> grid</td></tr><tr><td><strong>Front Elevation</strong></td><td>Looking straight at the FRONT</td><td><strong>5 wide &times; 2 tall</strong> grid</td></tr><tr><td><strong>Side Elevation</strong></td><td>Looking straight from the SIDE</td><td><strong>3 wide &times; 2 tall</strong> grid</td></tr></tbody>
+  </table>
+</div>
+      </div>
+    </section>
+
+    <!-- GOLDEN RULES -->
+    <section id="golden-rules" class="revision-section">
+      <div class="section-header-row">
+        <h2 class="section-title"><i class="fa-solid fa-lightbulb"></i> Core Level 1 Golden Rules: 2D Representations of 3D Cuboids & Buildings — Plans & Elevations (Level 1)</h2>
+      </div>
+        <div class="rule-card-amber">
+          <div class="rule-card-amber-header">
+            <i class="fa-solid fa-star"></i>
+            <span>Golden Rule 1: Know Your Three Camera Views</span>
+          </div>
+          <p><strong>Plan View:</strong> looking straight DOWN from above (shows Length &times; Width) &bull; <strong>Front Elevation:</strong> looking straight at the front arrow (Length &times; Height) &bull; <strong>Side Elevation:</strong> looking from the side (Width &times; Height).</p>
+          <div class="rule-highlight-badge">
+            <strong>Level 1 Key Rule:</strong> Never draw 3D slanted depth lines on a 2D elevation!
+          </div>
+        </div>
+        <div class="rule-card-amber">
+          <div class="rule-card-amber-header">
+            <i class="fa-solid fa-star"></i>
+            <span>Golden Rule 2: Convert Real Measurements Using the Grid Scale First</span>
+          </div>
+          <p>If <strong>1 grid square = 25 cm</strong> and a cabinet is <strong>100 cm wide by 150 cm tall</strong>, draw a flat rectangle <strong>4 squares wide by 6 squares tall</strong>.</p>
+          <div class="rule-highlight-badge">
+            <strong>Level 1 Key Rule:</strong> Squares = Real Size &divide; Scale per Square
+          </div>
+        </div>
+        <div class="rule-card-amber">
+          <div class="rule-card-amber-header">
+            <i class="fa-solid fa-star"></i>
+            <span>Golden Rule 3: Show Step Edges With a Solid Line</span>
+          </div>
+          <p>When looking down on a 2-step podium from above, draw the outer rectangle AND the straight line where the upper step meets the lower step.</p>
+          <div class="rule-highlight-badge">
+            <strong>Level 1 Key Rule:</strong> Every visible step change needs a line!
+          </div>
+        </div>
+    </section>
+    
+
+        <!-- SKILL 1: Orthographic Projection Dimension Mapping -->
+        <section id="skill-1" class="revision-section">
+          <div class="mfs-topic-card">
+            <div class="mfs-topic-head">
+              <h3 class="mfs-topic-title"><span class="mfs-topic-prefix">Core Skill 1:</span> Matching 3D Dimensions to Plan, Front &amp; Side Views</h3>
+              <p class="mfs-topic-stem">A cuboid measuring 6 m (L) &times; 4 m (W) &times; 3 m (H) produces three flat rectangles:</p>
+            </div>
+            <div class="mfs-topic-body" style="padding:20px 24px;">
+                <div class="mfs-pastel-card mfs-pastel-mint" style="margin-bottom:12px;"><div class="mfs-pastel-label">Plan View (from above)</div><div class="mfs-pastel-math" style="font-size:1.18rem; margin-bottom:0;">6 m by 4 m rectangle</div></div>
+                <div class="mfs-pastel-card mfs-pastel-mint" style="margin-bottom:12px;"><div class="mfs-pastel-label">Front Elevation</div><div class="mfs-pastel-math" style="font-size:1.18rem; margin-bottom:0;">6 m wide by 3 m high rectangle</div></div>
+                <div class="mfs-pastel-card mfs-pastel-mint" style="margin-bottom:12px;"><div class="mfs-pastel-label">Side Elevation</div><div class="mfs-pastel-math" style="font-size:1.18rem; margin-bottom:0;">4 m wide by 3 m high rectangle</div></div>
+            </div>
+          </div>
+        </section>
+        
+        <!-- SKILL 2: 2D Projections of Cylinders, Cones, Pyramids & Prisms -->
+        
+        <!-- SKILL 3: Stepped & L-Shaped Building Elevations -->
+        
+
+    <!-- WORKED EXAM MODELS -->
+    <section id="worked-exam-models" class="revision-section">
+      <div class="section-header-row">
+        <h2 class="section-title"><i class="fa-solid fa-graduation-cap"></i> Level 1 Step-by-Step Worked Exam Model</h2>
+      </div>
+      <div class="model-example-card" style="margin-bottom:24px;">
+        <div class="model-card-header">
+          <span class="model-badge"><i class="fa-solid fa-graduation-cap"></i> Level 1 Benchmark Exam Model</span>
+          <span class="model-marks-pill">3 Marks (Non-Calculator Section)</span>
+        </div>
+        <div class="model-scenario" style="padding:18px 22px; background:#fff; border-bottom:1px solid #e2e8f0;">
+          <p style="font-weight:700; color:#0f172a; margin-bottom:8px; font-size:1.03rem;">Vocational Context: <span style="color:#0284c7;">Garden Storage Shed Front Elevation on a Scale Grid</span></p>
+          <div class="model-q-stem" style="font-size:1.08rem; line-height:1.75; color:#1e293b;">A flat-roofed wooden storage unit is <strong>3 metres wide, 1.5 metres deep, and 2 metres high</strong>. On a grid where <strong>1 square represents 0.5 metres</strong>, work out the width and height (in grid squares) of the <strong>Front Elevation</strong>.</div>
+        </div>
+        <div class="model-steps-container" style="padding:18px 20px; background:#ffffff;">
+          <div class="model-steps-header-row">
+            <div><i class="fa-solid fa-list-ol" style="color:#0284c7; margin-right:6px;"></i> Step</div>
+            <div><i class="fa-solid fa-pen-nib" style="color:#0284c7; margin-right:6px;"></i> Level 1 Method &amp; Working</div>
+            <div><i class="fa-solid fa-clipboard-check" style="color:#0284c7; margin-right:6px;"></i> Marking Focus</div>
+          </div>
+            <div class="model-step-row model-step-grid-row">
+              <div class="model-step-col-step">
+                <span class="example-step-pill">Step 1</span>
+                <span class="model-step-title">Select Front Elevation dimensions (Width &times; Height)</span>
+              </div>
+              <div class="model-step-col-desc"><div class="mfs-step-calc-board"><div class="mfs-step-calc-line">Ignore the 1.5 m depth; use 3 m wide and 2 m high</div><span class="mfs-step-result-chip">&rarr; 3 m by 2 m</span></div></div>
+              <div class="model-step-col-criteria">
+                <span class="criteria-badge-teal"><i class="fa-solid fa-award" style="font-size:0.78rem; margin-right:4px; opacity:0.85;"></i>[M1] Correct 2D face chosen</span>
+              </div>
+            </div>
+            <div class="model-step-row model-step-grid-row">
+              <div class="model-step-col-step">
+                <span class="example-step-pill">Step 2</span>
+                <span class="model-step-title">Divide each dimension by 0.5 m per square</span>
+              </div>
+              <div class="model-step-col-desc"><div class="mfs-step-calc-board"><div class="mfs-step-calc-line">Width: 3 &divide; 0.5 = 6 squares | Height: 2 &divide; 0.5 = 4 squares</div><span class="mfs-step-result-chip">&rarr; 6 squares wide by 4 squares high</span></div></div>
+              <div class="model-step-col-criteria">
+                <span class="criteria-badge-teal"><i class="fa-solid fa-award" style="font-size:0.78rem; margin-right:4px; opacity:0.85;"></i>[M1][A1] Exact grid dimensions</span>
+              </div>
+            </div>
+          <div style="margin-top:16px; padding:14px 18px; background:#f0fdf4; border:1.5px solid #86efac; border-radius:8px; display:flex; flex-direction:column; gap:6px;">
+            <div style="font-weight:800; color:#166534; font-size:1.04rem; font-variant-numeric:tabular-nums;"><i class="fa-solid fa-circle-check"></i> Final Exam Answer: Rectangle measuring 6 grid squares wide by 4 grid squares high</div>
+            <div class="mfs-l1-tutor-tip"><img src="assets/img/avatars/subi.png" alt="Subi &mdash; MFS Specialist Tutor"><div><strong>Subi&rsquo;s Level 1 Exam Tip:</strong> Ignore depth when drawing a front view—an elevation looks completely flat like a blueprint wall!</div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    
+
+    <!-- EXAMINER TRAPS -->
+    <section id="examiner-traps" class="revision-section">
+      <div class="section-header-row">
+        <h2 class="section-title"><i class="fa-solid fa-triangle-exclamation"></i> Common Level 1 Mistakes to Watch Out For</h2>
+      </div>
+        <div class="examiner-pitfall-box">
+          <div class="examiner-pitfall-title">
+            <i class="fa-solid fa-triangle-exclamation"></i>
+            <span>Level 1 Examiner Trap: Trying to Draw 3D Perspective Slanted Lines</span>
+          </div>
+          <div class="examiner-pitfall-desc">
+            Plans and elevations are strictly <strong>flat 2D views</strong>—never add diagonal 3D depth edges!
+          </div>
+        </div>
+        <div class="examiner-pitfall-box">
+          <div class="examiner-pitfall-title">
+            <i class="fa-solid fa-triangle-exclamation"></i>
+            <span>Level 1 Examiner Trap: Using Height Instead of Width on a Plan View</span>
+          </div>
+          <div class="examiner-pitfall-desc">
+            Looking down from a helicopter (Plan View), you see <strong>Length and Width</strong>, never Height.
+          </div>
+        </div>
+    </section>
+    
+
+    <!-- PRACTICE QUESTIONS -->
+    <section id="practice-questions" class="revision-section">
+      <div class="section-header-row">
+        <h2 class="section-title"><i class="fa-solid fa-pencil"></i> Interactive Level 1 Exam Practice Questions</h2>
+      </div>
+        <div class="practice-q-card" style="margin-bottom:22px; border:1px solid #cbd5e1; border-radius:10px; overflow:hidden; background:#fff; box-shadow:0 2px 6px rgba(0,0,0,0.04);">
+          <div class="practice-q-header" style="padding:13px 20px; background:#f8fafc; border-bottom:1px solid #e2e8f0; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px;">
+            <span style="font-weight:700; color:#1e293b; font-size:1.05rem;"><i class="fa-solid fa-pencil" style="color:#0284c7;"></i> Level 1 Practice 1: Shipping Container Plan View</span>
+            <span class="practice-marks-pill">2 Marks</span>
+          </div>
+          <div class="practice-q-body" style="padding:18px 20px;">
+            <div class="practice-q-stem" style="font-size:1.08rem; line-height:1.75; color:#1e293b; margin-bottom:16px;">
+              A rectangular shipping container is <strong>6 m long, 2.5 m wide, and 2.5 m high</strong>. On a grid where <strong>1 cm = 1 m</strong>, state the dimensions of its <strong>Plan View</strong>.
+            </div>
+            <div class="practice-interactive-wrap">
+              <label style="display:block; font-weight:600; font-size:0.92rem; color:#475569; margin-bottom:6px;">Your Working / Draft (Auto-saves in browser):</label>
+              <textarea class="practice-scratchpad" rows="3" style="width:100%; border:1px solid #cbd5e1; border-radius:6px; padding:10px; font-size:0.98rem; line-height:1.6;" placeholder="Show your step-by-step Level 1 working and final units here..."></textarea>
+              <div style="margin-top:12px; display:flex; gap:10px;">
+                <button type="button" class="btn-solution-toggle" onclick="toggleSolution('sol-l1-1')" style="padding:8px 16px; background:#0284c7; color:#fff; border:none; border-radius:6px; font-weight:700; cursor:pointer;">
+                  <i class="fa-solid fa-eye"></i> Show Level 1 Solution
+                </button>
+              </div>
+              <div id="sol-l1-1" class="practice-solution-drawer" style="display:none; margin-top:14px; padding:16px; background:#f0fdf4; border:1px solid #86efac; border-radius:8px;">
+                <div style="font-weight:700; color:#166534; margin-bottom:6px;"><i class="fa-solid fa-check"></i> Level 1 Worked Solution &amp; Mark Breakdown:</div>
+                <div style="line-height:1.75; color:#14532d; font-variant-numeric:tabular-nums;"><strong>Plan view uses Length × Width (6 m × 2.5 m) (M1):</strong> 6 m by 2.5 m<br><strong>Scale 1 cm = 1 m (A1):</strong> 6 cm by 2.5 cm rectangle</div>
+                <div style="margin-top:10px; font-weight:800; color:#166534; font-variant-numeric:tabular-nums;">Final Answer: 6 cm by 2.5 cm</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="practice-q-card" style="margin-bottom:22px; border:1px solid #cbd5e1; border-radius:10px; overflow:hidden; background:#fff; box-shadow:0 2px 6px rgba(0,0,0,0.04);">
+          <div class="practice-q-header" style="padding:13px 20px; background:#f8fafc; border-bottom:1px solid #e2e8f0; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px;">
+            <span style="font-weight:700; color:#1e293b; font-size:1.05rem;"><i class="fa-solid fa-pencil" style="color:#0284c7;"></i> Level 1 Practice 2: Stepped Block Cube Count</span>
+            <span class="practice-marks-pill">2 Marks</span>
+          </div>
+          <div class="practice-q-body" style="padding:18px 20px;">
+            <div class="practice-q-stem" style="font-size:1.08rem; line-height:1.75; color:#1e293b; margin-bottom:16px;">
+              An L-shaped display stand is built from <strong>four 1 m cubes</strong>: 3 cubes along the bottom row and 1 cube stacked on the left end. How many squares appear in its <strong>Front Elevation</strong> and in its <strong>Side Elevation</strong>?
+            </div>
+            <div class="practice-interactive-wrap">
+              <label style="display:block; font-weight:600; font-size:0.92rem; color:#475569; margin-bottom:6px;">Your Working / Draft (Auto-saves in browser):</label>
+              <textarea class="practice-scratchpad" rows="3" style="width:100%; border:1px solid #cbd5e1; border-radius:6px; padding:10px; font-size:0.98rem; line-height:1.6;" placeholder="Show your step-by-step Level 1 working and final units here..."></textarea>
+              <div style="margin-top:12px; display:flex; gap:10px;">
+                <button type="button" class="btn-solution-toggle" onclick="toggleSolution('sol-l1-2')" style="padding:8px 16px; background:#0284c7; color:#fff; border:none; border-radius:6px; font-weight:700; cursor:pointer;">
+                  <i class="fa-solid fa-eye"></i> Show Level 1 Solution
+                </button>
+              </div>
+              <div id="sol-l1-2" class="practice-solution-drawer" style="display:none; margin-top:14px; padding:16px; background:#f0fdf4; border:1px solid #86efac; border-radius:8px;">
+                <div style="font-weight:700; color:#166534; margin-bottom:6px;"><i class="fa-solid fa-check"></i> Level 1 Worked Solution &amp; Mark Breakdown:</div>
+                <div style="line-height:1.75; color:#14532d; font-variant-numeric:tabular-nums;"><strong>Front shows all 4 cube faces in an L (B1):</strong> Front elevation = 4 squares<br><strong>Side shows 2 cubes stacked vertically (B1):</strong> Side elevation = 2 squares</div>
+                <div style="margin-top:10px; font-weight:800; color:#166534; font-variant-numeric:tabular-nums;">Final Answer: Front = 4 squares; Side = 2 squares</div>
+              </div>
+            </div>
+          </div>
+        </div>
+    </section>
+    
+
+        <!-- DOWNLOADS -->
+        <section id="level-progression-card" class="revision-section" style="margin-top:24px; margin-bottom:24px;">
+      <div style="background:linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%); border:2px solid #0284c7; border-radius:12px; padding:22px 24px; color:#ffffff; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:16px;">
+        <div style="max-width:620px;">
+          <div style="font-size:0.78rem; font-weight:800; text-transform:uppercase; letter-spacing:0.8px; color:#38bdf8; margin-bottom:4px;"><i class="fa-solid fa-stairs"></i> Qualification Progression Pathway</div>
+          <div style="font-size:1.2rem; font-weight:800; margin-bottom:6px;">Confident with Level 1 2D Representations of 3D Cuboids & Buildings — Plans & Elevations?</div>
+          <div style="font-size:0.95rem; color:#cbd5e1; line-height:1.6;">Return to the Level 1 syllabus hub to practise your next topic, or step up to the Level 2 guide when you are ready for GCSE-equivalent extension skills.</div>
+        </div>
+        <div style="display:flex; gap:10px; flex-wrap:wrap;">
+          <a href="functional-skills-maths-level-1.html" style="background:#1e293b; color:#f8fafc; border:1.5px solid #475569; padding:10px 16px; border-radius:8px; font-weight:700; text-decoration:none; font-size:0.92rem;"><i class="fa-solid fa-table-list"></i> All Level 1 Maths Topics</a>
+          <a href="functional-skills-plans-and-elevations.html" style="background:#0284c7; color:#ffffff; border:1.5px solid #38bdf8; padding:10px 16px; border-radius:8px; font-weight:800; text-decoration:none; font-size:0.92rem;">Step Up to Level 2 Guide <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <section id="downloads" class="revision-section">
+          <div class="section-header-row">
+            <h2 class="section-title"><i class="fa-regular fa-file-pdf"></i> Free Revision Worksheets &amp; Exam Papers</h2>
+          </div>
+
+          <div class="download-tiles-grid">
+            <!-- STYLE 1: FLUENCY DRILLS WORKOUT (COMBINED) -->
+            <div class="download-combo-card">
+              <div class="download-combo-header">
+                <div class="download-tile-icon icon-workout"><i class="fa-solid fa-repeat"></i></div>
+                <div class="download-combo-info">
+                  <div class="tile-badge-wrap"><span class="badge-tile-type">Style 1: Fluency Drills</span></div>
+                  <strong class="download-tile-title">Plans And Elevations Level 1 Practice Drills</strong>
+                  <span class="download-tile-desc">25+ quick calculation drills + real-life maths problems</span>
+                </div>
+              </div>
+              <div class="download-combo-actions">
+                <a href="worksheets/plans-and-elevations-level-1-workout.html" target="_blank" class="download-combo-btn btn-qp">
+                  <i class="fa-regular fa-file-pdf"></i> Question Paper
+                </a>
+                <a href="worksheets/plans-and-elevations-level-1-workout-answers.html" target="_blank" class="download-combo-btn btn-ans">
+                  <i class="fa-solid fa-check-double"></i> Answer Key
+                </a>
+              </div>
+            </div>
+
+            <!-- STYLE 2: EXAM PRACTICE QUESTIONS (COMBINED) -->
+            <div class="download-combo-card">
+              <div class="download-combo-header">
+                <div class="download-tile-icon icon-pdf"><i class="fa-regular fa-file-pdf"></i></div>
+                <div class="download-combo-info">
+                  <div class="tile-badge-wrap"><span class="badge-tile-type exam">Style 2: Practice Questions</span></div>
+                  <strong class="download-tile-title">Plans And Elevations Level 1 Practice Questions</strong>
+                  <span class="download-tile-desc">Authentic Pearson Edexcel exam questions with [M1][A1] mark scheme</span>
+                </div>
+              </div>
+              <div class="download-combo-actions">
+                <a href="worksheets/plans-and-elevations-level-1-worksheet.html" target="_blank" class="download-combo-btn btn-qp">
+                  <i class="fa-regular fa-file-pdf"></i> Question Paper
+                </a>
+                <a href="worksheets/plans-and-elevations-level-1-answers.html" target="_blank" class="download-combo-btn btn-ans">
+                  <i class="fa-solid fa-award"></i> Mark Scheme
+                </a>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- NEXT TOPIC BANNER -->
+        <div class="next-topic-banner">
+          <div class="next-topic-info">
+            <strong>Next Curriculum Topic</strong>
+            <span>2D Shapes (Level 1)</span>
+          </div>
+          <a href="functional-skills-2d-shapes-level-1.html" class="btn-next-topic">
+            Continue Revision <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </main>  <!-- FOOTER -->
+  <footer class="mfs-footer" id="site-footer">
+    <div class="mfs-container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="mfs-brand" style="margin-bottom:16px;">
+            <div class="mfs-brand-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+            <div class="mfs-brand-text">
+              <div class="mfs-brand-title" style="color:#ffffff;">MASTER<span>FUNCTIONALSKILLS</span></div>
+              <div class="mfs-brand-subtitle" style="color:#94a3b8;">Delivering Skills • Achieving Goals</div>
+            </div>
+          </div>
+          <p style="font-size:1.0rem; line-height:1.6; margin-bottom:16px;">
+            Dedicated UK Functional Skills maths, English, and digital skills revision, mock exams, and specialist tuition.
+          </p>
+          <div style="font-size:0.95rem; color:#cbd5e1;">
+            <p><a href="https://wa.me/447564525425" target="_blank" rel="noopener" style="color:#cbd5e1; text-decoration:none;"><i class="fa-brands fa-whatsapp" style="color:var(--accent); margin-right:8px;"></i> WhatsApp: +44 (0)7564 525425</a></p>
+            <p style="margin-top:6px;"><a href="contact-us.html" style="color:#cbd5e1; text-decoration:none;"><i class="fa-solid fa-envelope" style="color:var(--accent); margin-right:8px;"></i> Contact Tutor Team</a></p>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Maths Revision</h4>
+          <ul class="footer-links">
+            <li><a href="entry-level-3-maths.html">Maths Entry 3 Revision</a></li>
+            <li><a href="functional-skills-maths-level-1.html">Maths Level 1 Revision</a></li>
+            <li><a href="functional-skills-maths-level-2.html">Maths Level 2 Revision</a></li>
+            <li><a href="pass-mark-calculator.html">Pass Mark Calculator</a></li>
+            <li><a href="functional-skills-past-papers.html">Free Maths Past Papers</a></li>
+            <li><a href="exam-maths-l2.html">Book Level 2 Maths Exam</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>English &amp; Digital</h4>
+          <ul class="footer-links">
+            <li><a href="entry-level-3-english.html">English Entry 3 Revision</a></li>
+            <li><a href="functional-skills-english-level-1.html">English Level 1 Revision</a></li>
+            <li><a href="functional-skills-english-level-2.html">English Level 2 Revision</a></li>
+            <li><a href="digital-skills-basics.html">Digital Skills Basics</a></li>
+            <li><a href="digital-functional-skills-entry-3.html">Digital Skills Entry 3</a></li>
+            <li><a href="digital-functional-skills-level-1.html">Digital Skills Level 1</a></li>
+            <li><a href="digital-functional-skills-past-papers.html">DFS Past Papers &amp; Data Files</a></li>
+            <li><a href="digital-functional-skills-mock-exam.html">DFS Online Practice Mock</a></li>
+            <li><a href="digital-functional-skills.html">Digital Skills Hub (E3 &amp; L1)</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Student Support &amp; Tools</h4>
+          <ul class="footer-links">
+            <li><a href="tools.html" style="color:var(--accent); font-weight:700;"><i class="fa-solid fa-screwdriver-wrench" style="margin-right:6px;"></i>All Interactive Tools Hub</a></li>
+            <li><a href="pass-mark-calculator.html">Pass Mark Calculator</a></li>
+            <li><a href="diagnostic-test.html">Skills Check</a></li>
+            <li><a href="functional-skills-nets.html">3D Net Folding Tool</a></li>
+            <li><a href="digital-functional-skills-mock-exam.html">Pearson DFS Simulator</a></li>
+            <li><a href="revision-cards.html">Revision Cards &amp; Flashcards</a></li>
+            <li><a href="shop.html">Revision Books &amp; Study Packs</a></li>
+            <li><a href="tutors.html">1-to-1 Specialist Tuition</a></li>
+            <li><a href="exams.html">Book Official Online Exam</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>&copy; 2026 Master Functional Skills. All rights reserved. Registered in England &amp; Wales. Official UK Exam Topics.</div>
+        <div style="display:flex; gap:16px; flex-wrap:wrap;">
+          <a href="index.html">Home</a>
+          <a href="tools.html" style="color:var(--accent); font-weight:700;">Tools</a>
+          <a href="functional-skills-past-papers.html">Past Papers</a>
+          <a href="revision-cards.html">Revision Cards</a>
+          <a href="shop.html">Study Shop</a>
+          <a href="tutors.html">Tutors</a>
+          <a href="open-awards-functional-skills.html">Open Awards Guide</a>
+          <a href="centre-policies.html">Policies &amp; Access</a>
+          <a href="contact-us.html">Contact Us</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/mfs-revision.js?v=20261121v2"></script>
+</body>
+</html>

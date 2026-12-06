@@ -1,0 +1,57 @@
+# Scratch and Temporary directories
+scratch/
+scratch_images/
+drafts/
+archive/
+docs/
+mfs_model_engine/
+assets/img/pfs/
+pilots/
+assets/downloads/pilots/
+inspect_samples/
+
+# Remaining internal build / QA / legacy competitor artifacts (kept locally, excluded from GitHub Pages)
+assets/youtube/pfs_watermark_*
+assets/youtube/generate_pfs_watermarks.py
+assets/downloads/inspect_samples/
+assets/downloads/build/
+/build/
+/printable-*.html
+/pass-functional-skills-reviews.html
+/build_pfs_style_flashcard_stacks.py
+/clean_site_pfs.py
+
+# Temporary test and audit scripts/artifacts in root
+scratch_*
+spilling_cards_list.json
+card*.png
+screenshot_*.png
+screen_*.png
+test_*.png
+test_*.pdf
+test_*.html
+*.bak
+
+# Loose root PDFs (all official site downloads live in assets/downloads/ and assets/papers/)
+/*.pdf
+
+# Large video assets (>25MB Cloudflare Pages individual asset limit)
+videos/*.mp4
+videos/*.mp3
+videos/scene_*
+videos/test_*
+videos/concat_list.txt
+videos/Original_George_Voice_Videos_Backup/
+assets/video/*
+!assets/video/*.vtt
+assets/slc-exemplar/
+
+# Python byte-code and caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+.mfs_fixes_backup/

@@ -24465,7 +24465,88 @@
           "isQuestion": false
         }
       ],
-      "checks": []
+      "checks": [
+        {
+          "id": "q1",
+          "stage": "Brief & Format",
+          "archetype": "Word Count & Format",
+          "chapterIdx": 1,
+          "cueSec": 17,
+          "cueLabel": "Task 1 prompt",
+          "question": "What two text types and minimum word count apply in TQUK Level 1 Writing?",
+          "options": [
+            "An email (Task 1) and a leaflet (Task 2), writing at least 150 words for each task",
+            "Two formal letters of at least 350 words each",
+            "A speech and a report with no word limit"
+          ],
+          "correct": 0,
+          "why": "In TQUK Level 1 Writing, Task 1 is an email and Task 2 is a leaflet, and both tasks require at least 150 words."
+        },
+        {
+          "id": "q2",
+          "stage": "Email Model",
+          "archetype": "Email Structure",
+          "chapterIdx": 2,
+          "cueSec": 38,
+          "cueLabel": "Email plan",
+          "question": "Which top-of-page features does the Task 1 email model include before its opening hook?",
+          "options": [
+            "A To line, a clear subject line, and an informal greeting such as Hi Aarav,",
+            "Sender home address on the right and recipient address on the left",
+            "Bullet points and a leaflet main heading in capitals"
+          ],
+          "correct": 0,
+          "why": "Every email needs a To line, a clear subject line, and a friendly greeting that matches the reader (Hi Aarav,)."
+        },
+        {
+          "id": "q3",
+          "stage": "SPaG Check",
+          "archetype": "Apostrophes",
+          "chapterIdx": 5,
+          "cueSec": 95,
+          "cueLabel": "Model: the sights",
+          "question": "Why does 'Oakridge's cobbled streets' need an apostrophe before the s?",
+          "options": [
+            "It shows possession \u2014 the streets belong to the town of Oakridge",
+            "All place names take an apostrophe before the s",
+            "It is short for 'Oakridge was'"
+          ],
+          "correct": 0,
+          "why": "Use 'Oakridge's' with an apostrophe to show belonging (possession), not for plain plurals."
+        },
+        {
+          "id": "q4",
+          "stage": "Leaflet Model",
+          "archetype": "Layout & Audience",
+          "chapterIdx": 8,
+          "cueSec": 136,
+          "cueLabel": "Leaflet plan",
+          "question": "How is the Task 2 leaflet organised so families can scan it quickly?",
+          "options": [
+            "Bold title in capitals, an opening question hook, clear subheadings, and a bulleted wildlife list",
+            "One continuous unformatted block of text with no subheadings",
+            "A formal 'Yours faithfully' sign-off at the bottom"
+          ],
+          "correct": 0,
+          "why": "A bold title, question hook, clear subheadings, and bullet points make a leaflet easy for families to read."
+        },
+        {
+          "id": "q5",
+          "stage": "Checking",
+          "archetype": "Proofreading",
+          "chapterIdx": 12,
+          "cueSec": 200,
+          "cueLabel": "Summary",
+          "question": "Before finishing either TQUK Level 1 Writing task, what final check should you always make?",
+          "options": [
+            "Confirm you have reached at least 150 words and leave time to fix punctuation and spelling",
+            "Delete your subheadings so the word count looks higher",
+            "Wait to add a subject line until after printing"
+          ],
+          "correct": 0,
+          "why": "Always check that both answers clear the 150-word minimum and fix small punctuation or spelling slips before finishing."
+        }
+      ]
     },
     "tquk-english-l2-writing": {
       "id": "tquk-english-l2-writing",
@@ -24581,7 +24662,88 @@
           "isQuestion": false
         }
       ],
-      "checks": []
+      "checks": [
+        {
+          "id": "q1",
+          "stage": "Task 1 Format",
+          "archetype": "Formal Letter Layout",
+          "chapterIdx": 3,
+          "cueSec": 74,
+          "cueLabel": "Model: letter layout & greeting",
+          "question": "How should the addresses and greeting be set out in the Task 1 letter to a council events team?",
+          "options": [
+            "Your address and date on the right, the council's address on the left, and 'Dear Events Team,'",
+            "A 'To:' box and subject line on the left",
+            "All addresses centred in the middle with 'Hi Events Team'"
+          ],
+          "correct": 0,
+          "why": "In a formal letter, put your own address and date on the right, the recipient's address below on the left, and use a polite greeting."
+        },
+        {
+          "id": "q2",
+          "stage": "Sign-Off Rule",
+          "archetype": "Letter Closing",
+          "chapterIdx": 7,
+          "cueSec": 140,
+          "cueLabel": "Model: question & formal close",
+          "question": "When a formal letter opens with 'Dear Events Team,' (without a person's name), which closing matches?",
+          "options": [
+            "Yours faithfully",
+            "Yours sincerely",
+            "Speak soon"
+          ],
+          "correct": 0,
+          "why": "Use 'Yours faithfully' when you do not name a specific person; keep 'Yours sincerely' for letters opened with a surname (e.g. Dear Ms Patel)."
+        },
+        {
+          "id": "q3",
+          "stage": "Level 2 Punctuation",
+          "archetype": "Colons & Semicolons",
+          "chapterIdx": 4,
+          "cueSec": 90,
+          "cueLabel": "Model: purpose & colon intro",
+          "question": "How are a semicolon and a colon used accurately in the Task 1 model letter?",
+          "options": [
+            "A semicolon links two closely related sentences cleanly; a colon introduces the list of activity categories",
+            "A colon joins two unfinished phrases and a semicolon ends the letter",
+            "A semicolon replaces every comma inside a list"
+          ],
+          "correct": 0,
+          "why": "Use a semicolon between two closely linked complete sentences, and use a colon after a complete clause to introduce a list."
+        },
+        {
+          "id": "q4",
+          "stage": "Task 2 Audience",
+          "archetype": "Friendly Email Tone",
+          "chapterIdx": 10,
+          "cueSec": 209,
+          "cueLabel": "Model: email header & schedule",
+          "question": "In Task 2 (emailing a friend about weekend stadium volunteering), how should you present the role?",
+          "options": [
+            "Warm opening hook, exact shift times, clear bulleted duties, shared travel/free entry perks, and a deadline to reply",
+            "Strict formal business jargon with 'Yours faithfully'",
+            "Copy the same formal letter addresses from Task 1"
+          ],
+          "correct": 0,
+          "why": "An email to a friend should feel upbeat and natural while giving concrete times, bulleted duties, perks, and a clear call to action."
+        },
+        {
+          "id": "q5",
+          "stage": "Word Count",
+          "archetype": "Length Band",
+          "chapterIdx": 14,
+          "cueSec": 285,
+          "cueLabel": "Summary",
+          "question": "What minimum word count should each task reach in TQUK Level 2 Writing?",
+          "options": [
+            "At least 250 words per task",
+            "Exactly 150 words maximum per task",
+            "100 words across both tasks combined"
+          ],
+          "correct": 0,
+          "why": "TQUK Level 2 Writing asks for at least 250 words on both Task 1 and Task 2, leaving time at the end to proofread punctuation."
+        }
+      ]
     },
     "negative-numbers": {
       "id": "negative-numbers",
@@ -24641,7 +24803,88 @@
           "isQuestion": false
         }
       ],
-      "checks": []
+      "checks": [
+        {
+          "id": "q1",
+          "stage": "Number Line Order",
+          "archetype": "Comparing Negatives",
+          "chapterIdx": 1,
+          "cueSec": 19,
+          "cueLabel": "Below Zero in Real Life",
+          "question": "On a thermometer or number line, which temperature is colder (smaller): -12\u00b0C or -4\u00b0C?",
+          "options": [
+            "-12\u00b0C, because it sits further left below zero",
+            "-4\u00b0C, because 4 is smaller than 12",
+            "They are equal because both have a minus sign"
+          ],
+          "correct": 0,
+          "why": "Further left on the number line is always smaller, so -12\u00b0C is colder and smaller than -4\u00b0C."
+        },
+        {
+          "id": "q2",
+          "stage": "Double Minus Rule",
+          "archetype": "Subtracting a Negative",
+          "chapterIdx": 2,
+          "cueSec": 47,
+          "cueLabel": "Rules & Number Line",
+          "question": "What does 8 - (-5) work out to?",
+          "options": [
+            "13, because taking away a negative becomes adding: 8 + 5",
+            "3, because you always subtract 5 from 8",
+            "-13, because there are two minus signs"
+          ],
+          "correct": 0,
+          "why": "Rewrite two minus signs next to each other first: subtracting a negative turns into addition, so 8 - (-5) = 8 + 5 = 13."
+        },
+        {
+          "id": "q3",
+          "stage": "Bank Balance Model",
+          "archetype": "Overdraft Calculation",
+          "chapterIdx": 3,
+          "cueSec": 79,
+          "cueLabel": "Worked Exam Model",
+          "question": "A business account starts at -\u00a31,450 and \u00a33,200 is paid in. What is the new balance before bills?",
+          "options": [
+            "+\u00a31,750 in credit",
+            "-\u00a34,650 overdrawn",
+            "+\u00a31,850 in credit"
+          ],
+          "correct": 0,
+          "why": "First \u00a31,450 clears the overdraft to reach \u00a30, leaving \u00a33,200 - \u00a31,450 = +\u00a31,750 in credit."
+        },
+        {
+          "id": "q4",
+          "stage": "Your Turn Check",
+          "archetype": "Multi-Step Change",
+          "chapterIdx": 4,
+          "cueSec": 126,
+          "cueLabel": "Your Turn",
+          "question": "A freezer starts at -6\u00b0C, rises by 14\u00b0, then falls by 11\u00b0. What is the final reading?",
+          "options": [
+            "-3\u00b0C",
+            "+3\u00b0C",
+            "-9\u00b0C"
+          ],
+          "correct": 0,
+          "why": "Step 1: -6 + 14 = +8\u00b0C. Step 2: 8 - 11 = -3\u00b0C (three degrees below zero)."
+        },
+        {
+          "id": "q5",
+          "stage": "Watch Out!",
+          "archetype": "Final Sign & Meaning",
+          "chapterIdx": 5,
+          "cueSec": 158,
+          "cueLabel": "Watch Out!",
+          "question": "If a bank balance ends at -\u00a3220, how should you write the answer clearly?",
+          "options": [
+            "Write -\u00a3220 and state clearly that it is overdrawn by \u00a3220",
+            "Drop the minus sign and just write \u00a3220",
+            "Write \u00a30 because you cannot hold minus money"
+          ],
+          "correct": 0,
+          "why": "Never drop the minus sign on the final line \u2014 keep the sign (-\u00a3220) and state whether the balance is overdrawn or in credit."
+        }
+      ]
     },
     "two-way-tables": {
       "id": "two-way-tables",
@@ -24701,7 +24944,88 @@
           "isQuestion": false
         }
       ],
-      "checks": []
+      "checks": [
+        {
+          "id": "q1",
+          "stage": "Build the Table",
+          "archetype": "Missing Cell by Subtraction",
+          "chapterIdx": 1,
+          "cueSec": 20,
+          "cueLabel": "Build the Survey Table",
+          "question": "55 Day-shift staff are surveyed and 18 are vegetarian. How many Day staff choose standard meals?",
+          "options": [
+            "37 (55 - 18)",
+            "73 (55 + 18)",
+            "90 - 55 = 35"
+          ],
+          "correct": 0,
+          "why": "Subtract the known cell from its row total: 55 - 18 = 37 standard meals."
+        },
+        {
+          "id": "q2",
+          "stage": "Denominators",
+          "archetype": "Group vs Grand Total",
+          "chapterIdx": 2,
+          "cueSec": 62,
+          "cueLabel": "Fractions & Correct Totals",
+          "question": "In that 90-staff survey (55 Day staff, including 18 Day vegetarians), what fraction of Day staff ONLY are vegetarian?",
+          "options": [
+            "18/55, using the Day-shift total as the bottom number",
+            "18/90, using all staff in the building",
+            "32/90, using all vegetarians"
+          ],
+          "correct": 0,
+          "why": "Match your denominator (the bottom number) to the exact group named in the question: 55 Day staff, so 18/55."
+        },
+        {
+          "id": "q3",
+          "stage": "Worked Exam Model",
+          "archetype": "Clinic Vaccine Check",
+          "chapterIdx": 3,
+          "cueSec": 93,
+          "cueLabel": "Worked Exam Model",
+          "question": "Out of 120 clinic patients (70 female, 50 male), 45 females and 25 males were vaccinated. How many patients were vaccinated overall?",
+          "options": [
+            "70 patients (45 + 25)",
+            "50 patients (120 - 70)",
+            "25 patients (50 - 25)"
+          ],
+          "correct": 0,
+          "why": "Add down the vaccinated column: 45 females + 25 males = 70 vaccinated patients overall."
+        },
+        {
+          "id": "q4",
+          "stage": "Your Turn Check",
+          "archetype": "Two-Way Cross-Check",
+          "chapterIdx": 4,
+          "cueSec": 136,
+          "cueLabel": "Your Turn",
+          "question": "80 learners took a test (36 full-time and 24 part-time passed). How many did NOT pass in total?",
+          "options": [
+            "20 (since 36 + 24 = 60 passed, and 80 - 60 = 20)",
+            "60 (36 + 24)",
+            "12 (48 - 36)"
+          ],
+          "correct": 0,
+          "why": "Total passed = 36 + 24 = 60. Subtract from the grand total: 80 - 60 = 20 who did not pass."
+        },
+        {
+          "id": "q5",
+          "stage": "Watch Out!",
+          "archetype": "Double-Counting Totals",
+          "chapterIdx": 5,
+          "cueSec": 174,
+          "cueLabel": "Watch Out!",
+          "question": "How do you check your finished two-way table is completely right?",
+          "options": [
+            "Verify the row totals add up to the same grand total as the column totals (never add the grand total twice)",
+            "Add the row totals and column totals together to double the grand total",
+            "Leave any awkward corner boxes blank"
+          ],
+          "correct": 0,
+          "why": "The grand total appears once in the bottom-right corner \u2014 the row totals and the column totals must both add up to that exact number."
+        }
+      ]
     },
     "pressure": {
       "id": "pressure",
@@ -24761,7 +25085,88 @@
           "isQuestion": false
         }
       ],
-      "checks": []
+      "checks": [
+        {
+          "id": "q1",
+          "stage": "Formula Triangle",
+          "archetype": "Rearranging P-F-A",
+          "chapterIdx": 2,
+          "cueSec": 43,
+          "cueLabel": "Formula Triangle & Units",
+          "question": "In the Pressure formula triangle, Force (F) sits on top with Pressure (P) and Area (A) underneath. How do you find Pressure?",
+          "options": [
+            "Pressure = Force \u00f7 Area",
+            "Pressure = Force \u00d7 Area",
+            "Pressure = Area \u00f7 Force"
+          ],
+          "correct": 0,
+          "why": "Cover P in the triangle: F sits above A, so Pressure = Force \u00f7 Area (in N/m\u00b2)."
+        },
+        {
+          "id": "q2",
+          "stage": "Unit Conversion",
+          "archetype": "cm\u00b2 to m\u00b2 Bridge",
+          "chapterIdx": 2,
+          "cueSec": 43,
+          "cueLabel": "Formula Triangle & Units",
+          "question": "How do you convert 3,200 cm\u00b2 into square metres (m\u00b2) cleanly?",
+          "options": [
+            "Divide by 10,000 (100 \u00d7 100), giving 0.32 m\u00b2",
+            "Divide by 100, giving 32 m\u00b2",
+            "Multiply by 10,000"
+          ],
+          "correct": 0,
+          "why": "Because 1 m = 100 cm, 1 m\u00b2 = 100 cm \u00d7 100 cm = 10,000 cm\u00b2. Always divide cm\u00b2 by 10,000."
+        },
+        {
+          "id": "q3",
+          "stage": "Worked Exam Model",
+          "archetype": "Floor Safety Decision",
+          "chapterIdx": 3,
+          "cueSec": 89,
+          "cueLabel": "Worked Exam Model",
+          "question": "A shelving unit pushes down with 960 N on a 0.32 m\u00b2 base. The floor limit is 4,000 N/m\u00b2. What is the pressure, and is the floor safe?",
+          "options": [
+            "3,000 N/m\u00b2 \u2014 Yes, safely below the 4,000 N/m\u00b2 limit",
+            "307.2 N/m\u00b2 \u2014 Yes, because you multiply 960 \u00d7 0.32",
+            "3,000 N/m\u00b2 \u2014 No, because 3,000 is above 400"
+          ],
+          "correct": 0,
+          "why": "Pressure = 960 \u00f7 0.32 = 3,000 N/m\u00b2. Compare 3,000 \u2264 4,000 N/m\u00b2, so yes, the floor is safe."
+        },
+        {
+          "id": "q4",
+          "stage": "Your Turn Check",
+          "archetype": "Comparing Two Crates",
+          "chapterIdx": 4,
+          "cueSec": 137,
+          "cueLabel": "Your Turn",
+          "question": "Crate A weighs 1,200 N on 0.5 m\u00b2. Crate B weighs 1,500 N on 0.75 m\u00b2. Which puts MORE pressure on the floor?",
+          "options": [
+            "Crate A (2,400 N/m\u00b2 vs Crate B's 2,000 N/m\u00b2)",
+            "Crate B, because 1,500 N is heavier",
+            "They exert the same pressure"
+          ],
+          "correct": 0,
+          "why": "Work out both pressures: Crate A = 1,200 \u00f7 0.5 = 2,400 N/m\u00b2; Crate B = 1,500 \u00f7 0.75 = 2,000 N/m\u00b2. Crate A is higher."
+        },
+        {
+          "id": "q5",
+          "stage": "Watch Out!",
+          "archetype": "Finding Missing Force",
+          "chapterIdx": 5,
+          "cueSec": 181,
+          "cueLabel": "Watch Out!",
+          "question": "When a question gives Pressure and Area and asks you to find Force (F), which calculation is right?",
+          "options": [
+            "Force = Pressure \u00d7 Area",
+            "Force = Pressure \u00f7 Area",
+            "Force = Area \u00f7 Pressure"
+          ],
+          "correct": 0,
+          "why": "Cover F at the top of the triangle: P and A sit side by side on the bottom, so Force = Pressure \u00d7 Area."
+        }
+      ]
     }
   }
 }

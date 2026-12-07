@@ -160,7 +160,8 @@
     "JmUxbpVPqsY": "ncfe-maths-l2-2023-section-a",
     "ia_QVKvMwLY": "ncfe-maths-l2-2023-section-b",
     "KEXFCBjIiGA": "ncfe-english-l1-2023-reading",
-    "wBLgYOCGYbI": "ncfe-english-l2-practice-paper-reading"
+    "wBLgYOCGYbI": "ncfe-english-l2-practice-paper-reading",
+    "YuoEcRKV9Oc": "nocn-english-l1-writing"
   },
   "videos": {
     "aqa-english-l2-writing": {
@@ -21852,6 +21853,139 @@
           ],
           "correct": 0,
           "why": "A full comparison names the device and its effect."
+        }
+      ]
+    },
+    "nocn-english-l1-writing": {
+      "id": "nocn-english-l1-writing",
+      "ytId": "YuoEcRKV9Oc",
+      "mode": "mock",
+      "title": "NOCN English L1 Writing (Sample Paper 1)",
+      "tutor": "Subi",
+      "subject": "english",
+      "chapters": [
+        {
+          "start": 0,
+          "label": "Intro & Goals"
+        },
+        {
+          "start": 18,
+          "label": "Task 1 prompt"
+        },
+        {
+          "start": 43,
+          "label": "Email plan"
+        },
+        {
+          "start": 74,
+          "label": "Model: the header"
+        },
+        {
+          "start": 99,
+          "label": "Model: why and where"
+        },
+        {
+          "start": 123,
+          "label": "Model: the experience"
+        },
+        {
+          "start": 147,
+          "label": "Model: the improvement"
+        },
+        {
+          "start": 159,
+          "label": "Model: recommend and close"
+        },
+        {
+          "start": 179,
+          "label": "Task 2 prompt"
+        },
+        {
+          "start": 201,
+          "label": "Speech plan"
+        },
+        {
+          "start": 231,
+          "label": "Model: the opening"
+        },
+        {
+          "start": 249,
+          "label": "Model: why and course"
+        },
+        {
+          "start": 273,
+          "label": "Model: goal and benefits"
+        },
+        {
+          "start": 297,
+          "label": "Summary"
+        }
+      ],
+      "checks": [
+        {
+          "id": "q1",
+          "stage": "Email",
+          "archetype": "Layout",
+          "question": "What does the email open with?",
+          "options": [
+            "A To line, a subject, then Dear Ben",
+            "Just the first paragraph",
+            "A title and your address"
+          ],
+          "correct": 0,
+          "why": "A reply email opens with the To line and subject, then a named greeting."
+        },
+        {
+          "id": "q2",
+          "stage": "Email",
+          "archetype": "Sign-off",
+          "question": "Why does the model end \"Yours sincerely\"?",
+          "options": [
+            "Because it writes to a named person, Ben",
+            "Because it is an email",
+            "Because it is short"
+          ],
+          "correct": 0,
+          "why": "Yours sincerely pairs with a named person; Yours faithfully is for Dear Sir/Madam."
+        },
+        {
+          "id": "q3",
+          "stage": "Email",
+          "archetype": "Balance",
+          "question": "How does the model keep the review balanced?",
+          "options": [
+            "Praise first, then However and one small fix",
+            "Only praise",
+            "Only complaints"
+          ],
+          "correct": 0,
+          "why": "Balance means strengths first, then one honest improvement."
+        },
+        {
+          "id": "q4",
+          "stage": "Speech",
+          "archetype": "Opening",
+          "question": "How does the speech open?",
+          "options": [
+            "A spoken greeting, Good evening everyone",
+            "Dear Sir",
+            "A subject line"
+          ],
+          "correct": 0,
+          "why": "A speech starts by speaking directly to the room, not with a letter greeting."
+        },
+        {
+          "id": "q5",
+          "stage": "Speech",
+          "archetype": "Structure",
+          "question": "What is the speech's overall structure?",
+          "options": [
+            "Introduce, why this college, the course, the goal, benefits, then close",
+            "One long paragraph",
+            "A list of prices"
+          ],
+          "correct": 0,
+          "why": "It moves from who you are, to the course, to the future and a warm close."
         }
       ]
     }

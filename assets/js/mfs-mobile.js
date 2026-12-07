@@ -84,8 +84,8 @@
         <div class="mfs-drawer-item" id="drawerItemSubjects">
           <div class="mfs-drawer-link" onclick="window.__mfsToggleSublist('drawerItemSubjects')">
             <div class="mfs-drawer-link-left">
-              <i class="fa-solid fa-book-open-reader"></i>
-              <span>Subjects &amp; Levels</span>
+              <i class="fa-solid fa-book-open" style="color:#1d4ed8;"></i>
+              <span style="color:#1d4ed8; font-weight:700;">Subjects &amp; Levels</span>
             </div>
             <i class="fa-solid fa-chevron-down mfs-drawer-chevron"></i>
           </div>
@@ -108,8 +108,8 @@
         <div class="mfs-drawer-item">
           <a href="${root}functional-skills-past-papers.html" class="mfs-drawer-link">
             <div class="mfs-drawer-link-left">
-              <i class="fa-regular fa-file-lines"></i>
-              <span>Past Papers &amp; Models</span>
+              <i class="fa-solid fa-file-lines" style="color:#047857;"></i>
+              <span style="color:#047857; font-weight:700;">Past Papers &amp; Models</span>
             </div>
             <i class="fa-solid fa-arrow-right" style="font-size:0.75rem; color:#94a3b8;"></i>
           </a>
@@ -119,8 +119,8 @@
         <div class="mfs-drawer-item">
           <a href="${root}worksheets.html" class="mfs-drawer-link">
             <div class="mfs-drawer-link-left">
-              <i class="fa-solid fa-layer-group"></i>
-              <span>Worksheets Directory</span>
+              <i class="fa-solid fa-pen-to-square" style="color:#b45309;"></i>
+              <span style="color:#b45309; font-weight:700;">Worksheets Directory</span>
             </div>
             <i class="fa-solid fa-arrow-right" style="font-size:0.75rem; color:#94a3b8;"></i>
           </a>
@@ -141,8 +141,8 @@
         <div class="mfs-drawer-item" id="drawerItemTools">
           <div class="mfs-drawer-link" onclick="window.__mfsToggleSublist('drawerItemTools')">
             <div class="mfs-drawer-link-left">
-              <i class="fa-solid fa-screwdriver-wrench"></i>
-              <span>Free Tools &amp; Simulators</span>
+              <i class="fa-solid fa-layer-group" style="color:#6d28d9;"></i>
+              <span style="color:#6d28d9; font-weight:700;">Free Tools &amp; Simulators</span>
             </div>
             <i class="fa-solid fa-chevron-down mfs-drawer-chevron"></i>
           </div>

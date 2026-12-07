@@ -4528,3 +4528,96 @@ body.focus-mode *::after {
     margin-left: 0;
   }
 }
+
+/* ==========================================================================
+   MAIN NAVBAR — COLOUR-CODED TOP-LEVEL MENU LINKS & ICONS (SITE-WIDE)
+   Applies across all 357 pages (root & subdirectory relative hrefs)
+   ========================================================================== */
+.mfs-nav-menu > .mfs-nav-item > .mfs-nav-link {
+  font-weight: 700;
+  gap: 6px;
+  padding: 8px 12px;
+}
+
+.mfs-nav-menu > .mfs-nav-item > .mfs-nav-link::before {
+  font-family: "Font Awesome 6 Free";
+  font-weight: 900;
+  font-style: normal;
+  font-variant: normal;
+  text-rendering: auto;
+  -webkit-font-smoothing: antialiased;
+  font-size: 0.86em;
+  line-height: 1;
+  display: inline-block;
+}
+
+.mfs-nav-menu > .mfs-nav-item > .mfs-nav-link i.fa-chevron-down {
+  color: currentColor;
+  opacity: 0.72;
+}
+
+.mfs-nav-menu > .mfs-nav-item:hover > .mfs-nav-link i.fa-chevron-down,
+.mfs-nav-menu > .mfs-nav-item.open > .mfs-nav-link i.fa-chevron-down {
+  color: currentColor !important;
+  opacity: 1;
+}
+
+/* 1. Subjects — Royal Sapphire Blue */
+.mfs-nav-menu > .mfs-nav-item > .mfs-nav-link[href$="revise.html"] {
+  color: #1d4ed8 !important;
+}
+.mfs-nav-menu > .mfs-nav-item > .mfs-nav-link[href$="revise.html"]::before {
+  content: "\f518";
+}
+.mfs-nav-menu > .mfs-nav-item:hover > .mfs-nav-link[href$="revise.html"],
+.mfs-nav-menu > .mfs-nav-item.open > .mfs-nav-link[href$="revise.html"] {
+  color: #1e40af !important;
+  background: #eff6ff !important;
+}
+
+/* 2. Past Papers — Forest Emerald Green */
+.mfs-nav-menu > .mfs-nav-item > .mfs-nav-link[href$="functional-skills-past-papers.html"] {
+  color: #047857 !important;
+}
+.mfs-nav-menu > .mfs-nav-item > .mfs-nav-link[href$="functional-skills-past-papers.html"]::before {
+  content: "\f15c";
+}
+.mfs-nav-menu > .mfs-nav-item:hover > .mfs-nav-link[href$="functional-skills-past-papers.html"],
+.mfs-nav-menu > .mfs-nav-item.open > .mfs-nav-link[href$="functional-skills-past-papers.html"] {
+  color: #065f46 !important;
+  background: #ecfdf5 !important;
+}
+
+/* 3. Worksheets — Deep Warm Amber */
+.mfs-nav-menu > .mfs-nav-item > .mfs-nav-link[href$="worksheets.html"] {
+  color: #b45309 !important;
+}
+.mfs-nav-menu > .mfs-nav-item > .mfs-nav-link[href$="worksheets.html"]::before {
+  content: "\f044";
+}
+.mfs-nav-menu > .mfs-nav-item:hover > .mfs-nav-link[href$="worksheets.html"],
+.mfs-nav-menu > .mfs-nav-item.open > .mfs-nav-link[href$="worksheets.html"] {
+  color: #92400e !important;
+  background: #fef3c7 !important;
+}
+
+/* 4. Resources — Imperial Violet */
+.mfs-nav-menu > .mfs-nav-item > .mfs-nav-link[href$="tools.html"] {
+  color: #6d28d9 !important;
+}
+.mfs-nav-menu > .mfs-nav-item > .mfs-nav-link[href$="tools.html"]::before {
+  content: "\f5fd";
+}
+.mfs-nav-menu > .mfs-nav-item:hover > .mfs-nav-link[href$="tools.html"],
+.mfs-nav-menu > .mfs-nav-item.open > .mfs-nav-link[href$="tools.html"] {
+  color: #5b21b6 !important;
+  background: #f5f3ff !important;
+}
+
+@media (max-width: 1120px) {
+  .mfs-nav-menu > .mfs-nav-item > .mfs-nav-link {
+    padding: 6px 8px;
+    gap: 5px;
+    font-size: 0.82rem;
+  }
+}

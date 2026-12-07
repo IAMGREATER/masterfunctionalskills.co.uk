@@ -272,6 +272,11 @@
 
         <ul class="sidebar-toc-list" id="tocList">
           <li><a href="#video-station" class="sidebar-toc-link"><i class="fa-brands fa-youtube" style="color:#ef4444;"></i> Masterclass</a></li>
+          <!-- MFS-RW-PILOT:TOC-START -->
+          <li><a href="#real-world-life" class="sidebar-toc-link">Real-Life Uses</a></li>
+          <li><a href="#real-world-story" class="sidebar-toc-link">Real-Life Story</a></li>
+          <li><a href="#real-world-try" class="sidebar-toc-link">Try It in Real Life</a></li>
+          <!-- MFS-RW-PILOT:TOC-END -->
           <li><a href="#golden-rules" class="sidebar-toc-link"><i class="fa-solid fa-lightbulb"></i> Golden Rules</a></li>
           <li><a href="#teaching" class="sidebar-toc-link"><i class="fa-solid fa-book-open"></i> Key Concepts</a></li>
           <li><a href="#interactive-lab" class="sidebar-toc-link"><i class="fa-solid fa-laptop-code"></i> Interactive Lab</a></li>
@@ -369,6 +374,49 @@
         </section>
 
         <!-- 1. GOLDEN RULES -->
+        <!-- MFS-RW-PILOT:LIFE-START -->
+        <section id="real-world-life" class="revision-section rw-section rw-life-section">
+          <div class="rw-head">
+            <span class="rw-kicker"><i class="fa-solid fa-earth-europe"></i> Real Life • Digital Skills Level 1</span>
+          </div>
+          <div class="section-header-row" style="margin-bottom:8px;">
+            <h2 class="section-title"><i class="fa-solid fa-people-group"></i> Where Phishing &amp; Social Engineering Strike at Work &amp; Home</h2>
+          </div>
+          <p class="rw-intro">At Level 1, attackers rarely look obvious — they spoof real supplier invoices, urgent HR payroll emails, and parcel delivery alerts to trick busy people into clicking.</p>
+          <div class="rw-life-grid">
+            <article class="rw-life-card">
+              <div class="rw-photo-wrap">
+                <img src="../../assets/img/book_photos/digital_thematic/d20_lab4_phishing_triage.jpg" alt="IT support worker inspecting a cybersecurity warning screen at a bright desk" loading="lazy" />
+              </div>
+              <div class="rw-card-body">
+                <div class="rw-card-tag"><i class="fa-solid fa-camera"></i> Work Security Alerts</div>
+                <h3 class="rw-card-title">Inspecting Full Sender Headers</h3>
+                <p class="rw-card-text">Looking past the friendly display name to verify the real domain after &#x27;@&#x27;.</p>
+              </div>
+            </article>
+            <article class="rw-life-card">
+              <div class="rw-photo-wrap">
+                <img src="../../assets/img/book_photos/writing_l1_companion/d04_parcel_sorting_room.jpg" alt="Warehouse supervisor in a hijab checking delivery records on a tablet" loading="lazy" />
+              </div>
+              <div class="rw-card-body">
+                <div class="rw-card-tag"><i class="fa-solid fa-camera"></i> Fake Courier Notices</div>
+                <h3 class="rw-card-title">Why Busy Staff Click Tracking Links</h3>
+                <p class="rw-card-text">Spotting pressure tactics (&#x27;parcel returned today&#x27;) when expecting deliveries.</p>
+              </div>
+            </article>
+            <article class="rw-life-card">
+              <div class="rw-photo-wrap">
+                <img src="../../assets/img/book_photos/writing_l1_companion/d06_payroll_email.jpg" alt="Employee reading a payroll or supplier email on a laptop in an office" loading="lazy" />
+              </div>
+              <div class="rw-card-body">
+                <div class="rw-card-tag"><i class="fa-solid fa-camera"></i> Fake Invoice &amp; Payroll Tricks</div>
+                <h3 class="rw-card-title">Double-Checking Bank Changes by Phone</h3>
+                <p class="rw-card-text">Never switching bank details from an email alone without a voice check on a known number.</p>
+              </div>
+            </article>
+          </div>
+        </section>
+<!-- MFS-RW-PILOT:LIFE-END -->
         <section id="golden-rules" class="revision-section">
           <div class="section-header-row">
             <h2 class="section-title"><i class="fa-solid fa-lightbulb"></i> Three Non-Negotiable Exam Golden Rules</h2>
@@ -486,6 +534,46 @@
         </section>
 
         <!-- 4. WORKED EXAM MODELS (x2) -->
+        <!-- MFS-RW-PILOT:STORY-START -->
+        <section id="real-world-story" class="revision-section rw-section rw-story-section">
+          <div class="rw-head">
+            <span class="rw-kicker"><i class="fa-solid fa-book-open-reader"></i> Real-Life Story • Email &amp; Attachment Inspection</span>
+          </div>
+          <div class="section-header-row" style="margin-bottom:14px;">
+            <h2 class="section-title"><i class="fa-solid fa-route"></i> Spot 3 Clues in a Spoofed Workplace Payroll Email</h2>
+          </div>
+          <div class="rw-story-grid">
+            <div class="rw-story-media">
+              <div class="rw-story-photo-card">
+                <div class="rw-screenshot-wrap">
+                  <img src="../../assets/img/dfs-print/email_attach.png" alt="Email client screenshot showing sender address, subject line and attached document" loading="lazy" />
+                </div>
+                <div class="rw-story-caption">Real check habit: always read the exact @domain and file extension (.pdf vs .exe/.zip) first.</div>
+              </div>
+              <div class="rw-prop-card">
+                <div class="rw-prop-title"><span>SUSPICIOUS INBOX MESSAGE</span><span>Inspect Clues</span></div>
+                <div class="rw-prop-row"><span>Display Name:</span><strong>HR Payroll Support</strong></div>
+                <div class="rw-prop-row"><span>Real Address:</span><strong>&lt;payroll-verify@company-login-uk.info&gt;</strong></div>
+                <div class="rw-prop-row"><span>Message:</span><strong>&quot;Urgent: Update bank details within 1 hour or pay is delayed!&quot;</strong></div>
+                <div class="rw-prop-row"><span>Attachment:</span><strong>PayrollForm_Macro.docm</strong></div>
+                <div class="rw-prop-row rw-prop-total"><span>Verdict:</span><strong>PHISHING + SOCIAL ENGINEERING (URGENCY)</strong></div>
+              </div>
+            </div>
+            <div class="rw-story-body">
+              <h3>Meet the Payroll Trap That Tricks Busy Offices</h3>
+              <p class="rw-intro" style="margin-bottom:10px;">Even though the display name reads &#x27;HR Payroll Support&#x27;, looking closely at the email headers and attachment shows four classic phishing and social engineering signs.</p>
+              <ol class="rw-steps">
+                <li><span class="rw-step-num">1</span><span>Inspect the full email after &#x27;@&#x27;: <code>company-login-uk.info</code> is NOT your employer&#x27;s real official domain.</span></li>
+                <li><span class="rw-step-num">2</span><span>Notice the panic deadline (&#x27;within 1 hour or pay is delayed&#x27;): social engineering tries to make you act fast before thinking.</span></li>
+                <li><span class="rw-step-num">3</span><span>Spot the risky <code>.docm</code> macro file and verify independently — forward to your IT team and phone HR on the internal extension (or dial 159 for banks).</span></li>
+              </ol>
+              <div class="rw-subi-tip">
+                <i class="fa-solid fa-circle-check"></i> <strong>Subi&#x27;s Real-Life Tip: Even if a scammer rings pretending to be your bank&#x27;s fraud desk, hang up, wait 5 minutes or use another phone, and dial 159 (UK official bank helpline) yourself!</strong>
+              </div>
+            </div>
+          </div>
+        </section>
+<!-- MFS-RW-PILOT:STORY-END -->
         <section id="model" class="revision-section">
           <div class="section-header-row">
             <h2 class="section-title"><i class="fa-solid fa-award"></i> Accredited Worked Exam Models (2 Scenarios)</h2>
@@ -715,6 +803,47 @@
         </section>
 
         <!-- 7. INDEPENDENT PRACTICE TASK -->
+        <!-- MFS-RW-PILOT:TRY-START -->
+        <section id="real-world-try" class="revision-section rw-section rw-try-section">
+          <div class="rw-head">
+            <span class="rw-kicker"><i class="fa-solid fa-hand-pointer"></i> Quick Real-World Check</span>
+          </div>
+          <div class="section-header-row" style="margin-bottom:8px;">
+            <h2 class="section-title"><i class="fa-solid fa-comments"></i> Try It in Real Life: Workplace Defence Checks</h2>
+          </div>
+          <p class="rw-intro">Apply Level 1 security thinking to two realistic office and mobile situations.</p>
+          <div class="rw-try-grid">
+            <article class="rw-try-card">
+              <div class="rw-photo-wrap">
+                <img src="../../assets/img/book_photos/workplace_office/team_meeting.jpg" alt="Diverse colleagues collaborating with laptops at a workplace meeting table" loading="lazy" />
+              </div>
+              <div class="rw-try-body">
+                <div class="rw-card-tag"><i class="fa-solid fa-bolt"></i> Challenge 1 • Reporting Fast</div>
+                <h3 class="rw-card-title">What If a Colleague Clicked a Phishing Link?</h3>
+                <p class="rw-card-text">A teammate says they just clicked a fake Microsoft login link and entered their work password. What are the first two actions to take?</p>
+                <details class="rw-answer-toggle">
+                  <summary>Check Subi's Answer</summary>
+                  <div class="rw-answer-body">1) Report it immediately to IT/management so they can check and lock sessions, and 2) Change that work password immediately from a safe device and verify 2-step login (MFA) is active.</div>
+                </details>
+              </div>
+            </article>
+            <article class="rw-try-card">
+              <div class="rw-photo-wrap">
+                <img src="../../assets/img/book_photos/email_online_safety/phone_login.jpg" alt="Smartphone displaying notifications and everyday workplace apps" loading="lazy" />
+              </div>
+              <div class="rw-try-body">
+                <div class="rw-card-tag"><i class="fa-solid fa-bolt"></i> Challenge 2 • Unexpected MFA Prompts</div>
+                <h3 class="rw-card-title">Never Blindly Tap &#x27;Approve&#x27;</h3>
+                <p class="rw-card-text">You are watching TV at 10pm and an &#x27;Approve login&#x27; alert pops up on your phone. You are not trying to log in. Should you tap Approve or Deny?</p>
+                <details class="rw-answer-toggle">
+                  <summary>Check Subi's Answer</summary>
+                  <div class="rw-answer-body">Tap DENY immediately and change your password! Someone else already has your password and is waiting for you to tap Approve (MFA fatigue attack).</div>
+                </details>
+              </div>
+            </article>
+          </div>
+        </section>
+<!-- MFS-RW-PILOT:TRY-END -->
         <section id="practice" class="revision-section">
           <div class="section-header-row">
             <h2 class="section-title"><i class="fa-solid fa-pen-ruler"></i> Independent Practice Exam Task</h2>

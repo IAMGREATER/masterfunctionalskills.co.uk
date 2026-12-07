@@ -272,6 +272,11 @@
 
         <ul class="sidebar-toc-list" id="tocList">
           <li><a href="#video-station" class="sidebar-toc-link"><i class="fa-brands fa-youtube" style="color:#ef4444;"></i> Masterclass</a></li>
+          <!-- MFS-RW-PILOT:TOC-START -->
+          <li><a href="#real-world-life" class="sidebar-toc-link">Real-Life Uses</a></li>
+          <li><a href="#real-world-story" class="sidebar-toc-link">Real-Life Story</a></li>
+          <li><a href="#real-world-try" class="sidebar-toc-link">Try It in Real Life</a></li>
+          <!-- MFS-RW-PILOT:TOC-END -->
           <li><a href="#golden-rules" class="sidebar-toc-link"><i class="fa-solid fa-lightbulb"></i> Golden Rules</a></li>
           <li><a href="#teaching" class="sidebar-toc-link"><i class="fa-solid fa-book-open"></i> Key Concepts</a></li>
           <li><a href="#interactive-lab" class="sidebar-toc-link"><i class="fa-solid fa-laptop-code"></i> Interactive Lab</a></li>
@@ -369,6 +374,49 @@
         </section>
 
         <!-- 1. GOLDEN RULES -->
+        <!-- MFS-RW-PILOT:LIFE-START -->
+        <section id="real-world-life" class="revision-section rw-section rw-life-section">
+          <div class="rw-head">
+            <span class="rw-kicker"><i class="fa-solid fa-earth-europe"></i> Real Life • Digital Skills Level 1</span>
+          </div>
+          <div class="section-header-row" style="margin-bottom:8px;">
+            <h2 class="section-title"><i class="fa-solid fa-people-group"></i> Where Spreadsheet Formulas &amp; Charts Save Hours at Work</h2>
+          </div>
+          <p class="rw-intro">Instead of adding columns by calculator every Friday, workplace spreadsheets use <code>=SUM</code>, <code>=AVERAGE</code>, <code>=MIN</code>, <code>=MAX</code> and clear charts so totals update automatically.</p>
+          <div class="rw-life-grid">
+            <article class="rw-life-card">
+              <div class="rw-photo-wrap">
+                <img src="../../assets/img/book_photos/digital_thematic/d14_mock2_foodbank_logistics.jpg" alt="Large bright warehouse packed with sorted yellow foodbank logistics crates" loading="lazy" />
+              </div>
+              <div class="rw-card-body">
+                <div class="rw-card-tag"><i class="fa-solid fa-camera"></i> Foodbank &amp; Stock Control</div>
+                <h3 class="rw-card-title">Adding Weekly Crate Totals With =SUM</h3>
+                <p class="rw-card-text">Totalling weekly tins, pasta and fresh boxes accurately across departments.</p>
+              </div>
+            </article>
+            <article class="rw-life-card">
+              <div class="rw-photo-wrap">
+                <img src="../../assets/img/book_photos/maths_l1_core/ml1_t11.jpg" alt="Warehouse supervisor in high-vis jacket checking stock counts on a clipboard" loading="lazy" />
+              </div>
+              <div class="rw-card-body">
+                <div class="rw-card-tag"><i class="fa-solid fa-camera"></i> Shift Logs &amp; Budgets</div>
+                <h3 class="rw-card-title">Multiplying Hours × Pay Rate Cleanly</h3>
+                <p class="rw-card-text">Remembering every formula starts with <code>=</code> and uses cell names like <code>=B2*C2</code>.</p>
+              </div>
+            </article>
+            <article class="rw-life-card">
+              <div class="rw-photo-wrap">
+                <img src="../../assets/img/book_photos/digital_thematic/d18_lab2_data_validation.jpg" alt="Laptop monitor displaying clean weekly column charts and summary metrics" loading="lazy" />
+              </div>
+              <div class="rw-card-body">
+                <div class="rw-card-tag"><i class="fa-solid fa-camera"></i> Management Summaries</div>
+                <h3 class="rw-card-title">Turning Data Rows Into Instant Charts</h3>
+                <p class="rw-card-text">Picking top performers quickly with <code>=MAX</code> and showing weekly trends visually.</p>
+              </div>
+            </article>
+          </div>
+        </section>
+<!-- MFS-RW-PILOT:LIFE-END -->
         <section id="golden-rules" class="revision-section">
           <div class="section-header-row">
             <h2 class="section-title"><i class="fa-solid fa-lightbulb"></i> Three Non-Negotiable Exam Golden Rules</h2>
@@ -500,6 +548,45 @@
         </section>
 
         <!-- 4. WORKED EXAM MODELS (x2) -->
+        <!-- MFS-RW-PILOT:STORY-START -->
+        <section id="real-world-story" class="revision-section rw-section rw-story-section">
+          <div class="rw-head">
+            <span class="rw-kicker"><i class="fa-solid fa-book-open-reader"></i> Real-Life Story • Sandwich Shop Weekly Sheet</span>
+          </div>
+          <div class="section-header-row" style="margin-bottom:14px;">
+            <h2 class="section-title"><i class="fa-solid fa-route"></i> Checking Real =SUM Formula Totals in LibreOffice Calc</h2>
+          </div>
+          <div class="rw-story-grid">
+            <div class="rw-story-media">
+              <div class="rw-story-photo-card">
+                <div class="rw-screenshot-wrap">
+                  <img src="../../assets/img/dfs-basics/calc_sum_formula.png" alt="Real LibreOffice Calc spreadsheet showing Sandwich sales across 4 weeks and =SUM(C4:F4) formula bar" loading="lazy" />
+                </div>
+                <div class="rw-story-caption">Real Calc screen: notice <code>=SUM(C4:F4)</code> in the formula bar adds Chicken sales across Weeks 1–4 automatically.</div>
+              </div>
+              <div class="rw-prop-card">
+                <div class="rw-prop-title"><span>SANDWICH SHOP • WEEKLY FORMULA GUIDE</span><span>Real Calc Syntax</span></div>
+                <div class="rw-prop-row"><span>Weekly Total Sold</span><strong>=SUM(C4:F4)   (adds all 4 weeks)</strong></div>
+                <div class="rw-prop-row"><span>Row Income (£)</span><strong>=B4*G4   (Price × Total sold)</strong></div>
+                <div class="rw-prop-row"><span>Average Per Item</span><strong>=AVERAGE(C4:C11)   (mean Week 1 sales)</strong></div>
+                <div class="rw-prop-row rw-prop-total"><span>Golden Rule:</span><strong>ALWAYS start with &#x27;=&#x27; and reference cells, never typed totals!</strong></div>
+              </div>
+            </div>
+            <div class="rw-story-body">
+              <h3>Meet the Live Calc Sheet for Weekly Café Sales</h3>
+              <p class="rw-intro" style="margin-bottom:10px;">Look closely at the Sandwich Sales sheet screenshot. Instead of typing <code>536</code> manually, cell <code>G4</code> holds <code>=SUM(C4:F4)</code> so any Week 1–4 update fixes the total instantly.</p>
+              <ol class="rw-steps">
+                <li><span class="rw-step-num">1</span><span>Always start a calculation with <code>=</code> (never <code>+</code> or typing a bare answer like <code>536</code>).</span></li>
+                <li><span class="rw-step-num">2</span><span>Use cell references (<code>=C4+D4</code> or <code>=SUM(C4:F4)</code>) instead of raw numbers so changing Week 3 updates Total Sold and Income automatically.</span></li>
+                <li><span class="rw-step-num">3</span><span>Format money columns cleanly as Currency (<code>£</code>) with 2 decimal places (<code>£4.45</code>), and use <code>=AVERAGE(...)</code>, <code>=MIN(...)</code>, and <code>=MAX(...)</code> for summary rows.</span></li>
+              </ol>
+              <div class="rw-subi-tip">
+                <i class="fa-solid fa-circle-check"></i> <strong>Subi&#x27;s Real-Life Tip: In Digital Skills exams, assessors click inside cells to check for real <code>=SUM</code> or <code>=</code> formulas in the Formula Bar — if you type the final number by hand, you lose formula marks even if the number is right!</strong>
+              </div>
+            </div>
+          </div>
+        </section>
+<!-- MFS-RW-PILOT:STORY-END -->
         <section id="model" class="revision-section">
           <div class="section-header-row">
             <h2 class="section-title"><i class="fa-solid fa-award"></i> Accredited Worked Exam Models (2 Scenarios)</h2>
@@ -728,6 +815,47 @@
         </section>
 
         <!-- 7. INDEPENDENT PRACTICE TASK -->
+        <!-- MFS-RW-PILOT:TRY-START -->
+        <section id="real-world-try" class="revision-section rw-section rw-try-section">
+          <div class="rw-head">
+            <span class="rw-kicker"><i class="fa-solid fa-hand-pointer"></i> Quick Real-World Check</span>
+          </div>
+          <div class="section-header-row" style="margin-bottom:8px;">
+            <h2 class="section-title"><i class="fa-solid fa-comments"></i> Try It in Real Life: Spreadsheet &amp; Chart Checks</h2>
+          </div>
+          <p class="rw-intro">Practise reading real spreadsheet charts and choosing the right formula.</p>
+          <div class="rw-try-grid">
+            <article class="rw-try-card">
+              <div class="rw-photo-wrap">
+                <img src="../../assets/img/dfs-basics/calc_chart_sheet.png" alt="Real Calc green column chart displaying Total Sandwiches Sold Across Four Weeks" loading="lazy" />
+              </div>
+              <div class="rw-try-body">
+                <div class="rw-card-tag"><i class="fa-solid fa-bolt"></i> Challenge 1 • Turning Data Into a Chart</div>
+                <h3 class="rw-card-title">What Makes This Column Chart Clear?</h3>
+                <p class="rw-card-text">Look at the Sandwich Sales chart screenshot. List two essential labels included here that prevent a chart losing marks in an exam.</p>
+                <details class="rw-answer-toggle">
+                  <summary>Check Subi's Answer</summary>
+                  <div class="rw-answer-body">1) A clear descriptive Chart Title (&#x27;Total Sandwiches Sold Across Four Weeks&#x27;), and 2) Clear axis titles &amp; readable sandwich names along the bottom (<code>Chicken</code>, <code>Tuna mayo</code>, etc.).</div>
+                </details>
+              </div>
+            </article>
+            <article class="rw-try-card">
+              <div class="rw-photo-wrap">
+                <img src="../../assets/img/book_photos/generated_phase3/site/maths_data_tables.jpg" alt="Worker using a wooden ruler to check rows on a printed numeric table" loading="lazy" />
+              </div>
+              <div class="rw-try-body">
+                <div class="rw-card-tag"><i class="fa-solid fa-bolt"></i> Challenge 2 • Fix the Broken Formula</div>
+                <h3 class="rw-card-title">Why Did Cell H4 Show Text Instead of £2,385.20?</h3>
+                <p class="rw-card-text">A learner typed <code>B4*G4</code> (missing the <code>=</code>) into the Income column. What happens, and how do you fix it?</p>
+                <details class="rw-answer-toggle">
+                  <summary>Check Subi's Answer</summary>
+                  <div class="rw-answer-body">Without <code>=</code> at the front, Calc/Excel treats <code>B4*G4</code> as plain text. Change it to <code>=B4*G4</code> so it multiplies Price × Total sold automatically.</div>
+                </details>
+              </div>
+            </article>
+          </div>
+        </section>
+<!-- MFS-RW-PILOT:TRY-END -->
         <section id="practice" class="revision-section">
           <div class="section-header-row">
             <h2 class="section-title"><i class="fa-solid fa-pen-ruler"></i> Independent Practice Exam Task</h2>

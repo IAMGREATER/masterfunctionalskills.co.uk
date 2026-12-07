@@ -162,7 +162,8 @@
     "KEXFCBjIiGA": "ncfe-english-l1-2023-reading",
     "wBLgYOCGYbI": "ncfe-english-l2-practice-paper-reading",
     "eOPP4eqNl0E": "nocn-english-l1-writing",
-    "NrKjh3eIpr8": "nocn-english-l2-writing"
+    "NrKjh3eIpr8": "nocn-english-l2-writing",
+    "iilJ_am81co": "cg-english-l1-writing"
   },
   "videos": {
     "aqa-english-l2-writing": {
@@ -22120,6 +22121,135 @@
           ],
           "correct": 0,
           "why": "A warm thank-you with the total ties the story together."
+        }
+      ]
+    },
+    "cg-english-l1-writing": {
+      "id": "cg-english-l1-writing",
+      "ytId": "iilJ_am81co",
+      "mode": "mock",
+      "title": "City & Guilds English L1 Writing (Sample Paper 1)",
+      "tutor": "Subi",
+      "subject": "english",
+      "chapters": [
+        {
+          "start": 0,
+          "label": "Intro & Goals"
+        },
+        {
+          "start": 17,
+          "label": "Task 1 prompt"
+        },
+        {
+          "start": 41,
+          "label": "Report plan"
+        },
+        {
+          "start": 71,
+          "label": "Model: title and intro"
+        },
+        {
+          "start": 95,
+          "label": "Model: personal life"
+        },
+        {
+          "start": 113,
+          "label": "Model: business and world"
+        },
+        {
+          "start": 133,
+          "label": "Model: life without it"
+        },
+        {
+          "start": 146,
+          "label": "Task 2 prompt"
+        },
+        {
+          "start": 160,
+          "label": "Letter plan"
+        },
+        {
+          "start": 188,
+          "label": "Model: address and greeting"
+        },
+        {
+          "start": 208,
+          "label": "Model: fault and response"
+        },
+        {
+          "start": 228,
+          "label": "Model: action and close"
+        },
+        {
+          "start": 245,
+          "label": "Summary"
+        }
+      ],
+      "checks": [
+        {
+          "id": "q1",
+          "stage": "Report",
+          "archetype": "Structure",
+          "question": "How is the report laid out?",
+          "options": [
+            "A title, an introduction, then a subheading for each area",
+            "One long paragraph",
+            "A list of numbers"
+          ],
+          "correct": 0,
+          "why": "A report opens with a title and introduction, then signposts each area with a subheading."
+        },
+        {
+          "id": "q2",
+          "stage": "Report",
+          "archetype": "Punctuation",
+          "question": "Why does the report use a semicolon?",
+          "options": [
+            "It links two related ideas without a full stop",
+            "It ends every sentence",
+            "It starts a list"
+          ],
+          "correct": 0,
+          "why": "A semicolon joins two closely related ideas in one flowing sentence."
+        },
+        {
+          "id": "q3",
+          "stage": "Report",
+          "archetype": "Contrast",
+          "question": "How does the report finish?",
+          "options": [
+            "It contrasts life without technology, so the benefits stand out",
+            "It repeats the title",
+            "It adds a new topic"
+          ],
+          "correct": 0,
+          "why": "Ending with life without it makes the benefits feel real and indispensable."
+        },
+        {
+          "id": "q4",
+          "stage": "Letter",
+          "archetype": "Layout",
+          "question": "What does a complaint letter open with?",
+          "options": [
+            "Your address, the date, the recipient, then Dear Mr Jeffries",
+            "Just the complaint",
+            "A headline"
+          ],
+          "correct": 0,
+          "why": "A formal letter opens with your address and date, then the recipient and a named greeting."
+        },
+        {
+          "id": "q5",
+          "stage": "Letter",
+          "archetype": "Action",
+          "question": "How does the letter justify the action wanted?",
+          "options": [
+            "It cites the Consumer Rights Act, then asks for a refund or replacement",
+            "It just asks politely",
+            "It threatens legal action"
+          ],
+          "correct": 0,
+          "why": "Backing the request with the law makes the refund or replacement reasonable."
         }
       ]
     }

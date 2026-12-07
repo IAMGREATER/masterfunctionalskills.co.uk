@@ -142,7 +142,13 @@
     "qK9Um-Pcybc": "tquk-maths-l2-sample-1-section-a",
     "5vrpomfPkU4": "tquk-maths-l2-sample-1-section-b",
     "NILjTOkhC5g": "tquk-english-l1-reading-sample-1",
-    "XO_7ye63-fM": "tquk-english-l2-reading-sample-1"
+    "XO_7ye63-fM": "tquk-english-l2-reading-sample-1",
+    "qvp_tpOEU1E": "aqa-maths-l1-march-2023-paper-1",
+    "nkj4u12bBP8": "aqa-maths-l1-march-2023-paper-2",
+    "Uh8Y6QRRbbU": "aqa-maths-l2-march-2023-paper-1",
+    "6164TDyndKM": "aqa-maths-l2-march-2023-paper-2",
+    "lh6fZtvMl98": "aqa-english-l1-march-2023-reading",
+    "IuAZXHT6SXY": "aqa-english-l2-june-2023-reading"
   },
   "videos": {
     "aqa-english-l2-writing": {
@@ -19256,6 +19262,876 @@
           ],
           "correct": 0,
           "why": "A comparison names what each writer does and the effect it has."
+        }
+      ]
+    },
+    "aqa-maths-l1-march-2023-paper-1": {
+      "id": "aqa-maths-l1-march-2023-paper-1",
+      "ytId": "qvp_tpOEU1E",
+      "mode": "mock",
+      "title": "AQA Maths Level 1 March 2023 • Paper 1: Non-Calculator",
+      "tutor": "Sonya",
+      "subject": "maths",
+      "chapters": [
+        {
+          "start": 0,
+          "label": "Intro"
+        },
+        {
+          "start": 21,
+          "label": "Question 1"
+        },
+        {
+          "start": 51,
+          "label": "Question 2"
+        },
+        {
+          "start": 74,
+          "label": "Question 3"
+        },
+        {
+          "start": 103,
+          "label": "Question 4"
+        },
+        {
+          "start": 124,
+          "label": "Question 5"
+        },
+        {
+          "start": 148,
+          "label": "Question 6"
+        },
+        {
+          "start": 168,
+          "label": "Section B"
+        },
+        {
+          "start": 177,
+          "label": "Question 7a"
+        },
+        {
+          "start": 243,
+          "label": "Question 7b"
+        },
+        {
+          "start": 288,
+          "label": "Question 7c"
+        },
+        {
+          "start": 340,
+          "label": "Summary"
+        }
+      ],
+      "checks": [
+        {
+          "id": "q1",
+          "stage": "Directed numbers",
+          "archetype": "Integers",
+          "question": "What is −12 − 17?",
+          "options": [
+            "−29",
+            "5",
+            "−5"
+          ],
+          "correct": 0,
+          "why": "Both are negative, so you move further left to −29."
+        },
+        {
+          "id": "q2",
+          "stage": "Arithmetic",
+          "archetype": "Decimals",
+          "question": "What is 0.3 × 0.6?",
+          "options": [
+            "0.18",
+            "1.8",
+            "0.018"
+          ],
+          "correct": 0,
+          "why": "3 × 6 = 18, and two decimal places in total gives 0.18."
+        },
+        {
+          "id": "q3",
+          "stage": "Shape",
+          "archetype": "Symmetry",
+          "question": "How many lines of symmetry does an equilateral triangle have?",
+          "options": [
+            "3",
+            "1",
+            "2"
+          ],
+          "correct": 0,
+          "why": "An equilateral triangle folds onto itself along three lines."
+        },
+        {
+          "id": "q4",
+          "stage": "BIDMAS",
+          "archetype": "Order",
+          "question": "What is (35 + 4) − (7 − 2)?",
+          "options": [
+            "34",
+            "30",
+            "40"
+          ],
+          "correct": 0,
+          "why": "Brackets first: 39 − 5 = 34."
+        },
+        {
+          "id": "q5",
+          "stage": "Fractions",
+          "archetype": "Of amount",
+          "question": "How do you work out 5/8 × 24?",
+          "options": [
+            "Divide 24 by 8, then multiply by 5",
+            "Multiply 24 by 8 then divide by 5",
+            "Add 5 and 8"
+          ],
+          "correct": 0,
+          "why": "One eighth of 24 is 3, so five eighths is 3 × 5 = 15."
+        }
+      ]
+    },
+    "aqa-maths-l1-march-2023-paper-2": {
+      "id": "aqa-maths-l1-march-2023-paper-2",
+      "ytId": "nkj4u12bBP8",
+      "mode": "mock",
+      "title": "AQA Maths Level 1 March 2023 • Paper 2: Calculator",
+      "tutor": "Emma",
+      "subject": "maths",
+      "chapters": [
+        {
+          "start": 0,
+          "label": "Intro"
+        },
+        {
+          "start": 22,
+          "label": "Question 1"
+        },
+        {
+          "start": 47,
+          "label": "Question 2"
+        },
+        {
+          "start": 65,
+          "label": "Question 3"
+        },
+        {
+          "start": 90,
+          "label": "Question 4"
+        },
+        {
+          "start": 117,
+          "label": "Question 5"
+        },
+        {
+          "start": 166,
+          "label": "Question 6"
+        },
+        {
+          "start": 185,
+          "label": "Question 7"
+        },
+        {
+          "start": 225,
+          "label": "Section B"
+        },
+        {
+          "start": 236,
+          "label": "Question 8a"
+        },
+        {
+          "start": 306,
+          "label": "Question 8b"
+        },
+        {
+          "start": 342,
+          "label": "Question 8c"
+        },
+        {
+          "start": 390,
+          "label": "Question 9a"
+        },
+        {
+          "start": 452,
+          "label": "Question 9b"
+        },
+        {
+          "start": 516,
+          "label": "Question 10a"
+        },
+        {
+          "start": 563,
+          "label": "Question 10b"
+        },
+        {
+          "start": 593,
+          "label": "Question 10c"
+        },
+        {
+          "start": 654,
+          "label": "Question 11a"
+        },
+        {
+          "start": 713,
+          "label": "Question 11b"
+        },
+        {
+          "start": 756,
+          "label": "Question 11c"
+        },
+        {
+          "start": 812,
+          "label": "Summary"
+        }
+      ],
+      "checks": [
+        {
+          "id": "q1",
+          "stage": "Probability",
+          "archetype": "Dice",
+          "question": "What is the probability of rolling a 4 on a fair six-sided dice?",
+          "options": [
+            "1/6",
+            "1/4",
+            "4/6"
+          ],
+          "correct": 0,
+          "why": "One 4 out of six equally likely faces gives 1/6."
+        },
+        {
+          "id": "q2",
+          "stage": "Units",
+          "archetype": "Convert",
+          "question": "What is 2460 cm in metres?",
+          "options": [
+            "24.6 m",
+            "246 m",
+            "2.46 m"
+          ],
+          "correct": 0,
+          "why": "There are 100 cm in a metre, so divide by 100."
+        },
+        {
+          "id": "q3",
+          "stage": "Averages",
+          "archetype": "Range",
+          "question": "How do you find the range of 20, 15, 9, 10, 26, 14, 18?",
+          "options": [
+            "Largest minus smallest",
+            "Add them and divide by 7",
+            "Pick the middle value"
+          ],
+          "correct": 0,
+          "why": "Range is 26 − 9 = 17."
+        },
+        {
+          "id": "q4",
+          "stage": "Fractions",
+          "archetype": "Order",
+          "question": "To order 2/3, 3/5 and 5/8 by size, what helps most?",
+          "options": [
+            "Give them a common denominator",
+            "Compare the numerators only",
+            "Convert to mixed numbers"
+          ],
+          "correct": 0,
+          "why": "A common denominator lets you compare the fractions fairly."
+        },
+        {
+          "id": "q5",
+          "stage": "Shape",
+          "archetype": "Area",
+          "question": "How do you find the area of an L-shape?",
+          "options": [
+            "Split it into two rectangles and add",
+            "Multiply length by width once",
+            "Add all the sides"
+          ],
+          "correct": 0,
+          "why": "Split the L into rectangles, find each area, then add."
+        }
+      ]
+    },
+    "aqa-maths-l2-march-2023-paper-1": {
+      "id": "aqa-maths-l2-march-2023-paper-1",
+      "ytId": "Uh8Y6QRRbbU",
+      "mode": "mock",
+      "title": "AQA Maths Level 2 March 2023 • Paper 1: Non-Calculator",
+      "tutor": "Subi",
+      "subject": "maths",
+      "chapters": [
+        {
+          "start": 0,
+          "label": "Intro"
+        },
+        {
+          "start": 22,
+          "label": "Question 1"
+        },
+        {
+          "start": 73,
+          "label": "Question 2"
+        },
+        {
+          "start": 121,
+          "label": "Question 3"
+        },
+        {
+          "start": 180,
+          "label": "Question 4"
+        },
+        {
+          "start": 242,
+          "label": "Question 5"
+        },
+        {
+          "start": 268,
+          "label": "Section B"
+        },
+        {
+          "start": 278,
+          "label": "Question 6a"
+        },
+        {
+          "start": 352,
+          "label": "Question 6b"
+        },
+        {
+          "start": 398,
+          "label": "Question 6c"
+        },
+        {
+          "start": 465,
+          "label": "Summary"
+        }
+      ],
+      "checks": [
+        {
+          "id": "q1",
+          "stage": "Averages",
+          "archetype": "Median",
+          "question": "What is the median of 10, 13, 13, 15, 18, 21?",
+          "options": [
+            "14",
+            "13",
+            "15"
+          ],
+          "correct": 0,
+          "why": "The two middle values are 13 and 15, so the median is 14."
+        },
+        {
+          "id": "q2",
+          "stage": "BIDMAS",
+          "archetype": "Order",
+          "question": "What is (7 + 3)² − 6 × 4?",
+          "options": [
+            "76",
+            "100",
+            "64"
+          ],
+          "correct": 0,
+          "why": "Brackets first: 10² = 100, then 100 − 24 = 76."
+        },
+        {
+          "id": "q3",
+          "stage": "Probability",
+          "archetype": "Complement",
+          "question": "An event has a 83% chance of happening. What is the chance it does not happen?",
+          "options": [
+            "17%",
+            "83%",
+            "7%"
+          ],
+          "correct": 0,
+          "why": "The two must add to 100%, so 100 − 83 = 17%."
+        },
+        {
+          "id": "q4",
+          "stage": "Arithmetic",
+          "archetype": "Division",
+          "question": "What is 3.762 ÷ 9?",
+          "options": [
+            "0.418",
+            "0.418 (with bus-stop division)",
+            "4.18"
+          ],
+          "correct": 0,
+          "why": "Short division gives 0.418."
+        },
+        {
+          "id": "q5",
+          "stage": "Shape",
+          "archetype": "Volume",
+          "question": "How do you find the volume of a triangular prism?",
+          "options": [
+            "Half × base × height × length",
+            "Base × height",
+            "Length × width"
+          ],
+          "correct": 0,
+          "why": "It is the triangle area (half base × height) times the length."
+        }
+      ]
+    },
+    "aqa-maths-l2-march-2023-paper-2": {
+      "id": "aqa-maths-l2-march-2023-paper-2",
+      "ytId": "6164TDyndKM",
+      "mode": "mock",
+      "title": "AQA Maths Level 2 March 2023 • Paper 2: Calculator",
+      "tutor": "Sonya",
+      "subject": "maths",
+      "chapters": [
+        {
+          "start": 0,
+          "label": "Intro"
+        },
+        {
+          "start": 19,
+          "label": "Question 1"
+        },
+        {
+          "start": 47,
+          "label": "Question 2"
+        },
+        {
+          "start": 63,
+          "label": "Question 3"
+        },
+        {
+          "start": 78,
+          "label": "Question 4"
+        },
+        {
+          "start": 101,
+          "label": "Question 5"
+        },
+        {
+          "start": 119,
+          "label": "Question 6"
+        },
+        {
+          "start": 139,
+          "label": "Question 7"
+        },
+        {
+          "start": 158,
+          "label": "Section B"
+        },
+        {
+          "start": 169,
+          "label": "Question 8a"
+        },
+        {
+          "start": 219,
+          "label": "Question 8b"
+        },
+        {
+          "start": 256,
+          "label": "Question 8c"
+        },
+        {
+          "start": 312,
+          "label": "Question 9a"
+        },
+        {
+          "start": 367,
+          "label": "Question 9b"
+        },
+        {
+          "start": 412,
+          "label": "Question 9c"
+        },
+        {
+          "start": 457,
+          "label": "Question 10a"
+        },
+        {
+          "start": 495,
+          "label": "Question 10b"
+        },
+        {
+          "start": 524,
+          "label": "Question 10c"
+        },
+        {
+          "start": 602,
+          "label": "Question 11a"
+        },
+        {
+          "start": 640,
+          "label": "Question 11b"
+        },
+        {
+          "start": 681,
+          "label": "Summary"
+        }
+      ],
+      "checks": [
+        {
+          "id": "q1",
+          "stage": "Decimals",
+          "archetype": "Order",
+          "question": "Which is the largest: 2.4, 2.41, 2.396 or 2.409?",
+          "options": [
+            "2.41",
+            "2.4",
+            "2.409"
+          ],
+          "correct": 0,
+          "why": "Compare digit by digit after the point: 2.41 is largest."
+        },
+        {
+          "id": "q2",
+          "stage": "Place value",
+          "archetype": "Words",
+          "question": "Two million, four hundred and eight thousand in digits is:",
+          "options": [
+            "2,408,000",
+            "2,480,000",
+            "2,048,000"
+          ],
+          "correct": 0,
+          "why": "Two million + 408 thousand = 2,408,000."
+        },
+        {
+          "id": "q3",
+          "stage": "Ratio",
+          "archetype": "Simplify",
+          "question": "150 : 240 in its simplest form is:",
+          "options": [
+            "5 : 8",
+            "15 : 24",
+            "3 : 4"
+          ],
+          "correct": 0,
+          "why": "Divide both by 30 to reach 5 : 8."
+        },
+        {
+          "id": "q4",
+          "stage": "Percentages",
+          "archetype": "Convert",
+          "question": "3% as a decimal is:",
+          "options": [
+            "0.03",
+            "0.3",
+            "3.0"
+          ],
+          "correct": 0,
+          "why": "Divide by 100: 3% = 0.03."
+        },
+        {
+          "id": "q5",
+          "stage": "Measures",
+          "archetype": "Density",
+          "question": "How do you work out density?",
+          "options": [
+            "Mass divided by volume",
+            "Volume divided by mass",
+            "Mass times volume"
+          ],
+          "correct": 0,
+          "why": "Density is how much mass fits in each unit of volume."
+        }
+      ]
+    },
+    "aqa-english-l1-march-2023-reading": {
+      "id": "aqa-english-l1-march-2023-reading",
+      "ytId": "lh6fZtvMl98",
+      "mode": "mock",
+      "title": "AQA English Level 1 March 2023 • Reading",
+      "tutor": "Emma",
+      "subject": "reading",
+      "chapters": [
+        {
+          "start": 0,
+          "label": "Intro"
+        },
+        {
+          "start": 53,
+          "label": "Question 1"
+        },
+        {
+          "start": 116,
+          "label": "Question 2"
+        },
+        {
+          "start": 163,
+          "label": "Question 3"
+        },
+        {
+          "start": 202,
+          "label": "Question 4"
+        },
+        {
+          "start": 250,
+          "label": "Question 5"
+        },
+        {
+          "start": 282,
+          "label": "Question 6"
+        },
+        {
+          "start": 318,
+          "label": "Question 7"
+        },
+        {
+          "start": 378,
+          "label": "Question 8"
+        },
+        {
+          "start": 407,
+          "label": "Question 9"
+        },
+        {
+          "start": 440,
+          "label": "Question 10"
+        },
+        {
+          "start": 473,
+          "label": "Question 11"
+        },
+        {
+          "start": 516,
+          "label": "Section B"
+        },
+        {
+          "start": 545,
+          "label": "Question 12"
+        },
+        {
+          "start": 579,
+          "label": "Question 13"
+        },
+        {
+          "start": 607,
+          "label": "Question 14"
+        },
+        {
+          "start": 635,
+          "label": "Question 15"
+        },
+        {
+          "start": 651,
+          "label": "Question 16"
+        },
+        {
+          "start": 710,
+          "label": "Question 17"
+        },
+        {
+          "start": 758,
+          "label": "Summary"
+        }
+      ],
+      "checks": [
+        {
+          "id": "q1",
+          "stage": "Vocabulary",
+          "archetype": "Meaning",
+          "question": "What does \"boisterous\" mean?",
+          "options": [
+            "Noisy and energetic",
+            "Quiet and calm",
+            "Very tired"
+          ],
+          "correct": 0,
+          "why": "Boisterous people are loud, lively and full of energy."
+        },
+        {
+          "id": "q2",
+          "stage": "Vocabulary",
+          "archetype": "Meaning",
+          "question": "What does \"revellers\" mean?",
+          "options": [
+            "People enjoying themselves at a party or event",
+            "People at work",
+            "Shop owners"
+          ],
+          "correct": 0,
+          "why": "Revellers are people celebrating and having fun."
+        },
+        {
+          "id": "q3",
+          "stage": "Purpose",
+          "archetype": "Identify",
+          "question": "How do you find the main purpose of a text?",
+          "options": [
+            "Match the overall aim to a verb like inform, advise or persuade",
+            "Count the paragraphs",
+            "Read only the first line"
+          ],
+          "correct": 0,
+          "why": "Purpose is the text's overall aim, named with a purpose verb."
+        },
+        {
+          "id": "q4",
+          "stage": "Language",
+          "archetype": "Punctuation",
+          "question": "Why might a word be put in inverted commas?",
+          "options": [
+            "To show it is a special or quoted word",
+            "To end the sentence",
+            "To start a new paragraph"
+          ],
+          "correct": 0,
+          "why": "Inverted commas flag a quoted or specially-used word."
+        },
+        {
+          "id": "q5",
+          "stage": "Compare",
+          "archetype": "Both texts",
+          "question": "When comparing two texts, what must you name for each?",
+          "options": [
+            "A similarity or difference with evidence",
+            "Only the title",
+            "Only the author"
+          ],
+          "correct": 0,
+          "why": "Each point needs a clear similarity or difference, backed up."
+        }
+      ]
+    },
+    "aqa-english-l2-june-2023-reading": {
+      "id": "aqa-english-l2-june-2023-reading",
+      "ytId": "IuAZXHT6SXY",
+      "mode": "mock",
+      "title": "AQA English Level 2 June 2023 • Reading",
+      "tutor": "Sonya",
+      "subject": "reading",
+      "chapters": [
+        {
+          "start": 0,
+          "label": "Intro"
+        },
+        {
+          "start": 40,
+          "label": "Question 1"
+        },
+        {
+          "start": 79,
+          "label": "Question 2"
+        },
+        {
+          "start": 108,
+          "label": "Question 3"
+        },
+        {
+          "start": 142,
+          "label": "Question 4"
+        },
+        {
+          "start": 186,
+          "label": "Question 5"
+        },
+        {
+          "start": 235,
+          "label": "Question 6"
+        },
+        {
+          "start": 281,
+          "label": "Section B"
+        },
+        {
+          "start": 305,
+          "label": "Question 7"
+        },
+        {
+          "start": 341,
+          "label": "Question 8"
+        },
+        {
+          "start": 380,
+          "label": "Question 9"
+        },
+        {
+          "start": 425,
+          "label": "Question 10"
+        },
+        {
+          "start": 456,
+          "label": "Question 11"
+        },
+        {
+          "start": 507,
+          "label": "Question 12"
+        },
+        {
+          "start": 538,
+          "label": "Question 13"
+        },
+        {
+          "start": 574,
+          "label": "Question 14"
+        },
+        {
+          "start": 648,
+          "label": "Summary"
+        }
+      ],
+      "checks": [
+        {
+          "id": "q1",
+          "stage": "Fact & opinion",
+          "archetype": "Tell apart",
+          "question": "How do you tell a fact from an opinion?",
+          "options": [
+            "A fact can be checked; an opinion is a feeling",
+            "Opinions are longer",
+            "Facts use capital letters"
+          ],
+          "correct": 0,
+          "why": "Check it — if it can be proven it is a fact, otherwise an opinion."
+        },
+        {
+          "id": "q2",
+          "stage": "Viewpoint",
+          "archetype": "Bias",
+          "question": "What does \"bias\" mean?",
+          "options": [
+            "A one-sided view that favours one side",
+            "A balanced report",
+            "A list of facts"
+          ],
+          "correct": 0,
+          "why": "Bias leans one way instead of presenting both sides fairly."
+        },
+        {
+          "id": "q3",
+          "stage": "Persuasion",
+          "archetype": "Authority",
+          "question": "Why does a text quote an expert?",
+          "options": [
+            "To add authority and make the point believable",
+            "To fill space",
+            "To avoid giving a view"
+          ],
+          "correct": 0,
+          "why": "An expert quote backs the argument up and builds trust."
+        },
+        {
+          "id": "q4",
+          "stage": "Language",
+          "archetype": "Device",
+          "question": "Which of these is a language device?",
+          "options": [
+            "A rhetorical question",
+            "A full stop",
+            "A page number"
+          ],
+          "correct": 0,
+          "why": "A rhetorical question asks without needing an answer — a device."
+        },
+        {
+          "id": "q5",
+          "stage": "Compare",
+          "archetype": "Both texts",
+          "question": "How do you compare the methods of two texts?",
+          "options": [
+            "Name the device and its effect for each",
+            "Summarise only one",
+            "Copy the longest quote"
+          ],
+          "correct": 0,
+          "why": "A comparison names what each writer does and the effect."
         }
       ]
     }

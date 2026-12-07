@@ -197,14 +197,14 @@ EXTRA_CSS = """
 """
 
 
-def _photo(filename: str, caption: str, height_mm: float = 50.0) -> str:
+def _photo(filename: str, caption: str, height_mm: float = 45.0) -> str:
     path = K.PHOTO_DIR / "writing_l1_companion" / filename
     if not path.exists():
         raise FileNotFoundError(f"Missing verified photo: {path}")
     return K.split_hero_card(
         path.resolve(),
         caption=caption,
-        height_mm=max(float(height_mm or 50.0), 48.0),
+        height_mm=min(46.0, float(height_mm or 45.0)),
         pos="center 10%",
         kicker="REAL ASSESSMENT CONTEXT",
         margin="0.6mm 0 2mm 0",

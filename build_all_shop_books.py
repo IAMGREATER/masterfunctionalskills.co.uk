@@ -32,7 +32,7 @@ TEXTURE_MATHS_L1 = os.path.join(BOOKS_IMG_DIR, "cover_maths_l1_calculations.png"
 TEXTURE_MATHS_L2 = os.path.join(BOOKS_IMG_DIR, "cover_maths_l2_calculations.png")
 TEXTURE_DIGITAL = os.path.join(BOOKS_IMG_DIR, "cover_digital_tech_clean.png")
 TEXTURE_BKSB = os.path.join(BOOKS_IMG_DIR, "cover_bksb_clean.png")
-TEXTURE_SLC = os.path.join(BOOKS_IMG_DIR, "cover_slc_speaking.jpg")
+TEXTURE_SLC = os.path.join(BOOKS_IMG_DIR, "cover_slc_speaking_pan.jpg")
 
 def get_book_texture(book):
     book_id = book.get("id", "").lower()
@@ -788,13 +788,13 @@ def build_cover_html(book):
     texture_img = get_book_texture(book)
     bid = book["id"].lower()
     if "maths_e3" in bid:
-        pat_img = f'<image href="file://{texture_img}" x="0" y="6" width="1000" height="220" preserveAspectRatio="xMidYMin slice"/>'
+        pat_img = f'<image href="file://{texture_img}" x="0" y="-22" width="1000" height="240" preserveAspectRatio="xMidYMid slice"/>'
     elif "bksb" in bid:
         pat_img = f'<image href="file://{texture_img}" x="0" y="-45" width="1000" height="286" preserveAspectRatio="xMidYMid slice"/>'
     elif "digital" in bid:
         pat_img = f'<image href="file://{texture_img}" x="0" y="-25" width="1000" height="246" preserveAspectRatio="xMidYMid slice"/>'
     elif "slc" in bid:
-        pat_img = f'<image href="file://{texture_img}" x="0" y="-36" width="1000" height="268" preserveAspectRatio="xMidYMid slice"/>'
+        pat_img = f'<image href="file://{texture_img}" x="0" y="-12" width="1000" height="220" preserveAspectRatio="xMidYMid slice"/>'
     else:
         pat_img = f'<image href="file://{texture_img}" x="0" y="-60" width="1000" height="316" preserveAspectRatio="xMidYMid slice"/>'
 
@@ -1337,7 +1337,7 @@ def main():
     
     for book in BOOK_SPECS:
         b_id = book["id"]
-        if b_id.startswith("maths_"):
+        if b_id.startswith("maths_") and b_id != "maths_e3_core":
             continue
         print(f"\nProcessing book: {b_id} ({book['main_title_1']} {book['main_title_2']}) [{book['level_label']}]...")
         

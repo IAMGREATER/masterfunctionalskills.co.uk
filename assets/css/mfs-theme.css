@@ -4621,3 +4621,30 @@ body.focus-mode *::after {
     font-size: 0.82rem;
   }
 }
+
+/* ==========================================================================
+   DIRECTORY HEAD CARD H2 — PREVENT main h2 DARK OVERRIDE & MATCH HUB HEADING
+   ========================================================================== */
+main .directory-head-card h2,
+main .directory-head-card .directory-head-title-wrap h2,
+.directory-head-card h2,
+.directory-head-card .directory-head-title-wrap h2 {
+  color: #ffffff !important;
+  font-family: var(--font-heading) !important;
+  font-size: 1.5rem !important;
+  font-weight: 900 !important;
+  line-height: 1.25 !important;
+  letter-spacing: -0.02em !important;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.45) !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+body.dyslexia-mode main .directory-head-card h2,
+html[data-dyslexia="true"] body main .directory-head-card h2,
+body.dyslexia-mode .directory-head-card h2,
+html[data-dyslexia="true"] body .directory-head-card h2 {
+  color: #ffffff !important;
+  font-family: 'Lexend', sans-serif !important;
+  letter-spacing: 0.03em !important;
+}

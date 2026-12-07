@@ -163,7 +163,8 @@
     "wBLgYOCGYbI": "ncfe-english-l2-practice-paper-reading",
     "eOPP4eqNl0E": "nocn-english-l1-writing",
     "NrKjh3eIpr8": "nocn-english-l2-writing",
-    "iilJ_am81co": "cg-english-l1-writing"
+    "iilJ_am81co": "cg-english-l1-writing",
+    "QLwUhLQ2tRI": "cg-english-l2-writing"
   },
   "videos": {
     "aqa-english-l2-writing": {
@@ -22250,6 +22251,135 @@
           ],
           "correct": 0,
           "why": "Backing the request with the law makes the refund or replacement reasonable."
+        }
+      ]
+    },
+    "cg-english-l2-writing": {
+      "id": "cg-english-l2-writing",
+      "ytId": "QLwUhLQ2tRI",
+      "mode": "mock",
+      "title": "City & Guilds English L2 Writing (Practice Paper)",
+      "tutor": "Subi",
+      "subject": "english",
+      "chapters": [
+        {
+          "start": 0,
+          "label": "Intro & Goals"
+        },
+        {
+          "start": 17,
+          "label": "Task 1 prompt"
+        },
+        {
+          "start": 40,
+          "label": "Blog plan"
+        },
+        {
+          "start": 66,
+          "label": "Model: title and hook"
+        },
+        {
+          "start": 88,
+          "label": "Model: the evidence"
+        },
+        {
+          "start": 100,
+          "label": "Model: the jobs"
+        },
+        {
+          "start": 113,
+          "label": "Model: concession and close"
+        },
+        {
+          "start": 129,
+          "label": "Task 2 prompt"
+        },
+        {
+          "start": 142,
+          "label": "Letter plan"
+        },
+        {
+          "start": 169,
+          "label": "Model: address and greeting"
+        },
+        {
+          "start": 185,
+          "label": "Model: identity and case"
+        },
+        {
+          "start": 203,
+          "label": "Model: critique and close"
+        },
+        {
+          "start": 217,
+          "label": "Summary"
+        }
+      ],
+      "checks": [
+        {
+          "id": "q1",
+          "stage": "Blog",
+          "archetype": "Structure",
+          "question": "How does the blog open?",
+          "options": [
+            "A title, a byline, then a hook that concedes then turns",
+            "Just an opinion",
+            "A list of links"
+          ],
+          "correct": 0,
+          "why": "A blog opens with a title and byline, then hooks the reader before the argument."
+        },
+        {
+          "id": "q2",
+          "stage": "Blog",
+          "archetype": "Punctuation",
+          "question": "Why does the blog use a colon?",
+          "options": [
+            "It introduces the evidence that nature sustains people",
+            "It ends every sentence",
+            "It is decorative"
+          ],
+          "correct": 0,
+          "why": "A colon signals that an explanation or list is about to follow."
+        },
+        {
+          "id": "q3",
+          "stage": "Blog",
+          "archetype": "Balance",
+          "question": "How does the blog stay balanced?",
+          "options": [
+            "It concedes the writer is right about politicians",
+            "It only attacks",
+            "It ignores the claim"
+          ],
+          "correct": 0,
+          "why": "Conceding a fair point before arguing keeps the blog balanced and persuasive."
+        },
+        {
+          "id": "q4",
+          "stage": "Letter",
+          "archetype": "Layout",
+          "question": "What does the newspaper letter open with?",
+          "options": [
+            "Your address, the date, then Dear Editor",
+            "The argument first",
+            "A headline"
+          ],
+          "correct": 0,
+          "why": "A formal letter opens with your address and date, then a general greeting."
+        },
+        {
+          "id": "q5",
+          "stage": "Letter",
+          "archetype": "Argument",
+          "question": "How does the letter argue for the garden?",
+          "options": [
+            "It names health, safety and cohesion, then criticises the other bid",
+            "It only lists plants",
+            "It ignores the other bid"
+          ],
+          "correct": 0,
+          "why": "A strong case gives the benefits, then explains why the alternative is worse."
         }
       ]
     }

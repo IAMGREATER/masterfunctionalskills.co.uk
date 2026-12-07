@@ -1258,6 +1258,27 @@ a {
   margin-bottom: 24px;
 }
 
+.mfs-hero-section.mfs-hero-compact {
+  padding: 34px 0 30px;
+}
+
+.mfs-hero-section.mfs-hero-compact .mfs-hero-grid {
+  grid-template-columns: 1fr;
+}
+
+.mfs-hero-section.mfs-hero-compact .hero-content {
+  max-width: 780px;
+}
+
+.mfs-hero-section.mfs-hero-compact .hero-content h1 {
+  font-size: clamp(2rem, 3.6vw, 2.55rem);
+  margin-bottom: 12px;
+}
+
+.mfs-hero-section.mfs-hero-compact .hero-description {
+  margin-bottom: 20px;
+}
+
 .hero-reviews-bar {
   display: flex;
   align-items: center;

@@ -130,7 +130,7 @@ L1_UNITS_26 = [
         "title": "Capital Letters for Proper Nouns, Acronyms & Titles (MINTS)",
         "format": "Corporate Visitor Badge & Event Roster",
         "anchor_title": "Conference Registration & Corporate Identity",
-        "anchor_text": "Administrative assistants process delegate badges, client correspondence, and statutory paperwork. Forgetting to capitalise proper names, days, months, and official accreditations signals disrespect and damages organisational credibility.",
+        "anchor_text": "Administrative assistants process delegate badges, client correspondence, and official paperwork. Forgetting to capitalise proper names, days, months, and official accreditations signals disrespect and damages organisational credibility.",
         "rule_formula_title": "The MINTS Framework for Flawless Capitalisation",
         "rule_formula_html": """Remember the five essential categories that demand capital letters:
 <div class="formula-strip">
@@ -144,7 +144,7 @@ L1_UNITS_26 = [
   <li><strong>Months &amp; Days:</strong> Always capitalise <em>Monday, Friday, January, September</em>. Do not capitalise general seasons (<em>spring, autumn</em>) unless part of a proper title.</li>
   <li><strong>Names, Places &amp; Nationalities:</strong> <em>Sarah Jenkins, Manchester, British, English, HSE</em>.</li>
   <li><strong>Job Titles &amp; Honorifics:</strong> Capitalise specific individual titles (<em>Dr Evans, Prime Minister, General Manager Patel</em>), but use lowercase for general job roles (<em>our manager, the technician</em>).</li>
-  <li><strong>Acronyms:</strong> Initialisms and acronyms are set in full capitals: <em>UK, Ofqual, PPE, CCTV, HR</em>.</li>
+  <li><strong>Acronyms:</strong> Initialisms and acronyms are set in full capitals: <em>UK, DfE, PPE, CCTV, HR</em>.</li>
 </ul>""",
         "worked_bad": "on wednesday, i accompanied dr green to manchester general hospital to inspect the new ppe store.",
         "worked_good": "On Wednesday, I accompanied Dr Green to Manchester General Hospital to inspect the new PPE store.",

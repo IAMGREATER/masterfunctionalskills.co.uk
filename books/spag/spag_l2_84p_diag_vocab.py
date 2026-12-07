@@ -421,7 +421,7 @@ DIAGNOSTIC_QUESTIONS = [
             "D) comply for / adhere with"
         ],
         "correct": "B",
-        "rationale": "Fixed collocations: 'comply WITH statutory rules' and 'adhere TO clinical guidelines'."
+        "rationale": "Fixed collocations: 'comply WITH official rules' and 'adhere TO clinical guidelines'."
     },
     {
         "num": 30,
@@ -604,7 +604,7 @@ VOCABULARY_MODULES = [
 </ul>""",
         "table_headers": ["Prefix", "Core Meaning", "Workplace Example", "Contextual Application"],
         "table_rows": [
-            ("Anti-", "Opposed to / Against", "Antivirus / Anti-discriminatory", "Ensuring IT networks and HR policies comply with statutory law."),
+            ("Anti-", "Opposed to / Against", "Antivirus / Anti-discriminatory", "Ensuring IT networks and HR policies comply with official law."),
             ("Bi-", "Two / Twice", "Biannual / Bilateral", "Convening bilateral negotiations between union and management."),
             ("Co- / Con-", "Together / Jointly", "Collaborative / Concurrent", "Managing concurrent construction phases on the transport hub."),
             ("De-", "Reverse / Remove / Down", "De-escalate / Decarbonise", "De-escalating aggressive customer grievances through mediation."),
@@ -714,7 +714,7 @@ VOCABULARY_MODULES = [
             ("Select the correct verb: Management decided to [make / reach / do] a consensus regarding shift patterns.", "reach"),
             ("Select the correct verb: The customer formally [dropped / lodged / placed] a complaint against the vendor.", "lodged"),
             ("Select the correct adjective: Maintaining sterile surgical equipment is of [paramount / extreme / giant] importance.", "paramount"),
-            ("Complete the pairing: The contractor was in [breach / break / split] of statutory employment law.", "breach"),
+            ("Complete the pairing: The contractor was in [breach / break / split] of official employment law.", "breach"),
             ("Complete the pairing: The panel reviewed the [mitigating / softening / easing] circumstances surrounding the absence.", "mitigating"),
             ("Complete the pairing: All employees must act in [compliance / complying / complied] with GDPR guidelines.", "compliance")
         ]
@@ -748,7 +748,7 @@ VOCABULARY_MODULES = [
             ("Insert an appropriate marker of reinforcement: 'The system is secure. ________, it has been certified by the Cabinet Office.'", "Furthermore / Moreover"),
             ("Punctuate correctly: 'Consequently the board authorised immediate funding.' &rarr; Punctuation needed:", "Comma after 'Consequently' ('Consequently, the board...')"),
             ("Punctuate correctly: 'The policy was revised; however the implementation date remains unchanged.' &rarr; Punctuation:", "Comma after 'however' ('; however, the implementation...')"),
-            ("Choose the best marker: '[Specifically / Conversely], Section 4.2 outlines statutory sickness benefits.'", "Specifically")
+            ("Choose the best marker: '[Specifically / Conversely], Section 4.2 outlines official sickness benefits.'", "Specifically")
         ]
     },
     {
@@ -961,7 +961,7 @@ MIXED_WORKOUTS = [
         ],
         "drill_3_title": "Drill 3: Workplace Document Proofreading Challenge (5 Deliberate Errors)",
         "doc_title": "STANDARD OPERATING PROCEDURE: EMERGENCY FIRE EVACUATION",
-        "doc_text": """When the fire evacuation alarm sounds, all personnel must follow statutory evacuation protocols:
+        "doc_text": """When the fire evacuation alarm sounds, all personnel must follow official evacuation protocols:
 &bull; Cease all workshop machinery operations immediately.
 &bull; Evacuating through the nearest designated emergency fire exit.
 &bull; Report directly to the assembly coordinator on Car Park B.
@@ -990,7 +990,7 @@ Everyone in the administration offices are instructed to leave personal belongin
              "principal (Meaning primary / main)"),
             ("Choose correct pair: Tighten the bolts or you will loose / lose the wheel.",
              "lose (Verb meaning to suffer loss / misplace)"),
-            ("Identify correct collocation: All staff must comply with / comply to the statutory code.",
+            ("Identify correct collocation: All staff must comply with / comply to the official code.",
              "comply with ('Comply' pairs with 'with')")
         ],
         "drill_2_title": "Drill 2: Morphological Transformations & Register Elevators (4 Marks)",
@@ -999,7 +999,7 @@ Everyone in the administration offices are instructed to leave personal belongin
             ("Elevate informal phrasal verb: 'We must look into the customer's complaint.'",
              "We must investigate the customer's complaint."),
             ("Apply doubling consonant rule: 'submit' + '-ed' &rarr; ________", "submitted"),
-            ("Insert correct preposition: 'The candidate is eligible ______ statutory maternity pay.'", "for ('eligible for')")
+            ("Insert correct preposition: 'The candidate is eligible ______ official maternity pay.'", "for ('eligible for')")
         ],
         "drill_3_title": "Drill 3: Workplace Document Proofreading Challenge (5 Deliberate Errors)",
         "doc_title": "PROCUREMENT POLICY UPDATE: TENDER SUBMISSION COMPLIANCE",

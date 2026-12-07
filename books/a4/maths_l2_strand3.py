@@ -53,7 +53,7 @@ def _topic_26(title: str, kicker: str, photo_rel: str, g_rule: str, w_rule: str)
         K.page_title(title, kicker=kicker, badge=26)
         + V.concept_banner(photo_rel, "Topic 26 Applied Context: Delivery Logs &amp; Performance", concept_html)
         + V.method_blueprint("Four Core Measures at a Glance", "3 Averages + 1 Spread", measures_grid, tone="sky")
-        + K.tip_pair(g_rule, w_rule, golden_title="Examiner Golden Rule", watch_title="Watch Out!")
+        + K.tip_pair(g_rule, w_rule, golden_title="Key Tip", watch_title="Watch Out!")
     )
 
     # Page 2: Model 1 (Ordered colour-coded tile strip + even-count tip)
@@ -99,7 +99,7 @@ def _topic_26(title: str, kicker: str, photo_rel: str, g_rule: str, w_rule: str)
         ("Median", "20", "emerald"),
     ])
     p2 = (
-        K.page_title(f"{title}: Worked Model 1", kicker="Topic 26 &bull; Calculating All Four Measures", badge="M1")
+        K.page_title(f"{title}: Worked Model 1", kicker="Topic 26 &bull; Calculating All Four Measures", badge="W1")
         + m1
         + V.method_blueprint("What If There Is an Even Number of Values?", "Median Method", even_median, tone="emerald")
     )
@@ -138,7 +138,7 @@ def _topic_26(title: str, kicker: str, photo_rel: str, g_rule: str, w_rule: str)
         "\"Both teams have the same mean (24), so average output is equal. <b>Team A is more consistent</b> because its range is smaller (6 &lt; 19).\"",
     )
     p3 = (
-        K.page_title(f"{title}: Worked Model 2", kicker="Topic 26 &bull; Comparing Average &amp; Consistency", badge="M2")
+        K.page_title(f"{title}: Worked Model 2", kicker="Topic 26 &bull; Comparing Average &amp; Consistency", badge="W2")
         + m2
         + trap
     )
@@ -150,8 +150,8 @@ def _topic_27(title: str, kicker: str, photo_rel: str, g_rule: str, w_rule: str)
     concept_html = (
         "<p>When continuous data such as waiting times or parcel weights is grouped into class intervals (like <b>0&ndash;10</b> or <b>10&ndash;20</b>), "
         "we can no longer see the individual raw numbers.</p>"
-        "<p>Using the halfway <b>midpoint</b> of each class lets us estimate the grand total, then divide by the <b>total frequency (&Sigma;f)</b> "
-        "to calculate the <b>estimated mean</b>.</p>"
+        "<p>Using the halfway <b>midpoint</b> of each group lets us estimate the grand total, then divide by the <b>total frequency (&Sigma;f, meaning the sum of all frequencies)</b> "
+        "to find the <b>estimated mean</b>.</p>"
     )
     blueprint_html = (
         V.flow_boxes([
@@ -176,8 +176,8 @@ def _topic_27(title: str, kicker: str, photo_rel: str, g_rule: str, w_rule: str)
     p1 = (
         K.page_title(title, kicker=kicker, badge=27)
         + V.concept_banner(photo_rel, "Topic 27 Applied Context: Grouped Data Records", concept_html)
-        + V.method_blueprint("3-Step Grouped Table Blueprint", "Estimated Mean", blueprint_html, tone="sky")
-        + K.tip_pair(g_rule, w_rule, golden_title="Examiner Golden Rule", watch_title="Watch Out!")
+        + V.method_blueprint("3-Step Grouped Table Guide", "Estimated Mean", blueprint_html, tone="sky")
+        + K.tip_pair(g_rule, w_rule, golden_title="Key Tip", watch_title="Watch Out!")
     )
 
     # Page 2: Model 1 (Waiting times 0-10 (12), 10-20 (24), 20-30 (14))
@@ -215,7 +215,7 @@ def _topic_27(title: str, kicker: str, photo_rel: str, g_rule: str, w_rule: str)
         tone="amber",
     )
     p2 = (
-        K.page_title(f"{title}: Worked Model 1", kicker="Topic 27 &bull; 4-Column Grouped Mean Table", badge="M1")
+        K.page_title(f"{title}: Worked Model 1", kicker="Topic 27 &bull; 4-Column Grouped Mean Table", badge="W1")
         + m1
         + why_est
     )
@@ -251,7 +251,7 @@ def _topic_27(title: str, kicker: str, photo_rel: str, g_rule: str, w_rule: str)
         ("Finding the Median Group", "Half of 30 is the <b>15th</b> parcel. Cumulative count: 6 (group 1), then 6 + 14 = 20, so the 15th sits in <b>4 &le; w &lt; 8</b>.", "amber"),
     ], cols=2)
     p3 = (
-        K.page_title(f"{title}: Worked Model 2", kicker="Topic 27 &bull; Inequality Classes &amp; Modal Interval", badge="M2")
+        K.page_title(f"{title}: Worked Model 2", kicker="Topic 27 &bull; Inequality Classes &amp; Modal Interval", badge="W2")
         + m2
         + extra_cards
     )
@@ -300,20 +300,22 @@ def _topic_28(title: str, kicker: str, photo_rel: str, g_rule: str, w_rule: str)
     )
     p1 = (
         K.page_title(title, kicker=kicker, badge=28)
-        + V.concept_banner(photo_rel, "Topic 28 Applied Context: Bivariate Trend Analysis", concept_html)
-        + V.method_blueprint("Correlation Types &amp; Line of Best Fit Rules", "Visual Blueprint", corr_grid, tone="sky")
-        + K.tip_pair(g_rule, w_rule, golden_title="Examiner Golden Rule", watch_title="Watch Out!")
+        + V.concept_banner(photo_rel, "Topic 28 Applied Context: Scatter Graphs &amp; Trend Lines", concept_html)
+        + V.method_blueprint("Correlation Types &amp; Line of Best Fit Rules", "Visual Guide", corr_grid, tone="sky")
+        + K.tip_pair(g_rule, w_rule, golden_title="Key Tip", watch_title="Watch Out!")
     )
 
     # Page 2: Model 1 (Vehicle Age vs Sale Price with negative correlation, outlier, read at Age=4 -> £9,000)
     car_svg = V.scatter_svg(
-        x_lbl="Vehicle Age (0 to 10 years)",
+        x_lbl="Vehicle Age (years)",
         y_lbl="Sale Price (£0k to £15k)",
         points=[(1.0, 8.8), (1.8, 8.4), (2.5, 7.2), (3.2, 7.0), (4.8, 5.4), (5.6, 4.1), (6.5, 3.8), (7.4, 2.3), (8.2, 2.0)],
         line=((0.5, 9.5), (9.0, 1.0)),
         read=(4.0, 6.0),
         outlier=(7.5, 8.6),
         height_mm=56,
+        x_ticks=["0", "2", "4", "6", "8", "10"],
+        y_ticks=["£0k", "£3k", "£6k", "£9k", "£12k", "£15k"],
     )
     m1 = V.worked_model_box(
         badge="Section B &bull; 3 Marks",
@@ -348,7 +350,7 @@ def _topic_28(title: str, kicker: str, photo_rel: str, g_rule: str, w_rule: str)
         tone="amber",
     )
     p2 = (
-        K.page_title(f"{title}: Worked Model 1", kicker="Topic 28 &bull; Negative Correlation, Outlier &amp; Read-Off", badge="M1")
+        K.page_title(f"{title}: Worked Model 1", kicker="Topic 28 &bull; Negative Correlation, Outlier &amp; Read-Off", badge="W1")
         + m1
         + lobf_trap
         + read_flow
@@ -356,13 +358,15 @@ def _topic_28(title: str, kicker: str, photo_rel: str, g_rule: str, w_rule: str)
 
     # Page 3: Model 2 (Ice Cream Sales vs Temperature: positive correlation, interpolation vs extrapolation, causation)
     ice_svg = V.scatter_svg(
-        x_lbl="Daily Temperature (10°C to 30°C)",
-        y_lbl="Ice Cream Sales (£0 to £500)",
+        x_lbl="Daily Temperature (°C)",
+        y_lbl="Ice Cream Sales (£)",
         points=[(1.2, 1.9), (2.0, 2.3), (2.8, 3.4), (3.6, 3.8), (4.5, 4.9), (5.5, 5.5), (6.4, 6.7), (7.2, 6.9), (8.2, 8.2), (8.8, 8.5)],
         line=((1.0, 1.6), (9.0, 8.8)),
         read=(5.0, 5.2),
         outlier=None,
         height_mm=50,
+        x_ticks=["10°C", "14°C", "18°C", "22°C", "26°C", "30°C"],
+        y_ticks=["£0", "£100", "£200", "£300", "£400", "£500"],
     )
     m2 = V.worked_model_box(
         badge="Section B &bull; 3 Marks",
@@ -372,10 +376,10 @@ def _topic_28(title: str, kicker: str, photo_rel: str, g_rule: str, w_rule: str)
         visual_html=ice_svg,
         steps=[
             "<b>Correlation:</b> Points rise from bottom-left to top-right, showing <b>positive correlation</b> (warmer days bring higher sales).",
-            "<b>Interpolation (20&deg;C):</b> 20&deg;C sits inside the recorded range (12&deg;C&ndash;28&deg;C). Reading up to the green line gives <b>&pound;260</b> (reliable).",
-            "<b>Extrapolation (42&deg;C):</b> 42&deg;C lies far outside the plotted data, so the trend may not continue (e.g. stock runs out or people stay indoors).",
+            "<b>Predicting inside the data (20&deg;C):</b> 20&deg;C sits inside the recorded range (12&deg;C&ndash;28&deg;C). Reading up to the green line gives <b>&pound;260</b> (reliable).",
+            "<b>Predicting outside the data (42&deg;C):</b> 42&deg;C lies far outside the plotted range, so the trend may not continue (e.g. stock runs out or people stay indoors).",
         ],
-        answer_str="Positive correlation; £260 at 20°C (reliable interpolation); 42°C is unreliable extrapolation",
+        answer_str="Positive correlation; £260 at 20°C (reliable); 42°C is outside the data (unreliable)",
         check_str="Prediction inside recorded data range is valid",
         tone="emerald",
         layout="side",
@@ -389,7 +393,7 @@ def _topic_28(title: str, kicker: str, photo_rel: str, g_rule: str, w_rule: str)
         tone="purple",
     )
     p3 = (
-        K.page_title(f"{title}: Worked Model 2", kicker="Topic 28 &bull; Positive Correlation &amp; Extrapolation", badge="M2")
+        K.page_title(f"{title}: Worked Model 2", kicker="Topic 28 &bull; Positive Correlation &amp; Extrapolation", badge="W2")
         + m2
         + causation
     )
@@ -412,23 +416,23 @@ def _topic_29(title: str, kicker: str, photo_rel: str, g_rule: str, w_rule: str)
         ])
         + '<div style="margin-top:2.2mm;">'
         + V.cheat_grid([
-            ("Overall Probability", "Use the <b>Grand Total</b> in the bottom-right corner as your denominator.", "sky"),
-            ("Conditional Probability ('Given that...')", "Use ONLY that <b>specific row or column total</b> as your denominator.", "amber"),
+            ("Whole Group Probability", "Use the <b>Grand Total</b> in the bottom-right corner as your bottom number (denominator).", "sky"),
+            ("Specific Row/Column Probability", "If asked about <b>just one group</b> (e.g. 'of the Male patients'), divide by that row or column total.", "amber"),
         ], cols=2)
         + '</div><div style="margin-top:2.2mm;">'
         + V.trap_pair(
-            "Do Not Confuse Grand Total With Sub-Total",
-            "\"Of the Male patients, what fraction were vaccinated?\" does <b>NOT</b> use 120 as the denominator.",
-            "Match Wording to Denominator",
+            "Do Not Confuse Grand Total With Row Total",
+            "\"Of the Male patients, what fraction were vaccinated?\" does <b>NOT</b> use 120 as the bottom number.",
+            "Match Wording to Bottom Number",
             "\"Of all patients\" &rarr; divide by <b>120</b>. \"Of Male patients\" &rarr; divide by <b>50</b> (the Male row total).",
         )
         + "</div>"
     )
     p1 = (
         K.page_title(title, kicker=kicker, badge=29)
-        + V.concept_banner(photo_rel, "Topic 29 Applied Context: Cross-Tabulated Surveys", concept_html)
-        + V.method_blueprint("Row-and-Column Deduction Blueprint", "Grid Logic + Probability", blueprint_html, tone="sky")
-        + K.tip_pair(g_rule, w_rule, golden_title="Examiner Golden Rule", watch_title="Watch Out!")
+        + V.concept_banner(photo_rel, "Topic 29 Applied Context: Two-Way Tables &amp; Surveys", concept_html)
+        + V.method_blueprint("Row-and-Column Method", "Grid Logic + Probability", blueprint_html, tone="sky")
+        + K.tip_pair(g_rule, w_rule, golden_title="Key Tip", watch_title="Watch Out!")
     )
 
     # Page 2: Model 1 (Clinic Vaccination Two-Way Table: 120 patients, 70 Female / 45 Vacc, 50 Male / 25 Vacc)
@@ -463,7 +467,7 @@ def _topic_29(title: str, kicker: str, photo_rel: str, g_rule: str, w_rule: str)
         "Verify that the sum of Row Totals (70 + 50) equals the sum of Column Totals (70 + 50) = <b>120</b>.",
     )
     p2 = (
-        K.page_title(f"{title}: Worked Model 1", kicker="Topic 29 &bull; Deducing Missing Cells", badge="M1")
+        K.page_title(f"{title}: Worked Model 1", kicker="Topic 29 &bull; Deducing Missing Cells", badge="W1")
         + m1
         + trap1
     )
@@ -491,20 +495,20 @@ def _topic_29(title: str, kicker: str, photo_rel: str, g_rule: str, w_rule: str)
             "<b>Probability (from all 80 staff):</b> P(Afternoon &amp; PT) = 18 &divide; 80 = 9/40 = <b>0.225 (or 22.5%)</b>.",
         ],
         answer_str="Afternoon PT = 18; P = 18/80 = 9/40 = 0.225 (22.5%)",
-        check_str="Conditional bonus: P(PT | Afternoon) = 18/30 = 0.60 (60%)",
+        check_str="Check row & column totals: 32 + 30 + 18 = 80 and 48 + 32 = 80",
         tone="emerald",
         layout="stack",
     )
     cond_tip = V.method_blueprint(
-        "Watch the Denominator: Overall vs 'Given That'",
-        "Exam Probability Trap",
+        "Watch the Bottom Number: Whole Group vs One Shift",
+        "Check the Wording",
         "<div style='font-size:10pt;line-height:1.4;color:#0f172a;'>"
-        "Choosing from <b>all 80 staff</b> uses denominator <b>80</b> (18/80 = 0.225). "
-        "Choosing <b>given they prefer Afternoon</b> restricts the denominator to just the <b>30 Afternoon staff</b> (18/30 = 0.60).</div>",
+        "Choosing from <b>all 80 staff</b> uses bottom number <b>80</b> (18/80 = 0.225). "
+        "Choosing from <b>just the 30 Afternoon staff</b> uses bottom number <b>30</b> (18/30 = 0.60). Always check who is being picked!</div>",
         tone="amber",
     )
     p3 = (
-        K.page_title(f"{title}: Worked Model 2", kicker="Topic 29 &bull; Multi-Row Deduction &amp; Probability", badge="M2")
+        K.page_title(f"{title}: Worked Model 2", kicker="Topic 29 &bull; Multi-Row Deduction &amp; Probability", badge="W2")
         + m2
         + cond_tip
     )
@@ -522,8 +526,12 @@ def _topic_30(title: str, kicker: str, photo_rel: str, g_rule: str, w_rule: str)
         V.flow_boxes([
             ("1. Angle Per Item", "360&deg; &divide; Total f", "sky"),
             ("2. Draw Sector", "f &times; Angle per item", "emerald"),
-            ("3. Reverse Count", "(Angle &divide; 360&deg;) &times; Total", "purple"),
         ])
+        + '<div style="margin-top:1.6mm;">'
+        + V.flow_boxes([
+            ("Reverse (Given Angle &rarr; Count)", "(Angle &divide; 360&deg;) &times; Total", "purple"),
+        ], with_arrows=False)
+        + '</div>'
         + '<div style="margin-top:2.2mm;">'
         + V.cheat_grid([
             ("Angle Sum Check", "Always add all calculated angles together &mdash; they MUST total <b>360&deg;</b>.", "emerald"),
@@ -541,8 +549,8 @@ def _topic_30(title: str, kicker: str, photo_rel: str, g_rule: str, w_rule: str)
     p1 = (
         K.page_title(title, kicker=kicker, badge=30)
         + V.concept_banner(photo_rel, "Topic 30 Applied Context: Proportions of a Circle", concept_html)
-        + V.method_blueprint("Two-Way Pie Chart Formula Blueprint", "360&deg; Full Circle", blueprint_html, tone="sky")
-        + K.tip_pair(g_rule, w_rule, golden_title="Examiner Golden Rule", watch_title="Watch Out!")
+        + V.method_blueprint("Two-Way Pie Chart Formula Guide", "360&deg; Full Circle", blueprint_html, tone="sky")
+        + K.tip_pair(g_rule, w_rule, golden_title="Key Tip", watch_title="Watch Out!")
     )
 
     # Page 2: Model 1 (180 employees commute: 72 Drive=144, 54 Train=108, 36 Bus=72, 18 Walk=36)
@@ -583,7 +591,7 @@ def _topic_30(title: str, kicker: str, photo_rel: str, g_rule: str, w_rule: str)
         layout="stack",
     )
     p2 = (
-        K.page_title(f"{title}: Worked Model 1", kicker="Topic 30 &bull; Frequency Table to Protractor Angles", badge="M1")
+        K.page_title(f"{title}: Worked Model 1", kicker="Topic 30 &bull; Frequency Table to Protractor Angles", badge="W1")
         + m1
         + V.method_blueprint(
             "Protractor Drawing Tip",
@@ -631,7 +639,7 @@ def _topic_30(title: str, kicker: str, photo_rel: str, g_rule: str, w_rule: str)
         "Once you know 1 customer = 3&deg;, divide any angle by 3&deg; (or use Angle &divide; 360 &times; Total).",
     )
     p3 = (
-        K.page_title(f"{title}: Worked Model 2", kicker="Topic 30 &bull; Recovering Frequencies From Angles", badge="M2")
+        K.page_title(f"{title}: Worked Model 2", kicker="Topic 30 &bull; Recovering Frequencies From Angles", badge="W2")
         + m2
         + trap2
     )
@@ -643,7 +651,7 @@ def _topic_31(title: str, kicker: str, photo_rel: str, g_rule: str, w_rule: str)
     concept_html = (
         "<p>Probability measures how likely an event is on a fixed scale from <b>0 (impossible)</b> to <b>1 (certain)</b>. "
         "It can be written as a <b>fraction</b>, a <b>decimal</b>, or a <b>percentage</b>.</p>"
-        "<p>When an event either happens or does not happen, the probabilities are <b>complementary</b> and always sum to <b>1</b>: "
+        "<p>Either an event happens or it does not happen, so those two probabilities always add up to <b>1</b>: "
         "<b>P(not A) = 1 &minus; P(A)</b>.</p>"
     )
     scale_svg = V.prob_scale_svg([
@@ -666,7 +674,7 @@ def _topic_31(title: str, kicker: str, photo_rel: str, g_rule: str, w_rule: str)
         K.page_title(title, kicker=kicker, badge=31)
         + V.concept_banner(photo_rel, "Topic 31 Applied Context: Quality Inspection &amp; Chance", concept_html)
         + V.method_blueprint("The Probability Scale (0 to 1) &amp; Format Rules", "Core Rules", blueprint_html, tone="sky")
-        + K.tip_pair(g_rule, w_rule, golden_title="Examiner Golden Rule", watch_title="Watch Out!")
+        + K.tip_pair(g_rule, w_rule, golden_title="Key Tip", watch_title="Watch Out!")
     )
 
     # Page 2: Model 1 (Quality control batch: 18 defective out of 450 -> non-defective = 432/450 = 24/25 = 0.96 = 96%)
@@ -706,7 +714,7 @@ def _topic_31(title: str, kicker: str, photo_rel: str, g_rule: str, w_rule: str)
         tone="emerald",
     )
     p2 = (
-        K.page_title(f"{title}: Worked Model 1", kicker="Topic 31 &bull; Complement Rule &amp; Probability Scale", badge="M1")
+        K.page_title(f"{title}: Worked Model 1", kicker="Topic 31 &bull; Complement Rule &amp; Probability Scale", badge="W1")
         + m1
         + expected_box
     )
@@ -754,7 +762,7 @@ def _topic_31(title: str, kicker: str, photo_rel: str, g_rule: str, w_rule: str)
         tone="amber",
     )
     p3 = (
-        K.page_title(f"{title}: Worked Model 2", kicker="Topic 31 &bull; Combined Events Sample Space", badge="M2")
+        K.page_title(f"{title}: Worked Model 2", kicker="Topic 31 &bull; Combined Events Sample Space", badge="W2")
         + m2
         + grid_trap
         + ss_flow
@@ -777,17 +785,15 @@ def _topic_32(title: str, kicker: str, photo_rel: str, g_rule: str, w_rule: str)
         ], cols=3)
         + '<div style="margin-top:2.2mm;">'
         + V.flow_boxes([
-            ("'At Least One' Shortcut", "P(At least 1 succeeds)", "sky"),
-            ("Equals", "=", "amber"),
-            ("Complement", "1 &minus; P(Both fail)", "emerald"),
-        ])
+            ("'At Least One' Complement Shortcut", "P(At least 1 succeeds) = 1 &minus; P(Both fail)", "emerald"),
+        ], with_arrows=False)
         + "</div>"
     )
     p1 = (
         K.page_title(title, kicker=kicker, badge=32)
         + V.concept_banner(photo_rel, "Topic 32 Applied Context: Multi-Stage Reliability", concept_html)
-        + V.method_blueprint("AND vs OR Tree Diagram Blueprint", "Multiply Along &bull; Add Across", tree_rules, tone="sky")
-        + K.tip_pair(g_rule, w_rule, golden_title="Examiner Golden Rule", watch_title="Watch Out!")
+        + V.method_blueprint("AND vs OR Tree Diagram Guide", "Multiply Along &bull; Add Across", tree_rules, tone="sky")
+        + K.tip_pair(g_rule, w_rule, golden_title="Key Tip", watch_title="Watch Out!")
     )
 
     # Page 2: Model 1 (Machine component 0.05 fail / 0.95 pass on Run 1 and Run 2)
@@ -831,7 +837,7 @@ def _topic_32(title: str, kicker: str, photo_rel: str, g_rule: str, w_rule: str)
         "All four leaf probabilities (0.9025 + 0.0475 + 0.0475 + 0.0025) MUST sum to exactly <b>1.0000</b>.",
     )
     p2 = (
-        K.page_title(f"{title}: Worked Model 1", kicker="Topic 32 &bull; Both Fail &amp; At-Least-One Shortcut", badge="M1")
+        K.page_title(f"{title}: Worked Model 1", kicker="Topic 32 &bull; Both Fail &amp; At-Least-One Shortcut", badge="W1")
         + m1
         + trap1
     )
@@ -878,7 +884,7 @@ def _topic_32(title: str, kicker: str, photo_rel: str, g_rule: str, w_rule: str)
         "Highlight every end outcome that fits the wording, then add those multiplied path probabilities together.",
     )
     p3 = (
-        K.page_title(f"{title}: Worked Model 2", kicker="Topic 32 &bull; Combining Multiple Paths (OR Rule)", badge="M2")
+        K.page_title(f"{title}: Worked Model 2", kicker="Topic 32 &bull; Combining Multiple Paths (OR Rule)", badge="W2")
         + m2
         + trap2
     )

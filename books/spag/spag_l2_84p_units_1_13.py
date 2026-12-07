@@ -1,7 +1,7 @@
 """
 spag_l2_84p_units_1_13.py
 Comprehensive Educational Content for Level 2 SPaG Mastery Units 1 to 13
-Raymond Murphy 'English Grammar in Use' 2-Page Spread Architecture
+Two-Page Spread Architecture
 Strictly 100% Dyslexia-Friendly, Authentic UK Workplace Contexts, Zero Placeholders.
 """
 
@@ -63,7 +63,7 @@ UNITS_1_TO_13 = [
         "proofreading_text": """<h4 style="margin:0 0 2px 0; color:#1e3a8a;">Daily Incident &amp; Handover Log &bull; Northern Terminal Expansion</h4>
 <p style="margin:0 0 4px 0; font-size:7.5pt; color:#64748b;"><strong>Date:</strong> 14 October 2026 &bull; <strong>Lead Supervisor:</strong> Marcus Davies</p>
 <p style="margin:0 0 5px 0;">Shift operations commenced smoothly at 07:00 following the pre-start toolbox talk. Because heavy overnight rainfall had flooded the sub-surface drainage trenches on Sector B.</p>
-<p style="margin:0 0 5px 0;">Pumping equipment deployed by the utility contractor to remove standing water. The structural foundations were subsequently inspected by the senior resident engineer, he certified that concrete pouring could proceed safely.</p>
+<p style="margin:0 0 5px 0;">Pumping equipment deployed by the utility contractor to remove standing water. The structural foundations were later inspected by the senior resident engineer, he certified that concrete pouring could proceed safely.</p>
 <p style="margin:0;">However, two operatives failing to attach secondary safety lanyards while working at height. This breach was formally logged, mandatory retraining will take place tomorrow morning.</p>""",
         "proofreading_errors": [
             "Fragment in paragraph 1 ('Because heavy overnight rainfall had flooded...' -> attach to previous sentence or remove 'Because')",
@@ -76,69 +76,69 @@ UNITS_1_TO_13 = [
     },
     {
         "unit": 2,
-        "title": "The Comma Splice & How to Fix It (4 Statutory Methods)",
-        "format": "Community Hospital Clinical Ward Handover",
+        "title": "The Comma Splice & How to Fix It (4 Essential Methods)",
+        "format": "Regional Logistics Depot Shift Handover",
         "strand": "Punctuation & Sentence Mechanics",
-        "anchor_title": "Hospital Acute Ward Shift Handover Memo",
-        "anchor_text": "In clinical documentation, joining two independent thoughts with only a comma creates ambiguous clinical records that risk patient safety. Examiners treat comma splices as critical structural errors that prevent candidates from achieving Level 2 pass marks.",
-        "rule_title": "The Comma Splice: Definition & Four Statutory Corrections",
-        "rule_text": """A <strong>comma splice</strong> occurs when two independent clauses (complete grammatical sentences capable of standing alone) are linked using only a comma without an appropriate coordinating conjunction.
+        "anchor_title": "Warehouse & Dispatch Shift Handover Memo",
+        "anchor_text": "In dispatch logs and team handovers, joining two complete thoughts with only a comma creates confusing records that cause missed deliveries. Examiners treat comma splices as key structural errors that block Level 2 pass marks.",
+        "rule_title": "The Comma Splice: Definition & Four Clear Corrections",
+        "rule_text": """A <strong>comma splice</strong> occurs when two independent clauses (complete sentences capable of standing alone) are linked using only a comma without a joining word.
 <div class="formula-strip">
-  <span class="fpill fpill-clause">Clause 1 (Independent)</span> +
+  <span class="fpill fpill-clause">Clause 1 (Complete Sentence)</span> +
   <span class="fpill fpill-punct">, (COMMA ONLY = ERROR!)</span> +
-  <span class="fpill fpill-clause">Clause 2 (Independent)</span>
+  <span class="fpill fpill-clause">Clause 2 (Complete Sentence)</span>
 </div>
-<strong>The Four Statutory Examiner-Approved Solutions:</strong>
+<strong>The Four Examiner-Approved Solutions:</strong>
 <ul style="margin:2px 0 0 14px; padding:0; line-height:1.4;">
-  <li><strong>Method 1: Two Separate Sentences:</strong> Insert a full stop and capitalise: <em>'The patient responded well to medication. Her vital signs stabilised.'</em></li>
-  <li><strong>Method 2: Semicolon Connection:</strong> Use a semicolon to link closely related thoughts: <em>'The patient responded well to medication; her vital signs stabilised.'</em></li>
-  <li><strong>Method 3: Coordinating Conjunction (FANBOYS):</strong> Add a comma and <em>for, and, nor, but, or, yet, so</em>: <em>'The patient responded well to medication, and her vital signs stabilised.'</em></li>
-  <li><strong>Method 4: Complex Subordination:</strong> Convert one clause using a subordinating conjunction: <em>'Because the patient responded well to medication, her vital signs stabilised.'</em></li>
+  <li><strong>Method 1: Two Separate Sentences:</strong> Insert a full stop and capitalise: <em>'The vans were loaded early. Drivers left on schedule.'</em></li>
+  <li><strong>Method 2: Semicolon Connection:</strong> Use a semicolon to link closely related thoughts: <em>'The vans were loaded early; drivers left on schedule.'</em></li>
+  <li><strong>Method 3: Coordinating Conjunction (FANBOYS):</strong> Add a comma and <em>for, and, nor, but, or, yet, so</em>: <em>'The vans were loaded early, and drivers left on schedule.'</em></li>
+  <li><strong>Method 4: Complex Subordination:</strong> Begin one clause with a subordinating conjunction: <em>'Because the vans were loaded early, drivers left on schedule.'</em></li>
 </ul>""",
-        "worked_bad": "Blood glucose readings were taken at 06:00, the patient was administered ten units of fast-acting insulin.",
-        "worked_good": "Blood glucose readings were taken at 06:00; subsequently, the patient was administered ten units of fast-acting insulin.",
-        "worked_why": "The two independent clauses were linked using a semicolon and conjunctive adverb ('subsequently'), completely eliminating the comma splice.",
-        "golden_rule": "THE COMMA SPLICE TEST: Read both sides of the comma. If both sides have their own subject and finite verb and can stand as complete sentences, NEVER use a comma alone.",
+        "worked_bad": "The morning parcels arrived at 06:00, the sorting team scanned every pallet straight away.",
+        "worked_good": "The morning parcels arrived at 06:00; therefore, the sorting team scanned every pallet straight away.",
+        "worked_why": "The two complete sentences were joined using a semicolon and linking adverb ('therefore'), removing the comma splice cleanly.",
+        "golden_rule": "THE COMMA SPLICE TEST: Read both sides of the comma. If both sides have their own subject and main verb and can stand alone, NEVER use a comma by itself.",
         "exercise_a": [
-            ("Identify the sentence containing an ungrammatical comma splice:",
-             ["A) Ward 4 reached full capacity at midnight, therefore three patients were transferred.",
-              "B) Ward 4 reached full capacity at midnight; three patients were transferred.",
-              "C) Ward 4 reached full capacity at midnight, so three patients were transferred."],
+            ("Identify the sentence containing an incorrect comma splice:",
+             ["A) Bay 4 reached full capacity at noon, therefore three vans moved to Bay 6.",
+              "B) Bay 4 reached full capacity at noon; three vans moved to Bay 6.",
+              "C) Bay 4 reached full capacity at noon, so three vans moved to Bay 6."],
              "A"),
-            ("Which sentence demonstrates statutory Method 3 (coordinating conjunction) to fix a comma splice?",
-             ["A) The pharmacy was closed, we obtained emergency supplies from Ward B.",
-              "B) The pharmacy was closed, but we obtained emergency supplies from Ward B.",
-              "C) The pharmacy was closed; however, we obtained emergency supplies from Ward B."],
+            ("Which sentence uses Method 3 (coordinating conjunction) correctly to fix a comma splice?",
+             ["A) The loading shutter jammed, we moved pallets through Side Door B.",
+              "B) The loading shutter jammed, so we moved pallets through Side Door B.",
+              "C) The loading shutter jammed; meanwhile, we moved pallets through Side Door B."],
              "B"),
-            ("Choose the correct punctuation: <em>'Post-operative observation showed no complications [ ___ ] the patient was cleared for discharge.'</em>",
+            ("Choose the correct punctuation: <em>'Safety checks showed no faults [ ___ ] the fork-lift truck returned to service.'</em>",
              ["A) ,", "B) ;", "C) -"],
              "B"),
             ("Select the sentence where subordination (Method 4) is used correctly:",
-             ["A) As the intravenous drip was empty, the staff nurse replaced the saline bag immediately.",
-              "B) The intravenous drip was empty, as a result the nurse replaced it.",
-              "C) The intravenous drip was empty, the nurse replaced it right away."],
+             ["A) Because the barcode scanner failed, the clerk logged the serial numbers by hand.",
+              "B) The barcode scanner failed, as a result the clerk logged them by hand.",
+              "C) The barcode scanner failed, the clerk logged the numbers right away."],
              "A")
         ],
         "exercise_b": [
-            ("Fix using a semicolon", "The lab results arrived late, the doctor adjusted the dosage.", "The lab results arrived late; the doctor adjusted the dosage."),
-            ("Fix using FANBOYS (conjunction)", "The ECG showed irregular rhythms, the consultant requested an echocardiogram.", "The ECG showed irregular rhythms, so the consultant requested an echocardiogram."),
-            ("Fix using subordination", "The patient reported severe dizziness, she was transferred to acute triage.", "Because the patient reported severe dizziness, she was transferred to acute triage.")
+            ("Fix using a semicolon", "The route schedules arrived late, the supervisor updated every driver.", "The route schedules arrived late; the supervisor updated every driver."),
+            ("Fix using FANBOYS (conjunction)", "Rain flooded the yard, the dispatch team shifted loading indoors.", "Rain flooded the yard, so the dispatch team shifted loading indoors."),
+            ("Fix using subordination", "The fridge trailer lost power, staff moved chilled crates into cold storage.", "Because the fridge trailer lost power, staff moved chilled crates into cold storage.")
         ],
-        "proofreading_title": "Forensic Workplace Proofreading: Ward Handover Notes",
-        "proofreading_scenario": "A staff nurse recorded these observations during night shift changeover. Identify and correct 5 comma splices and run-on punctuation errors.",
-        "proofreading_text": """<h4 style="margin:0 0 2px 0; color:#1e3a8a;">Ward 7 Night Shift Clinical Handover Summary</h4>
-<p style="margin:0 0 4px 0; font-size:7.5pt; color:#64748b;"><strong>Duty Nurse:</strong> Sister Rebecca Thornton &bull; <strong>Time:</strong> 07:15</p>
-<p style="margin:0 0 5px 0;">Bed 3 underwent routine knee arthroscopy yesterday afternoon, recovery has been completely uneventful. Pain levels remain controlled at two out of ten, oral analgesics were administered at 05:30.</p>
-<p style="margin:0 0 5px 0;">Bed 5 experienced acute hypertension during the night, the on-call doctor was paged immediately. Dr Patel reviewed the patient at 03:20, he recommended adjusting the beta-blocker dosage.</p>
-<p style="margin:0;">Physiotherapy assessments are scheduled for 10:00 this morning, mobility equipment must be sanitised beforehand.</p>""",
+        "proofreading_title": "Workplace Proofreading: Depot Shift Handover Notes",
+        "proofreading_scenario": "A shift supervisor typed these notes during warehouse changeover. Find and fix 5 comma splices.",
+        "proofreading_text": """<h4 style="margin:0 0 2px 0; color:#1e3a8a;">Depot Bay 7 Night Shift Handover Summary</h4>
+<p style="margin:0 0 4px 0; font-size:7.5pt; color:#64748b;"><strong>Shift Lead:</strong> Rebecca Thornton &bull; <strong>Time:</strong> 07:15</p>
+<p style="margin:0 0 5px 0;">Van 3 completed its northern drop yesterday afternoon, the return cages were unloaded without delay. Tyre pressures remain checked at recommended levels, fuel cards were returned to the office safe at 05:30.</p>
+<p style="margin:0 0 5px 0;">Bay 5 suffered a power trip during the night, the duty electrician attended straight away. Mr Patel tested the breaker box at 03:20, he fitted a heavy-duty fuse before dawn.</p>
+<p style="margin:0;">Safety inspections are booked for 10:00 this morning, loading aisles must stay completely clear beforehand.</p>""",
         "proofreading_errors": [
-            "Comma splice in paragraph 1 ('yesterday afternoon, recovery has been' -> use semicolon or '. Recovery')",
-            "Comma splice in paragraph 1 ('out of ten, oral analgesics' -> use '; oral analgesics' or ', and oral analgesics')",
-            "Comma splice in paragraph 2 ('during the night, the on-call doctor' -> use '; the on-call doctor' or ', so the on-call doctor')",
-            "Comma splice in paragraph 2 ('at 03:20, he recommended' -> use '; he recommended' or 'and recommended')",
-            "Comma splice in paragraph 3 ('this morning, mobility equipment' -> use '; mobility equipment' or '. Mobility equipment')"
+            "Comma splice in paragraph 1 ('yesterday afternoon, the return cages' -> use semicolon or '. The return cages')",
+            "Comma splice in paragraph 1 ('recommended levels, fuel cards' -> use '; fuel cards' or ', and fuel cards')",
+            "Comma splice in paragraph 2 ('during the night, the duty electrician' -> use '; the duty electrician' or ', so the duty electrician')",
+            "Comma splice in paragraph 2 ('at 03:20, he fitted' -> use '; he fitted' or ', and he fitted')",
+            "Comma splice in paragraph 3 ('this morning, loading aisles' -> use '; loading aisles' or '. Loading aisles')"
         ],
-        "writing_prompt": "Write a <strong>four-sentence medical handover briefing</strong> regarding a newly admitted patient. Demonstrate at least two different methods of linking independent clauses without committing a comma splice."
+        "writing_prompt": "Write a <strong>four-sentence depot handover note</strong> about a delayed delivery van and how it was fixed. Use at least two different safe ways to join complete sentences without a comma splice."
     },
     {
         "unit": 3,
@@ -260,11 +260,11 @@ UNITS_1_TO_13 = [
         "proofreading_scenario": "This draft executive summary regarding urban regeneration was prepared for borough councillors. Locate and correct 5 missing or misplaced introductory commas.",
         "proofreading_text": """<h4 style="margin:0 0 2px 0; color:#1e3a8a;">Borough Planning Committee &bull; Strategic Land Allocation Report</h4>
 <p style="margin:0 0 4px 0; font-size:7.5pt; color:#64748b;"><strong>Document:</strong> Strategic Land Use Briefing &bull; <strong>Ref:</strong> PLN-2026-088</p>
-<p style="margin:0 0 5px 0;">In response to statutory housing targets the council conducted a comprehensive brownfield development audit. Throughout the three-month assessment period planning officers evaluated thirty-four vacant industrial sites.</p>
+<p style="margin:0 0 5px 0;">In response to official housing targets the council conducted a comprehensive brownfield development audit. Throughout the three-month assessment period planning officers evaluated thirty-four vacant industrial sites.</p>
 <p style="margin:0 0 5px 0;">Although contaminated soil remediation will increase upfront costs the long-term regeneration benefits remain substantial. Nevertheless, local transport infrastructure must be upgraded prior to residential occupancy.</p>
 <p style="margin:0;">In the event of funding shortfalls developers will be required to contribute supplementary section 106 tariffs.</p>""",
         "proofreading_errors": [
-            "Missing comma after introductory prepositional phrase in paragraph 1 ('In response to statutory housing targets, the council')",
+            "Missing comma after introductory prepositional phrase in paragraph 1 ('In response to official housing targets, the council')",
             "Missing comma after fronted time phrase in paragraph 1 ('Throughout the three-month assessment period, planning officers')",
             "Missing comma after fronted subordinate clause in paragraph 2 ('Although contaminated soil remediation will increase upfront costs, the long-term')",
             "Check fronted transition in paragraph 2 ('Nevertheless, local transport' - correctly punctuated with comma)",
@@ -278,7 +278,7 @@ UNITS_1_TO_13 = [
         "format": "Human Resources Disciplinary Policy Briefing",
         "strand": "Punctuation & Sentence Mechanics",
         "anchor_title": "HR Disciplinary & Grievance Policy Manual",
-        "anchor_text": "In human resources policy and workplace contracts, precision is paramount. Using commas correctly for parenthetical insertions ensures that qualifications, titles, and non-essential explanations do not distort statutory employment rights.",
+        "anchor_text": "In human resources policy and workplace contracts, precision is paramount. Using commas correctly for parenthetical insertions ensures that qualifications, titles, and non-essential explanations do not distort official employment rights.",
         "rule_title": "Parenthetical Commas: The 'Lift-Out' Principle",
         "rule_text": """Parenthesis refers to supplementary information, non-essential clauses, or appositives inserted into a sentence. When placed in the middle of a sentence, parenthesis requires <strong>a pair of commas</strong> (one before and one after).
 <div class="formula-strip">
@@ -328,12 +328,12 @@ If you remove the words between the two commas, the remaining sentence must make
         "proofreading_text": """<h4 style="margin:0 0 2px 0; color:#1e3a8a;">HR Operational Policy &bull; Managing Formal Grievances</h4>
 <p style="margin:0 0 4px 0; font-size:7.5pt; color:#64748b;"><strong>Policy Version:</strong> 4.2 &bull; <strong>Target Audience:</strong> Line Managers &amp; Team Leaders</p>
 <p style="margin:0 0 5px 0;">All formal employee grievances must be acknowledged within five working days. The investigating officer who should be entirely independent of the department concerned must schedule an initial fact-finding interview.</p>
-<p style="margin:0 0 5px 0;">The employee's trade union representative or workplace companion, if requested must be permitted to attend all formal hearings. ACAS statutory guidelines which set out national dispute resolution standards require full record-keeping.</p>
+<p style="margin:0 0 5px 0;">The employee's trade union representative or workplace companion, if requested must be permitted to attend all formal hearings. ACAS official guidelines which set out national dispute resolution standards require full record-keeping.</p>
 <p style="margin:0;">The final investigation outcome accompanied by right-of-appeal notifications must be delivered in writing within fourteen days.</p>""",
         "proofreading_errors": [
             "Missing opening and closing parenthetical commas around non-restrictive clause in paragraph 1 ('officer, who should be entirely independent of the department concerned, must')",
             "Missing closing comma after conditional parenthetical in paragraph 2 ('workplace companion, if requested, must be permitted')",
-            "Missing opening and closing parenthetical commas around non-restrictive relative clause in paragraph 2 ('ACAS statutory guidelines, which set out national dispute resolution standards, require')",
+            "Missing opening and closing parenthetical commas around non-restrictive relative clause in paragraph 2 ('ACAS official guidelines, which set out national dispute resolution standards, require')",
             "Missing closing parenthetical comma in paragraph 3 ('accompanied by right-of-appeal notifications, must be delivered')",
             "Missing opening parenthetical comma in paragraph 3 ('The final investigation outcome, accompanied by')"
         ],
@@ -356,7 +356,7 @@ If you remove the words between the two commas, the remaining sentence must make
 <strong>Two Essential Level 2 Semicolon Structures:</strong>
 <ul style="margin:2px 0 0 14px; padding:0; line-height:1.4;">
   <li><strong>1. Direct Link:</strong> Connecting two clauses without a conjunction: <em>'The morning medication audit revealed no discrepancies; all controlled drug registers were fully reconciled.'</em></li>
-  <li><strong>2. With Conjunctive Adverbs:</strong> Followed by words such as <em>however, therefore, consequently, furthermore, nevertheless</em>, followed by a comma: <em>'Staffing ratios complied with statutory minimums; <strong>however,</strong> weekend agency cover remained excessively high.'</em></li>
+  <li><strong>2. With Conjunctive Adverbs:</strong> Followed by words such as <em>however, therefore, consequently, furthermore, nevertheless</em>, followed by a comma: <em>'Staffing ratios complied with official minimums; <strong>however,</strong> weekend agency cover remained excessively high.'</em></li>
 </ul>""",
         "worked_bad": "Care plans were updated weekly, however risk assessments for three residents had expired.",
         "worked_good": "Care plans were updated weekly; however, risk assessments for three residents had expired.",
@@ -649,7 +649,7 @@ The clause preceding a colon <strong>MUST be a 100% complete grammatical sentenc
              "B")
         ],
         "exercise_b": [
-            ("Correct the misplaced apostrophe", "The billing department does'nt open on statutory bank holidays.", "The billing department doesn't open on statutory bank holidays."),
+            ("Correct the misplaced apostrophe", "The billing department does'nt open on official bank holidays.", "The billing department doesn't open on official bank holidays."),
             ("Transform into formal business register (expand contractions)", "We've reviewed your complaint, but we aren't able to offer a full replacement.", "We have reviewed your complaint, but we are not able to offer a full replacement."),
             ("Correct the 'would of' error", "The customer service representative could of escalated the enquiry sooner.", "The customer service representative could have escalated the enquiry sooner.")
         ],
@@ -683,7 +683,7 @@ The clause preceding a colon <strong>MUST be a 100% complete grammatical sentenc
   <span class="fpill fpill-subj">Regular Plural Noun ending in -s: [s']</span> &bull;
   <span class="fpill fpill-subj">Irregular Plural (no -s): ['s]</span>
 </div>
-<strong>The Three Statutory Possession Formats:</strong>
+<strong>The Three Official Possession Formats:</strong>
 <ul style="margin:2px 0 0 14px; padding:0; line-height:1.4;">
   <li><strong>1. Singular Owners ('s):</strong> Add <em>'s</em> regardless of ending: <em>'the <strong>tenant's</strong> lease'</em> (one tenant); <em>'the <strong>manager's</strong> office'</em>; <em>'the <strong>boss's</strong> signature'</em>.</li>
   <li><strong>2. Regular Plural Owners (s'):</strong> If the plural already ends in <em>s</em>, add only the apostrophe after the <em>s</em>: <em>'the <strong>tenants'</strong> committee'</em> (multiple tenants); <em>'the <strong>directors'</strong> board'</em>; <em>'the <strong>employees'</strong> cafeteria'</em>.</li>

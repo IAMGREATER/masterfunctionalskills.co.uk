@@ -82,7 +82,7 @@ READING_L1_HERO_PHOTOS = {
     6: ("reading_thematic/r6_l1_manual_handling.jpg",
         "Diagrams & Captions: Linking safety illustrations and captions to written warehouse lifting rules."),
     7: ("reading_thematic/r7_l1_cycling_flyer.jpg",
-        "Language Devices: Spotting rule of three, rhetorical questions, and direct address in a cycling flyer."),
+        "Language Devices: Spotting rule of three, open questions, and direct address in a cycling flyer."),
     8: ("reading_thematic/r8_l1_library_letter.jpg",
         "Point of View & One-Sided Views: Identifying the writer's stance and supporting reasons in a library consultation."),
     9: (_R1_EX["t9_hero"],
@@ -201,7 +201,7 @@ READING_MC_L2_PHOTOS = {
     4: (_R2_EX["mc4"],
         "Rhetorical Device Analysis: Quoting the exact technique and explaining its psychological impact on the audience."),
     5: (_R2_EX["mc5"],
-        "The 11-Mark Comparison Method: Integrating Text A and Text B continuously with comparative connectives."),
+        "The 6-Mark Comparison Method: Integrating Text A and Text B continuously with comparative connectives."),
     6: ("generated_phase3/reading_l2/l2_mc_synthesis.jpg",
         "Cross-Text Synthesis: Combining evidence across all three extracts into a unified, well-attributed conclusion."),
 }
@@ -320,7 +320,7 @@ def build_reading_l1_core():
                      kicker="Curriculum Architecture &bull; DfE Subject Content L1.9 to L1.18", badge="SPEC")
         + K.box_html(
             "<div style='font-size:9.6pt;line-height:1.4;'>"
-            "<p style='margin:0 0 1.5mm 0;'><b>Examination Format:</b> Externally assessed <b>60-minute</b> paper worth <b>30 marks</b> across <b>two to three real-world non-fiction texts</b> (workplace policies, community notices, emails, websites, and articles). Dictionaries are not permitted; aim for <b>2 minutes per mark</b>.</p>"
+            "<p style='margin:0 0 1.5mm 0;'><b>Examination Format:</b> Externally assessed <b>60-minute</b> paper worth <b>30 marks</b> across <b>two to three real-world non-fiction texts</b> (workplace policies, community notices, emails, websites, and articles). Paper dictionaries are permitted; aim for <b>2 minutes per mark</b>.</p>"
             "<table style='width:100%;border-collapse:collapse;font-size:8.4pt;line-height:1.28;margin-top:1.5mm;'>"
             "<thead><tr style='background:var(--primary);color:#fff;'>"
             "<th style='padding:1.3mm 2mm;text-align:left;width:13mm;'>Code</th>"
@@ -366,10 +366,22 @@ def build_reading_l1_core():
         s = s.replace("Point of View, Bias &amp; Line of Argument", "Point of View, One-Sided Views &amp; Reasons")
         s = s.replace("POINT OF VIEW, BIAS & LINE OF ARGUMENT", "POINT OF VIEW, ONE-SIDED VIEWS & REASONS")
         s = s.replace("POINT OF VIEW, BIAS &amp; LINE OF ARGUMENT", "POINT OF VIEW, ONE-SIDED VIEWS &amp; REASONS")
+        s = s.replace("rhetorical questions", "engaging questions")
+        s = s.replace("rhetorical question", "engaging question")
+        s = s.replace("Rhetorical questions", "Engaging questions")
+        s = s.replace("Rhetorical devices", "Persuasive language techniques")
+        s = s.replace("rhetorical devices", "persuasive language techniques")
+        s = s.replace("rhetorical", "persuasive")
+        s = s.replace("emotive vocabulary", "strong, persuasive words")
+        s = s.replace("emotive language", "strong, persuasive words")
+        s = s.replace("Emotive language", "Strong, persuasive words")
+        s = s.replace("emotive", "persuasive")
+        s = s.replace("inferred meaning", "hinted meaning")
         s = re.sub(r"\bbias\b", "one-sided view", s)
         s = re.sub(r"\bBias\b", "One-Sided View", s)
         s = re.sub(r"\bimplied\b", "hinted", s)
         s = re.sub(r"\bexplicit\b", "directly said", s)
+        s = re.sub(r"\binferred\b", "suggested", s)
         return s
 
     # p5 to p52: 12 Reading Topics x 4 pages = 48 pages
@@ -431,7 +443,11 @@ def build_reading_l1_core():
                 f"<ol style='margin:0;padding-left:5mm;font-size:10.4pt;line-height:1.42;'>{steps_html}</ol>",
                 title="Tutor Step-by-Step Analysis Strategy"
             )
-            + K.fill_notes("Key Clues &amp; Vocabulary Notes", min_mm=24)
+            + K.tip_pair(
+                "Underline the exact words or numbers in the passage that answer the question before copying cleanly.",
+                "Highlight 2–3 key words from the extract above and check their plain-English meaning in context.",
+                golden_title="Highlight &amp; Match Check", watch_title="Evidence Habit"
+            )
         )
         pages.append(K.page(p2_body, header=(BOOK, f"Topic {t_idx} &bull; Analysis"), footer=BOOK, page_no=p_curr))
         p_curr += 1
@@ -454,7 +470,15 @@ def build_reading_l1_core():
                 trap_second,
                 golden_title="Examiner Guidance", watch_title="Mark Scheme Criterion"
             )
-            + K.fill_notes("What Makes This Answer Successful", min_mm=30)
+            + K.box_html(
+                "<table class='t compact' style='font-size:9.2pt;'>"
+                "<thead><tr><th style='width:50%;'>&#10007; Weak Answer (0–1 Marks)</th><th style='width:50%;'>&#10003; Strong Level 1 Answer (Full Marks)</th></tr></thead>"
+                "<tbody><tr>"
+                "<td>Copies a whole long sentence blindly or writes 'it makes the reader want to read on' without any quote.</td>"
+                "<td>Gives one exact fact or short quote and states clearly <i>why</i> it answers the question for the reader.</td>"
+                "</tr></tbody></table>",
+                title="Quick Good vs Weak Self-Check"
+            )
         )
         pages.append(K.page(p3_body, header=(BOOK, f"Topic {t_idx} &bull; Model"), footer=BOOK, page_no=p_curr))
         p_curr += 1
@@ -537,12 +561,33 @@ def build_reading_l1_core():
 
     for em_idx, (em_title, em_desc, em_gold, em_trap) in enumerate(exam_masterclasses, 1):
         mc_rel, mc_cap = READING_MC_L1_PHOTOS[em_idx]
+        em_mini = (
+            K.box_html(
+                "<table class='t compact' style='font-size:9pt;'>"
+                "<thead><tr><th>Phase</th><th>Time</th><th>Focus Task</th></tr></thead>"
+                "<tbody>"
+                "<tr><td><b>1. Active Read</b></td><td>10 mins</td><td>Read Texts A, B, C; underline names, dates &amp; numbers.</td></tr>"
+                "<tr><td><b>2. Answer Qs</b></td><td>40 mins</td><td>Spend ~2 minutes per mark; quote concise evidence.</td></tr>"
+                "<tr><td><b>3. Check Work</b></td><td>10 mins</td><td>Check every MCQ box, multi-part question &amp; comparison link.</td></tr>"
+                "</tbody></table>",
+                title="Recommended 60-Minute Pacing Schedule"
+            ) if em_idx == 1 else K.box_html(
+                "<div style='display:grid;grid-template-columns:1fr 1fr;gap:2.5mm;font-size:9.3pt;line-height:1.35;'>"
+                "<div style='background:#fef2f2;border:1px solid #fecaca;border-radius:5px;padding:2mm;'>"
+                "<b style='color:#dc2626;'>&#10007; Weak Exam Habit:</b> Skimming too quickly, guessing from memory, or answering a 2-mark question with just two words."
+                "</div>"
+                "<div style='background:#f0fdf4;border:1px solid #bbf7d0;border-radius:5px;padding:2mm;'>"
+                "<b style='color:#0f766e;'>&#10003; Strong Exam Habit:</b> Pointing to exact words in the text, checking how many marks a question is worth, and giving one clear point per mark."
+                "</div></div>",
+                title="Good vs Weak Comparison Check"
+            )
+        )
         em_body = (
             K.page_title(f"Exam Masterclass {em_idx}: {em_title}", kicker="Pearson Edexcel Reading Strategy", badge=f"EX{em_idx}")
             + reading_hero_image(mc_rel, mc_cap, height_mm=70)
             + K.box_html(f"<p style='font-size:11.2pt;line-height:1.48;margin:0;'>{em_desc}</p>", title="Core Examination Technique")
             + K.tip_pair(em_gold, em_trap, golden_title="Top Scoring Strategy", watch_title="Common Exam Pitfall")
-            + K.fill_notes(f"My Exam Strategy Notes &amp; Personal Rules (Masterclass {em_idx})", min_mm=34)
+            + em_mini
         )
         pages.append(K.page(em_body, header=(BOOK, f"Masterclass {em_idx}"), footer=BOOK, page_no=p_curr))
         p_curr += 1
@@ -562,7 +607,7 @@ def build_reading_l1_core():
                     f"This paper contains <b>three standalone source texts (Text A, Text B, and Text C)</b> on {mock['topic_summary']}.",
                     "Read all three source documents carefully before answering the comprehension questions.",
                     f"Time allowed: <b>{mock['time']}</b>. Total marks: <b>{mock['marks']} marks</b> (aim for 2 minutes per mark).",
-                    "Dictionaries are not permitted. Check your answers against the Reference Section mark schemes."
+                    "Paper dictionaries are permitted. Check your answers against the Reference Section mark schemes."
                 ]),
                 title="Examination Protocol"
             )
@@ -874,7 +919,7 @@ def build_reading_l2_core():
                      kicker="Curriculum Architecture &bull; DfE Subject Content L2.11 to L2.19", badge="SPEC")
         + K.box_html(
             "<div style='font-size:9.6pt;line-height:1.4;'>"
-            "<p style='margin:0 0 1.5mm 0;'><b>Examination Format:</b> Externally assessed <b>75-minute</b> paper worth <b>35 marks</b> across <b>three extended non-fiction texts</b> on a shared theme, including the flagship multi-mark comparison and synthesis questions. Dictionaries are not permitted; aim for <b>2 minutes per mark</b>.</p>"
+            "<p style='margin:0 0 1.5mm 0;'><b>Examination Format:</b> Externally assessed <b>75-minute</b> paper worth <b>35 marks</b> across <b>three extended non-fiction texts</b> on a shared theme, including multi-mark comparison and synthesis questions. Paper dictionaries are permitted; aim for <b>2 minutes per mark</b>.</p>"
             "<table style='width:100%;border-collapse:collapse;font-size:8.3pt;line-height:1.26;margin-top:1.5mm;'>"
             "<thead><tr style='background:var(--primary);color:#fff;'>"
             "<th style='padding:1.3mm 2mm;text-align:left;width:14mm;'>Code</th>"
@@ -973,7 +1018,11 @@ def build_reading_l2_core():
                 f"<ol style='margin:0;padding-left:5mm;font-size:10.3pt;line-height:1.4;'>{steps_html}</ol>",
                 title="Examiner Step-by-Step Analytical Protocol"
             )
-            + K.fill_notes("Rhetorical Markers &amp; Subtext Notes", min_mm=24)
+            + K.tip_pair(
+                "Pinpoint 2–3 verbatim analytical quotations from the passage above before reading the Band 4 model over the page.",
+                "Verify whether any claims above rely on statistics vs loaded value judgements.",
+                golden_title="Highlight &amp; Match Check", watch_title="Critical Evidence Habit"
+            )
         )
         pages.append(K.page(p2_body, header=(BOOK, f"Topic {t_idx} &bull; Analysis"), footer=BOOK, page_no=p_curr))
         p_curr += 1
@@ -1049,8 +1098,8 @@ def build_reading_l2_core():
         ("Analysing Rhetorical Devices in Persuasive Writing",
          "Identify rule of three, emotive vocabulary, hyperbole, rhetorical questions, and statistics. Explain how each device manipulates reader empathy or logic.",
          "Name the technique, quote the exact words, and explain the psychological effect.", "Do not just write 'it makes the reader think' — specify WHAT it makes them think."),
-        ("Mastering the 11-Mark Comparison Question",
-         "The comparison question is the highest-value question on the paper. Use an explicit 3-stage method: (1) Point of comparison, (2) Text A quote and analysis, (3) Comparative connective (whereas, in contrast, similarly) and Text B quote.",
+        ("Mastering the 6-Mark Comparison Question",
+         "The 6-mark comparison question requires direct, balanced integration. Use a 3-stage method: (1) Point of comparison, (2) Text A quote and analysis, (3) Comparative connective (whereas, in contrast, similarly) and Text B quote.",
          "Ensure balanced weight: cite evidence equally from Text A and Text B.", "Never analyse Text A and Text B in separate isolated paragraphs — integrate them continuously."),
         ("Synthesis &amp; Cross-Referencing Evidence",
          "Questions asking you to synthesise information require combining facts from Text A, Text B, and Text C into a unified conclusion or actionable recommendation.",
@@ -1059,12 +1108,33 @@ def build_reading_l2_core():
 
     for em_idx, (em_title, em_desc, em_gold, em_trap) in enumerate(l2_masterclasses, 1):
         mc_rel, mc_cap = READING_MC_L2_PHOTOS[em_idx]
+        em_mini = (
+            K.box_html(
+                "<table class='t compact' style='font-size:9pt;'>"
+                "<thead><tr><th>Phase</th><th>Time</th><th>Level 2 Priority</th></tr></thead>"
+                "<tbody>"
+                "<tr><td><b>1. Analytical Read</b></td><td>15 mins</td><td>Annotate claims, tone shifts &amp; rhetorical techniques in A, B, C.</td></tr>"
+                "<tr><td><b>2. Q1–Q13</b></td><td>35 mins</td><td>Spend ~2 minutes per mark; quote concisely and analyse reader impact.</td></tr>"
+                "<tr><td><b>3. Q14 &amp; Q15</b></td><td>25 mins</td><td>Write balanced integrated comparisons (6m) + cross-text synthesis (4m) + final review.</td></tr>"
+                "</tbody></table>",
+                title="75-Minute Level 2 Pacing Blueprint"
+            ) if em_idx == 1 else K.box_html(
+                "<div style='display:grid;grid-template-columns:1fr 1fr;gap:2.5mm;font-size:9.3pt;line-height:1.35;'>"
+                "<div style='background:#fef2f2;border:1px solid #fecaca;border-radius:5px;padding:2mm;'>"
+                "<b style='color:#dc2626;'>&#10007; Weak Level 2 Habit:</b> Summarising Text A first and Text B separately, or spotting a device without explaining how it sways readers."
+                "</div>"
+                "<div style='background:#f0fdf4;border:1px solid #bbf7d0;border-radius:5px;padding:2mm;'>"
+                "<b style='color:#0f766e;'>&#10003; Top-Band Habit:</b> Linking quotes from both texts in the same sentence with <i>whereas / conversely</i> and explaining exact audience effect."
+                "</div></div>",
+                title="Weak vs Top-Band Technique Check"
+            )
+        )
         em_body = (
             K.page_title(f"Masterclass {em_idx}: {em_title}", kicker="Level 2 Analytical Strategy", badge=f"EX{em_idx}")
             + reading_hero_image(mc_rel, mc_cap, height_mm=70)
             + K.box_html(f"<p style='font-size:11.2pt;line-height:1.48;margin:0;'>{em_desc}</p>", title="Core Examination Technique")
             + K.tip_pair(em_gold, em_trap, golden_title="Band 4 Strategy", watch_title="Common Exam Pitfall")
-            + K.fill_notes(f"Personal Strategic Takeaways &amp; Checkpoints (Masterclass {em_idx})", min_mm=34)
+            + em_mini
         )
         pages.append(K.page(em_body, header=(BOOK, f"Masterclass {em_idx}"), footer=BOOK, page_no=p_curr))
         p_curr += 1
@@ -1084,7 +1154,7 @@ def build_reading_l2_core():
                     f"This paper contains <b>three extended non-fiction texts (Text A, Text B, and Text C)</b> on {mock['topic_summary']}.",
                     "Allocate 15 minutes to reading all three full-page passages carefully before answering.",
                     f"Total time allowed: <b>{mock['time']}</b>. Total marks: <b>{mock['marks']} marks</b>.",
-                    "Dictionaries are strictly prohibited."
+                    "Paper dictionaries are permitted in the examination room."
                 ]),
                 title="Examination Protocol"
             )
@@ -1129,11 +1199,10 @@ def build_reading_l2_core():
     # p75 to p80: Official Pearson Edexcel Level 2 Reading Assessment Grids & Marking Guides (6 pages)
     rubric_start_page = p_curr
     l2_rubrics = [
-        ("The 11-Mark Comparison Question Band Descriptors (L2.12)",
-         "Band 4 (9–11 marks): Perceptive, detailed comparison across both texts; continuous direct comparative connectives; insightful analysis of perspectives and stylistic devices; balanced, well-chosen quotations.<br>"
-         "Band 3 (6–8 marks): Clear comparison with sound identification of similarities and differences; appropriate quotes from both texts; mostly balanced structure.<br>"
-         "Band 2 (3–5 marks): Basic comparison with superficial links; relies heavily on paraphrase; unbalanced coverage favouring one text.<br>"
-         "Band 1 (1–2 marks): Isolated comments on one or both texts with no meaningful comparative synthesis."),
+        ("The 6-Mark Comparison Question Band Descriptors (L2.12)",
+         "Top Band (5–6 marks): Perceptive, detailed comparison across both texts; continuous direct comparative connectives; insightful analysis of perspectives and stylistic devices; balanced, well-chosen quotations.<br>"
+         "Mid Band (3–4 marks): Clear comparison with sound identification of similarities and differences; appropriate quotes from both texts; mostly balanced structure.<br>"
+         "Low Band (1–2 marks): Basic comments on one or both texts with isolated or superficial comparative links."),
         ("Tone, Voice &amp; Register Assessment Criteria (L2.17, L2.19)",
          "Full marks awarded for identifying the specific adjective defining tone (e.g. indignant, urgent, impassioned, clinical, detached) paired with accurate lexical evidence and explanation of reader impact."),
         ("Implicit Meaning &amp; Subtext Marking Guidance (L2.13)",
@@ -1186,8 +1255,8 @@ def build_reading_l2_core():
             "".join(K.ref_qa(q, a, marks=m, working=w) for q, a, m, w in sols[7:])
         ))
         ref_blocks.append(K.ref_block(
-            f"Official Reading Mock Paper {m_num} &bull; Q14 Band 4 Comparison Example Answer (11 Marks)",
-            K.ref_qa("Q14", mock["q14_exemplar"], marks="11m", working="Comprehensive Band 4 comparative synthesis.")
+            f"Official Reading Mock Paper {m_num} &bull; Q14 Top-Band Comparison Example Answer (6 Marks)",
+            K.ref_qa("Q14", mock["q14_exemplar"], marks="6m", working="Comprehensive top-band comparative synthesis.")
         ))
 
     # Level 2 Critical Reading Glossary (split into A-I and O-V)
@@ -1221,7 +1290,7 @@ def build_reading_l2_core():
     index_l2_items = [
         ("A", [("Algorithmic Bias", f"{mock1_start_page + 1}, {mock1_start_page + 5}"), ("Argumentation Lines", "33, 55"), ("Author's Voice", "37, 49")]),
         ("B", [("Band 4 Comparison Criteria", f"{rubric_start_page}"), ("Bias Detection", "33, 55")]),
-        ("C", [("Comparison Question (11 Marks)", f"45, 57, {mock1_start_page + 7}, {mock2_start_page + 7}"), ("Connotation", "9, 29")]),
+        ("C", [("Comparison Question (6 Marks)", f"45, 57, {mock1_start_page + 7}, {mock2_start_page + 7}"), ("Connotation", "9, 29")]),
         ("D", [("Deconstructing Subtext", "9, 54"), ("Diagnostic Matrix", "4")]),
         ("E", [("Emotive Language", "29, 56"), ("Evaluating Evidence", "5, 33")]),
         ("G", [("Glossary of Terms", f"{ref_start_page + 6}"), ("Golden Comparison Rules", "45, 57")]),
@@ -1280,7 +1349,7 @@ def build_reading_l2_core():
             + K.box_html(
                 "<p>Final pre-submission audit checklist:</p>"
                 + K.bullets([
-                    "Did you integrate comparative connectives in the 11-mark comparison question?",
+                    "Did you integrate comparative connectives in the 6-mark comparison question?",
                     "Did you clearly name specific language and layout techniques with direct quotes?",
                     "Did you review your answers against the author's overall tone and purpose?"
                 ]),

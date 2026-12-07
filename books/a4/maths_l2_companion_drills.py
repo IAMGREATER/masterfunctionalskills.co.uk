@@ -169,10 +169,10 @@ _WS_SPECS: dict[int, dict] = {
             ("Simplify", "Divide top and bottom by highest common factor.", "purple"),
         ],
         "drills": [
-            ("Evaluate (simplest form): 5/12 + 3/8", "19/24"),
-            ("Evaluate (simplest form): 7/10 &minus; 2/5", "3/10"),
-            ("Evaluate (mixed number): 3/4 + 5/6", "1 7/12"),
-            ("Evaluate (simplest form): 11/12 &minus; 3/8", "13/24"),
+            ("Work out (simplest form): 5/12 + 3/8", "19/24"),
+            ("Work out (simplest form): 7/10 &minus; 2/5", "3/10"),
+            ("Work out (mixed number): 3/4 + 5/6", "1 7/12"),
+            ("Work out (simplest form): 11/12 &minus; 3/8", "13/24"),
             ("Work out: 2 1/4 + 1 3/8", "3 5/8"),
             ("Work out: 2 1/4 &minus; 1 2/3", "7/12"),
             ("Work out: 4 1/2 &minus; 2 7/10", "1 4/5"),
@@ -553,7 +553,7 @@ _WS_SPECS: dict[int, dict] = {
                 "q": "<b>Commercial Lease Projection:</b> Monthly workshop rent is <b>&pound;1,450</b>. It rises by 4.2% at the start of Year 2 and a further 3.5% at the start of Year 3. Calculate the total annual rent payable in Year 3 (to the nearest penny).",
                 "marks": 4,
                 "weight": 1.0,
-                "ans": "£1,450 × 1.042 × 1.035 = £1,563.7815/month × 12 = £18,765.38.",
+                "ans": "£1,450 × 1.042 × 1.035 = £1,563.78/month (unrounded × 12 = £18,765.38).",
             },
         ],
     },
@@ -575,7 +575,7 @@ _WS_SPECS: dict[int, dict] = {
             ("Work out: 5&sup2; &minus; &radic;64", "17"),
             ("Work out: 4 + 24 &divide; 6 &times; 2", "12"),
             ("Work out: (7 + 3)&sup2; &divide; 5 &minus; 8", "12"),
-            ("Evaluate 3a + 2b when a = 5, b = &minus;2:", "11"),
+            ("Find 3a + 2b when a = 5, b = &minus;2:", "11"),
             ("P = 2(l + w) when l = 8.5, w = 4.2:", "25.4"),
             ("C = 5(F &minus; 32) &divide; 9 when F = 77:", "25"),
             ("d = 0.05v&sup2; + 0.2v when v = 40:", "88"),
@@ -600,10 +600,10 @@ _WS_SPECS: dict[int, dict] = {
                 "ans": "F = (1.8 × 190) + 32 = 342 + 32 = 374°F -> Closest dial setting is 375°F.",
             },
             {
-                "q": "<b>Catering Profit Formula:</b> Event profit is <b>P = 8.5n &minus; (120 + 2.2n)</b> for n meals sold. Calculate the profit when 85 meals are sold, and find the minimum whole number of meals needed to make a profit (P &ge; 0).",
+                "q": "<b>Catering Profit Formula:</b> Event profit is <b>P = 8.5n &minus; (120 + 2.2n)</b> for n meals sold. Calculate the profit when 85 meals are sold, and find the smallest whole number of meals needed to cover costs (break even).",
                 "marks": 4,
                 "weight": 1.0,
-                "ans": "At n = 85: P = 722.50 - 307.00 = £415.50. Break-even: 6.3n >= 120 -> n >= 19.05 -> 20 meals.",
+                "ans": "At n = 85: P = 722.50 - 307.00 = £415.50. Profit per meal after £120 fixed cost = £6.30 -> 120 ÷ 6.30 = 19.05 -> 20 meals.",
             },
         ],
     },
@@ -788,9 +788,9 @@ _WS_SPECS: dict[int, dict] = {
                 "ans": "Perimeter = 2(4.8+3.6) = 16.8 m. Minus 2.3 m = 14.5 m. 14.5 ÷ 2.4 = 6.04 -> 7 lengths × £10.80 = £75.60.",
             },
             {
-                "q": "<b>L-Shaped Paddock Fencing:</b> An L-shaped paddock has overall dimensions <b>42 m by 28 m</b> (with a 14 m &times; 10 m corner notch). A <b>3.5 m</b> gate opening is left unfenced. Wire fencing comes in 15 m rolls at &pound;36.00/roll. Find total cost.",
+                "q": "<b>L-Shaped Paddock Fencing:</b><br>" + V.l_shape_svg("42 m", "28 m", "28 m", "18 m", "10 m", "14 m", height_mm=30) + "An L-shaped paddock has overall dimensions <b>42 m by 28 m</b> (with a 14 m &times; 10 m corner notch). A <b>3.5 m</b> gate opening is left unfenced. Wire fencing comes in 15 m rolls at &pound;36.00/roll. Find total cost.",
                 "marks": 4,
-                "weight": 1.0,
+                "weight": 1.35,
                 "ans": "P = 2(42 + 28) - 3.5 = 136.5 m. 136.5 ÷ 15 = 9.1 -> 10 rolls × £36.00 = £360.00.",
             },
             {
@@ -847,7 +847,7 @@ _WS_SPECS: dict[int, dict] = {
                 "q": "<b>Bicycle Wheel Revolutions:</b> A bicycle wheel has a radius of <b>32 cm</b> (&pi; = 3.14). How many complete revolutions does the wheel make when ridden for <b>1 km</b>?",
                 "marks": 4,
                 "weight": 1.0,
-                "ans": "C = 2 × 3.14 × 32 = 200.96 cm = 2.0096 m. 1,000 ÷ 2.0096 = 497.6 -> 498 complete revolutions.",
+                "ans": "C = 2 × 3.14 × 32 = 200.96 cm = 2.0096 m. 1,000 ÷ 2.0096 = 497.6 -> 497 complete revolutions.",
             },
             {
                 "q": "<b>Circular Tablecloth Trim:</b> A circular table has diameter <b>1.5 m</b>. A tablecloth needs a 15 cm overhang all the way round, with ribbon sewn around the outer hem (&pi; = 3.142). Ribbon is sold in whole metres at &pound;2.40/m. Find cost.",
@@ -888,9 +888,9 @@ _WS_SPECS: dict[int, dict] = {
                 "ans": "Area = 20.52 m². With 10% = 22.572 m² ÷ 2.2 = 10.26 -> 11 packs (£357.50). Underlay = 20.52 × £4.20 = £86.18. Total = £443.68.",
             },
             {
-                "q": "<b>Gable End Wall Painting:</b> A building gable is a rectangle <b>8.4 m wide by 5.2 m high</b>, topped by a triangle of height <b>2.8 m</b>. A window 1.8 m &times; 1.2 m is not painted. One tin covers 14 m&sup2;. How many tins are needed for <b>2 coats</b>?",
+                "q": "<b>Gable End Wall Painting:</b><br>" + V.gable_wall_svg("8.4 m", "5.2 m", "2.8 m", "1.8 m &times; 1.2 m", height_mm=30) + "A building gable is <b>8.4 m wide by 5.2 m high</b>, topped by a triangle of height <b>2.8 m</b>, with a 1.8 m &times; 1.2 m window. One tin covers 14 m&sup2;. How many tins are needed for <b>2 coats</b>?",
                 "marks": 5,
-                "weight": 1.1,
+                "weight": 1.35,
                 "ans": "Net area = (8.4×5.2) + (0.5×8.4×2.8) - (1.8×1.2) = 43.68 + 11.76 - 2.16 = 53.28 m². 2 coats = 106.56 ÷ 14 = 7.61 -> 8 tins.",
             },
             {
@@ -1158,52 +1158,52 @@ _WS_SPECS: dict[int, dict] = {
         ],
     },
     23: {
-        "title": "Worksheet 23: Bearings & Ship Course",
+        "title": "Worksheet 23: Scale Diagrams & Map Scales",
         "tone": "purple",
-        "strip_title": "Three-Figure Bearings &amp; Return Bearings &bull; Key Rules",
-        "strip_badge": "NORTH &bull; CLOCKWISE &bull; 3 DIGITS",
+        "strip_title": "Creating Scale Diagrams &amp; Reading Maps &bull; Key Rules",
+        "strip_badge": "DRAWING TO SCALE",
         "pills": [
-            ("3 Golden Rules", "1. From North &bull; 2. Clockwise &bull; 3. 3 digits (e.g. 045&deg;)", "sky"),
-            ("Compass", "N = 000&deg; &bull; E = 090&deg; &bull; S = 180&deg; &bull; W = 270&deg;", "emerald"),
-            ("Back Bearing", "If &lt; 180&deg; add 180&deg; &bull; If &ge; 180&deg; subtract 180&deg;", "amber"),
-            ("Turnings", "Clockwise = + angle &bull; Anti-clockwise = &minus; angle", "purple"),
+            ("Real &rarr; Plan", "Change real metres to cm (&times; 100), then divide by scale.", "sky"),
+            ("Plan &rarr; Real", "Multiply drawing cm by scale, then divide by 100 for m.", "emerald"),
+            ("Grid Key", "Check what 1 square stands for (e.g. 1 sq = 0.5 m or 1 m).", "amber"),
+            ("Label Plan", "Always label sides and write the scale on your drawing.", "purple"),
         ],
         "drills": [
-            ("Write North-East as a 3-figure bearing:", "045°"),
-            ("Write South-West as a 3-figure bearing:", "225°"),
-            ("Write Due West as a 3-figure bearing:", "270°"),
-            ("Write 35&deg; East of North as a 3-figure bearing:", "035°"),
-            ("Find the back bearing of 078&deg;:", "258°"),
-            ("Find the back bearing of 312&deg;:", "132°"),
-            ("Find the back bearing of 180&deg;:", "000°"),
-            ("Facing 040&deg;, turn 90&deg; clockwise &rarr; new bearing:", "130°"),
-            ("Facing 025&deg;, turn 70&deg; anti-clockwise &rarr; new bearing:", "315°"),
-            ("Write 20&deg; West of South as a 3-figure bearing:", "200°"),
+            ("Scale 1 : 50 &rarr; real 4 m on drawing (cm):", "8 cm"),
+            ("Scale 1 : 100 &rarr; real 6.5 m on drawing (cm):", "6.5 cm"),
+            ("Scale 1 : 200 &rarr; real 18 m on drawing (cm):", "9 cm"),
+            ("Scale 1 : 250 &rarr; real 15 m on drawing (cm):", "6 cm"),
+            ("1 square = 0.5 m &rarr; squares needed for 4.5 m:", "9 squares"),
+            ("1 square = 2 m &rarr; squares needed for 14 m:", "7 squares"),
+            ("Scale 1 : 25,000 &rarr; 12 cm on map in km:", "3 km"),
+            ("Scale 1 : 50,000 &rarr; 9 km real distance on map (cm):", "18 cm"),
+            ("Scale 1 : 20 &rarr; 1.4 m table on drawing (cm):", "7 cm"),
+            ("Scale 1 : 500 &rarr; 4 cm &times; 3 cm plan = real area:", "300 m²"),
         ],
         "exam_qs": [
             {
-                "q": "<b>Coastguard Rescue Course:</b> A coastguard cutter sails <b>24 miles</b> from Port P to Vessel V on a bearing of <b>078&deg;</b>, then sails <b>18 miles</b> from V to Harbour H on a bearing of <b>168&deg;</b>. State the direct return bearing from V to P, and find total sailing time at 15 mph.",
+                "q": "<b>Community Room Scale Plan:</b> A rectangular room measures <b>8 m long by 5 m wide</b>, with a <b>2 m &times; 1 m</b> storage cupboard in one corner. Work out the drawing dimensions on a <b>1 : 100</b> scale plan, and state how many 1 cm squares wide and long to draw on a 1 cm grid.",
                 "marks": 4,
                 "weight": 1.0,
-                "ans": "Return V to P = 078° + 180° = 258°. Total = 42 miles ÷ 15 mph = 2.8 hrs = 2 hrs 48 mins.",
+                "ans": "1:100 means 1 cm = 1 m. Room = 8 cm × 5 cm (8 × 5 squares); Cupboard = 2 cm × 1 cm (2 × 1 squares).",
             },
             {
-                "q": "<b>Drone Survey Alignment:</b> A survey drone flies from Base B to Mast M (4.2 km) on a bearing of <b>115&deg;</b>. State the return bearing from M to B. Later it flies 2.8 km from B on bearing <b>295&deg;</b>. Explain why M, B, and the third point lie in a straight line.",
+                "q": "<b>Garden Shed Placement Check:</b> A garden measures <b>12 m by 8 m</b> on a <b>1 : 200</b> scale drawing. A shed measuring <b>3 m by 2 m</b> needs a 1 m clearance gap from all fences. Find the plan size of the garden and the shed in cm, and check if there is enough room.",
                 "marks": 4,
                 "weight": 1.0,
-                "ans": "M to B = 115° + 180° = 295°. They lie in a straight line because 295° - 115° = 180° (exact opposite directions).",
+                "ans": "Garden = 6 cm × 4 cm; Shed = 1.5 cm × 1 cm; Clearance = 0.5 cm all round. Total needed = 5 m × 4 m <= 12 m × 8 m (Yes).",
             },
             {
-                "q": "<b>Hillwalking Waypoints:</b> A hiker walks <b>5.4 km</b> from A to B on bearing <b>062&deg;</b> at 4.5 km/h, then walks directly back from B to A at 3.6 km/h. State the return bearing from B to A and find the total walking time in hours and minutes.",
+                "q": "<b>Delivery Depot Scale Map:</b> On a local map with scale <b>1 : 25,000</b>, a courier travels <b>14.4 cm</b> from Depot A to Customer B, then <b>9.6 cm</b> to Depot C. Calculate the total real distance in kilometres and the travel time at 40 km/h.",
                 "marks": 4,
                 "weight": 1.0,
-                "ans": "Bearing B to A = 062° + 180° = 242°. Time = (5.4÷4.5) + (5.4÷3.6) = 1.2 + 1.5 = 2.7 hrs = 2 hrs 42 mins.",
+                "ans": "Total map = 24 cm × 25,000 = 600,000 cm = 6 km. Time = 6 ÷ 40 = 0.15 hr = 9 minutes.",
             },
             {
-                "q": "<b>Harbour Approach Turns:</b> A ferry steers on bearing <b>035&deg;</b>, turns 90&deg; clockwise onto course X, and then turns 45&deg; anti-clockwise onto course Y. Find bearings X and Y, plus the back bearing of course Y.",
+                "q": "<b>Kitchen Worktop Drawing:</b> An L-shaped kitchen worktop has outer edges <b>3.6 m</b> and <b>2.4 m</b>, and depth <b>0.6 m</b>. Work out all four measurements in cm on a <b>1 : 20</b> scale drawing.",
                 "marks": 3,
                 "weight": 0.9,
-                "ans": "X = 035° + 90° = 125°. Y = 125° - 45° = 080°. Back bearing of Y = 080° + 180° = 260°.",
+                "ans": "360 ÷ 20 = 18 cm; 240 ÷ 20 = 12 cm; 60 ÷ 20 = 3 cm.",
             },
         ],
     },
@@ -1227,7 +1227,7 @@ _WS_SPECS: dict[int, dict] = {
             ("Mass: volume 250 cm&sup3;, density 1.8 g/cm&sup3;:", "450 g"),
             ("Volume: mass 960 g, density 0.8 g/cm&sup3;:", "1,200 cm³"),
             ("Convert 72 km/h into metres per second (m/s):", "20 m/s"),
-            ("Pressure = Force &divide; Area: 450 N on 15 cm&sup2;:", "30 N/cm²"),
+            ("35 hrs at &pound;14.00/hr + 4 hrs overtime at 1.5&times;:", "£574.00"),
             ("Avg speed: 60 mi in 1 hr + 30 mi in 0.5 hr:", "60 mph"),
         ],
         "exam_qs": [
@@ -1260,13 +1260,13 @@ _WS_SPECS: dict[int, dict] = {
     25: {
         "title": "Worksheet 25: Two-Way Tables & Transport",
         "tone": "emerald",
-        "strip_title": "Two-Way Frequency Tables &amp; Conditional Probability &bull; Key Rules",
+        "strip_title": "Two-Way Frequency Tables &amp; Probability &bull; Key Rules",
         "strip_badge": "CHECK ROW &amp; COL SUMS",
         "pills": [
             ("Row/Col Sums", "Fill rows or columns that have only 1 missing cell first.", "sky"),
             ("Grand Total", "Bottom-right = Sum of all row totals = Sum of col totals.", "emerald"),
-            ("Subgroup Prob.", "&ldquo;Of the Males...&rdquo; uses Male Total as denominator!", "amber"),
-            ("Overall Prob.", "&ldquo;Of all staff...&rdquo; uses the Grand Total.", "purple"),
+            ("Specific Group", "&ldquo;Of the Males...&rdquo; uses Male Total as bottom number.", "amber"),
+            ("Whole Group", "&ldquo;Of all staff...&rdquo; uses the Grand Total.", "purple"),
         ],
         "drills": [
             ("50 staff surveyed; 28 are Female. How many Male?", "22"),
@@ -1332,9 +1332,9 @@ _WS_SPECS: dict[int, dict] = {
                 "ans": "Total = 450 + 540 = 990. Store B share = (540/990)×100 = 54.5%. Growth Q1->Q3: A = +50%, B = +200% (Store B grew faster).",
             },
             {
-                "q": "<b>Online vs In-Store Revenue:</b> A dual bar chart records orders:<br>" + V.bar_chart_svg("Orders by Branch &amp; Channel", "Orders", [("North On", 80, "#0284c7"), ("North Shop", 60, "#10b981"), ("South On", 120, "#0284c7"), ("South Shop", 40, "#10b981")], max_y=140, step_y=20, height_mm=33) + "Online orders average &pound;45 and In-Store orders &pound;60. Find combined revenue and which branch has the higher % of Online orders.",
+                "q": "<b>Online vs In-Store Revenue:</b> A dual bar chart records orders:<br>" + V.bar_chart_svg("Orders by Branch &amp; Channel", "Orders", [("North Online", 80, "#0284c7"), ("North Shop", 60, "#10b981"), ("South Online", 120, "#0284c7"), ("South Shop", 40, "#10b981")], max_y=140, step_y=20, height_mm=36, show_values=False, legend=[("Online Order", "#0284c7"), ("In-Store Shop", "#10b981")]) + "Read the bar heights from the axis. Online orders average &pound;45 and In-Store orders &pound;60. Find combined revenue and which branch has the higher % of Online orders.",
                 "marks": 4,
-                "weight": 1.35,
+                "weight": 1.4,
                 "ans": "Online = 200 × £45 = £9,000; In-Store = 100 × £60 = £6,000; Total = £15,000. North Online = 80/140 = 57.1%; South Online = 120/160 = 75% (South higher).",
             },
             {
@@ -1370,9 +1370,9 @@ _WS_SPECS: dict[int, dict] = {
         ],
         "exam_qs": [
             {
-                "q": "<b>Cold-Store Temperature Log:</b> A distribution hub logs chilled bay temperatures: <b>08:00 (&minus;18.6&deg;C), 10:00 (&minus;18.2&deg;C), 12:00 (&minus;17.4&deg;C), 14:00 (&minus;17.8&deg;C)</b>. Estimate the temperature at 09:00, calculate the temperature range across the log, and state whether it breached the &minus;17.0&deg;C safety threshold.",
+                "q": "<b>Cold-Store Temperature Log:</b><br>" + V.line_graph_svg("Chilled Bay Temperature Log", "Temp (°C)", ["08:00", "10:00", "12:00", "14:00"], [-18.6, -18.2, -17.4, -17.8], y_min=-19.0, y_max=-17.0, y_step=0.5, height_mm=34) + "Use the line graph to estimate the temperature at 09:00, find the temperature range, and check whether it breached the &minus;17.0&deg;C safety threshold.",
                 "marks": 4,
-                "weight": 1.0,
+                "weight": 1.35,
                 "ans": "09:00 = -18.4°C. Range = -17.4 - (-18.6) = 1.2°C. No breach (all readings stayed colder than -17.0°C).",
             },
             {
@@ -1420,9 +1420,9 @@ _WS_SPECS: dict[int, dict] = {
                 "ans": "Angles: Car 180°, Bus 100°, Train 60°, Cycle 20° (sum 360°). New total = 120; Cycle = 20/120 = 16.7% (16 2/3%); Angle = 60°.",
             },
             {
-                "q": "<b>Local Election Pie Chart:</b> A pie chart shows <b>1,200</b> total votes: Green = 54&deg;, Blue = 126&deg;, Red = 117&deg;, Independent = remaining angle. Calculate the number of votes for each candidate and state the winning margin.",
+                "q": "<b>Local Election Pie Chart:</b><br>" + V.pie_chart_svg([("Blue 126°", 126, "#0284c7"), ("Red 117°", 117, "#dc2626"), ("Ind (?°)", 63, "#94a3b8"), ("Green 54°", 54, "#16a34a")], size_mm=34) + "A pie chart shows <b>1,200</b> total votes: Green = 54&deg;, Blue = 126&deg;, Red = 117&deg;, Independent = remaining angle. Calculate the votes for each candidate and state the winning margin.",
                 "marks": 4,
-                "weight": 1.0,
+                "weight": 1.35,
                 "ans": "Ind = 360 - 297 = 63°. Votes: Green 180, Blue 420, Red 390, Ind 210. Blue wins by 420 - 390 = 30 votes.",
             },
             {
@@ -1495,7 +1495,7 @@ _WS_SPECS: dict[int, dict] = {
         "strip_title": "Grouped Frequency Tables &amp; Estimated Mean &bull; Key Rules",
         "strip_badge": "SUM(fx) &divide; SUM(f)",
         "pills": [
-            ("Midpoint (x)", "(Lower Bound + Upper Bound) &divide; 2", "sky"),
+            ("Midpoint (x)", "(Smallest + Largest) &divide; 2", "sky"),
             ("fx Column", "Multiply Frequency &times; Midpoint for every row.", "emerald"),
             ("Est. Mean", "Divide Sum(fx) by Total Frequency (NOT row count!).", "amber"),
             ("Why Estimate?", "Exact individual raw values inside intervals are unknown.", "purple"),
@@ -1526,7 +1526,7 @@ _WS_SPECS: dict[int, dict] = {
                 "ans": "Midpoints: 7.5, 22.5, 37.5, 52.5. fx = 60 + 495 + 525 + 315 = 1,395 ÷ 50 = 27.9 mins (Meets <= 28m target). >=30 mins = 20/50 = 40%.",
             },
             {
-                "q": "<b>Upper-Bound Maximum Mean Check:</b> A grouped frequency table records 20 waiting times: <b>0&ndash;10 mins (6), 10&ndash;20 mins (10), 20&ndash;30 mins (4)</b>. Calculate (a) the estimated mean using midpoints, and (b) the maximum possible mean if every value were at the upper boundary.",
+                "q": "<b>Maximum Possible Mean Check:</b> A grouped frequency table records 20 waiting times: <b>0&ndash;10 mins (6), 10&ndash;20 mins (10), 20&ndash;30 mins (4)</b>. Calculate (a) the estimated mean using midpoints, and (b) the highest possible mean if every value were at the top end of its group.",
                 "marks": 4,
                 "weight": 1.0,
                 "ans": "(a) Midpoints: (6×5 + 10×15 + 4×25) ÷ 20 = 280 ÷ 20 = 14.0 mins. (b) Upper: (6×10 + 10×20 + 4×30) ÷ 20 = 380 ÷ 20 = 19.0 mins.",
@@ -1583,10 +1583,10 @@ _WS_SPECS: dict[int, dict] = {
         "strip_title": "Scatter Graphs, Correlation &amp; Line of Best Fit &bull; Key Rules",
         "strip_badge": "TREND &amp; PREDICTION",
         "pills": [
-            ("Positive", "Both variables increase together (sloping up-right).", "sky"),
+            ("Positive", "Both numbers increase together (sloping up-right).", "sky"),
             ("Negative", "One increases as the other falls (sloping down-right).", "emerald"),
             ("Line of Best Fit", "Straight line balancing points above &amp; below.", "amber"),
-            ("Extrapolation", "Predicting outside plotted range is unreliable.", "purple"),
+            ("Trend Limits", "Predicting far outside the plotted data is unreliable.", "purple"),
         ],
         "drills": [
             ("Correlation: revision hours vs exam score?", "Positive"),
@@ -1598,19 +1598,19 @@ _WS_SPECS: dict[int, dict] = {
             ("Correlation: outdoor temp vs winter heating bill?", "Negative"),
             ("Correlation: ice cream sales vs sunglasses sold?", "Positive"),
             ("A point far outside the main trend is called an:", "Outlier"),
-            ("Predicting beyond the data range is unreliable (True/False)?", "True"),
+            ("Predicting far beyond the data range is unreliable (True/False)?", "True"),
         ],
         "exam_qs": [
             {
                 "q": "<b>Cold Drinks Sales Forecast:</b> A café plots daily temperature (&deg;C) against cold drinks sold. Its line of best fit passes through <b>(15&deg;C, 60 drinks)</b> and <b>(25&deg;C, 100 drinks)</b>. Predict drinks sold at 20&deg;C and 22.5&deg;C, estimate takings at 22.5&deg;C (&pound;1.80/drink), and explain why predicting for 45&deg;C is unreliable.",
                 "marks": 4,
                 "weight": 1.0,
-                "ans": "At 20°C: 80 drinks. At 22.5°C: 90 drinks × £1.80 = £162.00. 45°C is unreliable because it extrapolates far outside the observed data range.",
+                "ans": "At 20°C: 80 drinks. At 22.5°C: 90 drinks × £1.80 = £162.00. 45°C is unreliable because it goes far outside the observed data range.",
             },
             {
-                "q": "<b>Used Van Valuation Trend:</b> A dealer records age (years) vs resale value (&pound;k): <b>(1, 20), (2, 17), (3, 15), (4, 12), (5, 10), (6, 7)</b>. State the type of correlation, estimate the value of a 3.5-year-old van, and identify whether a 2-year-old van priced at &pound;9k is an outlier.",
+                "q": "<b>Used Van Valuation Trend:</b><br>" + V.scatter_grid_svg("Used Van Resale Value vs Age", "Age (years)", "Value (£k)", [(1, 20), (2, 17), (3, 15), (4, 12), (5, 10), (6, 7), (2, 9)], x_max=7, y_max=25, x_step=1, y_step=5, height_mm=34) + "Draw a line of best fit through the main points, state the correlation, estimate a 3.5-year-old van's value, and circle the outlier at (2, 9).",
                 "marks": 4,
-                "weight": 1.0,
+                "weight": 1.4,
                 "ans": "Negative correlation. At 3.5 years: ~£13.5k (midpoint of 15 and 12). Yes, (2, 9) is an outlier well below the £17k trend.",
             },
             {
@@ -1672,9 +1672,9 @@ _WS_SPECS: dict[int, dict] = {
         ],
     },
     34: {
-        "title": "Worksheet 34: Combined Probability & Weather",
+        "title": "Worksheet 34: Combined Probability & Trees",
         "tone": "purple",
-        "strip_title": "Probability Tree Diagrams &amp; Combined Events &bull; Key Rules",
+        "strip_title": "Probability Tree Diagrams &amp; Independent Events &bull; Key Rules",
         "strip_badge": "AND = &times; &bull; OR = +",
         "pills": [
             ("Fork Check", "Every pair of branches from one node sums to 1.0.", "sky"),
@@ -1683,35 +1683,35 @@ _WS_SPECS: dict[int, dict] = {
             ("At Least One", "Shortcut: P(at least 1) = 1 &minus; P(none).", "purple"),
         ],
         "drills": [
-            ("P(Pass 1st)=0.8, P(Pass 2nd|Pass)=0.7 &rarr; P(Pass both):", "0.56"),
+            ("Independent: P(Pass 1st)=0.8, P(Pass 2nd)=0.7 &rarr; P(Both pass):", "0.56"),
             ("From drill 1: P(Fail 1st test):", "0.2"),
-            ("P(Fail 1st)=0.2, P(Pass 2nd|Fail)=0.4 &rarr; P(Fail then Pass):", "0.08"),
-            ("From drills 1 &amp; 3: Overall P(Pass 2nd test):", "0.64"),
-            ("P(Rain)=0.3, P(Late|Rain)=0.6 &rarr; P(Rain and Late):", "0.18"),
-            ("P(Dry)=0.7, P(Late|Dry)=0.1 &rarr; P(Dry and Late):", "0.07"),
-            ("From drills 5 &amp; 6: Total probability P(Late):", "0.25"),
-            ("From drill 7: Probability P(On Time):", "0.75"),
-            ("Bag: 3 red, 7 blue (with replacement) &rarr; P(Both red):", "9/100 (0.09)"),
-            ("Same bag (with replacement) &rarr; P(Different colours):", "21/50 (0.42)"),
+            ("Independent: P(Fail 1st)=0.2, P(Pass 2nd)=0.7 &rarr; P(Fail, Pass):", "0.14"),
+            ("From drills 1 &amp; 3: P(Pass at least one test):", "0.94"),
+            ("Independent: P(Rain Sat)=0.3, P(Rain Sun)=0.4 &rarr; P(Both dry):", "0.42"),
+            ("From drill 5: P(Rain both days):", "0.12"),
+            ("From drill 5: P(Rain on at least one day):", "0.58"),
+            ("Two independent machines: P(A fails)=0.1, P(B fails)=0.2 &rarr; P(Both fail):", "0.02"),
+            ("Bag: 3 red, 7 blue (put back) &rarr; P(Both red):", "9/100 (0.09)"),
+            ("Same bag (put back) &rarr; P(Different colours):", "21/50 (0.42)"),
         ],
         "exam_qs": [
             {
-                "q": "<b>Weather &amp; Commute Tree Diagram:</b><br>" + V.prob_tree_svg("Weather", "Arrival", ("Rain", "0.3"), ("Dry", "0.7"), ("Late", "0.6"), ("On Time", "0.4"), ("Late", "0.1"), ("On Time", "0.9"), [("R, L", "_____", "#dc2626"), ("R, OT", "_____", "#0284c7"), ("D, L", "_____", "#d97706"), ("D, OT", "_____", "#15803d")], height_mm=36) + "Calculate: (a) total P(Late), (b) P(Rain and On Time), and (c) over 200 working days, how many days is the commuter expected to arrive on time?",
+                "q": "<b>Weekend Weather Tree Diagram:</b><br>" + V.prob_tree_svg("Saturday", "Sunday", ("Rain", "0.3"), ("Dry", "0.7"), ("Rain", "0.4"), ("Dry", "0.6"), ("Rain", "0.4"), ("Dry", "0.6"), [("R, R", "_____", "#dc2626"), ("R, D", "_____", "#0284c7"), ("D, R", "_____", "#d97706"), ("D, D", "_____", "#15803d")], height_mm=36) + "Rain on Saturday (0.3) and Sunday (0.4) are independent. Find: (a) P(Rain both days), (b) P(Rain on exactly one day), and (c) over 50 weekends, how many are expected to stay dry all weekend?",
                 "marks": 5,
                 "weight": 1.45,
-                "ans": "(a) P(Late) = 0.18 + 0.07 = 0.25. (b) P(Rain, On Time) = 0.3 × 0.4 = 0.12. (c) 200 × 0.75 = 150 days.",
+                "ans": "(a) 0.3 × 0.4 = 0.12. (b) (0.3×0.6) + (0.7×0.4) = 0.18 + 0.28 = 0.46. (c) 50 × (0.7×0.6) = 50 × 0.42 = 21 weekends.",
             },
             {
-                "q": "<b>Two-Stage Driving Test:</b> The probability a learner passes Theory is <b>0.85</b>. Only those who pass Theory take the Practical test, where pass probability is <b>0.60</b>. Find the probability a learner: (a) passes both tests, and (b) passes Theory but fails Practical.",
+                "q": "<b>Two Independent Driving Tests:</b> A candidate sits a Theory test (pass probability <b>0.85</b>) and independently a Hazard test (pass probability <b>0.60</b>). Find the probability the learner: (a) passes both tests, and (b) passes Theory but fails Hazard.",
                 "marks": 4,
                 "weight": 1.0,
-                "ans": "(a) P(Pass both) = 0.85 × 0.60 = 0.51. (b) P(Pass Theory, Fail Practical) = 0.85 × 0.40 = 0.34.",
+                "ans": "(a) P(Pass both) = 0.85 × 0.60 = 0.51. (b) P(Pass Theory, Fail Hazard) = 0.85 × 0.40 = 0.34.",
             },
             {
-                "q": "<b>Cable Inspection Without Replacement:</b> A crate contains <b>4 faulty</b> and <b>16 good</b> cables (20 total). Two cables are selected at random <i>without replacement</i>. Calculate as fractions: (a) P(Both good), and (b) P(At least one cable is faulty).",
+                "q": "<b>Cable Inspection (Put Back After Test):</b> A crate has <b>4 faulty</b> and <b>16 good</b> cables (20 total). Two cables are tested one after the other, putting the first cable back before picking the second. Find as fractions: (a) P(Both good), and (b) P(At least one cable is faulty).",
                 "marks": 4,
                 "weight": 1.0,
-                "ans": "(a) P(Both good) = (16/20) × (15/19) = 12/19. (b) P(At least 1 faulty) = 1 - 12/19 = 7/19.",
+                "ans": "(a) P(Both good) = (16/20) × (16/20) = 4/5 × 4/5 = 16/25. (b) P(At least 1 faulty) = 1 - 16/25 = 9/25.",
             },
         ],
     },
@@ -1745,9 +1745,9 @@ _WS_SPECS: dict[int, dict] = {
                 "ans": "48 + (35 × 2.5) + 74 = 48 + 87.50 + 74 = £209.50.",
             },
             {
-                "q": "<b>Braking Distance Formula:</b> A safety manual uses <b>d = 0.04v&sup2; + 0.3v</b> (in metres), where <b>v</b> is speed in mph. Calculate the stopping distance when <b>v = 40 mph</b>.",
+                "q": "<b>Garden Fence Cost Formula:</b> A fencer uses <b>Cost (&pound;) = 18n + 3.5n&sup2;</b> for a tricky slope, or <b>C = 28m + 65</b> for a straight fence of <b>m</b> metres. Work out the cost of a <b>15-metre</b> straight fence, and work out <b>18n + 3.5n&sup2;</b> when <b>n = 4</b>.",
                 "marks": 3, "weight": 1.0,
-                "ans": "0.04 × (40²) + 0.3 × 40 = 0.04 × 1,600 + 12 = 64 + 12 = 76 metres.",
+                "ans": "Straight: 28×15 + 65 = 420 + 65 = £485.00. Slope: 18(4) + 3.5(16) = 72 + 56 = £128.00.",
             },
             {
                 "q": "<b>Staff Bonus Formula:</b> Monthly bonus is <b>B = 0.05(S &minus; 8,000) + 120</b>. Calculate the bonus for an employee with sales <b>S = &pound;14,500</b>.",
@@ -1768,10 +1768,10 @@ _WS_SPECS: dict[int, dict] = {
             ("On an Axis", "(0, y) sits on y-axis; (x, 0) sits on x-axis.", "purple"),
         ],
         "drills": [
-            ("Quadrant of (4, 5)?", "Quadrant I"),
-            ("Quadrant of (&minus;3, 2)?", "Quadrant II"),
-            ("Quadrant of (&minus;4, &minus;1)?", "Quadrant III"),
-            ("Quadrant of (6, &minus;2)?", "Quadrant IV"),
+            ("Position from (0, 0) of (4, 5):", "4 right, 5 up"),
+            ("Position from (0, 0) of (&minus;3, 2):", "3 left, 2 up"),
+            ("Position from (0, 0) of (&minus;4, &minus;1):", "4 left, 1 down"),
+            ("Position from (0, 0) of (6, &minus;2):", "6 right, 2 down"),
             ("Midpoint of (2, 4) and (8, 10)", "(5, 7)"),
             ("Midpoint of (&minus;4, 2) and (4, 6)", "(0, 4)"),
             ("Midpoint of (&minus;6, &minus;2) and (2, 4)", "(-2, 1)"),
@@ -1800,8 +1800,8 @@ _WS_SPECS: dict[int, dict] = {
     37: {
         "title": "Worksheet 37: Plans, Elevations & 3D Nets",
         "tone": "purple",
-        "strip_title": "Orthographic Projections &amp; 3D Nets &bull; Key Rules",
-        "strip_badge": "SHAPE",
+        "strip_title": "Plans, Elevations &amp; 3D Nets &bull; Key Rules",
+        "strip_badge": "SHAPES",
         "pills": [
             ("Plan View", "Looking straight down from above (bird's-eye).", "emerald"),
             ("Front Elevation", "View looking straight at the front face.", "sky"),
@@ -1827,8 +1827,8 @@ _WS_SPECS: dict[int, dict] = {
                 "ans": "6 faces; Area = 2(40×25 + 40×15 + 25×15) = 2(1,000 + 600 + 375) = 3,950 cm².",
             },
             {
-                "q": "<b>Stepped Pallet Stack:</b> Six 1 m cubes are arranged in a 3 m wide &times; 1 m deep base row, with two extra cubes stacked on the left column (height 3 m) and one extra cube in the middle (height 2 m). State the height and width of the <b>Front Elevation</b> and <b>Plan</b>.",
-                "marks": 3, "weight": 1.0,
+                "q": "<b>Stepped Pallet Stack:</b><br>" + V.elevation_cubes_svg(height_mm=34) + "Six 1 m cubes are arranged 3 m wide &times; 1 m deep (3 m tall on the left, 2 m middle, 1 m right). Shade the <b>Front Elevation</b> and <b>Plan</b> on the grids above and state their dimensions.",
+                "marks": 3, "weight": 1.35,
                 "ans": "Front Elevation: 3 m wide stepped columns (3 m, 2 m, 1 m tall). Plan: 3 m × 1 m row of 3 squares.",
             },
             {
@@ -1839,43 +1839,43 @@ _WS_SPECS: dict[int, dict] = {
         ],
     },
     38: {
-        "title": "Worksheet 38: Angles in 2D Shapes & Parallel Lines",
+        "title": "Worksheet 38: Angles in 2D & 3D Shapes",
         "tone": "amber",
-        "strip_title": "2D Angle Theorems &amp; F/Z/C Parallel Lines &bull; Key Rules",
-        "strip_badge": "SHAPE",
+        "strip_title": "Angles on Lines, Points &amp; Shapes &bull; Key Rules",
+        "strip_badge": "SHAPES",
         "pills": [
             ("Line &amp; Point", "Straight line = 180&deg;; full turn = 360&deg;.", "sky"),
-            ("Triangle / Quad", "Triangle = 180&deg;; Quadrilateral = 360&deg;.", "emerald"),
-            ("Parallel F &amp; Z", "Corresponding (F) &amp; Alternate (Z) are EQUAL.", "purple"),
-            ("Parallel C", "Co-interior (C) angles add up to 180&deg;.", "crimson"),
+            ("Triangles", "All 3 angles in any triangle add up to 180&deg;.", "emerald"),
+            ("4-Sided Shapes", "All 4 corners in any 4-sided shape add up to 360&deg;.", "purple"),
+            ("Right Angles", "A square corner (right angle) is always 90&deg;.", "crimson"),
         ],
         "drills": [
-            ("Missing angle on straight line with 115&deg;", "65°"),
-            ("Missing angle around a point: 120&deg;, 95&deg;, 85&deg;, x", "60°"),
-            ("Third angle in triangle: 48&deg; and 67&deg;", "65°"),
-            ("Base angle of isosceles triangle with apex 40&deg;", "70°"),
-            ("Fourth angle in quadrilateral: 90&deg;, 90&deg;, 115&deg;, x", "65°"),
-            ("Corresponding (F) angle to 72&deg;", "72°"),
-            ("Alternate (Z) angle to 108&deg;", "108°"),
-            ("Co-interior (C) partner to 64&deg;", "116°"),
-            ("Exterior angle of a regular pentagon (5 sides)", "72°"),
-            ("Interior angle of a regular pentagon", "108°"),
+            ("Missing angle on straight line with 115&deg;:", "65°"),
+            ("Missing angle around a point: 120&deg;, 95&deg;, 85&deg;, x:", "60°"),
+            ("Third angle in triangle: 48&deg; and 67&deg;:", "65°"),
+            ("Base angle of isosceles triangle with apex 40&deg;:", "70°"),
+            ("Fourth angle in 4-sided shape: 90&deg;, 90&deg;, 115&deg;, x:", "65°"),
+            ("Three right angles around a point + x:", "90°"),
+            ("Two equal angles on a straight line with 76&deg;:", "52°"),
+            ("Isosceles triangle with two equal 62&deg; base angles &rarr; top:", "56°"),
+            ("4-sided patio with angles 85&deg;, 95&deg;, 110&deg; &rarr; 4th:", "70°"),
+            ("Full turn split into 6 equal angles &rarr; each angle:", "60°"),
         ],
         "exam_qs": [
             {
                 "q": "<b>Roof Truss Calculation:</b> A triangular roof truss has one base angle of <b>38&deg;</b> and a right angle (<b>90&deg;</b>) at the ridge. Calculate the third angle and state the rule used.",
                 "marks": 3, "weight": 1.0,
-                "ans": "180° - (90° + 38°) = 52° (Angles in a triangle sum to 180°).",
+                "ans": "180° - (90° + 38°) = 52° (Angles in a triangle add up to 180°).",
             },
             {
-                "q": "<b>Parallel Road Markings:</b> Two parallel lane lines are crossed by an angled cycle path. One acute angle at the first lane is <b>58&deg;</b>. Calculate the obtuse co-interior angle at the second lane.",
+                "q": "<b>Corner Patio Layout:</b> A 4-sided paved patio has angles of <b>90&deg;</b>, <b>90&deg;</b>, and <b>118&deg;</b>. Find the fourth corner angle, and find the outside straight-line angle next to the 118&deg; corner.",
                 "marks": 3, "weight": 1.0,
-                "ans": "180° - 58° = 122° (Co-interior / C-angles sum to 180°).",
+                "ans": "Fourth angle = 360° - (90° + 90° + 118°) = 62°. Outside straight-line angle = 180° - 118° = 62°.",
             },
             {
-                "q": "<b>Octagonal Paving Patio:</b> A garden patio is a <b>regular octagon (8 sides)</b>. Calculate each exterior angle and each interior angle.",
+                "q": "<b>Gazebo Paving Point:</b> Four stone slabs meet around a central point. Three of the meeting angles are <b>115&deg;</b>, <b>90&deg;</b>, and <b>82&deg;</b>. Calculate the fourth angle and check your answer.",
                 "marks": 4, "weight": 1.0,
-                "ans": "Exterior = 360° ÷ 8 = 45°; Interior = 180° - 45° = 135°.",
+                "ans": "360° - (115° + 90° + 82°) = 360° - 287° = 73°. Check: 115 + 90 + 82 + 73 = 360°.",
             },
         ],
     },
@@ -1926,10 +1926,23 @@ def build_l2_companion_worksheet_html(
     safe_ctx = _safe_text(context_note).strip() if context_note else ""
     tone = spec.get("tone", "sky")
 
-    # Page 1: Compact 1-row Reminder Strip + 10 Repetitive Fluency Drills (NO Answer: line)
-    p1_kicker = f"Worksheet {resolved_num} of 38 &bull; Level 2 Fluency Practice"
+    CORE_TOPIC_MAP = {
+        1: "Topic 2", 2: "Topic 1", 3: "Topic 3", 4: "Topic 3", 5: "Topic 9",
+        6: "Topic 4", 7: "Topic 5", 8: "Topic 7", 9: "Topic 8", 10: "Topic 6",
+        11: "Topic 10", 12: "Topic 13", 13: "Topic 14", 14: "Topics 6 &amp; 14", 15: "Topic 15",
+        16: "Topic 16", 17: "Topic 17", 18: "Topic 18", 19: "Topic 20", 20: "Topic 21",
+        21: "Topic 14", 22: "Topic 22", 23: "Topic 22", 24: "Topic 14", 25: "Topic 29",
+        26: "Topic 29", 27: "Topic 28", 28: "Topic 30", 29: "Topic 26", 30: "Topic 27",
+        31: "Topic 26", 32: "Topic 28", 33: "Topic 31", 34: "Topic 32", 35: "Topic 12",
+        36: "Topic 23", 37: "Topic 24", 38: "Topic 25",
+    }
+    cg_ref = CORE_TOPIC_MAP.get(resolved_num, "")
+    cg_tag = f" &bull; Core Guide: {cg_ref}" if cg_ref else ""
+
+    # Page 1: Compact 1-row Reminder Strip + 10 Practice Drills (NO Answer: line)
+    p1_kicker = f"Worksheet {resolved_num} of 38 &bull; Level 2 Practice Drills{cg_tag}"
     if safe_ctx:
-        p1_kicker = f"Worksheet {resolved_num} of 38 &bull; {safe_ctx}"
+        p1_kicker = f"Worksheet {resolved_num} of 38 &bull; {safe_ctx}{cg_tag}"
 
     reminder_html = V.quick_reminder_strip(
         spec["strip_title"],
@@ -1938,7 +1951,7 @@ def build_l2_companion_worksheet_html(
     )
     drill_pairs = [(str(i + 1), prompt) for i, (prompt, _) in enumerate(spec["drills"])]
     drill_grid_html = V.fluency_drill_grid(
-        "Part A: Repetitive Fluency Drills (10 Graded Questions)",
+        "Part A: Quick Practice Drills (10 Questions)",
         "10 DRILLS &bull; WORK IN SQUARES",
         drill_pairs,
         cols=2,
@@ -1958,8 +1971,8 @@ def build_l2_companion_worksheet_html(
     ]
     page2_html = (
         K.page_title(
-            f"{clean_t} &bull; Exam-Style Practice",
-            kicker=f"Worksheet {resolved_num} &bull; Part B: Multi-Step Level 2 Application",
+            f"{clean_t} &bull; <span style='white-space:nowrap;'>Exam&#8209;Style Practice</span>",
+            kicker=f"Worksheet {resolved_num} &bull; Part B: Multi-Step Level 2 Practice{cg_tag}",
             badge=f"W{resolved_num}",
         )
         + K.practice_stack(exam_items, start=1, grid=True, fill=True, answer_label=None)

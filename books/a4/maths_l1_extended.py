@@ -30,51 +30,51 @@ from maths_l1_visual import _p1, _p2
 # =============================================================================
 # Custom Level 1 Vector SVGs
 # =============================================================================
-def _scale_reading_svg(height_mm: float = 28) -> str:
+def _scale_reading_svg(height_mm: float = 30) -> str:
     """Graduated dial/bar scale showing unlabelled intermediate divisions."""
     el = [
-        '<rect x="16" y="18" width="388" height="72" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>',
-        '<line x1="36" y1="62" x2="384" y2="62" stroke="#0f172a" stroke-width="2.5"/>',
+        '<rect x="16" y="8" width="388" height="88" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>',
+        '<line x1="36" y1="68" x2="384" y2="68" stroke="#0f172a" stroke-width="2.5"/>',
     ]
     # 0 to 400 in 20 steps of 20 (major every 100)
     for i in range(21):
         x = 36 + i * 17.4
         maj = (i % 5 == 0)
-        y_top = 42 if maj else 50
-        el.append(f'<line x1="{x:.1f}" y1="{y_top}" x2="{x:.1f}" y2="62" stroke="{"#0f172a" if maj else "#64748b"}" stroke-width="{"2.2" if maj else "1.3"}"/>')
+        y_top = 48 if maj else 56
+        el.append(f'<line x1="{x:.1f}" y1="{y_top}" x2="{x:.1f}" y2="68" stroke="{"#0f172a" if maj else "#64748b"}" stroke-width="{"2.2" if maj else "1.3"}"/>')
         if maj:
-            el.append(f'<text x="{x:.1f}" y="80" text-anchor="middle" font-family="Lexend,sans-serif" font-size="10.5" font-weight="800" fill="#0f172a">{i*20}</text>')
+            el.append(f'<text x="{x:.1f}" y="86" text-anchor="middle" font-family="Lexend,sans-serif" font-size="12" font-weight="800" fill="#0f172a">{i*20}</text>')
     # Pointer at 160 (i=8)
     px = 36 + 8 * 17.4
-    el.append(f'<polygon points="{px:.1f},44 {px-5:.1f},32 {px+5:.1f},32" fill="#dc2626"/>')
-    el.append(f'<text x="{px:.1f}" y="27" text-anchor="middle" font-family="Lexend,sans-serif" font-size="10" font-weight="900" fill="#dc2626">160 (5 gaps = 20 per tick)</text>')
-    svg = f'<svg viewBox="0 0 420 100" style="width:100%;height:{height_mm}mm;display:block;" xmlns="http://www.w3.org/2000/svg">{"".join(el)}</svg>'
+    el.append(f'<polygon points="{px:.1f},46 {px-5:.1f},34 {px+5:.1f},34" fill="#dc2626"/>')
+    el.append(f'<text x="{px:.1f}" y="26" text-anchor="middle" font-family="Lexend,sans-serif" font-size="11.2" font-weight="900" fill="#dc2626">160 (5 gaps = 20 per tick)</text>')
+    svg = f'<svg viewBox="0 0 420 102" style="width:100%;height:{height_mm}mm;display:block;" xmlns="http://www.w3.org/2000/svg">{"".join(el)}</svg>'
     return V.svg_wrap(svg)
 
 
-def _lshape_volume_svg(height_mm: float = 28) -> str:
+def _lshape_volume_svg(height_mm: float = 30) -> str:
     """Cuboid volume (5 x 3 x 2) alongside Composite L-Shape area split."""
     el = [
         # Cuboid on left
         '<polygon points="24,48 104,48 104,96 24,96" fill="#bae6fd" stroke="#0284c7" stroke-width="2"/>',
         '<polygon points="24,48 50,28 130,28 104,48" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>',
         '<polygon points="104,48 130,28 130,76 104,96" fill="#7dd3fc" stroke="#0284c7" stroke-width="2"/>',
-        '<text x="64" y="112" text-anchor="middle" font-family="Lexend,sans-serif" font-size="9.5" font-weight="800" fill="#0369a1">Cuboid: 5m &times; 3m &times; 2m = 30 m&sup3;</text>',
+        '<text x="72" y="114" text-anchor="middle" font-family="Lexend,sans-serif" font-size="11" font-weight="800" fill="#0369a1">Cuboid: 5m &times; 3m &times; 2m = 30 m&sup3;</text>',
         # L-shape on right
         '<polygon points="220,24 276,24 276,58 340,58 340,98 220,98" fill="#dcfce7" stroke="#16a34a" stroke-width="2.2"/>',
         '<line x1="276" y1="58" x2="276" y2="98" stroke="#dc2626" stroke-width="2" stroke-dasharray="4,3"/>',
-        '<text x="248" y="64" text-anchor="middle" font-family="Lexend,sans-serif" font-size="10" font-weight="800" fill="#15803d">A</text>',
-        '<text x="308" y="82" text-anchor="middle" font-family="Lexend,sans-serif" font-size="10" font-weight="800" fill="#15803d">B</text>',
-        '<text x="280" y="112" text-anchor="middle" font-family="Lexend,sans-serif" font-size="9.5" font-weight="800" fill="#15803d">Split L-shape into A + B</text>',
+        '<text x="248" y="64" text-anchor="middle" font-family="Lexend,sans-serif" font-size="12" font-weight="800" fill="#15803d">A</text>',
+        '<text x="308" y="82" text-anchor="middle" font-family="Lexend,sans-serif" font-size="12" font-weight="800" fill="#15803d">B</text>',
+        '<text x="280" y="114" text-anchor="middle" font-family="Lexend,sans-serif" font-size="11" font-weight="800" fill="#15803d">Split L-shape into A + B</text>',
     ]
-    svg = f'<svg viewBox="0 0 380 122" style="width:100%;height:{height_mm}mm;display:block;" xmlns="http://www.w3.org/2000/svg">{"".join(el)}</svg>'
+    svg = f'<svg viewBox="0 0 380 124" style="width:100%;height:{height_mm}mm;display:block;" xmlns="http://www.w3.org/2000/svg">{"".join(el)}</svg>'
     return V.svg_wrap(svg)
 
 
-def _l1_nets_elev_svg(height_mm: float = 28) -> str:
-    """Cube net + Triangular Prism / Square Pyramid nets."""
+def _l1_nets_elev_svg(height_mm: float = 30) -> str:
+    """Cube net + Triangular Prism net."""
     el = [
-        '<text x="78" y="16" text-anchor="middle" font-family="Lexend,sans-serif" font-size="9.5" font-weight="800" fill="#0369a1">Cube Net (6 Squares)</text>',
+        '<text x="78" y="16" text-anchor="middle" font-family="Lexend,sans-serif" font-size="11" font-weight="800" fill="#0369a1">Cube Net (6 Squares)</text>',
         '<rect x="64" y="24" width="24" height="24" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.8"/>',
         '<rect x="40" y="48" width="24" height="24" fill="#bae6fd" stroke="#0284c7" stroke-width="1.8"/>',
         '<rect x="64" y="48" width="24" height="24" fill="#7dd3fc" stroke="#0284c7" stroke-width="1.8"/>',
@@ -82,61 +82,58 @@ def _l1_nets_elev_svg(height_mm: float = 28) -> str:
         '<rect x="112" y="48" width="24" height="24" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.8"/>',
         '<rect x="64" y="72" width="24" height="24" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.8"/>',
         # Triangular prism net
-        '<text x="275" y="16" text-anchor="middle" font-family="Lexend,sans-serif" font-size="9.5" font-weight="800" fill="#15803d">Triangular Prism Net</text>',
+        '<text x="275" y="16" text-anchor="middle" font-family="Lexend,sans-serif" font-size="11" font-weight="800" fill="#15803d">Triangular Prism Net</text>',
         '<rect x="215" y="34" width="38" height="44" fill="#dcfce7" stroke="#16a34a" stroke-width="1.8"/>',
         '<rect x="253" y="34" width="38" height="44" fill="#bbf7d0" stroke="#16a34a" stroke-width="1.8"/>',
         '<rect x="291" y="34" width="38" height="44" fill="#dcfce7" stroke="#16a34a" stroke-width="1.8"/>',
         '<polygon points="253,34 291,34 272,18" fill="#fef3c7" stroke="#d97706" stroke-width="1.8"/>',
         '<polygon points="253,78 291,78 272,94" fill="#fef3c7" stroke="#d97706" stroke-width="1.8"/>',
-        '<text x="272" y="101" text-anchor="middle" font-family="Lexend,sans-serif" font-size="8.5" font-weight="800" fill="#15803d">2 Triangles + 3 Rectangles</text>',
-    ]
-    svg = f'<svg viewBox="0 0 380 104" style="width:100%;height:{height_mm}mm;display:block;" xmlns="http://www.w3.org/2000/svg">{"".join(el)}</svg>'
-    return V.svg_wrap(svg)
-
-
-def _map_bearing_svg(height_mm: float = 28) -> str:
-    """Scale map 1 cm : 5 km alongside 8 Compass Directions & Angles."""
-    el = [
-        '<rect x="12" y="10" width="356" height="96" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>',
-        # Scale bar on left
-        '<text x="26" y="30" font-family="Lexend,sans-serif" font-size="10" font-weight="800" fill="#0369a1">Map Scale: 1 cm = 5 km</text>',
-        '<line x1="30" y1="54" x2="150" y2="54" stroke="#0284c7" stroke-width="3"/>',
-        '<circle cx="30" cy="54" r="4" fill="#0f172a"/><circle cx="150" cy="54" r="4" fill="#0f172a"/>',
-        '<text x="90" y="47" text-anchor="middle" font-family="Lexend,sans-serif" font-size="9.5" font-weight="800" fill="#0f172a">4 cm on map</text>',
-        '<text x="90" y="74" text-anchor="middle" font-family="Lexend,sans-serif" font-size="9.5" font-weight="800" fill="#15803d">= 4 &times; 5 = 20 km real</text>',
-        # Compass & Angle on right
-        '<line x1="255" y1="86" x2="255" y2="26" stroke="#0f172a" stroke-width="2"/>',
-        '<line x1="225" y1="56" x2="285" y2="56" stroke="#94a3b8" stroke-width="1.5"/>',
-        '<text x="255" y="21" text-anchor="middle" font-family="Lexend,sans-serif" font-size="9.5" font-weight="900" fill="#0f172a">N</text>',
-        '<text x="294" y="59" text-anchor="start" font-family="Lexend,sans-serif" font-size="9" font-weight="800" fill="#475569">E</text>',
-        '<text x="255" y="98" text-anchor="middle" font-family="Lexend,sans-serif" font-size="9" font-weight="800" fill="#475569">S</text>',
-        '<line x1="255" y1="56" x2="285" y2="86" stroke="#dc2626" stroke-width="2.5"/>',
-        '<path d="M 255 38 A 18 18 0 0 1 271 71" fill="none" stroke="#dc2626" stroke-width="2"/>',
-        '<text x="305" y="42" font-family="Lexend,sans-serif" font-size="9.5" font-weight="800" fill="#dc2626">Turn 135&deg; Clockwise</text>',
-        '<text x="305" y="88" font-family="Lexend,sans-serif" font-size="9" font-weight="700" fill="#15803d">= South-East (SE)</text>',
+        '<text x="272" y="106" text-anchor="middle" font-family="Lexend,sans-serif" font-size="10.5" font-weight="800" fill="#15803d">2 Triangles + 3 Rectangles</text>',
     ]
     svg = f'<svg viewBox="0 0 380 112" style="width:100%;height:{height_mm}mm;display:block;" xmlns="http://www.w3.org/2000/svg">{"".join(el)}</svg>'
     return V.svg_wrap(svg)
 
 
-def _line_pie_svg(height_mm: float = 28) -> str:
+def _map_compass_svg(height_mm: float = 30) -> str:
+    """Scale map 1 cm : 5 km alongside Straight-Line Angles & Protractor Check."""
+    el = [
+        '<rect x="10" y="8" width="360" height="98" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>',
+        # Scale bar on left
+        '<text x="95" y="28" text-anchor="middle" font-family="Lexend,sans-serif" font-size="11.5" font-weight="800" fill="#0369a1">Map Scale: 1 cm = 5 km</text>',
+        '<line x1="28" y1="54" x2="162" y2="54" stroke="#0284c7" stroke-width="3.2"/>',
+        '<circle cx="28" cy="54" r="4" fill="#0f172a"/><circle cx="162" cy="54" r="4" fill="#0f172a"/>',
+        '<text x="95" y="45" text-anchor="middle" font-family="Lexend,sans-serif" font-size="11" font-weight="800" fill="#0f172a">4 cm on map</text>',
+        '<text x="95" y="76" text-anchor="middle" font-family="Lexend,sans-serif" font-size="11" font-weight="800" fill="#15803d">= 4 &times; 5 = 20 km real</text>',
+        # Straight-line angle on right
+        '<line x1="210" y1="78" x2="355" y2="78" stroke="#0f172a" stroke-width="2.5"/>',
+        '<line x1="282" y1="78" x2="318" y2="26" stroke="#dc2626" stroke-width="2.6"/>',
+        '<path d="M 256 78 A 26 26 0 0 1 297 57" fill="none" stroke="#0284c7" stroke-width="2.2"/>',
+        '<text x="256" y="45" text-anchor="middle" font-family="Lexend,sans-serif" font-size="11.5" font-weight="900" fill="#0284c7">124&deg;</text>',
+        '<text x="328" y="65" text-anchor="middle" font-family="Lexend,sans-serif" font-size="11.5" font-weight="900" fill="#dc2626">56&deg;</text>',
+        '<text x="282" y="96" text-anchor="middle" font-family="Lexend,sans-serif" font-size="10.8" font-weight="800" fill="#334155">Straight line = 180&deg;</text>',
+    ]
+    svg = f'<svg viewBox="0 0 380 112" style="width:100%;height:{height_mm}mm;display:block;" xmlns="http://www.w3.org/2000/svg">{"".join(el)}</svg>'
+    return V.svg_wrap(svg)
+
+
+def _line_pie_svg(height_mm: float = 30) -> str:
     """Temperature Line Graph alongside a 4-sector Pie Chart."""
     el = [
         # Line graph on left
-        '<line x1="36" y1="86" x2="176" y2="86" stroke="#0f172a" stroke-width="2"/>',
-        '<line x1="36" y1="86" x2="36" y2="22" stroke="#0f172a" stroke-width="2"/>',
-        '<polyline points="48,72 78,60 108,42 138,34 168,48" fill="none" stroke="#0284c7" stroke-width="2.5"/>',
-        '<circle cx="48" cy="72" r="3.5" fill="#dc2626"/><circle cx="78" cy="60" r="3.5" fill="#dc2626"/>',
-        '<circle cx="108" cy="42" r="3.5" fill="#dc2626"/><circle cx="138" cy="34" r="3.5" fill="#dc2626"/><circle cx="168" cy="48" r="3.5" fill="#dc2626"/>',
-        '<text x="106" y="102" text-anchor="middle" font-family="Lexend,sans-serif" font-size="9.5" font-weight="800" fill="#0369a1">Line Graph (Trend Over Time)</text>',
+        '<line x1="36" y1="84" x2="176" y2="84" stroke="#0f172a" stroke-width="2"/>',
+        '<line x1="36" y1="84" x2="36" y2="20" stroke="#0f172a" stroke-width="2"/>',
+        '<polyline points="48,70 78,58 108,40 138,32 168,46" fill="none" stroke="#0284c7" stroke-width="2.5"/>',
+        '<circle cx="48" cy="70" r="3.5" fill="#dc2626"/><circle cx="78" cy="58" r="3.5" fill="#dc2626"/>',
+        '<circle cx="108" cy="40" r="3.5" fill="#dc2626"/><circle cx="138" cy="32" r="3.5" fill="#dc2626"/><circle cx="168" cy="46" r="3.5" fill="#dc2626"/>',
+        '<text x="106" y="102" text-anchor="middle" font-family="Lexend,sans-serif" font-size="11" font-weight="800" fill="#0369a1">Line Graph (Trend Over Time)</text>',
         # Pie chart on right (Half 50%, Quarter 25%, Quarter 25%)
-        '<circle cx="272" cy="54" r="34" fill="#bae6fd" stroke="#0f172a" stroke-width="2"/>',
-        '<path d="M 272 54 L 272 20 A 34 34 0 0 1 306 54 Z" fill="#86efac" stroke="#0f172a" stroke-width="1.8"/>',
-        '<path d="M 272 54 L 306 54 A 34 34 0 0 1 272 88 Z" fill="#fde68a" stroke="#0f172a" stroke-width="1.8"/>',
-        '<text x="252" y="58" text-anchor="middle" font-family="Lexend,sans-serif" font-size="9" font-weight="800" fill="#0369a1">50%</text>',
-        '<text x="288" y="44" text-anchor="middle" font-family="Lexend,sans-serif" font-size="8.5" font-weight="800" fill="#15803d">25%</text>',
-        '<text x="288" y="70" text-anchor="middle" font-family="Lexend,sans-serif" font-size="8.5" font-weight="800" fill="#b45309">25%</text>',
-        '<text x="272" y="102" text-anchor="middle" font-family="Lexend,sans-serif" font-size="9.5" font-weight="800" fill="#15803d">Pie Chart (360&deg; Total)</text>',
+        '<circle cx="272" cy="52" r="34" fill="#bae6fd" stroke="#0f172a" stroke-width="2"/>',
+        '<path d="M 272 52 L 272 18 A 34 34 0 0 1 306 52 Z" fill="#86efac" stroke="#0f172a" stroke-width="1.8"/>',
+        '<path d="M 272 52 L 306 52 A 34 34 0 0 1 272 86 Z" fill="#fde68a" stroke="#0f172a" stroke-width="1.8"/>',
+        '<text x="252" y="56" text-anchor="middle" font-family="Lexend,sans-serif" font-size="10.5" font-weight="800" fill="#0369a1">50%</text>',
+        '<text x="288" y="42" text-anchor="middle" font-family="Lexend,sans-serif" font-size="10" font-weight="800" fill="#15803d">25%</text>',
+        '<text x="288" y="68" text-anchor="middle" font-family="Lexend,sans-serif" font-size="10" font-weight="800" fill="#b45309">25%</text>',
+        '<text x="272" y="102" text-anchor="middle" font-family="Lexend,sans-serif" font-size="11" font-weight="800" fill="#15803d">Pie Chart (360&deg; Total)</text>',
     ]
     svg = f'<svg viewBox="0 0 380 110" style="width:100%;height:{height_mm}mm;display:block;" xmlns="http://www.w3.org/2000/svg">{"".join(el)}</svg>'
     return V.svg_wrap(svg)
@@ -164,14 +161,14 @@ def _topic_12(title, kicker, photo_rel, g_rule, w_rule):
         check_str="Never multiply 7 x 2 (that is 14, not 49!)",
         tone="sky", layout="stack",
     )
-    p1 = _p1(12, title, kicker, photo_rel, "Topic 29: Square Tiles &amp; Savings Interest",
-             "<p><b>Square numbers (n&sup2;)</b> multiply a whole number by itself (DfE L1.6). <b>Simple interest</b> adds the same fixed percentage of the starting amount each year (L1.18&ndash;19).</p>",
-             "Square Numbers (1&sup2;–12&sup2;) &amp; Simple Interest", "DfE L1.6 &bull; L1.18", bp, m1)
+    p1 = _p1(12, title, kicker, photo_rel, "Topic 12 Applied Context: Square Tiles &amp; Savings Interest",
+             "<p><b>Square numbers (n&sup2;)</b> multiply a whole number by itself. <b>Simple interest</b> adds the same percentage of the starting amount each year (multiples of 5% at Level 1).</p>",
+             "Square Numbers (1&sup2;–12&sup2;) &amp; Simple Interest", "Level 1 Key Skill", bp, m1)
     m2 = V.worked_model_box(
         badge="Section B &bull; Calculator",
         title="Worked Model 2: Square Patio Paving &amp; 15% Loan Interest",
         question_html="A square patio has side length <b>9 m</b>. What is its area? Also calculate <b>15%</b> simple interest for <b>2 years</b> on a <b>&pound;1,200</b> loan.",
-        visual_html="",
+        visual_html=V.flow_boxes([("9&sup2; Area", "9 &times; 9 = 81 m&sup2;", "sky"), ("15% / Yr", "&pound;120 + &pound;60 = &pound;180", "amber"), ("2 Years", "&pound;360 interest", "emerald")]),
         steps=[
             "Square area = 9&sup2; = <b>9 &times; 9 = 81 m&sup2;</b>.",
             "10% of &pound;1,200 = &pound;120; 5% = &pound;60 &rarr; 15% per year = <b>&pound;180</b>. For 2 years = <b>&pound;360 interest</b>.",
@@ -188,7 +185,7 @@ def _topic_13(title, kicker, photo_rel, g_rule, w_rule):
     bp = V.flow_boxes([("B: Brackets", "( ... ) first", "sky"), ("I: Indices", "Squares e.g. 4&sup2;", "purple"), ("DM: Div/Mult", "Left to right", "amber"), ("AS: Add/Sub", "Left to right", "emerald")])
     m1 = V.worked_model_box(
         badge="Section A &bull; BIDMAS",
-        title="Worked Model 1: Evaluating Multi-Step Expressions",
+        title="Worked Model 1: Working Out Multi-Step Expressions",
         question_html="Work out without a calculator: <b>(a) 6 + 4 &times; 5</b> &emsp; <b>(b) 30 &minus; (3 + 2)&sup2;</b>",
         visual_html="",
         steps=[
@@ -197,23 +194,23 @@ def _topic_13(title, kicker, photo_rel, g_rule, w_rule):
         ],
         answer_str="(a) 26 &nbsp;|&nbsp; (b) 5", check_str="Follow B-I-DM-AS strictly", tone="sky", layout="stack",
     )
-    p1 = _p1(13, title, kicker, photo_rel, "Topic 30: Order of Operations (BIDMAS)",
-             "<p><b>BIDMAS</b> sets the universal order for calculations (DfE L1.7): <b>B</b>rackets, <b>I</b>ndices, <b>D</b>ivision &amp; <b>M</b>ultiplication (left to right), <b>A</b>ddition &amp; <b>S</b>ubtraction (left to right).</p>",
-             "BIDMAS Priority Ladder", "DfE L1.7", bp, m1)
+    p1 = _p1(13, title, kicker, photo_rel, "Topic 13 Applied Context: Order of Operations (BIDMAS)",
+             "<p><b>BIDMAS</b> sets the exact order for calculations: <b>B</b>rackets, <b>I</b>ndices, <b>D</b>ivision &amp; <b>M</b>ultiplication (left to right), <b>A</b>ddition &amp; <b>S</b>ubtraction (left to right).</p>",
+             "BIDMAS Priority Ladder", "Order Rule", bp, m1)
     m2 = V.worked_model_box(
         badge="Section A &bull; Challenge",
         title="Worked Model 2: Left-to-Right Equal Rank Rule",
         question_html="Calculate: <b>24 &divide; 4 &times; 3 + 7</b>",
-        visual_html="",
+        visual_html=V.flow_boxes([("24 &divide; 4", "6", "sky"), ("6 &times; 3", "18", "amber"), ("18 + 7", "25", "emerald")]),
         steps=[
-            "Division and Multiplication rank equally &mdash; work left to right: <b>24 &divide; 4 = 6</b>, then <b>6 &times; 3 = 18</b>.",
+            "Division and Multiplication have the same priority &mdash; work left to right: <b>24 &divide; 4 = 6</b>, then <b>6 &times; 3 = 18</b>.",
             "Add last: <b>18 + 7 = 25</b>.",
         ],
         answer_str="25", check_str="(24 / 4) x 3 + 7 = 18 + 7 = 25", tone="emerald", layout="stack",
     )
     bottom = V.cheat_grid([("Equal Rank: D &amp; M", "Do whichever comes first from LEFT to RIGHT.", "sky"),
                            ("Equal Rank: A &amp; S", "For 20 &minus; 8 + 3, do 20 &minus; 8 = 12, then 12 + 3 = 15.", "amber")], cols=2)
-    p2 = _p2(13, title, "BIDMAS Priority", m2, "Adding Before Dividing", "Doing 18 &minus; 6 &divide; 2 as 12 &divide; 2 = 6.", "Divide Before Subtracting", "6 &divide; 2 = 3, then 18 &minus; 3 = 15.", bottom, g_rule, w_rule, "Underline the operation you are doing on each line so you never lose your place.")
+    p2 = _p2(13, title, "BIDMAS Priority", m2, "Subtracting Before Dividing", "Doing 18 &minus; 6 &divide; 2 as 12 &divide; 2 = 6.", "Divide Before Subtracting", "6 &divide; 2 = 3, then 18 &minus; 3 = 15.", bottom, g_rule, w_rule, "Underline the operation you are doing on each line so you never lose your place.")
     return [p1, p2]
 
 
@@ -225,28 +222,28 @@ def _topic_14(title, kicker, photo_rel, g_rule, w_rule):
         question_html="A kitchen guide gives the cooking time rule: <b>Minutes = (40 &times; weight in kg) + 25</b>. Find the cooking time for a <b>3.5 kg</b> joint.",
         visual_html="",
         steps=[
-            "Substitute weight = 3.5 kg: <b>40 &times; 3.5 = 140 minutes</b>.",
+            "Swap weight = 3.5 kg into the rule: <b>40 &times; 3.5 = 140 minutes</b>.",
             "Add the extra 25 minutes: <b>140 + 25 = 165 minutes (2 hrs 45 mins)</b>.",
         ],
         answer_str="165 minutes (2 h 45 m)", check_str="40 x 3 = 120; 40 x 0.5 = 20; 120+20+25 = 165", tone="sky", layout="stack",
     )
-    p1 = _p1(14, title, kicker, photo_rel, "Topic 31: Everyday Workplace Word Formulae",
-             "<p>Level 1 tests <b>1-step and 2-step formulas written in words</b> (DfE L1.5). Replace each word label with its number and follow BIDMAS.</p>",
-             "3-Step Word Formula Method", "DfE L1.5", bp, m1)
+    p1 = _p1(14, title, kicker, photo_rel, "Topic 14 Applied Context: Everyday Workplace Word Formulas",
+             "<p>Level 1 tests <b>1-step and 2-step formulas written in words</b>. Replace each word label with its number and follow BIDMAS.</p>",
+             "3-Step Word Formula Method", "1- &amp; 2-Step Rules", bp, m1)
     m2 = V.worked_model_box(
         badge="Section B &bull; Reverse Formula",
         title="Worked Model 2: Van Hire Charge &amp; Working Backwards",
         question_html="Van hire costs: <b>Total (&pound;) = 45 + (30 &times; days)</b>. A customer pays <b>&pound;195</b>. How many days did they hire the van?",
-        visual_html="",
+        visual_html=V.flow_boxes([("Start", "&pound;195 paid", "sky"), ("&minus; &pound;45 fee", "&pound;150", "amber"), ("&divide; &pound;30/day", "5 days", "emerald")]),
         steps=[
-            "Subtract the fixed &pound;45 fee first: <b>195 &minus; 45 = &pound;150</b>.",
+            "Take away the fixed &pound;45 fee first: <b>195 &minus; 45 = &pound;150</b>.",
             "Divide by the &pound;30 daily rate: <b>150 &divide; 30 = 5 days</b>.",
         ],
         answer_str="5 days", check_str="45 + (30 x 5) = 45 + 150 = £195", tone="emerald", layout="stack",
     )
     bottom = V.cheat_grid([("2-Step Forward", "Multiply first, then add/subtract fixed fee.", "sky"),
                            ("Working Backwards", "Undo in reverse: subtract fixed fee first, then divide.", "purple")], cols=2)
-    p2 = _p2(14, title, "1- &amp; 2-Step Formulae", m2, "Dividing Before Subtracting Fee", "Calculating 195 &divide; 30 first when reversing.", "Subtract Fixed Fee First", "195 &minus; 45 = 150, then 150 &divide; 30 = 5 days.", bottom, g_rule, w_rule, "Always state units (e.g. &pound;, minutes, days) in your final answer.")
+    p2 = _p2(14, title, "1- &amp; 2-Step Formulas", m2, "Dividing Before Subtracting Fee", "Calculating 195 &divide; 30 first when reversing.", "Subtract Fixed Fee First", "195 &minus; 45 = 150, then 150 &divide; 30 = 5 days.", bottom, g_rule, w_rule, "Always state units (e.g. &pound;, minutes, days) in your final answer.")
     return [p1, p2]
 
 
@@ -257,7 +254,7 @@ def _topic_15(title, kicker, photo_rel, g_rule, w_rule):
          ["1/5 &nbsp;|&nbsp; 2/5", "0.2 &nbsp;|&nbsp; 0.4", "20% &nbsp;|&nbsp; 40%"], ["1/10 &nbsp;|&nbsp; 3/10", "0.1 &nbsp;|&nbsp; 0.3", "10% &nbsp;|&nbsp; 30%"]],
     )
     m1 = V.worked_model_box(
-        badge="Section A &bull; L1.8–L1.16",
+        badge="Section A &bull; Level 1",
         title="Worked Model 1: Simplifying, Mixed Numbers &amp; FDP Ordering",
         question_html="(a) Write <b>14/4</b> as a mixed number in simplest form. &emsp; (b) Order smallest first: <b>3/5, &nbsp; 0.58, &nbsp; 62%</b>.",
         visual_html="",
@@ -267,21 +264,21 @@ def _topic_15(title, kicker, photo_rel, g_rule, w_rule):
         ],
         answer_str="3 1/2 &nbsp;|&nbsp; 0.58, 3/5, 62%", check_str="3/5 = 6/10 = 60%", tone="sky", layout="stack",
     )
-    p1 = _p1(15, title, kicker, photo_rel, "Topic 32: Equivalent Fractions &amp; FDP",
-             "<p>Equivalent fractions multiply/divide top and bottom by the same number. Convert mixed fractions, decimals, and percentages into <b>one matching format</b> (usually %) to compare them (DfE L1.16).</p>",
-             "Core Level 1 FDP Equivalence Table", "DfE L1.8 &bull; L1.16", tbl, m1)
+    p1 = _p1(15, title, kicker, photo_rel, "Topic 15 Applied Context: Equivalent Fractions &amp; FDP",
+             "<p>Equivalent fractions multiply or divide top and bottom by the same number. Convert mixed fractions, decimals, and percentages into <b>one matching format</b> (usually %) to compare them.</p>",
+             "Level 1 FDP Equivalence Table", "Compare Easily", tbl, m1)
     m2 = V.worked_model_box(
         badge="Section B &bull; Equivalent",
-        title="Worked Model 2: Expressing One Quantity as a Fraction &amp; %",
+        title="Worked Model 2: Writing One Amount as a Fraction &amp; %",
         question_html="In a warehouse shift, <b>18 out of 40</b> parcels are express priority. Write this as a simplified fraction and a percentage.",
         visual_html="",
         steps=[
             "Write as fraction and divide top &amp; bottom by 2: <b>18/40 = 9/20</b>.",
-            "Scale denominator to 100 (&times; 5): <b>(9 &times; 5) / (20 &times; 5) = 45/100 = 45%</b>.",
+            "Scale bottom number to 100 (&times; 5): <b>(9 &times; 5) / (20 &times; 5) = 45/100 = 45%</b>.",
         ],
         answer_str="9/20 and 45%", check_str="18 / 40 = 0.45 = 45%", tone="emerald", layout="stack",
     )
-    bottom = V.cheat_grid([("Mixed &harr; Improper", "2 3/4 = (2&times;4+3)/4 = 11/4.", "sky"),
+    bottom = V.cheat_grid([("Mixed &harr; Top-Heavy", "2 3/4 = (2&times;4+3)/4 = 11/4.", "sky"),
                            ("FDP Rule", "Fraction &rarr; %: Top &divide; Bottom &times; 100.", "purple")], cols=2)
     p2 = _p2(15, title, "FDP Equivalence", m2, "Comparing Different Formats", "Guessing 0.58 &gt; 3/5 because 58 &gt; 3.", "Convert All to Percentages", "0.58 = 58% and 3/5 = 60%, so 3/5 is larger.", bottom, g_rule, w_rule, "Write your ordered list using the ORIGINAL numbers from the question.")
     return [p1, p2]
@@ -291,7 +288,7 @@ def _topic_16(title, kicker, photo_rel, g_rule, w_rule):
     bp = (
         V.flow_boxes([("&times; 10 / 100 / 1,000", "Shift LEFT 1, 2, 3 places", "sky"),
                       ("&divide; 10 / 100 / 1,000", "Shift RIGHT 1, 2, 3 places", "emerald")])
-        + '<div style="margin-top:2mm;">' + _scale_reading_svg(height_mm=24) + "</div>"
+        + '<div style="margin-top:2mm;">' + _scale_reading_svg(height_mm=26) + "</div>"
     )
     m1 = V.worked_model_box(
         badge="Section A &bull; Place Value",
@@ -304,9 +301,9 @@ def _topic_16(title, kicker, photo_rel, g_rule, w_rule):
         ],
         answer_str="650, 42 &nbsp;|&nbsp; 160", check_str="5 ticks x 20 = 100 gap", tone="sky", layout="stack",
     )
-    p1 = _p1(16, title, kicker, photo_rel, "Topic 33: Powers of 10 &amp; Unnumbered Scales",
-             "<p>Multiplying/dividing by <b>10, 100, and 1,000</b> shifts digits 1, 2, or 3 columns (DfE L1.3). To read unnumbered scales (L1.20), divide the labelled jump by the number of equal gaps.</p>",
-             "Powers of 10 Shift &amp; Scale-Division Gauge", "DfE L1.3 &bull; L1.20", bp, m1)
+    p1 = _p1(16, title, kicker, photo_rel, "Topic 16 Applied Context: Powers of 10 &amp; Unnumbered Scales",
+             "<p>Multiplying or dividing by <b>10, 100, and 1,000</b> shifts digits 1, 2, or 3 columns. To read unnumbered scales, divide the labelled jump by the number of equal gaps.</p>",
+             "Powers of 10 Shift &amp; Scale Gauge", "10 / 100 / 1,000", bp, m1)
     m2 = V.worked_model_box(
         badge="Section B &bull; Scales",
         title="Worked Model 2: Reading a Thermometer with 2&deg;C Ticks",
@@ -325,9 +322,9 @@ def _topic_16(title, kicker, photo_rel, g_rule, w_rule):
 
 
 def _topic_27(title, kicker, photo_rel, g_rule, w_rule):
-    bp = _lshape_volume_svg(height_mm=27)
+    bp = _lshape_volume_svg(height_mm=29)
     m1 = V.worked_model_box(
-        badge="Section B &bull; L1.22–23",
+        badge="Section B &bull; Volume",
         title="Worked Model 1: Cuboid Aquarium Volume &amp; Capacity",
         question_html="A rectangular aquarium measures <b>80 cm</b> long, <b>30 cm</b> wide, and <b>40 cm</b> high. Calculate its volume in <b>cm&sup3;</b> and in <b>litres</b> (1,000 cm&sup3; = 1 litre).",
         visual_html="",
@@ -337,9 +334,9 @@ def _topic_27(title, kicker, photo_rel, g_rule, w_rule):
         ],
         answer_str="96,000 cm&sup3; (96 litres)", check_str="8 x 3 x 4 = 96", tone="sky", layout="stack",
     )
-    p1 = _p1(27, title, kicker, photo_rel, "Topic 34: Volume &amp; Composite L-Shapes",
-             "<p><b>Volume</b> measures 3D space inside a cube or cuboid: <b>V = length &times; width &times; height</b> (cm&sup3; or m&sup3;, DfE L1.23). For <b>L-shapes</b>, split into two clean rectangles A and B, then add their areas.</p>",
-             "Cuboid Volume &amp; L-Shape Split Blueprint", "DfE L1.22 &bull; L1.23", bp, m1)
+    p1 = _p1(27, title, kicker, photo_rel, "Topic 27 Applied Context: Volume &amp; Composite L-Shapes",
+             "<p><b>Volume</b> measures 3D space inside a cube or cuboid: <b>V = length &times; width &times; height</b> (cm&sup3; or m&sup3;). For <b>L-shapes</b>, split into two clean rectangles A and B, then add their areas.</p>",
+             "Cuboid Volume &amp; L-Shape Split", "Volume &amp; Split Area", bp, m1)
     m2 = V.worked_model_box(
         badge="Section B &bull; Composite Area",
         title="Worked Model 2: Composite L-Shape Office Floor Area",
@@ -358,9 +355,9 @@ def _topic_27(title, kicker, photo_rel, g_rule, w_rule):
 
 
 def _topic_28(title, kicker, photo_rel, g_rule, w_rule):
-    bp = _l1_nets_elev_svg(height_mm=27)
+    bp = _l1_nets_elev_svg(height_mm=29)
     m1 = V.worked_model_box(
-        badge="Section B &bull; L1.25",
+        badge="Section B &bull; 3D Nets",
         title="Worked Model 1: Matching 2D Nets to 3D Solids",
         question_html="A packaging factory cuts flat nets: Net A has <b>6 equal squares</b>; Net B has <b>2 triangles and 3 rectangles</b>. Name Solids A and B.",
         visual_html="",
@@ -370,9 +367,9 @@ def _topic_28(title, kicker, photo_rel, g_rule, w_rule):
         ],
         answer_str="Net A = Cube &nbsp;|&nbsp; Net B = Triangular Prism", check_str="Count total faces on the net first", tone="sky", layout="stack",
     )
-    p1 = _p1(28, title, kicker, photo_rel, "Topic 35: 2D Nets &amp; Recognising 3D Shapes",
-             "<p>A <b>net</b> is a flat 2D pattern that folds up into a 3D shape (DfE L1.25). Count the flat <b>faces</b>, straight <b>edges</b>, and corners (<b>vertices</b>) to recognise any 3D solid.</p>",
-             "2D Nets &amp; 3D Shape Properties", "DfE L1.25", bp, m1)
+    p1 = _p1(28, title, kicker, photo_rel, "Topic 28 Applied Context: 2D Nets &amp; 3D Shapes",
+             "<p>A <b>net</b> is a flat 2D pattern that folds up into a 3D shape. Count the flat <b>faces</b>, straight <b>edges</b>, and corners (<b>vertices</b>) to recognise any 3D solid.</p>",
+             "2D Nets &amp; 3D Shape Properties", "Faces &bull; Edges &bull; Corners", bp, m1)
     m2 = V.worked_model_box(
         badge="Section B &bull; Faces &amp; Edges",
         title="Worked Model 2: Counting Faces, Edges &amp; Vertices of a Gift Box",
@@ -391,21 +388,21 @@ def _topic_28(title, kicker, photo_rel, g_rule, w_rule):
 
 
 def _topic_29(title, kicker, photo_rel, g_rule, w_rule):
-    bp = _map_bearing_svg(height_mm=27)
+    bp = _map_compass_svg(height_mm=29)
     m1 = V.worked_model_box(
-        badge="Section B &bull; L1.21 &amp; L1.26",
-        title="Worked Model 1: Map Scales &amp; Compass Directions",
-        question_html="(a) On a <b>1 cm : 5 km</b> map, two clinics are <b>4.5 cm</b> apart. Find the real distance. &emsp; (b) A walker faces North, turns clockwise to East, then turns halfway to South (135&deg; total). Which compass direction are they facing?",
+        badge="Section B &bull; Scales &amp; Angles",
+        title="Worked Model 1: Map Scales &amp; Real Distances",
+        question_html="(a) On a <b>1 cm : 5 km</b> map, two clinics are <b>4.5 cm</b> apart. Find the real distance. &emsp; (b) Two towns are <b>30 km</b> apart. How many cm apart are they on the same map?",
         visual_html="",
         steps=[
             "(a) Multiply map cm by 5 km: <b>4.5 &times; 5 = 22.5 km</b>.",
-            "(b) North to East = 90&deg;; halfway to South (+45&deg;) = <b>South-East (SE)</b>.",
+            "(b) Divide real km by 5: <b>30 &divide; 5 = 6 cm</b>.",
         ],
-        answer_str="22.5 km &nbsp;|&nbsp; South-East (SE)", check_str="SE is halfway between East and South", tone="sky", layout="stack",
+        answer_str="22.5 km &nbsp;|&nbsp; 6 cm", check_str="6 &times; 5 = 30 km", tone="sky", layout="stack",
     )
-    p1 = _p1(29, title, kicker, photo_rel, "Topic 36: Maps, Scale Drawings, Angles &amp; Compass Directions",
-             "<p><b>Map scales</b> convert paper centimetres into real metres or kilometres (DfE L1.21). Use the <b>8 compass points</b> (N, NE, E, SE, S, SW, W, NW) and angles in degrees (90&deg; quarter turn, 180&deg; half turn) to describe direction (L1.26).</p>",
-             "Map Scale &amp; Compass Turn Guide", "DfE L1.21 &bull; L1.24 &bull; L1.26", bp, m1)
+    p1 = _p1(29, title, kicker, photo_rel, "Topic 29 Applied Context: Maps, Scale Drawings &amp; Angles",
+             "<p><b>Map scales</b> convert paper centimetres into real metres or kilometres. <b>Angles in degrees</b> measure turns: <b>90&deg; = right angle</b>, <b>180&deg; = straight line</b>, <b>360&deg; = full turn</b>.</p>",
+             "Map Scale &amp; Angle Measure Guide", "Scales &amp; Angles", bp, m1)
     m2 = V.worked_model_box(
         badge="Section B &bull; Ratio Scale",
         title="Worked Model 2: Scale Ratio 1 : 200 &amp; Straight-Line Angles",
@@ -417,28 +414,28 @@ def _topic_29(title, kicker, photo_rel, g_rule, w_rule):
         ],
         answer_str="13 m &nbsp;|&nbsp; x = 56&deg;", check_str="13 m = 1,300 cm; 1,300 / 200 = 6.5 cm", tone="emerald", layout="stack",
     )
-    bottom = V.cheat_grid([("Compass Turns", "90&deg; = quarter turn &bull; 180&deg; = half turn &bull; 45&deg; = eighth turn.", "sky"),
-                           ("Protractor Tip", "Put centre crosshair on corner; read from the 0&deg; line.", "amber")], cols=2)
-    p2 = _p2(29, title, "Scales &amp; Compass", m2, "Turning the Wrong Way", "Confusing clockwise (right, N &rarr; E) with anti-clockwise (left, N &rarr; W).", "Follow a Clock Face", "12 is North, 3 is East, 6 is South, 9 is West &mdash; clockwise turns right.", bottom, g_rule, w_rule, "For 1 : N scale ratios, 1 cm on paper = N cm in real life (divide by 100 to convert cm to metres).")
+    bottom = V.cheat_grid([("Scale Ratio 1 : N", "Multiply plan cm by N, then divide by 100 for metres.", "sky"),
+                           ("Protractor Tip", "Put centre crosshair on corner; count up from the 0&deg; line.", "amber")], cols=2)
+    p2 = _p2(29, title, "Scales &amp; Angles", m2, "Forgetting to Multiply by N First", "Dividing 6.5 cm directly by 100 on a 1 : 200 plan gives 0.065 m instead of 13 m.", "Multiply by N, Then Divide by 100", "6.5 cm &times; 200 = 1,300 cm &rarr; 1,300 &divide; 100 = <b>13 m</b>.", bottom, g_rule, w_rule, "Always measure paper lengths carefully in cm or mm before using the scale.")
     return [p1, p2]
 
 
 def _topic_37(title, kicker, photo_rel, g_rule, w_rule):
-    bp = _line_pie_svg(height_mm=27)
+    bp = _line_pie_svg(height_mm=29)
     m1 = V.worked_model_box(
-        badge="Section B &bull; L1.27–28",
+        badge="Section B &bull; Charts",
         title="Worked Model 1: Line Graphs &amp; Pie Chart Proportions",
         question_html="(a) On a pie chart of <b>80 staff</b>, the Walk sector is a <b>90&deg; quarter circle (25%)</b>. How many staff walk? &emsp; (b) A clinic grouped waiting times: <b>0&ndash;9 mins: 12</b>, <b>10&ndash;19 mins: 18</b>, <b>20&ndash;29 mins: 10</b>. How many waited under 20 mins?",
         visual_html="",
         steps=[
             "(a) Quarter of 80 = <b>80 &divide; 4 = 20 staff</b>.",
-            "(b) Combine the first two discrete groups (0&ndash;9 and 10&ndash;19): <b>12 + 18 = 30 patients</b>.",
+            "(b) Combine the first two separate groups (0&ndash;9 and 10&ndash;19): <b>12 + 18 = 30 patients</b>.",
         ],
         answer_str="20 staff &nbsp;|&nbsp; 30 patients", check_str="Total patients = 12+18+10 = 40", tone="sky", layout="stack",
     )
-    p1 = _p1(37, title, kicker, photo_rel, "Topic 37: Line Graphs, Pie Charts &amp; Grouped Data",
-             "<p><b>Line graphs</b> track continuous changes over time (DfE L1.27). <b>Pie charts</b> show proportions of a 360&deg; circle. <b>Grouped discrete tables</b> (L1.28) sort counts into non-overlapping intervals like 0&ndash;9, 10&ndash;19.</p>",
-             "Line Graphs, Pie Charts &amp; Grouped Data", "DfE L1.27 &bull; L1.28", bp, m1)
+    p1 = _p1(37, title, kicker, photo_rel, "Topic 37 Applied Context: Line Graphs, Pie Charts &amp; Grouped Data",
+             "<p><b>Line graphs</b> show changes over time. <b>Pie charts</b> split a 360&deg; circle into shares. <b>Grouped tables</b> sort counts into non-overlapping groups like 0&ndash;9 and 10&ndash;19.</p>",
+             "Line Graphs, Pie Charts &amp; Grouped Data", "Charts &amp; Tables", bp, m1)
     m2 = V.worked_model_box(
         badge="Section B &bull; Pie &amp; Line",
         title="Worked Model 2: Calculating Pie Angles &amp; Reading Line Trends",

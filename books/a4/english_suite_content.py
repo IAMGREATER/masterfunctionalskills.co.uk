@@ -29,9 +29,9 @@ SPAG_L2_EXERCISES = {1: {'title': 'Sentence Demarcation & Semicolons',
      'instruction': 'Rewrite each blunt or exaggerated statement using professional modal hedging suitable for an executive briefing.'},
  5: {'title': 'Parallel Structure in Bulleted Lists',
      'rule': 'Ensure all bullet items start with matching grammatical forms (e.g. all imperative verbs or all gerunds).',
-     'inputs': ['Review the mixed list below for an incident response plan:<br>&bull; Sounding the alarm immediately upon detecting '
-                'smoke.<br>&bull; You must escort all visitors to Assembly Point C.<br>&bull; Do not re-enter the facility until given '
-                'clearance.<br>&bull; Checking the toilets and meeting rooms for stranded personnel.'],
+     'inputs': ['Review the mixed list below for an incident response plan:\n• Sounding the alarm immediately upon detecting '
+                'smoke.\n• You must escort all visitors to Assembly Point C.\n• Do not re-enter the facility until given '
+                'clearance.\n• Checking the toilets and meeting rooms for stranded personnel.'],
      'instruction': 'Rewrite the bulleted list so that every single point starts consistently with an active imperative verb.'},
  6: {'title': 'Apostrophes of Possession & Omission',
      'rule': "Correct apostrophe misuse: distinguish singular possession, plural possession, irregular plurals, and its vs it's.",
@@ -42,7 +42,7 @@ SPAG_L2_EXERCISES = {1: {'title': 'Sentence Demarcation & Semicolons',
      'instruction': 'Identify every misplaced or missing apostrophe in the sentences above and rewrite them correctly.'},
  7: {'title': 'Discourse Markers & Paragraph Linking',
      'rule': 'Use sophisticated cohesive devices: Furthermore, Consequently, In contrast, Nevertheless, As a result.',
-     'inputs': ['Connect this fragmented report extract into a unified paragraph:<br>The facility experienced an unexpected power outage '
+     'inputs': ['Connect this fragmented report extract into a unified paragraph:\nThe facility experienced an unexpected power outage '
                 'at 08:30. The backup generators activated within thirty seconds. The IT server room sustained no data loss. The automated '
                 'packing conveyor lines shut down temporarily. Staff had to pack customer parcels manually until power was restored.'],
      'instruction': 'Re-write the extract into a fluent paragraph using at least three distinct discourse markers.'},
@@ -124,7 +124,7 @@ MOCK_ENGLISH_L2_PAPERS = [{'paper_num': 1,
   'task1': {'title': 'Task 1: Formal Proposal Letter &bull; Community Healthcare Grant',
             'marks': 21,
             'time': '35 Minutes',
-            'words': '250&ndash;350 words',
+            'words': '250&ndash;300 words',
             'scenario': 'You are an administrative coordinator at a community health clinic in an urban borough. The Regional Health Board '
                         'has announced a &pound;5,000 community investment grant to fund grassroots facility improvements. Write a formal '
                         'proposal letter to the Board Director, Dr Angela Simmons, proposing how your clinic would utilise this funding.',
@@ -146,7 +146,7 @@ MOCK_ENGLISH_L2_PAPERS = [{'paper_num': 1,
   'task1': {'title': 'Task 1: Workplace Incident &amp; Safety Investigation Report',
             'marks': 21,
             'time': '35 Minutes',
-            'words': '250&ndash;350 words',
+            'words': '250&ndash;300 words',
             'scenario': 'You are the Senior Logistics Team Leader at Apex Express Distribution Hub in Leeds. On Tuesday morning at 10:15 '
                         'am, a serious near-miss and forklift collision occurred in Loading Bay C: a forklift truck dislodged four pallets '
                         'of consumer electronics, causing them to topple across a pedestrian walkway. Operative David Clarke suffered a '
@@ -170,7 +170,7 @@ MOCK_ENGLISH_L2_PAPERS = [{'paper_num': 1,
   'task1': {'title': 'Task 1: Formal Letter of Grievance &amp; Demanded Rectification',
             'marks': 21,
             'time': '35 Minutes',
-            'words': '250&ndash;350 words',
+            'words': '250&ndash;300 words',
             'scenario': 'You are Chairperson of the Highfield Residents Association in Birmingham. Over the past month, tenants in '
                         'Highfield Towers (a 12-storey block with elderly and disabled residents) have experienced persistent failures by '
                         'Sovereign Facilities Management: the primary elevator has been broken for 18 days, the main security gates are '
@@ -195,7 +195,7 @@ MOCK_ENGLISH_L2_PAPERS = [{'paper_num': 1,
   'task1': {'title': 'Task 1: Strategic Workplace Email to Executive Board',
             'marks': 21,
             'time': '35 Minutes',
-            'words': '250&ndash;350 words',
+            'words': '250&ndash;300 words',
             'scenario': 'You are the Sustainability Lead at Meridian Retail Logistics. Operating 45 diesel delivery vans and generating '
                         'over 8 tons of plastic waste monthly, the company faces growing criticism from corporate clients. The CEO, Ms '
                         "Elena Rostova, has invited staff proposals for the company's 'Net Zero 2030' roadmap. Draft a formal proposal "
@@ -225,7 +225,7 @@ MOCK_ENGLISH_L1_PAPERS = [{'paper_num': 1,
                         'Greendale, GD2 4PT).',
             'time': '35 Minutes',
             'title': 'Task 1: Formal Job Application Letter • Garden Centre Assistant',
-            'words': '150–250 words'},
+            'words': '200–250 words'},
   'task2': {'bullets': ['Explain why independent local shops and cafés are important to your town.',
                         'Describe at least two things you enjoy about shopping on the local high street.',
                         'Suggest two practical ways residents and the council can support local businesses.'],
@@ -235,7 +235,7 @@ MOCK_ENGLISH_L1_PAPERS = [{'paper_num': 1,
                         'local businesses.',
             'time': '25 Minutes',
             'title': 'Task 2: Website Article • Supporting Our Local High Street Shops',
-            'words': '100–180 words'}},
+            'words': '150–200 words'}},
  {'paper_num': 2,
   'task1': {'bullets': ['Describe the challenges new staff are experiencing with the till systems.',
                         'Explain how a 30-minute training session would help staff confidence and reduce customer queues.',
@@ -246,7 +246,7 @@ MOCK_ENGLISH_L1_PAPERS = [{'paper_num': 1,
                         'proposing a short training refresher session.',
             'time': '35 Minutes',
             'title': 'Task 1: Email to Manager Proposing Staff Training',
-            'words': '150–250 words'},
+            'words': '200–250 words'},
   'task2': {'bullets': ['State the date, time, and location of the community centre open day.',
                         'Highlight three exciting activities or free taster sessions happening on the day.',
                         'Include details about free refreshments and parking.'],
@@ -255,7 +255,7 @@ MOCK_ENGLISH_L1_PAPERS = [{'paper_num': 1,
                         'computer classes. Write the text for an eye-catching flyer to invite local residents.',
             'time': '25 Minutes',
             'title': 'Task 2: Information Flyer for Community Centre Open Day',
-            'words': '100–180 words'}},
+            'words': '150–200 words'}},
  {'paper_num': 3,
   'task1': {'bullets': ['Give the receipt number, date of purchase, and price paid.',
                         'Explain clearly what the fault is and why it is dangerous.',
@@ -265,7 +265,7 @@ MOCK_ENGLISH_L1_PAPERS = [{'paper_num': 1,
                         'boiling and the power switch started sparking. Write a letter of complaint to the Customer Service Manager.',
             'time': '35 Minutes',
             'title': 'Task 1: Letter of Complaint • Faulty Electrical Appliance',
-            'words': '150–250 words'},
+            'words': '200–250 words'},
   'task2': {'bullets': ['State the starting date for the new parking permit scheme.',
                         'Explain where and how staff can collect their new parking permits.',
                         'Warn staff about the consequences of parking without a valid permit.'],
@@ -274,7 +274,7 @@ MOCK_ENGLISH_L1_PAPERS = [{'paper_num': 1,
                         'electronic permit disc on their windscreen. Write a clear notice for the staff noticeboard.',
             'time': '25 Minutes',
             'title': 'Task 2: Staff Notice • Updated Car Park Permit Regulations',
-            'words': '100–180 words'}},
+            'words': '150–200 words'}},
  {'paper_num': 4,
   'task1': {'bullets': ['Explain politely why you have fallen behind with your coursework.',
                         'Describe the work you have already completed so far.',
@@ -285,7 +285,7 @@ MOCK_ENGLISH_L1_PAPERS = [{'paper_num': 1,
                         'requesting a one-week extension.',
             'time': '35 Minutes',
             'title': 'Task 1: Email to College Tutor Requesting Coursework Extension',
-            'words': '150–250 words'},
+            'words': '200–250 words'},
   'task2': {'bullets': ['Describe the location and features of the park.',
                         'Mention what you liked about the playground and walking paths.',
                         'Suggest one or two improvements the local council could make.'],
@@ -294,14 +294,14 @@ MOCK_ENGLISH_L1_PAPERS = [{'paper_num': 1,
                         'equipment, and outdoor walking paths.',
             'time': '25 Minutes',
             'title': 'Task 2: Review of Local Park & Play Facilities',
-            'words': '100–180 words'}}]
+            'words': '150–200 words'}}]
 
 WORKBOOK_MOCK_L2_PAPERS = [{'paper_num': 1,
   'theme': 'Commercial Tenancy & Workplace Ergonomics',
   'task1': {'title': 'Task 1: Formal Complaint Letter • Commercial Roof Leak & Stock Damage',
             'marks': 21,
             'time': '35 Minutes',
-            'words': '250–350 words',
+            'words': '250–300 words',
             'scenario': 'You are the Operations Manager of Heritage Books & Stationery Ltd, renting Unit 6 at Riverside Retail Park '
                         '(managed by Crestwood Commercial Estates Ltd, 80 Queen Street, Bristol, BS1 4QP). Following heavy rainfall on '
                         'Sunday night, a long-standing fault in the roof valley guttering caused water to pour through the stockroom '
@@ -312,20 +312,24 @@ WORKBOOK_MOCK_L2_PAPERS = [{'paper_num': 1,
                         'Explain the financial and operational impact of closing the retail branch during a busy trading week.',
                         'Demand emergency roof repairs within 48 hours, reimbursement for damaged inventory, and a rent abatement for the '
                         'two days of forced closure.'],
-            'model': '<b>Unit 6, Riverside Retail Park, Bristol, BS3 2NA</b><br>19 November 2026<br><br><b>Mr Philip Sterling, Estates '
+            'model': "<div style='text-align:right;'><b>Unit 6, Riverside Retail Park, Bristol, BS3 2NA</b><br>19 November 2026</div><br><b>Mr Philip Sterling, Estates "
                      'Director</b><br>Crestwood Commercial Estates Ltd, 80 Queen Street, Bristol, BS1 4QP<br><br>Dear Mr '
                      'Sterling,<br><br><b>RE: Formal Complaint – Unrepaired Roof Guttering &amp; Severe Stockroom Water Ingress (Unit '
                      '6)</b><br><br>I am writing to register a formal complaint regarding a serious structural water leak at Unit 6 on '
-                     "Sunday 15 November, which resulted directly from your maintenance contractor's failure to address two previously "
-                     'logged repair requests (References CR-402 and CR-459).<br><br>Upon opening the premises on Monday morning, staff '
-                     'discovered that blocked valley guttering above our rear stockroom had overflowed through the suspended ceiling '
-                     'tiles. Consequently, £3,400 of specialist art publications were saturated beyond salvage, and water pooling near the '
-                     'distribution board forced us to isolate the mains electricity and close the store for forty-eight '
-                     'hours.<br><br>Under Clause 9 of our commercial lease, Crestwood Commercial Estates is contractually obliged to '
-                     'maintain the exterior roof structure in wind- and water-tight condition. We therefore require emergency roofing '
-                     'contractors on site within 48 hours, full written confirmation of liability for our £3,400 inventory claim, and a '
-                     'two-day rent credit on our December quarter invoice.<br><br>Yours sincerely,<br><b>Hannah Jenkins</b> (Operations '
-                     'Manager, Heritage Books Ltd)'},
+                     "Sunday 15 November 2026. This failure resulted directly from your maintenance contractor's ongoing refusal to address "
+                     'two previously logged repair requests concerning blocked roof valley guttering (References CR-402 and '
+                     'CR-459).<br><br>Upon unlocking the premises at 08:15 on Monday morning, retail staff discovered that rainwater had '
+                     'overflowed through the suspended ceiling tiles across our rear storage bay. Consequently, £3,400 worth of limited-edition '
+                     'specialist art publications were saturated beyond salvage. Furthermore, water pooled dangerously close to our main '
+                     'electrical distribution board; therefore, on the advice of our facilities inspector, we isolated the power supply and '
+                     'closed the branch for two full trading days during a busy seasonal retail week. This forced closure cost us approximately '
+                     '£2,900 in lost customer sales and disrupted pre-ordered collections.<br><br>Under Clause 9 of our commercial tenancy lease, '
+                     'Crestwood Commercial Estates is legally obliged to keep the exterior roof structure wind- and water-tight. Although we '
+                     'telephoned your emergency maintenance helpdesk twice in October, no roofing engineer inspected the guttering prior to '
+                     'Sunday night.<br><br>To resolve this matter promptly, we require certified roofing contractors on site within 48 hours, '
+                     'written confirmation of full liability for our £3,400 inventory loss, and a formal two-day rent abatement credited to '
+                     'our December invoice. Please reply within five working days.<br><br>Yours sincerely,<br><b>Hannah Jenkins</b><br>Operations '
+                     'Manager, Heritage Books Ltd'},
   'task2': {'title': 'Task 2: Workplace Guidance Leaflet • Display Screen Ergonomics & Eye Health',
             'marks': 15,
             'time': '25 Minutes',
@@ -339,21 +343,25 @@ WORKBOOK_MOCK_L2_PAPERS = [{'paper_num': 1,
                         'Explain how employees can request a free workstation assessment or anti-glare screen filter through Occupational '
                         'Health.'],
             'model': '<b>HEALTHY POSTURE &amp; SCREEN HABITS AT WORK</b><br><i>Essential Ergonomic Guidance for Office &amp; Remote '
-                     'Personnel</i><br><br>Spending six to eight hours daily at a workstation without proper adjustments can trigger '
-                     'chronic lumbar pain, repetitive strain injuries, and persistent headaches.<br><br><b>1. Optimising Your Workstation '
-                     'Setup</b><br>&bull; <b>Monitor Height:</b> Position the top of your screen level with your eyes, approximately an '
-                     "arm's length away, to prevent neck flexion.<br>&bull; <b>Chair &amp; Lumbar Support:</b> Adjust your seat height so "
-                     'your thighs remain horizontal and your feet rest flat on the floor or a footrest.<br><br><b>2. Protecting Your Eyes '
-                     '&amp; Circulation</b><br>&bull; <b>The 20-20-20 Rule:</b> Every 20 minutes, look at an object 20 feet away for 20 '
-                     'seconds to relax ocular muscles.<br>&bull; <b>Micro-Breaks:</b> Stand up and stretch your shoulders for five minutes '
-                     'every hour.<br><br><b>Book a Free DSE Assessment:</b> Email <i>occupationalhealth@adminhub.co.uk</i> or dial <b>ext. '
-                     '3105</b> to request a personalised workstation check or anti-glare filter.'}},
+                     'Personnel</i><br><br>Recent workplace health surveys revealed a 35% rise in neck stiffness, lower-back ache, and '
+                     'digital eye fatigue across our teams. Spending six to eight hours daily at an unadjusted workstation triggers '
+                     'avoidable strain; however, a few practical adjustments will protect your long-term comfort and energy.<br><br><b>1. '
+                     'Optimising Your Workstation Setup</b><br>&bull; <b>Monitor Position:</b> Raise your screen so the top edge sits '
+                     "level with your eyebrows at roughly an arm's length away, preventing forward neck slump.<br>&bull; <b>Chair &amp; "
+                     'Lumbar Support:</b> Adjust your seat height so thighs stay horizontal, forearms rest gently on the desk without '
+                     'hunching shoulders, and feet sit flat on the floor or a footrest.<br>&bull; <b>Keyboard &amp; Mouse:</b> Keep '
+                     'both close together within easy reach so wrists remain straight while typing.<br><br><b>2. Protecting Your Eyes '
+                     '&amp; Circulation</b><br>&bull; <b>Follow the 20-20-20 Rule:</b> Every 20 minutes, focus on an object at least 20 '
+                     'feet away for 20 seconds to relax tired eye muscles.<br>&bull; <b>Take Regular Micro-Breaks:</b> Stand up, walk '
+                     'to fetch water, or roll your shoulders for five minutes every hour to reduce spinal pressure.<br><br><b>Book a Free '
+                     'Workstation Check:</b> Email <i>occupationalhealth@adminhub.co.uk</i> or dial <b>ext. 3105</b> to arrange a free '
+                     'DSE workstation assessment or request an anti-glare screen filter.'}},
  {'paper_num': 2,
   'theme': 'Staff Retention & Enterprise Software Evaluation',
   'task1': {'title': 'Task 1: Internal Management Report • Fulfilment Centre Staff Turnover & Overtime',
             'marks': 21,
             'time': '35 Minutes',
-            'words': '250–350 words',
+            'words': '250–300 words',
             'scenario': 'You are the HR & Operations Analyst at Velocity Parcel Fulfilment in Coventry. Over the past six months, '
                         'warehouse picker turnover has reached 34%, and agency overtime spending has exceeded budget by £42,000. Write a '
                         'formal management report for the Operations Board investigating the causes of staff attrition and recommending '
@@ -365,16 +373,21 @@ WORKBOOK_MOCK_L2_PAPERS = [{'paper_num': 1,
                         'Recommend three structured retention measures with clear timelines and named departmental leads.'],
             'model': '<b>INTERNAL MANAGEMENT REPORT: FULFILMENT CENTRE ATTRITION &amp; OVERTIME AUDIT</b><br><b>To:</b> Executive '
                      'Operations Board &emsp; <b>From:</b> HR &amp; Operations Analyst &emsp; <b>Date:</b> 16 November 2026<br><br><b>1. '
-                     'Executive Summary &amp; Exit Interview Findings:</b><br>During Q2 and Q3, operative turnover across Coventry '
-                     'Fulfilment Hub rose to 34%, driving a £42,000 overspend on emergency agency labour. Exit interviews conducted with '
-                     '28 departing employees identified three primary drivers: compulsory same-day overtime announcements, inadequate '
-                     'heating and catering in Breakroom B, and the absence of a structured progression pathway to Senior '
-                     'Picker.<br><br><b>2. Operational &amp; Financial Impact:</b><br>Reliance on uninducted agency personnel has '
-                     'increased order-picking error rates by 4.8% and doubled supervisor onboarding hours.<br><br><b>3. Strategic '
-                     "Recommendations:</b><br>&bull; <b>Rota Notice Guarantee:</b> Mandate 72 hours' minimum notice for voluntary overtime "
-                     'shifts by 1 December (Lead: Shift Planning).<br>&bull; <b>Welfare Upgrade:</b> Refurbish Breakroom B heating and '
-                     'subsidised hot vending by 15 December (Lead: Facilities).<br>&bull; <b>Tiered Pay Progression:</b> Launch a '
-                     'six-month Senior Operative competency framework in January (Lead: HR).'},
+                     'Executive Summary &amp; Exit Interview Findings:</b><br>Over the past six months, operative turnover at Coventry '
+                     'Fulfilment Hub climbed to 34%, driving a £42,000 overspend on emergency agency labour. Confidential exit interviews '
+                     'conducted with 28 departing employees, alongside quarterly shift logs, identified three recurring causes of '
+                     'dissatisfaction: unannounced mandatory overtime issued after 14:00, inadequate heating and hot food options in '
+                     'Breakroom B, and the lack of any clear progression pathway from Grade 1 Picker to Senior Team Lead.<br><br><b>2. '
+                     'Operational &amp; Financial Impact:</b><br>High attrition disrupts daily parcel throughput and drains budget from '
+                     'core training. Reliance on uninducted temporary agency personnel has lifted order-picking error rates by 4.8% and '
+                     'forced full-time supervisors to spend eleven additional hours weekly correcting mislabelled consignments. Unless '
+                     'turnover falls below 18% before Q1, annualised agency recruitment fees will exceed £85,000 while customer delivery satisfaction and warehouse safety continue to decline steadily.<br><br><b>3. '
+                     'Strategic Recommendations:</b><br>&bull; <b>72-Hour Rota Notice Guarantee:</b> Mandate at least three days\' written '
+                     'notice for non-emergency overtime shifts and introduce a voluntary standby pool by 1 December (Lead: Shift '
+                     'Planning Manager).<br>&bull; <b>Breakroom Welfare Upgrade:</b> Repair the heating dampers and install subsidised hot '
+                     'meal vending in Breakroom B by 15 December (Lead: Facilities Director).<br>&bull; <b>Clear Pay Progression:</b> '
+                     'Launch a transparent six-month Senior Operative training pathway with a £1.20 hourly uplift from January (Lead: HR '
+                     'Business Partner).'},
   'task2': {'title': 'Task 2: Critical Product Review • "ScheduleFlow Pro" Rota & Payroll App',
             'marks': 15,
             'time': '25 Minutes',
@@ -389,22 +402,25 @@ WORKBOOK_MOCK_L2_PAPERS = [{'paper_num': 1,
                         'confusing overtime codes.',
                         'Give a balanced final recommendation and star rating out of five.'],
             'model': "<b>Software Evaluation: 'ScheduleFlow Pro' Workforce Rota Platform</b><br><i>Reviewed by the Branch Operations Pilot "
-                     'Team &bull; Rating: 4 / 5 Stars</i><br><br>Following a four-week live trial across 85 retail and warehouse '
-                     'employees, ScheduleFlow Pro has proven to be a highly capable scheduling solution that streamlines daily rota '
-                     "administration.<br><br><b>Key Operational Strengths:</b><br>The smartphone app's one-click shift-swap approval and "
-                     'automated annual leave calendar reduced managerial scheduling time by four hours per week. Furthermore, direct CSV '
-                     'integration with our payroll software eliminated manual timesheet keying errors completely.<br><br><b>Technical '
-                     'Limitations:</b><br>Nevertheless, two drawbacks require attention prior to company-wide deployment. Background GPS '
-                     'clock-in tracking caused noticeable battery drain on older Android handsets, and the dropdown menu for bank-holiday '
-                     'overtime rates remains unnecessarily complex.<br><br><b>Final Verdict:</b><br>Provided the vendor disables '
-                     'continuous background GPS polling in version 2.4, we strongly recommend rolling out ScheduleFlow Pro across all '
-                     'regional branches.'}},
+                     'Team &bull; Rating: 4 / 5 Stars</i><br><br>Following a comprehensive four-week live pilot across 85 retail and '
+                     'warehouse employees, ScheduleFlow Pro has proven to be an impressive scheduling platform that markedly streamlines '
+                     'daily rota administration and payroll preparation.<br><br><b>Key Operational Strengths:</b><br>The mobile '
+                     "application's instant push alerts and one-click shift-swap approval workflow cut store managers' scheduling admin "
+                     'by four hours every week. Holiday clashes are flagged automatically on a visual calendar, preventing understaffed '
+                     'weekends. Furthermore, direct CSV integration with our central payroll system removed manual timesheet re-keying '
+                     'completely, cutting pay query emails by two-thirds during the trial.<br><br><b>Technical Limitations '
+                     'Identified:</b><br>Nevertheless, two operational drawbacks require resolution prior to national rollout. '
+                     'Continuous background GPS tracking drained battery power noticeably on older staff handsets by mid-afternoon, '
+                     'while the dropdown codes for bank-holiday and night-shift overtime multipliers proved confusing for newer '
+                     'supervisors. Additionally, offline shift syncing took several seconds inside rural loading bays.<br><br><b>Final Verdict &amp; Recommendation:</b><br>ScheduleFlow Pro earns a strong <b>4 out of 5 '
+                     'stars</b>. Provided the software vendor disables constant background GPS polling and simplifies overtime labels in '
+                     'upcoming patch 2.4, we confidently recommend deploying the platform across all twelve regional branches.'}},
  {'paper_num': 3,
   'theme': 'Apprentice Mentorship & Circular Economy',
   'task1': {'title': 'Task 1: Formal Proposal Email • Launching a Staff Apprentice Mentorship Programme',
             'marks': 21,
             'time': '35 Minutes',
-            'words': '250–350 words',
+            'words': '250–300 words',
             'scenario': 'You are the Lead Training Coordinator at Precision Engineering Solutions. Each September, the company recruits '
                         'twelve Level 2 and Level 3 engineering and administration apprentices, but several struggle during their first '
                         'term with workplace confidence and portfolio deadlines. Write a formal proposal email to the Human Resources '
@@ -415,18 +431,23 @@ WORKBOOK_MOCK_L2_PAPERS = [{'paper_num': 1,
                         'fortnightly 30-minute check-ins, and mentor training).',
                         'Detail the low financial cost and long-term productivity benefits for the engineering and admin teams.'],
             'model': '<b>TO:</b> Claire Barker (Human Resources Director)<br><b>FROM:</b> Lead Training Coordinator<br><b>DATE:</b> 20 '
-                     'November 2026<br><b>SUBJECT:</b> Strategic Proposal: Structured Peer Mentorship Programme for Incoming '
-                     'Apprentices<br><br>Dear Claire,<br><br>I am submitting a proposal to establish a formal Peer Mentorship Programme '
-                     'for our incoming cohort of twelve engineering and business administration apprentices starting in '
-                     'January.<br><br><b>1. Rationale &amp; Retention Need:</b><br>First-term review data indicates that new apprentices '
-                     'frequently struggle to balance workshop safety protocols with off-the-job portfolio evidence, leading to preventable '
-                     'anxiety and two early withdrawals last year.<br><br><b>2. Proposed Programme Structure:</b><br>Each apprentice will '
-                     'be paired with a qualified technician or senior administrator who has completed a half-day mentor coaching workshop. '
-                     'Pairs will hold timetabled 30-minute fortnightly review sessions every second Wednesday morning to review technical '
-                     'competencies and college deadlines.<br><br><b>3. Cost-Benefit Summary:</b><br>The programme requires zero external '
-                     'consultancy spend and only one hour of protected mentor time per month, while accelerating apprentice productivity '
-                     'and strengthening leadership skills among existing staff.<br><br>Kind regards,<br><b>Samira Khan</b> (Lead Training '
-                     'Coordinator)'},
+                     'November 2026<br><b>SUBJECT:</b> Formal Proposal: Structured Peer Mentorship Programme for New '
+                     'Apprentices<br><br>Dear Mrs Barker,<br><br>I am writing to propose a structured Peer Mentorship Scheme for our '
+                     'incoming cohort of twelve Level 2 and Level 3 engineering and business administration apprentices.<br><br><b>1. '
+                     'Transition Challenges &amp; Completion Impact:</b><br>First-term review records reveal that new apprentices '
+                     'frequently struggle with the sharp adjustment from college study to live production floors. Without informal daily '
+                     'guidance, several learners fall behind on off-the-job portfolio evidence and feel reluctant to ask busy colleagues '
+                     'for clarification. Last year, preventable early anxiety contributed directly to two apprentice withdrawals before '
+                     'Christmas, reducing our overall qualification completion rate.<br><br><b>2. How the Scheme Will Operate:</b><br>Under '
+                     'this proposal, each apprentice would be matched with a volunteer senior technician or experienced administrator from '
+                     'outside their immediate line-management chain. All prospective mentors would first complete an interactive half-day '
+                     'coaching and safeguarding workshop delivered internally by Training Services. Pairs would then hold protected '
+                     '30-minute fortnightly check-ins every second Wednesday morning to review workshop competencies, technical confidence, '
+                     'and upcoming portfolio milestones.<br><br><b>3. Cost &amp; Long-Term Benefits:</b><br>Because mentor coaching uses '
+                     'existing internal staff, external consultancy costs are zero, requiring just one protected hour per mentor monthly. '
+                     'In return, early mentoring builds loyal, autonomous technicians faster while strengthening supervisory skills across '
+                     'our established workforce and improving apprentice retention across departments. I would welcome the chance to pilot this mentoring model with the January intake.<br><br>Kind '
+                     'regards,<br><b>Samira Khan</b> (Lead Training Coordinator)'},
   'task2': {'title': 'Task 2: Persuasive Magazine Article • "Why Repair and Reuse Must Replace Fast Throwaway Culture"',
             'marks': 15,
             'time': '25 Minutes',
@@ -439,22 +460,26 @@ WORKBOOK_MOCK_L2_PAPERS = [{'paper_num': 1,
                         'Highlight how community repair cafés and buying refurbished technology save money and build practical skills.',
                         'Conclude with a persuasive call to action encouraging readers to repair or reuse one item this month.'],
             'model': '<b>Why Repair and Reuse Must Replace Our Throwaway Culture</b><br><i>By Jordan Evans &bull; Sustainable Living '
-                     'Columnist</i><br><br>How many times have you discarded a toaster because of a loose fuse, or replaced a winter coat '
-                     'simply because a zip snagged? For decades, aggressive retail marketing has convinced us that buying cheap '
-                     'replacements is easier than repairing what we already own.<br><br><b>Counting the True Cost</b><br>This disposable '
-                     'mindset is devastating both our household budgets and our environment. British households discard over a million '
-                     'tonnes of textiles and electrical items annually, sending valuable copper, lithium, and cotton straight to landfill '
-                     'while families spend hundreds of pounds on short-lived replacements.<br><br><b>The Community Repair '
-                     'Revolution</b><br>Fortunately, a smarter alternative is thriving on our high streets. Volunteer-run Repair Cafés and '
-                     'certified refurbished electronics stores allow residents to fix appliances for pennies and purchase guaranteed '
-                     "laptops at 40% below retail price. Before clicking 'buy new' this month, visit your local repair hub—your wallet and "
-                     'our planet will thank you.'}},
+                     'Columnist</i><br><br>How many times have you discarded a kitchen toaster simply because a heating element came loose, '
+                     'or replaced a warm winter coat because a zip snagged? For decades, aggressive retail marketing and cheap glued '
+                     'plastics have convinced households that buying brand-new replacements is easier than mending what we already '
+                     'own.<br><br><b>Counting the True Financial and Environmental Cost</b><br>This disposable mindset harms both family '
+                     'finances and our local environment. Across the UK, households throw away over a million tonnes of wearable clothing '
+                     'and small electrical goods every year, sending recoverable copper, cotton, and lithium straight to landfill or '
+                     'incineration. Meanwhile, cash-strapped families spend hundreds of pounds annually replacing short-lived kettles, '
+                     'trainers, and budget tablets designed with built-in obsolescence.<br><br><b>The Community Repair '
+                     'Revolution</b><br>Fortunately, a practical alternative is thriving on local high streets. Volunteer-led Repair '
+                     'Cafés welcome residents with broken lamps, bicycles, or torn jeans, fixing items alongside skilled local tradespeople '
+                     'while passing on valuable sewing and soldering skills. Similarly, choosing certified refurbished laptops cuts costs '
+                     'by up to 40% with a full twelve-month warranty.<br><br><b>Take One Practical Step This Month</b><br>Before clicking '
+                     "'buy new' this weekend, check your local community Repair Café schedule or ask an independent tailor for a quote—your "
+                     'budget and our shared environment will feel the immediate benefit.'}},
  {'paper_num': 4,
   'theme': 'Town Centre Regeneration & Workplace Safety Governance',
   'task1': {'title': 'Task 1: Persuasive Article • Town Centre “Shop Local” Loyalty Card',
             'marks': 21,
             'time': '35 Minutes',
-            'words': '250–350 words',
+            'words': '250–300 words',
             'scenario': 'You are the Chair of the Westbridge Independent Traders Forum. Footfall on Westbridge High Street has fallen by '
                         '18% over two years due to out-of-town retail parks and online shopping. Write a persuasive article for the '
                         'Traders’ Forum newsletter, urging the 80 local shopkeepers, café owners, and service businesses to join a unified '
@@ -463,18 +488,23 @@ WORKBOOK_MOCK_L2_PAPERS = [{'paper_num': 1,
                         'enough.',
                         'Explain how the shared “Westbridge Rewards Card” works and that it costs just £15 a month per business.',
                         'End with a call to action urging businesses to sign up before the festive shopping launch.'],
-            'model': '<b>Westbridge Rewards: Why Independent Traders Must Unite</b><br><i>By the Chair, Westbridge Independent Traders '
-                     'Forum</i><br><br>Every independent trader in Westbridge knows how tough the past two years have been. Out-of-town '
-                     'retail parks offer free parking, global online giants promise next-day delivery, and as a result our high-street '
-                     'footfall has fallen by 18%. Trading alone behind our own counters is no longer enough to survive.<br><br><b>Stronger '
-                     'Together</b><br>The new Westbridge Rewards Loyalty Card changes that. For a modest £15 a month, every participating '
-                     'bakery, florist, barber, bookshop, and café becomes part of a single town-wide loyalty network. When a resident buys '
-                     'a morning coffee on Market Street, they earn points they can redeem at the hardware store or greengrocer next door — '
-                     'keeping money circulating locally rather than leaking to national chains.<br><br><b>The Proof</b><br>Pilot schemes '
-                     'in neighbouring market towns boosted repeat local spending by 22% within six months. If just half of our 80 traders '
-                     'join, Westbridge could launch its own card before the festive season and start winning customers back.<br><br>Sign '
-                     'up at the registration desk tonight and help us launch across fifty shops before December. Together, we can bring '
-                     'Westbridge High Street back to life.'},
+            'model': '<b>Westbridge Rewards: Why Independent Traders Must Stand Together</b><br><i>By the Chair, Westbridge Independent '
+                     'Traders Forum</i><br><br>Every independent trader in Westbridge knows how unforgiving the past two years have been. '
+                     'Out-of-town retail parks entice shoppers with vast free car parks, national delivery platforms offer overnight '
+                     'convenience, and rising energy bills squeeze every margin. Consequently, footfall along our beloved High Street has '
+                     'fallen by 18% since 2024. Working tirelessly behind eighty separate counters in isolation is simply no longer enough '
+                     'to win back regular footfall.<br><br><b>Stronger Together Through Shared Rewards</b><br>That is why the Westbridge '
+                     'Independent Traders Forum is launching the unified Westbridge Rewards Loyalty Card. For a modest flat contribution '
+                     'of just £15 per month—less than the profit on three coffees—your bakery, florist, barber, bookshop, or hardware store '
+                     'joins a single town-wide loyalty scheme. Whenever residents buy a morning espresso on Market Street, their card earns '
+                     'digital or stamp points redeemable against lunch, dry cleaning, or gifts at any participating trader next door. Instead '
+                     'of customer pounds leaking away to corporate supermarkets, money circulates across our own high street.<br><br><b>Proven '
+                     'High Street Impact</b><br>Wait no longer to see whether the model works: identical shared-card schemes in two '
+                     'neighbouring market towns lifted repeat local spending by 22% within six months and kept quiet Tuesday mornings '
+                     'busy. If at least fifty of our eighty traders register this month, we will fund free window decals, festive launch '
+                     'posters, and social media promotion across every local household.<br><br><b>Sign Up Before the Festive Launch</b><br>Do '
+                     'not let your shop miss out while shoppers return to town this winter. Complete your £15 registration form at tonight’s '
+                     'Forum desk before Friday so we can launch Westbridge Rewards together on 1 December!'},
   'task2': {'title': 'Task 2: Formal Report • Contractor Sign-In & Hot-Work Permit Compliance',
             'marks': 15,
             'time': '25 Minutes',
@@ -486,23 +516,27 @@ WORKBOOK_MOCK_L2_PAPERS = [{'paper_num': 1,
             'bullets': ['Record the incident factually, including what happened, when, and where.',
                         'Analyse the fire and safety risks posed by the breach.',
                         'Recommend mandatory controls with clear deadlines to prevent a recurrence.'],
-            'model': '<b>REPORT ON CONTRACTOR SIGN-IN & HOT-WORK PERMIT COMPLIANCE</b><br><b>To:</b> Site Director &nbsp;|&nbsp; '
-                     '<b>From:</b> Facilities & Compliance Manager &nbsp;|&nbsp; <b>Date:</b> [date]<br><br><b>1. Incident</b><br>On '
-                     '[date], an external welding contractor carried out grinding work in Workshop 3 without signing in at reception and '
-                     'without completing the required hot-work permit. The breach was discovered during a routine compliance '
-                     'walk-through.<br><br><b>2. Risks</b><br>Unsupervised hot work near combustible stores presents a serious fire risk. '
-                     'If an evacuation had been required, the site would not have known the contractor was on the premises, compromising '
-                     'our emergency roll-call and insurance obligations.<br><br><b>3. Recommendations</b><br><ul><li>Require photo-ID '
-                     'sign-in and a completed hot-work permit before any contractor begins work (immediate).</li><li>Issue all contractors '
-                     'with a one-page site induction covering sign-in and permit rules (within two weeks).</li><li>Carry out unannounced '
-                     'spot-checks on contractor compliance each month (ongoing).</li></ul><p>I recommend these controls be implemented '
-                     'before the next scheduled maintenance window.</p>'}}]
+            'model': '<b>INTERNAL COMPLIANCE REPORT: CONTRACTOR SIGN-IN &amp; HOT-WORK PERMIT BREACH</b><br><b>To:</b> Site Director '
+                     '&nbsp;|&nbsp; <b>From:</b> Facilities &amp; Compliance Manager &nbsp;|&nbsp; <b>Date:</b> 20 November '
+                     '2026<br><br><b>1. Factual Incident Summary</b><br>At approximately 10:40 am on Tuesday 17 November 2026, an external '
+                     'welding and fabrication contractor entered Workshop 3 through an unmonitored side shutter to grind steel brackets. '
+                     'During a routine compliance walk-through at 10:55 am, I discovered that the operative had neither signed the reception '
+                     'visitor log nor obtained an authorised hot-work permit. Work was halted immediately.<br><br><b>2. Analysis of Fire &amp; '
+                     'Safety Risks</b><br>This procedural breach created two critical hazards. Firstly, metal grinding generates high-temperature '
+                     'sparks within four metres of timber pallets and solvent cabinets; without a permit, no 60-minute post-work fire watch '
+                     'was scheduled or equipped with foam extinguishers. Secondly, because reception held no record of the operative on site, '
+                     'fire marshals would not have accounted for him during an emergency roll-call, violating site safety rules and voiding '
+                     'commercial fire insurance.<br><br><b>3. Mandatory Controls &amp; Deadlines</b><br><ul><li><b>Immediate Control:</b> '
+                     'Lock external workshop roller shutters against unescorted contractor entry and require photo-ID sign-in plus a signed '
+                     'hot-work permit before gatehouse keys are issued (Effective: Immediate).</li><li><b>Mandatory Induction:</b> Issue all '
+                     'approved subcontractors with a one-page permit induction pack (Deadline: 4 December).</li><li><b>Monthly Audits:</b> '
+                     'Conduct unannounced weekly permit spot-checks across all workshops (Ongoing).</li></ul>'}}]
 
 WORKBOOK_MOCK_L1_PAPERS = [{'paper_num': 1,
   'task1': {'title': 'Task 1: Formal Letter to Landlord • Leaking Kitchen Sink & Damp Cupboard',
             'marks': 21,
             'time': '35 Minutes',
-            'words': '150–250 words',
+            'words': '200–250 words',
             'scenario': 'You rent Flat 6, Meadow Court, Derby, DE1 3RT from City Homes Letting Agency (22 Market Place, Derby, DE1 1QT). '
                         'For the past ten days, the cold water pipe under your kitchen sink has been leaking steadily. The wooden cupboard '
                         'floor is now damp and swollen, and you have to empty a bucket twice a day. Write a formal letter to the Property '
@@ -511,19 +545,23 @@ WORKBOOK_MOCK_L1_PAPERS = [{'paper_num': 1,
                         'Explain the practical inconvenience caused to your household and the risk of water leaking through to the flat '
                         'below.',
                         'Tell Mrs Brooks which days and times you are at home this week for a plumber to visit.'],
-            'model': '<b>Flat 6, Meadow Court, Derby, DE1 3RT</b><br>14 November 2026<br><br><b>Mrs Helen Brooks, Property '
+            'model': "<div style='text-align:right;'><b>Flat 6, Meadow Court, Derby, DE1 3RT</b><br>14 November 2026</div><br><b>Mrs Helen Brooks, Property "
                      'Manager</b><br>City Homes Letting Agency, 22 Market Place, Derby, DE1 1QT<br><br>Dear Mrs Brooks,<br><br><b>Re: '
                      'Urgent Plumbing Repair – Leaking Kitchen Sink Pipe at Flat 6</b><br><br>I am writing to report a worsening water '
-                     'leak on the cold water pipe underneath my kitchen sink, which started ten days ago on 4 November.<br><br>Although I '
-                     'have placed a plastic bucket under the joint and empty it twice every day, water has soaked into the base of the '
-                     'wooden kitchen unit. The cupboard floor is now damp, swollen, and smelling of mould. I am very worried that if the '
-                     'pipe bursts completely, water will leak through the floorboards into Flat 4 downstairs.<br><br>Please could you '
-                     'arrange for a qualified plumber to repair the pipe as soon as possible? I work mornings, so I am at home every '
-                     'weekday after 1:30 pm and all day on Saturday.<br><br>Yours sincerely,<br><b>Jamie Foster</b>'},
+                     'leak from the cold water pipe underneath my kitchen sink, which started ten days ago on Tuesday 4 '
+                     'November.<br><br>Water is dripping steadily from the plastic joint beneath the tap fitting. Although I have placed a '
+                     'washing-up bucket underneath the pipe and empty it twice every morning and evening, water has already soaked deep '
+                     'into the base of the wooden sink cupboard. The chipboard shelf is swollen, crumbling along the front edge, and now '
+                     'has a strong smell of damp.<br><br>This fault is causing daily inconvenience when preparing family meals and washing '
+                     'dishes. More seriously, I am worried that if the loose pipe joint gives way overnight, water will run underneath '
+                     'the floor tiles and damage the ceiling in Flat 4 directly downstairs.<br><br>Please could you arrange for a qualified '
+                     'plumber to inspect and repair the pipe urgently this week? I work part-time in the mornings, so I am at home every '
+                     'weekday after 1:30 pm and all day on Saturday. You can call me on 07700 900412 to agree a suitable appointment '
+                     'slot.<br><br>Thank you for your prompt help.<br><br>Yours sincerely,<br><b>Jamie Foster</b>'},
   'task2': {'title': 'Task 2: Student Advice Leaflet • "Eating Well on a Tight Budget"',
             'marks': 15,
             'time': '25 Minutes',
-            'words': '100–180 words',
+            'words': '150–200 words',
             'scenario': 'Your college Student Welfare Team is producing a welcome pack for adult learners and apprentices. Many students '
                         'spend too much money on takeaway snacks and vending machines during college days. Write the text for a helpful '
                         'advice leaflet titled "Eating Well on a Tight Budget".',
@@ -532,19 +570,22 @@ WORKBOOK_MOCK_L1_PAPERS = [{'paper_num': 1,
                         'Suggest easy, healthy lunches students can prepare at home and bring to college.',
                         'Remind students where they can use free microwaves and hot water taps on campus.'],
             'model': '<b>EATING WELL ON A TIGHT STUDENT BUDGET</b><br><i>Smart, Healthy Food Tips for College Learners &amp; '
-                     'Apprentices</i><br><br>Buying daily takeaway lunches and vending machine snacks can easily cost over £25 a week! '
-                     'Follow these simple steps to eat nutritious meals and save money:<br><br><b>1. Smart Supermarket '
-                     'Shopping</b><br>&bull; Always write a weekly meal plan and shopping list before entering the supermarket.<br>&bull; '
-                     'Choose supermarket own-brand pasta, rice, oats, and tinned beans, and buy frozen vegetables so nothing goes to '
-                     'waste.<br><br><b>2. Easy Packed Lunches for College</b><br>&bull; Cook an extra portion of chilli, pasta, or '
-                     'vegetable curry in the evening and pack it in a reusable tub.<br>&bull; Bring a refillable water bottle and a piece '
-                     'of fruit instead of fizzy drinks.<br><br><b>Free Campus Kitchenette:</b> Students can use the free microwaves, '
-                     'kettles, and chilled water fountains in the Ground Floor Student Lounge every day from 8:00 am to 7:00 pm!'}},
+                     'Apprentices</i><br><br>Buying daily takeaway sandwiches and vending machine snacks on college days can easily cost '
+                     'over £25 every week! Follow these simple ideas to eat tasty, healthy food and keep money in your pocket:<br><br><b>1. '
+                     'Cut Your Weekly Supermarket Bill</b><br>&bull; Write a short weekly meal list before entering the supermarket so you '
+                     'avoid impulse spending.<br>&bull; Swap expensive branded packets for supermarket own-brand pasta, rice, oats, and '
+                     'tinned tomatoes.<br>&bull; Buy bags of frozen vegetables so nothing goes off before Friday.<br><br><b>2. Easy Packed '
+                     'Lunches for College Days</b><br>&bull; Cook one extra portion of chilli, pasta bake, or vegetable curry at dinner '
+                     'and pack it into a sealed container.<br>&bull; Bring a refillable water bottle and seasonal fruit like apples or '
+                     'bananas instead of pricey fizzy drinks.<br><br><b>Use Free College Kitchen Facilities:</b> Remember, every learner '
+                     'can use the free microwaves, hot water taps, and fridges inside the Ground Floor Student Lounge from 8:00 am to 7:00 '
+                     'pm daily!'}},
  {'paper_num': 2,
+  'theme': 'First Aid Readiness & Workplace Notices',
   'task1': {'title': 'Task 1: Email to Manager • Suggesting First Aid & Safety Refresher Training',
             'marks': 21,
             'time': '35 Minutes',
-            'words': '150–250 words',
+            'words': '200–250 words',
             'scenario': 'You work at Hillside Sports & Leisure Centre. Last Saturday, a badminton player twisted their ankle in the sports '
                         'hall, and the two weekend staff on duty were unsure where the ice packs and accident report book were kept '
                         'because our last first-aid briefing was two years ago. Write a polite email to the Centre Manager, Mr David Ross, '
@@ -555,19 +596,21 @@ WORKBOOK_MOCK_L1_PAPERS = [{'paper_num': 1,
                         'Suggest holding the training on a quiet Thursday morning and offer to check the contents of the reception '
                         'first-aid kit.'],
             'model': '<b>To:</b> david.ross@hillsidesports.co.uk<br><b>Subject:</b> Suggestion for Staff First Aid &amp; Accident '
-                     'Procedure Refresher<br><br>Dear Mr Ross,<br><br>I am writing to suggest a short first-aid and emergency procedure '
-                     'refresher session for our leisure centre staff.<br><br>Last Saturday afternoon, a customer twisted her ankle while '
-                     'playing badminton in Court 2. Although we helped her sit down safely, the weekend assistants on duty were unsure '
-                     'where the spare cold compresses and the official Accident Report Book were stored because several new staff have '
-                     'joined since our last briefing two years ago.<br><br>Running a practical one-hour refresher session would ensure '
-                     'every team member knows how to log minor injuries accurately and locate emergency supplies immediately. Thursday '
-                     'morning between 9:00 am and 10:00 am is our quietest period in the centre, so holding the session then would not '
-                     'disrupt classes.<br><br>In the meantime, I am happy to check and restock the reception first-aid kit this '
-                     'afternoon.<br><br>Kind regards,<br><b>Taylor Morgan</b> (Leisure Attendant)'},
+                     'Procedure Refresher<br><br>Dear Mr Ross,<br><br>I am writing to suggest running a short first-aid and emergency '
+                     'refresher session for all leisure centre staff over the next two weeks.<br><br>Last Saturday afternoon, a customer '
+                     'twisted her ankle badly while playing badminton on Court 2. Although the two weekend assistants stayed calm and helped '
+                     'her sit down safely, neither member of staff knew where the spare instant cold packs or the Accident Report Book '
+                     'were kept. Several part-time staff have joined our team since our last safety briefing two years ago, which made '
+                     'everyone feel uncertain during the incident.<br><br>Organising a practical one-hour refresher session would make '
+                     'sure every staff member knows exactly where emergency supplies live, how to call for a qualified first aider, and '
+                     'how to complete accident forms accurately. This would give both colleagues and customers far greater confidence and '
+                     'safety.<br><br>Because Thursday morning between 9:00 am and 10:00 am is our quietest slot with no hall bookings, '
+                     'running the session then would avoid disrupting classes. In the meantime, I am happy to check expiry dates and '
+                     'restock the reception first-aid kit this afternoon.<br><br>Kind regards,<br><b>Taylor Morgan</b> (Leisure Attendant)'},
   'task2': {'title': 'Task 2: Workplace Notice • New Staff Locker Room & Security Code Rules',
             'marks': 15,
             'time': '25 Minutes',
-            'words': '100–180 words',
+            'words': '150–200 words',
             'scenario': 'You are the Office Administrator at Beacon Call Centre. Over the weekend, new keypad locks and personal lockers '
                         'were installed in the Ground Floor Staff Changing Room. Write a clear notice for the staff noticeboard explaining '
                         'the new rules starting on Monday.',
@@ -576,18 +619,21 @@ WORKBOOK_MOCK_L1_PAPERS = [{'paper_num': 1,
                         'Explain that staff must bring their own padlock for day lockers and clear out lockers at the end of each shift.',
                         'Tell staff who to speak to at Reception if they have a permanent medical or cycling locker request.'],
             'model': '<b>STAFF NOTICE: NEW GROUND FLOOR LOCKER ROOM RULES</b><br><b>Effective From:</b> Monday 23 November 2026 &bull; '
-                     '<b>Location:</b> Ground Floor Changing Area<br><br>Our refurbished staff changing room and new steel day lockers are '
-                     'now complete and ready for use from Monday morning.<br><br><b>Important Rules for All Staff:</b><br>&bull; <b>Keypad '
-                     'Entry Code:</b> Enter code <b>4829#</b> on the digital door keypad. Please do not share this code with '
-                     'visitors.<br>&bull; <b>Day Lockers &amp; Padlocks:</b> Please bring your own sturdy padlock to secure your locker '
-                     'during your shift.<br>&bull; <b>Clear Lockers Daily:</b> All day lockers must be emptied at the end of your shift so '
-                     'night-shift colleagues can use them.<br><br><b>Need a Permanent Locker?</b> Staff who cycle to work or need to store '
-                     'medical items on site should speak to Reception (<b>ext. 102</b>) to apply for a permanent allocated locker.'}},
+                     '<b>Location:</b> Ground Floor Changing Area<br><br>Our newly refurbished staff changing room and steel day lockers '
+                     'are now finished and ready for everyone to use from Monday morning at 7:00 am.<br><br><b>Please Follow These Simple '
+                     'Rules:</b><br>&bull; <b>Door Keypad Code:</b> Enter <b>4829#</b> on the digital lock next to the changing room '
+                     'door. Never share this entry code with visitors or delivery drivers.<br>&bull; <b>Bring Your Own Padlock:</b> Day '
+                     'lockers are fitted with a clasp, so please bring your own sturdy padlock to keep your coat and bag safe during work '
+                     'hours.<br>&bull; <b>Clear Lockers After Every Shift:</b> Please take all belongings and padlocks home at the end of '
+                     'your shift so night-shift staff have plenty of clean lockers available.<br><br><b>Need a Permanent Locker?</b> Staff '
+                     'who cycle to work or store regular medical supplies should speak to Reception (<b>ext. 102</b>) to request an '
+                     'allocated permanent locker.'}},
  {'paper_num': 3,
+  'theme': 'Consumer Rights & Community Library',
   'task1': {'title': 'Task 1: Formal Complaint Letter • Faulty Phone Screen Repair at "QuickFix Mobile"',
             'marks': 21,
             'time': '35 Minutes',
-            'words': '150–250 words',
+            'words': '200–250 words',
             'scenario': 'Last Tuesday (10 November), you paid £65.00 at QuickFix Mobile Repairs (19 Station Parade, Reading, RG1 2BA) to '
                         'have a cracked screen replaced on your smartphone (Receipt No: QF-1184). Three days later, the replacement '
                         'touchscreen stopped responding to touch on the bottom half and a bright green line appeared down the screen, even '
@@ -597,20 +643,22 @@ WORKBOOK_MOCK_L1_PAPERS = [{'paper_num': 1,
                         'contact.',
                         'Ask for the screen to be replaced again free of charge under their 90-day repair guarantee, or a full £65.00 '
                         'refund.'],
-            'model': '<b>29 Elmhurst Road, Reading, RG2 7HL</b><br>16 November 2026<br><br><b>The Shop Manager, QuickFix Mobile '
+            'model': "<div style='text-align:right;'><b>29 Elmhurst Road, Reading, RG2 7HL</b><br>16 November 2026</div><br><b>The Shop Manager, QuickFix Mobile "
                      'Repairs</b><br>19 Station Parade, Reading, RG1 2BA<br><br>Dear Sir or Madam,<br><br><b>Re: Faulty Smartphone Screen '
                      'Replacement (Receipt Ref: QF-1184)</b><br><br>I am writing to complain about a faulty replacement screen fitted to '
-                     'my Samsung Galaxy smartphone at your Reading branch on Tuesday 10 November 2026, for which I paid £65.00 by debit '
-                     'card.<br><br>Just three days after collecting the phone, a bright vertical green line appeared down the display and '
-                     'the lower half of the touchscreen stopped responding completely. The phone has been kept in a protective leather '
-                     'case and has not been dropped or exposed to water. Because I rely on my phone for my work shift rota and messages '
-                     "from my child's school, this fault is causing major inconvenience.<br><br>Under your advertised 90-day parts and "
-                     'labour guarantee, please fit a working replacement screen free of charge this week or issue a full refund of '
-                     '£65.00.<br><br>Yours faithfully,<br><b>Chris Palmer</b>'},
+                     'my Samsung Galaxy A54 smartphone at your Reading shop on Tuesday 10 November 2026. I paid £65.00 by debit card on '
+                     'collection (Receipt Number QF-1184).<br><br>Unfortunately, just three days after picking up my phone, a bright '
+                     'vertical green line appeared down the middle of the glass and the bottom half of the touchscreen stopped responding '
+                     'completely. Since leaving your shop, I have kept the handset inside a protective wallet case at all times and it has '
+                     'not been dropped, knocked, or exposed to rain. Because I rely on my mobile every day to receive work shift changes '
+                     'and urgent messages from my daughter’s school, being unable to type messages or tap apps is causing serious daily '
+                     'inconvenience.<br><br>Your printed receipt clearly promises a full 90-day parts and labour repair guarantee. Therefore, '
+                     'I ask that your technicians fit a working replacement screen free of charge before Friday, or issue a full £65.00 '
+                     'refund to my debit card. Please confirm how you will resolve this matter.<br><br>Yours faithfully,<br><b>Chris Palmer</b>'},
   'task2': {'title': 'Task 2: Community Magazine Article • "Why Everyone Should Use Our Local Library"',
             'marks': 15,
             'time': '25 Minutes',
-            'words': '100–180 words',
+            'words': '150–200 words',
             'scenario': 'Your town newsletter is encouraging residents to make full use of the refurbished Central Library on Highfield '
                         'Road. Many residents think libraries only lend books, and do not know about the free Wi-Fi, computer printing, '
                         "children's story clubs, and quiet study desks. Write a lively article for the community magazine.",
@@ -619,19 +667,21 @@ WORKBOOK_MOCK_L1_PAPERS = [{'paper_num': 1,
                         "Saturday children's clubs).",
                         'Encourage readers to pop into Central Library this week with proof of address to get their free card.'],
             'model': '<b>Why Everyone Should Rediscover Our Local Library!</b><br><i>By Chris Palmer &bull; Community '
-                     'Reporter</i><br><br>When did you last step inside Central Library on Highfield Road? If you think our local library '
-                     "is only for borrowing paperback novels, you are missing out on one of our town's best free resources!<br><br><b>More "
-                     'Than Just Books</b><br>Following its recent refurbishment, Central Library offers fast, free Wi-Fi, twenty modern '
-                     'desktop computers, and low-cost printing—perfect for updating your CV, printing travel tickets, or revising for '
-                     'college exams at a quiet study desk.<br><br><b>Activities for All Ages</b><br>Every Saturday morning at 10:30 am, '
-                     "families can enjoy the free Children's Story and Lego Club, while Wednesday afternoons feature a friendly Digital "
-                     'Drop-In for anyone wanting help with smartphones or tablets.<br><br>Membership is 100% free! Pop into Central '
-                     'Library this week with one proof of address and pick up your library card today.'}},
+                     'Reporter</i><br><br>When did you last walk through the doors of Central Library on Highfield Road? If you still think '
+                     "libraries are quiet rooms filled only with dusty novels, you are missing out on one of our town's best free "
+                     'community spaces!<br><br><b>Much More Than Borrowing Books</b><br>Joining Central Library costs nothing at all, yet '
+                     'your membership card unlocks modern services for the whole family. Upstairs, twenty fast desktop computers and free '
+                     'building-wide Wi-Fi make it easy to update your CV, print job-search forms for pennies a sheet, or study for college '
+                     'tests at a bright, quiet desk.<br><br><b>Friendly Clubs for Every Generation</b><br>Every Saturday at 10:30 am, young '
+                     "families gather for our popular Children's Story and Lego Club. Meanwhile, on Wednesday afternoons, friendly staff run "
+                     'a relaxed Digital Drop-In helping anyone build confidence with smartphones, emails, or online council '
+                     'forms.<br><br>Membership is 100% free! Pop into Central Library this week with one proof of address and pick up your '
+                     'card today.'}},
  {'paper_num': 4,
   'task1': {'title': 'Task 1: Email to Volunteer Coordinator • Offering to Help at the Community Food Hub',
             'marks': 21,
             'time': '35 Minutes',
-            'words': '150–250 words',
+            'words': '200–250 words',
             'scenario': 'You saw a poster at the community centre asking for local volunteers to help at the "Bridgewater Community Food & '
                         'Warm Hub" during the winter months. They need volunteers to pack food parcels, welcome visitors with hot drinks, '
                         'or deliver boxes to elderly residents. Write an email to the Volunteer Coordinator, Ms Priya Shah '
@@ -641,18 +691,20 @@ WORKBOOK_MOCK_L1_PAPERS = [{'paper_num': 1,
                         'licence).',
                         'Give the exact days and hours you are free each week and ask what ID or induction is needed.'],
             'model': '<b>To:</b> volunteer@bridgewaterhub.org.uk<br><b>Subject:</b> Volunteer Application – Bridgewater Community Food '
-                     '&amp; Warm Hub<br><br>Dear Ms Shah,<br><br>I am writing in response to your poster at the community centre appealing '
-                     'for winter volunteers at the Bridgewater Community Food and Warm Hub.<br><br>I have lived in Bridgewater for five '
-                     'years and would love to give a few hours each week to support local families and elderly neighbours during the cold '
-                     'winter months. In my weekday job as a pharmacy stock assistant, I check expiry dates, organise shelves, and chat '
-                     'warmly with elderly customers. I also hold a full, clean UK driving licence and have my own car, so I can help pack '
-                     'food parcels or deliver boxes to housebound residents.<br><br>I am free every Wednesday afternoon from 1:00 pm to '
-                     '5:00 pm and all day on Saturdays. Please let me know what identification I should bring to the volunteer '
-                     'induction.<br><br>Best wishes,<br><b>Robin Clarke</b> (Tel: 07700 900654)'},
+                     '&amp; Warm Hub<br><br>Dear Ms Shah,<br><br>I am writing after seeing your poster on the community centre noticeboard '
+                     'appealing for extra helpers at the Bridgewater Community Food and Warm Hub this winter.<br><br>Having lived in '
+                     'Bridgewater for five years, I know how hard rising winter heating and grocery bills are hitting local families and '
+                     'older neighbours. Giving a few hours each week to support residents feels like a meaningful way to give back to our '
+                     'neighbourhood.<br><br>In my weekday job as a pharmacy stock assistant, I regularly check best-before dates, organise '
+                     'delivery crates neatly, and chat warmly with elderly customers at the counter. I would enjoy welcoming visitors '
+                     'with hot tea or helping pack balanced food parcels. I also hold a full, clean UK driving licence and have my own '
+                     'reliable car, so I can deliver boxes to housebound residents.<br><br>I am available every Wednesday afternoon from '
+                     '1:00 pm to 5:00 pm and all day on Saturdays. Could you please tell me what identification documents or references I should bring along and when '
+                     'the next volunteer induction session takes place?<br><br>Best wishes and warm regards,<br><b>Robin Clarke</b> (Tel: 07700 900654)'},
   'task2': {'title': 'Task 2: Customer Review • "FreshSpin Launderette & Dry Cleaners"',
             'marks': 15,
             'time': '25 Minutes',
-            'words': '100–180 words',
+            'words': '150–200 words',
             'scenario': 'Your washing machine broke down last week, so you visited "FreshSpin Launderette & Dry Cleaners" on Station Road '
                         'to wash and dry two large bags of family laundry and a winter duvet. Write a balanced review for a local business '
                         'review website.',
@@ -660,12 +712,13 @@ WORKBOOK_MOCK_L1_PAPERS = [{'paper_num': 1,
                         'Mention one minor downside (such as the coin change machine being out of order or limited seating).',
                         'Say whether you would recommend FreshSpin Launderette and give a star rating out of five.'],
             'model': '<b>Customer Review: FreshSpin Launderette &amp; Dry Cleaners, Station Road</b><br><i>Reviewed by Robin Clarke &bull; '
-                     'Rating: 4 / 5 Stars</i><br><br>When my home washing machine broke down last week, I visited FreshSpin Launderette on '
-                     'Station Road with two heavy bags of family laundry and a king-size winter duvet.<br><br><b>What Went Well</b><br>I '
-                     'was really impressed by how bright, warm, and spotless the shop was. The large-capacity drum washers cleaned our '
-                     'duvet in just 35 minutes, and the high-speed dryers left everything warm and folded in half the time I expected. The '
-                     'attendant on duty, Mr Khan, was very friendly and showed me which programme to select.<br><br><b>Room for '
-                     'Improvement</b><br>The only downside was that the wall-mounted coin change machine was out of order, and contactless '
-                     'card payment is only available on two of the dryers.<br><br>Overall, I give FreshSpin 4 out of 5 stars and highly '
-                     'recommend it for bulky laundry!'}}]
+                     'Rating: 4 / 5 Stars</i><br><br>When our washing machine broke down last Tuesday, I took two large bags of family '
+                     'laundry and a bulky king-size winter duvet to FreshSpin Launderette on Station Road.<br><br><b>What Impressed '
+                     'Me</b><br>From the moment I stepped inside, the shop looked bright, warm, and spotless—with freshly mopped floors '
+                     'and plenty of folding tables. The heavy-duty 18 kg washing machines washed our thick duvet thoroughly in just 35 '
+                     'minutes, and the fast gas dryers left everything clean and dry without shrinking. Better still, the attendant on '
+                     'duty, Mr Khan, kindly showed me how to choose the gentle bedding cycle.<br><br><b>One Minor Downside</b><br>The only '
+                     'drawback was that the wall-mounted coin change machine had an out-of-order sign, and contactless card payment only '
+                     'worked on two dryers, so customers needed spare pound coins.<br><br><b>Final Verdict</b><br>Despite that small issue, '
+                     'I happily give FreshSpin <b>4 out of 5 stars</b> and recommend it for quick weekly washes and bulky bedding!'}}]
 

@@ -1,8 +1,8 @@
 # spag_data_e3_84p.py
 # ==============================================================================
 # Master Functional Skills English: Entry Level 3 SPaG Complete Curriculum
-# Mapped strictly to Ofqual Entry Level 3 Functional Skills English Subject Content
-# Follows the Raymond Murphy 'Grammar in Use' Two-Page Facing Spread Schema
+# Mapped strictly to DfE Entry Level 3 Functional Skills English Subject Content
+# Follows the Two-Page Facing Spread Schema (Learn + Practise)
 #
 # Complete data foundation for 82-page publication:
 # - Diagnostic Assessment: 24 Questions mapped 1:1 to Units 1 to 24

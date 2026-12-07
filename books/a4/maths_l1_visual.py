@@ -65,7 +65,7 @@ def _p2(
     """Visual Page 2: Worked Model 2 + Wrong/Right Exam Trap + Cheat Grid or Drills."""
     trap_block = V.trap_pair(bad_title, bad_html, good_title, good_html)
     rules_block = K.tip_pair(g_rule, w_rule, golden_title="Remember!", watch_title="Watch Out!")
-    tutor_block = K.tutor_tip("Abdul", tutor_note, kicker="EXAM TECHNIQUE")
+    tutor_block = K.tutor_tip("Subi", tutor_note, kicker="STUDY TIP")
     body = (
         K.page_title(f"{title}: Worked Model &amp; Traps", kicker=f"Topic {t_num} &bull; {sub_kicker}", badge=f"W{t_num}")
         + model2_html
@@ -77,19 +77,35 @@ def _p2(
     return ("Worked Model &amp; Traps", body)
 
 
-def _rect_svg(w_lbl: str, h_lbl: str, area_lbl: str = "", fill: str = "#e0f2fe", stroke: str = "#0284c7", grid: bool = False, height_mm: float = 28) -> str:
-    """Crisp dimensioned rectangle SVG, optional square grid overlay."""
+def _rect_svg(w_lbl: str, h_lbl: str, area_lbl: str = "", fill: str = "#e0f2fe", stroke: str = "#0284c7", grid: bool = False, height_mm: float = 28, cols_split: float = 4.5, rows_split: int = 3) -> str:
+    """Crisp dimensioned rectangle SVG, optional accurate square/fractional grid overlay."""
     lines = []
     if grid:
-        for gx in range(70, 230, 32):
-            lines.append(f'<line x1="{gx}" y1="30" x2="{gx}" y2="120" stroke="#93c5fd" stroke-width="1"/>')
-        for gy in range(60, 120, 30):
-            lines.append(f'<line x1="45" y1="{gy}" x2="255" y2="{gy}" stroke="#93c5fd" stroke-width="1"/>')
-    mid_txt = (
-        f'<text x="150" y="80" text-anchor="middle" font-family="Lexend,sans-serif" font-size="13" font-weight="900" fill="#0369a1">{area_lbl}</text>'
-        if area_lbl
-        else ""
-    )
+        col_w = 210.0 / cols_split
+        c_i = 1
+        while c_i * col_w < 209.5:
+            gx = 45.0 + c_i * col_w
+            lines.append(f'<line x1="{gx:.1f}" y1="30" x2="{gx:.1f}" y2="120" stroke="#16a34a" stroke-opacity="0.35" stroke-width="1.2"/>')
+            c_i += 1
+        row_h = 90.0 / rows_split
+        for r_i in range(1, rows_split):
+            gy = 30.0 + r_i * row_h
+            lines.append(f'<line x1="45" y1="{gy:.1f}" x2="255" y2="{gy:.1f}" stroke="#16a34a" stroke-opacity="0.35" stroke-width="1.2"/>')
+    if area_lbl:
+        if len(area_lbl) > 22 and "=" in area_lbl:
+            parts = area_lbl.rsplit("=", 1)
+            mid_txt = (
+                f'<rect x="64" y="56" width="172" height="38" rx="6" fill="#ffffff" fill-opacity="0.9"/>'
+                f'<text x="150" y="72" text-anchor="middle" font-family="Lexend,sans-serif" font-size="10.8" font-weight="900" fill="#0369a1">{parts[0].strip()}</text>'
+                f'<text x="150" y="88" text-anchor="middle" font-family="Lexend,sans-serif" font-size="11.5" font-weight="900" fill="#0369a1">= {parts[1].strip()}</text>'
+            )
+        else:
+            mid_txt = (
+                f'<rect x="64" y="64" width="172" height="22" rx="6" fill="#ffffff" fill-opacity="0.9"/>'
+                f'<text x="150" y="79" text-anchor="middle" font-family="Lexend,sans-serif" font-size="11.5" font-weight="900" fill="#0369a1">{area_lbl}</text>'
+            )
+    else:
+        mid_txt = ""
     svg = (
         f'<svg viewBox="0 0 300 155" style="width:100%;height:{height_mm}mm;display:block;" xmlns="http://www.w3.org/2000/svg">'
         f'<rect x="45" y="30" width="210" height="90" rx="3" fill="{fill}" stroke="{stroke}" stroke-width="3"/>'
@@ -103,8 +119,8 @@ def _rect_svg(w_lbl: str, h_lbl: str, area_lbl: str = "", fill: str = "#e0f2fe",
     return V.svg_wrap(svg)
 
 
-def _jug_svg(level_ml: int, max_ml: int = 1000, label: str = "1,000 ml = 1 litre", height_mm: float = 28) -> str:
-    """Graduated measuring jug SVG for capacity conversions."""
+def _jug_svg(level_ml: int, max_ml: int = 1000, label: str = "1,000 ml = 1 litre", height_mm: float = 34) -> str:
+    """Graduated measuring jug SVG for capacity conversions (handle on left, scale labels clean on right)."""
     fill_h = max(8.0, min(92.0, (level_ml / max_ml) * 92.0))
     fill_y = 128.0 - fill_h
     ticks = []
@@ -113,10 +129,10 @@ def _jug_svg(level_ml: int, max_ml: int = 1000, label: str = "1,000 ml = 1 litre
         ticks.append(f'<line x1="125" y1="{ty:.1f}" x2="148" y2="{ty:.1f}" stroke="#0f172a" stroke-width="1.8"/>')
         ticks.append(f'<text x="154" y="{ty+4:.1f}" font-family="Lexend,sans-serif" font-size="10.5" font-weight="800" fill="#0f172a">{txt}</text>')
     svg = (
-        f'<svg viewBox="0 0 280 155" style="width:100%;height:{height_mm}mm;display:block;" xmlns="http://www.w3.org/2000/svg">'
+        f'<svg viewBox="18 22 250 135" style="width:100%;height:{height_mm}mm;display:block;" xmlns="http://www.w3.org/2000/svg">'
         f'<rect x="52" y="{fill_y:.1f}" width="96" height="{fill_h:.1f}" fill="#bae6fd"/>'
         f'<path d="M 44 28 L 52 34 L 52 128 L 148 128 L 148 34 L 154 28" fill="none" stroke="#0284c7" stroke-width="3" stroke-linejoin="round"/>'
-        f'<path d="M 148 48 C 172 48 172 104 148 104" fill="none" stroke="#0284c7" stroke-width="3"/>'
+        f'<path d="M 52 48 C 26 48 26 104 52 104" fill="none" stroke="#0284c7" stroke-width="3"/>'
         f'{"".join(ticks)}'
         f'<text x="100" y="148" text-anchor="middle" font-family="Lexend,sans-serif" font-size="11.5" font-weight="800" fill="#0369a1">{label}</text>'
         f'</svg>'
@@ -303,7 +319,7 @@ def _topic_2(title, kicker, photo_rel, g_rule, w_rule):
         [(-18, "-18°C", "#0284c7"), (-11, "-11°C", "#15803d")],
         [(-18, -11, "+7°C rise", "#15803d")],
         title="Temperature Rise on a Number Line (-18°C + 7°C)",
-        height_mm=27,
+        height_mm=31,
     )
     m1 = V.worked_model_box(
         badge="Model 1",
@@ -328,23 +344,22 @@ def _topic_2(title, kicker, photo_rel, g_rule, w_rule):
         "Topic 2 Applied Context: Freezers &amp; Bank Overdrafts",
         "<p>Negative numbers show values <b>below zero</b>, such as cold-store temperatures (&minus;18&deg;C) or overdrawn bank balances (&minus;&pound;125).</p>"
         "<p>Further <b>left</b> means colder or deeper in debt; moving <b>right</b> towards 0 means warmer or paying money in.</p>",
-        "Number Line Blueprint: Moving Right &amp; Left", "Zero Anchor",
+        "Number Line Guide: Moving Right &amp; Left", "Zero Anchor",
         nl_p1,
         m1,
     )
 
-    bank_svg = V.number_line_svg(
-        -200, 200, [-200, -100, 0, 100, 200],
-        [(-125, "-£125", "#dc2626"), (155, "+£155", "#15803d"), (-35, "-£35", "#7e22ce")],
-        [(-125, 0, "+£125", "#0284c7"), (0, 155, "+£155", "#15803d"), (155, -35, "-£190", "#dc2626")],
-        title="Crossing Zero: Bank Overdraft",
-        height_mm=22,
-    )
     m2 = V.worked_model_box(
         badge="Model 2",
         title="Bank Overdraft Across Zero",
         question_html="Balance is <b>&minus;&pound;125</b>. Paid in <b>&pound;280</b>, then <b>&pound;190</b> bill paid. Closing balance?",
-        visual_html=bank_svg,
+        visual_html=V.number_line_svg(
+            -200, 200, [-200, -100, 0, 100, 200],
+            [(-125, "-£125", "#dc2626"), (155, "+£155", "#15803d"), (-35, "-£35", "#7e22ce")],
+            [(-125, 0, "+£125", "#0284c7"), (0, 155, "+£155", "#15803d"), (155, -35, "-£190", "#dc2626")],
+            title="Crossing Zero: Bank Overdraft",
+            height_mm=20,
+        ),
         steps=[
             "Clear overdraft: 280 &minus; 125 = <b>+&pound;155</b>.",
             "Pay &pound;190: &pound;155 drops &pound;35 past zero &rarr; <b>&minus;&pound;35</b>.",
@@ -352,7 +367,7 @@ def _topic_2(title, kicker, photo_rel, g_rule, w_rule):
         answer_str="&minus;&pound;35",
         check_str="&minus;125 + 280 &minus; 190 = &minus;35",
         tone="emerald",
-        layout="side",
+        layout="stack",
     )
     drills = V.fluency_drill_grid(
         "Quick Fluency Check: Negative Numbers",
@@ -363,7 +378,7 @@ def _topic_2(title, kicker, photo_rel, g_rule, w_rule):
             ("3", "Gap between &minus;6&deg;C and +11&deg;C."),
             ("4", "Coldest first: &minus;3&deg;C, &minus;15&deg;C, 2&deg;C, &minus;9&deg;C."),
         ],
-        cols=2, box_h_mm=15.0, tone="sky",
+        cols=2, box_h_mm=10.5, tone="sky",
     )
     p2 = _p2(
         2, title, "Bank Balances &amp; Temperature Gaps", m2,
@@ -387,7 +402,7 @@ def _topic_3(title, kicker, photo_rel, g_rule, w_rule):
             {"op": "+", "cells": ["", "2", "9", "9", "9"]},
         ],
         answer_row={"op": "&pound;", "cells": ["2", "4", "1", "2", "4"]},
-        carries=["", "1", "2", "2", "1"],
+        carries=["1", "2", "2", "1", ""],
         note="Line up every decimal point vertically",
     )
     m1 = V.worked_model_box(
@@ -410,7 +425,7 @@ def _topic_3(title, kicker, photo_rel, g_rule, w_rule):
         "Topic 3 Applied Context: Receipts &amp; Invoice Totals",
         "<p>In money calculations, digits show <b>pounds</b> left of the decimal point and <b>pence</b> (tenths and hundredths) on the right.</p>"
         "<p>Keep decimal points strictly in line and pad whole pounds with <b>.00</b> before subtracting.</p>",
-        "Decimal Column Alignment Blueprint", "Pounds . Pence",
+        "Decimal Column Alignment Method", "Pounds . Pence",
         V.flow_boxes([
             ("Rule 1", "Align Decimal Points", "sky"),
             ("Rule 2", "Pad Zeros (.00)", "amber"),
@@ -503,7 +518,7 @@ def _topic_4(title, kicker, photo_rel, g_rule, w_rule):
         "Topic 4 Applied Context: Bulk Purchasing &amp; Stock Orders",
         "<p>Multiplying 2-digit and 3-digit numbers works cleanly via <b>long multiplication</b> or splitting into place-value parts in a <b>grid</b>.</p>"
         "<p>Always multiply by Units first, then Tens (keeping the <b>0 placeholder</b>).</p>",
-        "Area-Grid Blueprint: 125 &times; 24", "Split &amp; Multiply",
+        "Area-Grid Method: 125 &times; 24", "Split &amp; Multiply",
         grid_tbl,
         m1,
     )
@@ -581,7 +596,7 @@ def _topic_5(title, kicker, photo_rel, g_rule, w_rule):
         5, title, kicker, photo_rel,
         "Topic 5 Applied Context: Crates, Offcuts &amp; Remainder Decisions",
         "<p>Division splits a total into equal groups. When items do not divide evenly, a <b>remainder</b> is left over.</p>"
-        "<p>Level 1 examiners test whether you <b>round up</b> (to fit everyone/everything) or <b>round down</b> (complete items only).</p>",
+        "<p>Level 1 exams test whether you <b>round up</b> (to fit everyone/everything) or <b>round down</b> (complete items only).</p>",
         "Remainder Decision Matrix", "Round UP vs DOWN",
         rem_cards,
         m1,
@@ -614,7 +629,7 @@ def _topic_5(title, kicker, photo_rel, g_rule, w_rule):
     p2 = _p2(
         5, title, "Context Decisions &amp; Leftovers", m2,
         "Leaving &lsquo;12 r 4 crates&rsquo; as Final Answer",
-        "Mark schemes withhold the decision mark if you leave &lsquo;r 4&rsquo; instead of giving whole crates.",
+        "In the exam you must give a whole number of crates instead of leaving &lsquo;r 4&rsquo;.",
         "Always Match the Real Scenario",
         "Ask: &lsquo;Can 4 items be left unpacked?&rsquo; No &rarr; <b>13 crates</b>. &lsquo;Can 5 cm make a 35 cm shelf?&rsquo; No &rarr; <b>7 shelves</b>.",
         cards, g_rule, w_rule,
@@ -653,8 +668,8 @@ def _topic_6(title, kicker, photo_rel, g_rule, w_rule):
         6, title, kicker, photo_rel,
         "Topic 6 Applied Context: Deposits, Discounts &amp; Portions",
         "<p>A fraction gives two steps: the <b>denominator (bottom)</b> splits the whole into equal parts; the <b>numerator (top)</b> selects how many parts to take.</p>"
-        "<p>Golden rule: <b>Divide by the bottom, multiply by the top.</b></p>",
-        "Stacked Fraction Blueprint", "&divide; Bottom &bull; &times; Top",
+        "<p>Key rule: <b>Divide by the bottom, multiply by the top.</b></p>",
+        "Stacked Fraction Method", "&divide; Bottom &bull; &times; Top",
         frac_rule,
         m1,
     )
@@ -745,7 +760,7 @@ def _topic_7(title, kicker, photo_rel, g_rule, w_rule):
         [(14.86, "14.86 m", "#dc2626"), (14.9, "14.9 m", "#15803d")],
         [(14.86, 14.9, "Closer to 14.9", "#15803d")],
         title="Rounding 14.86 m to 1 d.p.",
-        height_mm=27,
+        height_mm=31,
     )
     m2 = V.worked_model_box(
         badge="Model 2",
@@ -808,7 +823,7 @@ def _topic_8(title, kicker, photo_rel, g_rule, w_rule):
         "Topic 8 Applied Context: Sales, VAT, Bills &amp; Simple Interest",
         "<p>Percent (%) means <b>out of 100</b>. Every Level 1 percentage builds quickly from <b>50%, 25%, 10%, and 5%</b>.</p>"
         "<p>Always check whether you need the <b>discount/increase</b> alone, or the <b>final total</b>.</p>",
-        "Percentage Building Blocks", "Benchmark Chunks",
+        "Percentage Building Blocks", "Key Chunks",
         pct_grid,
         m1,
     )
@@ -885,7 +900,7 @@ def _topic_9(title, kicker, photo_rel, g_rule, w_rule):
         "Topic 9 Applied Context: Sharing Profits &amp; Mixing Solutions",
         "<p>A <b>ratio</b> splits a total into equal parts. <b>3 : 1</b> means 3 parts for the first share and 1 part for the second.</p>"
         "<p>Always keep shares in the <b>exact order</b> named in the question.</p>",
-        "3-Step Ratio Bar Blueprint", "Add &rarr; Divide &rarr; Multiply",
+        "3-Step Ratio Bar Method", "Add &rarr; Divide &rarr; Multiply",
         ratio_flow,
         m1,
     )
@@ -956,8 +971,8 @@ def _topic_10(title, kicker, photo_rel, g_rule, w_rule):
         10, title, kicker, photo_rel,
         "Topic 10 Applied Context: Recipes, Tiling &amp; Unit Costs",
         "<p>In <b>direct proportion</b>, quantities scale by multiplying or dividing by the same factor.</p>"
-        "<p>Use the <b>Unitary Method</b>: divide down to <b>1 portion/unit</b> first, then multiply up to the target.</p>",
-        "Unitary Scaling Blueprint (4 &rarr; 1 &rarr; 6)", "Unitary Method",
+        "<p>Use the <b>One-Item Step</b> (unitary method): divide down to <b>1 item or person</b> first, then multiply up to the target.</p>",
+        "Step-by-Step Scaling (4 &rarr; 1 &rarr; 6)", "1 Item First",
         prop_tbl,
         m1,
     )
@@ -992,7 +1007,7 @@ def _topic_10(title, kicker, photo_rel, g_rule, w_rule):
         cols=2, box_h_mm=15.0, tone="sky",
     )
     p2 = _p2(
-        10, title, "Unitary Proportion in Context", m2,
+        10, title, "Scaling Up &amp; Down in Context", m2,
         "Adding +2 Instead of Multiplying",
         "Thinking 4 &rarr; 6 people means adding 200 ml. Proportion always uses <b>&times; and &divide;</b>, never +!",
         "Divide to 1, Multiply to Target",
@@ -1031,7 +1046,7 @@ def _topic_11(title, kicker, photo_rel, g_rule, w_rule):
         11, title, kicker, photo_rel,
         "Topic 11 Applied Context: Budgeting &amp; Checking Work",
         "<p><b>Estimation</b> rounds numbers beforehand to check whether an exact answer is sensible.</p>"
-        "<p>Examiners award dedicated marks when you show an <b>estimated check</b> or an <b>inverse calculation</b>.</p>",
+        "<p>Exams award a separate mark when you show an <b>estimated check</b> or a <b>reverse check</b>.</p>",
         "Estimation &amp; Reverse-Check Toolkit", "Sensible Rounding",
         est_cards,
         m1,
@@ -1062,14 +1077,14 @@ def _topic_11(title, kicker, photo_rel, g_rule, w_rule):
     cards = V.cheat_grid([
         ("Write Rounded Numbers", "Show 50 &times; 20 = 1,000 clearly in the box.", "sky"),
         ("Opposite Operation", "Check + with &minus;; check &times; with &divide;.", "emerald"),
-        ("Never Re-Do Same Sum", "Repeating the identical sum earns 0 check marks!", "amber"),
+        ("Never Re-Do Same Sum", "Repeating the exact same sum earns 0 marks for a check!", "amber"),
     ], cols=3)
     p2 = _p2(
         11, title, "Reverse Checks &amp; Estimates", m2,
         "Rounding Exact Answer Instead of Inputs",
         "Writing &lsquo;48 &times; 19.90 = 955.20 &approx; 960&rsquo; does NOT show an estimate check.",
         "Round Inputs Before Calculating",
-        "Write <b>50 &times; &pound;20 = &pound;1,000</b> so the examiner sees your pre-rounded check.",
+        "Write <b>50 &times; &pound;20 = &pound;1,000</b> clearly so your rounded check is easy to mark.",
         cards, g_rule, w_rule,
         "An inverse sum (e.g. &pound;145 + &pound;55 = &pound;200) is fast and always earns the check mark.",
     )
@@ -1107,7 +1122,7 @@ def _topic_17(title, kicker, photo_rel, g_rule, w_rule):
         "Topic 17 Applied Context: Shop Tills &amp; Giving Change",
         "<p>Giving change takes two steps: <b>total the spend</b> (including any multiples), then <b>subtract from the note paid</b> (&pound;10, &pound;20, or &pound;50).</p>"
         "<p>Double-check by <b>counting up</b> from the bill to the note.</p>",
-        "Till &amp; Change Blueprint", "Sum &rarr; Subtract",
+        "Till &amp; Change Method", "Sum &rarr; Subtract",
         V.flow_boxes([
             ("1. Multiples", "Qty &times; Price", "sky"),
             ("2. Total", "Sum Items", "amber"),
@@ -1261,7 +1276,7 @@ def _topic_19(title, kicker, photo_rel, g_rule, w_rule):
         "Topic 19 Applied Context: Public Transport &amp; Scheduling",
         "<p>In timetables, each <b>column</b> tracks one vehicle and each <b>row</b> shows departures from one stop.</p>"
         "<p>Check footnotes like <i>&lsquo;Sat only&rsquo;</i> or <i>&lsquo;&mdash; (does not stop)&rsquo;</i> carefully.</p>",
-        "Live Bus Timetable Blueprint", "Read Down Columns",
+        "Live Bus Timetable Guide", "Read Down Columns",
         tt_tbl,
         m1,
     )
@@ -1387,7 +1402,7 @@ def _topic_21(title, kicker, photo_rel, g_rule, w_rule):
         ("1 kg", "1,000 g", "sky"),
         ("kg &rarr; g", "&times; 1,000", "emerald"),
         ("g &rarr; kg", "&divide; 1,000", "purple"),
-        ("Benchmarks", "0.5 kg = 500 g | 0.25 kg = 250 g", "amber"),
+        ("Key Weights", "0.5 kg = 500 g | 0.25 kg = 250 g", "amber"),
     ], with_arrows=False)
     m1 = V.worked_model_box(
         badge="Model 1",
@@ -1487,7 +1502,7 @@ def _topic_22(title, kicker, photo_rel, g_rule, w_rule):
         "Topic 22 Applied Context: Measuring Jugs &amp; Mixing Liquids",
         "<p>Liquid capacity uses <b>millilitres (ml)</b> and <b>litres (l)</b>, where <b>1 litre = 1,000 ml</b>.</p>"
         "<p>Multiply by <b>1,000</b> for L &rarr; ml and divide by <b>1,000</b> for ml &rarr; L.</p>",
-        "Measuring Jug Benchmarks", "1 L = 1,000 ml",
+        "Measuring Jug Guide", "1 L = 1,000 ml",
         jug,
         m1,
     )
@@ -1522,7 +1537,7 @@ def _topic_22(title, kicker, photo_rel, g_rule, w_rule):
         "Match Units Before Dividing",
         "Turn 3.6 L into <b>3,600 ml</b> first, then 3,600 &divide; 300 = <b>12 cups</b>.",
         cards, g_rule, w_rule,
-        "Remember: 1 litre of pure water weighs 1 kilogram (and 1 ml weighs 1 g).",
+        "A 1-litre bottle of water weighs about 1 kg (handy for checking estimates).",
     )
     return [p1, p2]
 
@@ -1551,7 +1566,7 @@ def _topic_23(title, kicker, photo_rel, g_rule, w_rule):
         "Topic 23 Applied Context: Fencing, Skirting &amp; Borders",
         "<p><b>Perimeter</b> is the total distance all the way around the <b>outside edge</b> of a 2D shape.</p>"
         "<p>For a rectangle, add all 4 sides or use <b>2 &times; (length + width)</b>. Units stay linear (<b>m, cm</b>).</p>",
-        "Rectangle Boundary Blueprint", "Outside Distance",
+        "Rectangle Boundary Method", "Outside Distance",
         rect_diag,
         m1,
     )
@@ -1618,7 +1633,7 @@ def _topic_24(title, kicker, photo_rel, g_rule, w_rule):
         "Topic 24 Applied Context: Flooring, Turfing &amp; Painting Walls",
         "<p><b>Area</b> measures flat surface space inside a 2D shape in <b>square units (m&sup2;, cm&sup2;)</b>.</p>"
         "<p>Use <b>Area = length &times; width</b>. Split compound L-shapes into two rectangles and add their areas.</p>",
-        "Area = Length &times; Width Blueprint", "Square Units (m&sup2;)",
+        "Area = Length &times; Width Guide", "Square Units (m&sup2;)",
         area_grid,
         m1,
     )
@@ -1655,41 +1670,70 @@ def _topic_24(title, kicker, photo_rel, g_rule, w_rule):
     return [p1, p2]
 
 
+def _symmetry_shapes_svg(height_mm: float = 29) -> str:
+    """2D Shapes & Lines of Symmetry SVG (Square=4, Rectangle=2, Equilateral Triangle=3, Parallelogram=0)."""
+    el = [
+        # Square (4 lines)
+        '<rect x="20" y="22" width="54" height="54" fill="#e0f2fe" stroke="#0284c7" stroke-width="2.2"/>',
+        '<line x1="47" y1="15" x2="47" y2="83" stroke="#dc2626" stroke-width="1.6" stroke-dasharray="4,2"/>',
+        '<line x1="13" y1="49" x2="81" y2="49" stroke="#dc2626" stroke-width="1.6" stroke-dasharray="4,2"/>',
+        '<line x1="15" y1="17" x2="79" y2="81" stroke="#dc2626" stroke-width="1.6" stroke-dasharray="4,2"/>',
+        '<line x1="79" y1="17" x2="15" y2="81" stroke="#dc2626" stroke-width="1.6" stroke-dasharray="4,2"/>',
+        '<text x="47" y="99" text-anchor="middle" font-family="Lexend,sans-serif" font-size="10.5" font-weight="800" fill="#0369a1">Square: 4 lines</text>',
+        # Rectangle (2 lines)
+        '<rect x="114" y="28" width="76" height="42" fill="#dcfce7" stroke="#16a34a" stroke-width="2.2"/>',
+        '<line x1="152" y1="20" x2="152" y2="78" stroke="#dc2626" stroke-width="1.6" stroke-dasharray="4,2"/>',
+        '<line x1="106" y1="49" x2="198" y2="49" stroke="#dc2626" stroke-width="1.6" stroke-dasharray="4,2"/>',
+        '<text x="152" y="99" text-anchor="middle" font-family="Lexend,sans-serif" font-size="10.5" font-weight="800" fill="#15803d">Rectangle: 2 lines</text>',
+        # Equilateral triangle (3 lines)
+        '<polygon points="256,20 222,76 290,76" fill="#fef3c7" stroke="#d97706" stroke-width="2.2"/>',
+        '<line x1="256" y1="14" x2="256" y2="82" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="4,2"/>',
+        '<line x1="219" y1="79" x2="276" y2="45" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="4,2"/>',
+        '<line x1="293" y1="79" x2="236" y2="45" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="4,2"/>',
+        '<text x="256" y="99" text-anchor="middle" font-family="Lexend,sans-serif" font-size="10.5" font-weight="800" fill="#b45309">Eq. Triangle: 3</text>',
+        # Parallelogram (0 lines)
+        '<polygon points="342,26 398,26 384,76 328,76" fill="#f3e8ff" stroke="#7e22ce" stroke-width="2.2"/>',
+        '<text x="363" y="99" text-anchor="middle" font-family="Lexend,sans-serif" font-size="10.5" font-weight="800" fill="#7e22ce">Parallelogram: 0</text>',
+    ]
+    svg = f'<svg viewBox="0 0 422 112" style="width:100%;height:{height_mm}mm;display:block;" xmlns="http://www.w3.org/2000/svg">{"".join(el)}</svg>'
+    return V.svg_wrap(svg)
+
+
 def _topic_25(title, kicker, photo_rel, g_rule, w_rule):
-    ang_svg = _angles_overview_svg(height_mm=27)
-    cuboid = V.solid_svg("cuboid", {"l": "l = 5 cm", "w": "w = 4 cm", "h": "h = 3 cm"}, height_mm=30)
+    sym_svg = _symmetry_shapes_svg(height_mm=28)
+    ang_svg = _angles_overview_svg(height_mm=28)
     m1 = V.worked_model_box(
         badge="Model 1",
-        title="Cuboid Properties &amp; Volume",
-        question_html="Name the shape with <b>6 rectangular faces, 12 edges, 8 vertices</b>, and find its volume for <b>5 &times; 4 &times; 3 cm</b>.",
-        visual_html=cuboid,
+        title="Lines of Symmetry &amp; Drawing 2D Shapes",
+        question_html="How many lines of symmetry does a <b>rectangle</b> have, and why do its corners stay at <b>90&deg;</b> when you draw one on a grid?",
+        visual_html=ang_svg,
         steps=[
-            "6 rectangular faces, 12 edges, and 8 corners = <b>Cuboid</b>.",
-            "Volume = length &times; width &times; height = 5 &times; 4 &times; 3 = <b>60 cm&sup3;</b>.",
+            "A rectangle folds onto itself along <b>2 mirror lines</b> (one vertical, one horizontal; diagonals do NOT match).",
+            "To draw a 2D rectangle accurately, make opposite sides equal and use grid lines for <b>90&deg; right-angle corners</b>.",
         ],
-        answer_str="Cuboid &nbsp;|&nbsp; Volume = 60 cm&sup3;",
-        check_str="Base (20) &times; 3 = 60 cm&sup3;",
+        answer_str="2 lines of symmetry &nbsp;|&nbsp; 4 right angles (90&deg;)",
+        check_str="A square has 4 lines of symmetry; a rectangle has 2",
         tone="sky",
         layout="side",
     )
     p1 = _p1(
         25, title, kicker, photo_rel,
-        "Topic 25 Applied Context: Packaging Nets, Boxes &amp; Angles",
-        "<p><b>2D shapes</b> are flat (triangle, square, rectangle, pentagon, hexagon). <b>3D shapes</b> (cube, cuboid, square-based pyramid, triangular prism) have <b>faces, edges, and vertices</b>.</p>"
-        "<p>Angles: <b>Right = 90&deg;</b>, <b>Straight line = 180&deg;</b>, <b>Full turn = 360&deg;</b>.</p>",
-        "Angle Types at a Glance", "Acute &bull; Right &bull; Obtuse",
-        ang_svg,
+        "Topic 25 Applied Context: Floor Tiling, Symmetry &amp; Shape Plans",
+        "<p>A <b>line of symmetry</b> (mirror line) splits a 2D shape into two identical halves that fold flat onto each other.</p>"
+        "<p>Angles: <b>Right = 90&deg;</b> (square corner), <b>Acute = &lt; 90&deg;</b>, <b>Obtuse = 90&deg;&ndash;180&deg;</b>, <b>Straight line = 180&deg;</b>.</p>",
+        "Lines of Symmetry &amp; 2D Shapes", "Mirror Lines &bull; Corners",
+        sym_svg,
         m1,
     )
 
-    ang_m2 = _straight_angle_svg(65, "x", height_mm=29)
+    ang_m2 = _straight_angle_svg(65, "x", height_mm=30)
     m2 = V.worked_model_box(
         badge="Model 2",
         title="Missing Angle on a Straight Line",
         question_html="Two angles sit on a straight line. One is <b>65&deg;</b>. Find <b>x</b> and name its angle type.",
         visual_html=ang_m2,
         steps=[
-            "Angles on a straight line sum to <b>180&deg;</b>.",
+            "Angles on a straight line add up to <b>180&deg;</b>.",
             "x = 180&deg; &minus; 65&deg; = <b>115&deg;</b> (between 90&deg; and 180&deg; &rarr; <b>obtuse</b>).",
         ],
         answer_str="115&deg; (Obtuse angle)",
@@ -1698,22 +1742,22 @@ def _topic_25(title, kicker, photo_rel, g_rule, w_rule):
         layout="side",
     )
     drills = V.fluency_drill_grid(
-        "Quick Fluency Check: Shapes &amp; Angles",
+        "Quick Fluency Check: Symmetry, 2D Shapes &amp; Angles",
         "Practice",
         [
-            ("1", "Faces, edges, and vertices of a cube?"),
+            ("1", "How many lines of symmetry has a square?"),
             ("2", "Right angle (90&deg;) split into 35&deg; and y. Find y."),
             ("3", "How many sides has a regular hexagon?"),
-            ("4", "Volume of cuboid 6 cm &times; 3 cm &times; 2 cm?"),
+            ("4", "How many lines of symmetry has an equilateral triangle?"),
         ],
-        cols=2, box_h_mm=15.0, tone="sky",
+        cols=2, box_h_mm=13.0, tone="sky",
     )
     p2 = _p2(
-        25, title, "Angles &amp; Cuboid Volume", m2,
-        "Saying a Cuboid Has 8 Edges",
-        "8 is the count of <b>vertices (corners)</b>; a cuboid has <b>12 straight edges</b>.",
-        "Face = Flat &bull; Edge = Line &bull; Vertex = Corner",
-        "Check a box: 6 flat faces, 12 straight edges, 8 corners.",
+        25, title, "Symmetry, 2D Shapes &amp; Angles", m2,
+        "Drawing Diagonal Symmetry on a Rectangle",
+        "Folding a non-square rectangle along a diagonal does <b>not</b> line up the corners.",
+        "Fold Straight Horizontally &amp; Vertically",
+        "A rectangle has only <b>2 lines of symmetry</b> (across the middle of opposite sides).",
         drills, g_rule, w_rule,
         "A small square drawn in a corner always means exactly 90&deg; (right angle).",
     )
@@ -1745,7 +1789,7 @@ def _topic_26(title, kicker, photo_rel, g_rule, w_rule):
         "Topic 26 Applied Context: Delivery Routes &amp; Map Grids",
         "<p>Main compass points clockwise: <b>North, East, South, West</b> (<i>&lsquo;Naughty Elephants Squirt Water&rsquo;</i>), <b>90&deg;</b> apart.</p>"
         "<p>Halfway points (<b>NE, SE, SW, NW</b>) sit at <b>45&deg;</b> between them.</p>",
-        "8-Point Compass Rose Blueprint", "N-E-S-W Clockwise",
+        "8-Point Compass Rose Guide", "N-E-S-W Clockwise",
         rose,
         m1,
     )
@@ -1884,8 +1928,8 @@ def _topic_31(title, kicker, photo_rel, g_rule, w_rule):
         question_html="How many <b>more sales</b> on <b>Wednesday</b> than <b>Monday</b>, and what is the 5-day total?",
         visual_html=V.flow_boxes([
             ("Wed &minus; Mon", "40 &minus; 25 = 15", "emerald"),
-            ("5-Day Sum", "25+30+40+20+35 = 150", "purple"),
-        ]),
+            ("5-Day Sum", "25 + 30 + 40 + 20<br>+ 35 = 150", "purple"),
+        ], with_arrows=False),
         steps=[
             "Wed = <b>40</b>, Mon = <b>25</b> &rarr; difference = 40 &minus; 25 = <b>15 more sales</b>.",
             "Sum all 5 bars: 25 + 30 + 40 + 20 + 35 = <b>150 sales</b>.",
@@ -1900,7 +1944,7 @@ def _topic_31(title, kicker, photo_rel, g_rule, w_rule):
         "Topic 31 Applied Context: Sales Reports &amp; Visual Comparisons",
         "<p><b>Bar charts</b> compare categories with equal-width bars separated by equal gaps.</p>"
         "<p>Always check the <b>vertical axis scale</b> first (e.g. steps of 2, 5, 10, or 20) before reading values.</p>",
-        "Annotated Bar Chart Blueprint", "Check Scale First",
+        "Annotated Bar Chart Guide", "Check Scale First",
         bc1,
         m1,
     )
@@ -2001,7 +2045,7 @@ def _topic_32(title, kicker, photo_rel, g_rule, w_rule):
             ("1", "Key: 1 star = 10 books. 4.5 stars?"),
             ("2", "Key: 1 mug = 4 coffees. Symbols for 18?"),
             ("3", "Key: 1 icon = 16 tickets. 3/4 icon?"),
-            ("4", "Key: 1 box = 20 tins. 4 minus 2.5 boxes?"),
+            ("4", "Key: 1 box = 20 tins. How many more tins in 4 boxes than 2.5 boxes?"),
         ],
         cols=2, box_h_mm=15.0, tone="sky",
     )
@@ -2046,7 +2090,7 @@ def _topic_33(title, kicker, photo_rel, g_rule, w_rule):
         "Topic 33 Applied Context: Daily Averages &amp; Performance Targets",
         "<p>The <b>mean</b> shares a total equally: <b>Mean = Sum of all values &divide; Number of values</b>.</p>"
         "<p>The mean must always lie between the <b>smallest</b> and <b>largest</b> values in your list.</p>",
-        "3-Step Mean Average Blueprint", "Total &divide; Count",
+        "3-Step Mean Average Method", "Total &divide; Count",
         mean_flow,
         m1,
     )
@@ -2095,7 +2139,7 @@ def _topic_34(title, kicker, photo_rel, g_rule, w_rule):
         [(38, "Min 38", "#0284c7"), (71, "Max 71", "#dc2626")],
         [(38, 71, "Range = 71 - 38 = 33", "#15803d")],
         title="Range = Spread Between Lowest (38) and Highest (71)",
-        height_mm=27,
+        height_mm=31,
     )
     m1 = V.worked_model_box(
         badge="Model 1",
@@ -2120,7 +2164,7 @@ def _topic_34(title, kicker, photo_rel, g_rule, w_rule):
         "Topic 34 Applied Context: Quality Control &amp; Consistency",
         "<p><b>Range = Highest value &minus; Lowest value</b>. It measures spread, not average.</p>"
         "<p>A <b>smaller range</b> means results are steadier and <b>more consistent</b>.</p>",
-        "Visual Spread Blueprint", "High &minus; Low",
+        "Visual Spread Guide", "High &minus; Low",
         rng_nl,
         m1,
     )
@@ -2247,7 +2291,7 @@ def _topic_35(title, kicker, photo_rel, g_rule, w_rule):
 def _topic_36(title, kicker, photo_rel, g_rule, w_rule):
     p_scale = V.prob_scale_svg(
         [(0.0, "Roll 7 (0)", "#dc2626"), (0.5, "Even (0.5)", "#d97706"), (1.0, "1 to 6 (1)", "#15803d")],
-        height_mm=27,
+        height_mm=31,
     )
     m1 = V.worked_model_box(
         badge="Model 1",
@@ -2257,14 +2301,14 @@ def _topic_36(title, kicker, photo_rel, g_rule, w_rule):
             ("(a) 1 to 6", "1 (Certain)", "emerald"),
             ("(b) Even", "0.5 (Evens)", "sky"),
             ("(c) Roll 7", "0 (Impossible)", "crimson"),
-        ]),
+        ], with_arrows=False),
         steps=[
             "(a) 6/6 faces match &rarr; <b>Certain (1)</b>; (b) 3/6 = 0.5 &rarr; <b>Evens</b>; (c) 0/6 &rarr; <b>Impossible (0)</b>.",
         ],
         answer_str="(a) Certain (1) | (b) Evens (0.5) | (c) Impossible (0)",
         check_str="All probabilities sit from 0 to 1",
         tone="sky",
-        layout="side",
+        layout="stack",
     )
     p1 = _p1(
         36, title, kicker, photo_rel,
@@ -2308,8 +2352,8 @@ def _topic_36(title, kicker, photo_rel, g_rule, w_rule):
     )
     p2 = _p2(
         36, title, "Probability Fractions &amp; Scales", m2,
-        "Calling a 3-Outcome Event &lsquo;Evens&rsquo;",
-        "Saying &lsquo;win or lose is Evens&rsquo; ignores unequal odds (3 vs 7 is <b>Unlikely</b>!).",
+        "Using &lsquo;Evens&rsquo; When Chances Are Not Equal",
+        "Saying &lsquo;win or lose is Evens&rsquo; ignores unequal chances (3 out of 10 is <b>Unlikely</b>!).",
         "Evens Strictly Means 50&ndash;50 (0.5)",
         "Use <b>Evens</b> only when half the outcomes match (5 out of 10).",
         drills, g_rule, w_rule,

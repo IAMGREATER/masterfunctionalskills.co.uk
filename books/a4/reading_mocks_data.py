@@ -198,7 +198,7 @@ L1_MOCKS = [
                     "<p><b>From Nervous School Leaver to Confident Technician</b><br>"
                     "<em>&lsquo;Joining the council digital support team last September was the best decision of my career! I left school feeling "
                     "unsure which direction to take, and I was admittedly nervous on my very first morning. However, my workplace mentor, "
-                    "<b>Abdul</b>, sat beside me and guided me patiently through every software deployment until I felt confident working "
+                    "<b>Subi</b>, sat beside me and guided me patiently through every software deployment until I felt confident working "
                     "independently.&rsquo;</em></p>"
                     "<p><b>Real Workplace Responsibility from Week One</b><br>"
                     "<em>&lsquo;Rather than just making tea or filing paperwork, apprentices are trusted with meaningful tasks right away. "
@@ -253,7 +253,7 @@ L1_MOCKS = [
                 [
                     {"q": "<b>Question 6:</b> Extract one verifiable fact from Marcus Davies&rsquo;s case study in Text B. (1 mark)", "lines": 2},
                     {"q": "<b>Question 7:</b> Extract one personal opinion expressed by Marcus in Text B. (1 mark)", "lines": 2},
-                    {"q": "<b>Question 8:</b> How did Marcus&rsquo;s mentor Abdul support him during his first weeks? (2 marks)", "lines": 3},
+                    {"q": "<b>Question 8:</b> How did Marcus&rsquo;s mentor Subi support him during his first weeks? (2 marks)", "lines": 3},
                     {"q": "<b>Question 9:</b> Explain what Marcus means when he says colleagues &lsquo;spare five minutes&rsquo; and why this matters to a new starter. (2 marks)", "lines": 3},
                 ],
             ),
@@ -281,7 +281,7 @@ L1_MOCKS = [
             ("Q3", "Friday 28 November 2026", "1m", "Direct retrieval."),
             ("Q4", "Disability support coordinator (1m) at hr@valleyfield.gov.uk (1m)", "2m", "1m + 1m."),
             ("Q5", "B: An informative official recruitment guide", "1m", "MCQ key."),
-            ("Q6", "Configured 85 new laptops / Mentor is Abdul / Attends college every Thursday (any one)", "1m", "Verifiable fact."),
+            ("Q6", "Configured 85 new laptops / Mentor is Subi / Attends college every Thursday (any one)", "1m", "Verifiable fact."),
             ("Q7", "Best decision of my career / Workplace culture is wonderfully welcoming and positive", "1m", "Personal opinion."),
             ("Q8", "Sat beside him and guided him patiently through software deployments until he worked independently", "2m", "2 details."),
             ("Q9", "Staff willingly take a short break to help him learn; this reduces first-day nerves for new apprentices", "2m", "Meaning + effect."),
@@ -290,7 +290,7 @@ L1_MOCKS = [
             ("Q12", "Erect yellow 'Caution: Wet Floor' cones immediately (1m) and notify the shift supervisor (1m)", "2m", "1m + 1m."),
             ("Q13", "Draws immediate visual attention to high-risk rules so staff obey urgent hazards without delay", "2m", "Layout feature + effect."),
             ("Q14", "Text A uses an encouraging, informative tone to attract applicants; Text C uses a strict, commanding tone to enforce compulsory workplace safety law", "3m", "Purpose + tone comparison."),
-            ("Q15", "Text A confirms £19,500 salary, 25 days leave, and funded Level 3 tuition; Text B shows weekly college attendance and mentoring from Abdul", "3m", "Linked evidence."),
+            ("Q15", "Text A confirms £19,500 salary, 25 days leave, and funded Level 3 tuition; Text B shows weekly college attendance and mentoring from Subi", "3m", "Linked evidence."),
             ("Q16", "Collect hi-vis vest & steel-toe boots from kiosk; walk only in green walkways; keep mobile/earphones off; ask mentor/colleagues if unsure (any 4)", "4m", "1m per valid action."),
         ],
     },
@@ -300,10 +300,10 @@ L2_MOCKS = [
     {
         "num": 1,
         "title": "Clinical Automation &amp; AI Governance",
-        "topic_summary": "clinical AI adoption, trade union concerns, and NHS statutory governance standards",
+        "topic_summary": "clinical AI adoption, trade union concerns, and national patient safety governance standards",
         "time": "75 minutes",
         "marks": 35,
-        "gold_tip": "For the 11-mark comparison, weave Text A and Text B together paragraph by paragraph using comparative connectives.",
+        "gold_tip": "For the 6-mark comparison, weave Text A and Text B together paragraph by paragraph using comparative connectives.",
         "watch_tip": "Ensure you explain HOW rhetorical devices, statistics, or tone affect the reader.",
         "texts": [
             {
@@ -354,7 +354,7 @@ L2_MOCKS = [
             {
                 "label": "Text C",
                 "heading": "National Healthcare Implementation Guidelines: Clinical AI Safety Standard",
-                "meta": "Departmental Statutory Framework &bull; Document Code NHS-AI-2026 &bull; Compulsory Compliance Notice",
+                "meta": "Departmental Statutory Framework &bull; Document Code HLT-AI-2026 &bull; Compulsory Compliance Notice",
                 "body": (
                     "<p><b>Section 1 &bull; Pre-Deployment Risk &amp; Equality Checks</b><br>"
                     "All Regional Healthcare Trusts proposing to adopt automated clinical triage or diagnostic software must complete a formal <b>Data Protection "
@@ -377,9 +377,9 @@ L2_MOCKS = [
                 "Reading Questions &bull; Text A",
                 [
                     {"q": "<b>Question 1:</b> According to Text A, by what exact percentage have scan reporting backlogs fallen during the St Jude&rsquo;s pilot? (1 mark)", "lines": 2},
-                    {"q": "<b>Question 2:</b> Identify two specific benefits of automated triage claimed by Dr Vance in Text A. (2 marks)", "lines": 3},
+                    {"q": "<b>Question 2:</b> Identify three specific benefits of automated triage claimed by Dr Vance in Text A. (3 marks)", "lines": 4},
                     {"q": "<b>Question 3:</b> Explain what Dr Vance means by the phrase &lsquo;algorithmic bias&rsquo; in paragraph 3. (1 mark)", "lines": 2},
-                    {"q": "<b>Question 4:</b> Analyse how the writer of Text A uses emotive vocabulary (&lsquo;catastrophic burnout&rsquo;, &lsquo;diagnostic armour&rsquo;) to influence the reader&rsquo;s view of clinical AI. (2 marks)", "lines": 3},
+                    {"q": "<b>Question 4:</b> Analyse how the writer of Text A uses persuasive vocabulary (&lsquo;catastrophic burnout&rsquo;, &lsquo;diagnostic armour&rsquo;) and statistics to influence the reader&rsquo;s view of clinical AI. (3 marks)", "lines": 4},
                     {"q": "<b>Question 5:</b> What is the primary purpose of Text A? (1 mark)", "options": [
                         "To demand the immediate dismissal of human radiologists",
                         "To advocate for the measured adoption of clinical AI tools alongside human doctors",
@@ -394,7 +394,7 @@ L2_MOCKS = [
                     {"q": "<b>Question 6:</b> Extract one verifiable fact from Text B. (1 mark)", "lines": 2},
                     {"q": "<b>Question 7:</b> Extract one subjective opinion from Text B. (1 mark)", "lines": 2},
                     {"q": "<b>Question 8:</b> Explain how Sarah Jenkins uses a rhetorical question (&lsquo;who bears legal accountability?&rsquo;) and emotive imagery (&lsquo;cold glowing screens&rsquo;) to shape reader opinion. (2 marks)", "lines": 3},
-                    {"q": "<b>Question 9:</b> How would you describe the overall tone of Text B? Support your answer with two short quotations. (2 marks)", "lines": 3},
+                    {"q": "<b>Question 9:</b> How would you describe the overall tone of Text B? Support your answer with two short quotations and explain their effect. (3 marks)", "lines": 4},
                 ],
             ),
             (
@@ -403,32 +403,32 @@ L2_MOCKS = [
                     {"q": "<b>Question 10:</b> Identify the statutory risk check that Healthcare Trusts must complete prior to procuring AI software. (1 mark)", "lines": 2},
                     {"q": "<b>Question 11:</b> State two mandatory safeguards covering clinician training and ongoing review in Section 2 of Text C. (2 marks)", "lines": 3},
                     {"q": "<b>Question 12:</b> Explain how two organisational and layout features of Text C convey official regulatory authority. (3 marks)", "lines": 3},
-                    {"q": "<b>Question 13:</b> Using Text B and Text C, explain how Text C&rsquo;s training rules directly answer the concern raised in Text B&rsquo;s staff survey. (2 marks)", "lines": 3},
+                    {"q": "<b>Question 13:</b> Using Text B and Text C, explain how Text C&rsquo;s training and audit rules directly answer concerns raised in Text B. (3 marks)", "lines": 4},
                 ],
             ),
             (
                 "Extended Comparison &amp; Cross-Text Synthesis",
                 [
-                    {"q": "<b>Question 14 (11-Mark Comparison):</b> Compare how the writers of Text A and Text B present differing perspectives on automated diagnostic systems in healthcare. Compare: &bull; differing attitudes to clinical risk and patient care; &bull; how facts, surveys, or quotations are used; &bull; tone and persuasive techniques, linking quotes from both texts with comparative connectives. (11 marks)", "lines": 13},
-                    {"q": "<b>Question 15 (Synthesis):</b> Synthesising ideas from Text A, Text B, and Text C, summarise three essential safeguards required before introducing clinical AI into hospital wards. (3 marks)", "lines": 4},
+                    {"q": "<b>Question 14 (6-Mark Comparison):</b> Compare how the writers of Text A and Text B present differing perspectives on automated diagnostic systems in healthcare. Compare: &bull; differing attitudes to clinical risk and patient care; &bull; how facts, surveys, or quotations are used; &bull; tone and persuasive techniques, linking quotes from both texts with comparative connectives. (6 marks)", "lines": 9},
+                    {"q": "<b>Question 15 (Synthesis):</b> Synthesising ideas from Text A, Text B, and Text C, summarise four essential safeguards required before introducing clinical AI into hospital clinics. (4 marks)", "lines": 5},
                 ],
             ),
         ],
         "solutions": [
             ("Q1", "42%", "1m", "Direct retrieval from Text A."),
-            ("Q2", "Detects malignant micro-tumours at 96.8% precision / Flags urgent referrals within hours / Reduces clinician burnout (any 2)", "2m", "1m each."),
+            ("Q2", "Detects malignant micro-tumours at 96.8% precision (1m); Flags urgent referrals within hours (1m); Reduces clinician burnout (1m)", "3m", "1m each."),
             ("Q3", "Systematic errors in automated software caused by unrepresentative historical training data disadvantaging some demographic groups", "1m", "Vocab definition in context."),
-            ("Q4", "'Catastrophic burnout' creates urgency/empathy for overworked doctors; 'diagnostic armour' frames AI heroically as protection rather than replacement", "2m", "1m quote + 1m effect."),
+            ("Q4", "'Catastrophic burnout' builds sympathy for doctors (1m); 'diagnostic armour' frames AI heroically (1m); '42%' backlog metric adds authority (1m)", "3m", "Quote + persuasive impact."),
             ("Q5", "B: To advocate for the measured adoption of clinical AI tools alongside human doctors", "1m", "MCQ key."),
             ("Q6", "Public trusts hold software procurement contracts / 71% of technicians received under 3 hours of training", "1m", "Verifiable fact."),
             ("Q7", "Remote hubs dehumanise medicine / Corporate shareholders prioritised over patients", "1m", "Subjective opinion."),
             ("Q8", "Rhetorical question sows doubt about corporate responsibility; 'cold glowing screens' contrasts robotic detachment with warm human care", "2m", "1m device/quote + 1m impact."),
-            ("Q9", "Indignant, urgent, and sceptical ('aggressive cost-cutting drive', 'cold glowing screens', 'profiting handsomely')", "2m", "1m tone + 1m two short quotes."),
+            ("Q9", "Indignant, urgent, and sceptical ('aggressive cost-cutting drive', 'cold glowing screens', 'profiting handsomely'), warning against outsourcing care", "3m", "1m tone + 1m quotes + 1m effect."),
             ("Q10", "Data Protection Impact Assessment (DPIA)", "1m", "Direct retrieval."),
             ("Q11", "Mandatory 20-hour technical training (1m) and bi-annual Governance Committee audits every 6 months (1m)", "2m", "1m each."),
             ("Q12", "Numbered statutory section headings ('Section 1–3'), bold key terms, bullet lists, and modal auxiliary 'must' communicate binding legal rules", "3m", "2 features + effect."),
-            ("Q13", "Text B states 71% had under 3 hours' training, whereas Text C mandates a full 20-hour programme before independent use", "2m", "Cross-text link."),
-            ("Q15", "(1) Consultant secondary validation; (2) Mandatory 20-hour clinician training & infrastructure reliability; (3) DPIA equality checks & bi-annual audits", "3m", "Synthesised across A, B, C."),
+            ("Q13", "Text B states 71% had under 3 hours' training, whereas Text C mandates a 20-hour training course plus 6-month governance audits", "3m", "Cross-text link."),
+            ("Q15", "(1) Consultant secondary validation; (2) Mandatory 20-hour clinician training; (3) Pre-deployment DPIA equality checks; (4) Clear patient waiting-room transparency", "4m", "Synthesised across A, B, C."),
         ],
         "q14_exemplar": (
             "Text A presents a progressive, cautiously optimistic stance, arguing that AI 'rescues overstretched clinicians' and cuts backlogs by '42%'. "
@@ -509,9 +509,9 @@ L2_MOCKS = [
                 "Reading Questions &bull; Text A",
                 [
                     {"q": "<b>Question 1:</b> According to Text A, how much money do full-time remote workers save annually on rail fares? (1 mark)", "lines": 2},
-                    {"q": "<b>Question 2:</b> Identify two measurable benefits of remote working reported in Text A besides rail savings. (2 marks)", "lines": 3},
+                    {"q": "<b>Question 2:</b> Identify three measurable benefits of remote working reported in Text A besides rail savings. (3 marks)", "lines": 4},
                     {"q": "<b>Question 3:</b> What does Priya Sharma mean by &lsquo;decentralised working&rsquo; in paragraph 2? (1 mark)", "lines": 2},
-                    {"q": "<b>Question 4:</b> Analyse how Text A uses evaluative language (&lsquo;liberated&rsquo;, &lsquo;antiquated myth&rsquo;, &lsquo;invigorates&rsquo;) to win reader support. (2 marks)", "lines": 3},
+                    {"q": "<b>Question 4:</b> Analyse how Text A uses evaluative language (&lsquo;liberated&rsquo;, &lsquo;antiquated myth&rsquo;, &lsquo;invigorates&rsquo;) and evidence to win reader support. (3 marks)", "lines": 4},
                     {"q": "<b>Question 5:</b> Identify the primary purpose of Text A. (1 mark)", "options": [
                         "To persuade readers that flexible working benefits workers and regional towns",
                         "To explain how rail companies calculate annual season tickets",
@@ -525,8 +525,8 @@ L2_MOCKS = [
                 [
                     {"q": "<b>Question 6:</b> Extract one verifiable factual statistic from Text B. (1 mark)", "lines": 2},
                     {"q": "<b>Question 7:</b> Extract one subjective opinion expressed by Arthur Pendelton in Text B. (1 mark)", "lines": 2},
-                    {"q": "<b>Question 8:</b> Explain how Pendelton uses catastrophic imagery (&lsquo;ghost towns&rsquo;, &lsquo;irreversible extinction&rsquo;, &lsquo;boarded-up corridors&rsquo;) to convey urgency. (2 marks)", "lines": 3},
-                    {"q": "<b>Question 9:</b> How would you describe the tone of Text B? Support your view with two short quotations. (2 marks)", "lines": 3},
+                    {"q": "<b>Question 8:</b> Explain how Pendelton uses catastrophic imagery (&lsquo;ghost towns&rsquo;, &lsquo;irreversible extinction&rsquo;, &lsquo;boarded-up corridors&rsquo;) and contrast to convey urgency. (3 marks)", "lines": 4},
+                    {"q": "<b>Question 9:</b> How would you describe the tone of Text B? Support your view with two short quotations and explain its impact. (3 marks)", "lines": 4},
                 ],
             ),
             (
@@ -541,26 +541,26 @@ L2_MOCKS = [
             (
                 "Extended Comparison &amp; Cross-Text Synthesis",
                 [
-                    {"q": "<b>Question 14 (11-Mark Comparison):</b> Compare how the writers of Text A and Text B present conflicting perspectives on remote working. Compare: &bull; differing claims about where economic value is created or lost; &bull; how each author portrays office workers vs city businesses; &bull; contrasting tone, statistics, and persuasive devices with integrated quotes. (11 marks)", "lines": 13},
-                    {"q": "<b>Question 15 (Synthesis):</b> Synthesising recommendations from Text A, Text B, and Text C, propose three practical strategies to balance flexible employee working with vibrant city centres. (3 marks)", "lines": 4},
+                    {"q": "<b>Question 14 (6-Mark Comparison):</b> Compare how the writers of Text A and Text B present conflicting perspectives on remote working. Compare: &bull; differing claims about where economic value is created or lost; &bull; how each author portrays office workers vs city businesses; &bull; contrasting tone, statistics, and persuasive devices with integrated quotes. (6 marks)", "lines": 9},
+                    {"q": "<b>Question 15 (Synthesis):</b> Synthesising recommendations from Text A, Text B, and Text C, propose four practical strategies to balance flexible employee working with vibrant city centres. (4 marks)", "lines": 5},
                 ],
             ),
         ],
         "solutions": [
             ("Q1", "£2,800 annually", "1m", "Direct retrieval from Text A."),
-            ("Q2", "Reclaims 380 travel hours/year; rises in productivity by 14%; opens jobs to parents/carers/disabled workers (any 2)", "2m", "1m each."),
+            ("Q2", "Reclaims 380 travel hours/year (1m); rises in productivity by 14% (1m); opens jobs to parents/carers/disabled workers (1m)", "3m", "1m each."),
             ("Q3", "Spreading work away from central city offices into homes, suburban neighbourhoods, and regional towns", "1m", "Context definition."),
-            ("Q4", "'Liberated' frames commuting as imprisonment; 'antiquated myth' dismisses office attendance rules as outdated; 'invigorates' paints regional growth energetically", "2m", "Quote + persuasive effect."),
+            ("Q4", "'Liberated' frames commuting as imprisonment (1m); 'antiquated myth' dismisses office attendance rules (1m); 'invigorates' paints regional growth energetically (1m)", "3m", "Quotes + persuasive effect."),
             ("Q5", "A: To persuade readers that flexible working benefits workers and regional towns", "1m", "MCQ key."),
             ("Q6", "Pedestrian footfall across city cores has plunged by 35%", "1m", "Verifiable fact."),
             ("Q7", "City centres are becoming ghost towns / Urban culture faces irreversible extinction", "1m", "Subjective opinion."),
-            ("Q8", "Apocalyptic metaphors create a sense of existential collapse, pressuring readers and leaders to mandate immediate office returns", "2m", "Quote + impact."),
-            ("Q9", "Alarmist, urgent, and pleading ('ghost towns', 'insolvency', 'irreversible extinction', 'leadership now')", "2m", "1m tone + 1m two short quotes."),
+            ("Q8", "Apocalyptic metaphors ('ghost towns', 'extinction') create urgency (2m) while contrasting booming suburban hubs with 'boarded-up corridors' pressures immediate office returns (1m)", "3m", "Quotes + impact."),
+            ("Q9", "Alarmist, urgent, and pleading ('ghost towns', 'insolvency', 'irreversible extinction', 'leadership now'), pressurising employers to act", "3m", "1m tone + 1m quotes + 1m effect."),
             ("Q10", "Expedited planning permission to convert vacant offices into residential apartments and mixed-use studios", "1m", "Direct retrieval."),
             ("Q11", "Subsidised gigabit broadband / hot-desking suites / affordable childcare (any 2 = 2m), funded by National Infrastructure Levelling Fund (1m)", "3m", "2m + 1m."),
             ("Q12", "Bold numbered directives and action headings give busy council planners an unambiguous step-by-step action checklist", "2m", "Feature + functional benefit."),
             ("Q13", "Text B warns isolated graduates miss coaching; Directive 3 schedules Tuesday–Thursday 'anchor days' specifically for mentoring and workshops", "2m", "Cross-text link."),
-            ("Q15", "(1) Convert vacant offices into homes so residents sustain cafés; (2) Fund regional Enterprise Hubs for flexible workers; (3) Schedule collaborative Tuesday–Thursday anchor days for graduate mentoring", "3m", "Synthesised across A, B, C."),
+            ("Q15", "(1) Convert vacant offices into homes; (2) Fund regional Enterprise Hubs; (3) Schedule collaborative Tuesday–Thursday anchor days; (4) Support commuter-belt high-street shops", "4m", "Synthesised across A, B, C."),
         ],
         "q14_exemplar": (
             "Text A champions remote work as a progressive economic win, citing '£2,800' saved, '380 hours' reclaimed, and '14%' higher productivity as wealth flows to regional bakeries and high streets. "

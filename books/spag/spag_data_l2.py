@@ -145,7 +145,7 @@ L2_UNITS = [
     {
         "unit_num": 1,
         "title": "Sentence Boundaries & Conquering Comma Splices",
-        "strand": "Punctuation & Syntax (Ofqual L2.19)",
+        "strand": "Punctuation & Syntax (DfE L2.19)",
         "outcome": "Punctuate sentences correctly using full stops, semicolons, or conjunctions to prevent comma splices and run-ons.",
         # Left Page
         "anchor_title": "Hospital Acute Ward Clinical Handover Note",
@@ -195,7 +195,7 @@ L2_UNITS = [
     {
         "unit_num": 2,
         "title": "Commas for Complex Sentences & Fronted Adverbials",
-        "strand": "Punctuation & Complex Syntax (Ofqual L2.19)",
+        "strand": "Punctuation & Complex Syntax (DfE L2.19)",
         "outcome": "Deploy commas accurately to isolate fronted adverbials, subordinate clauses, and parenthetical non-defining information.",
         # Left Page
         "anchor_title": "Logistics Depot Daily Operations Briefing",
@@ -246,7 +246,7 @@ L2_UNITS = [
     {
         "unit_num": 3,
         "title": "Colons & Semicolons: High-Impact Punctuation",
-        "strand": "Advanced Punctuation & Complex Syntax (Ofqual L2.19)",
+        "strand": "Advanced Punctuation & Complex Syntax (DfE L2.19)",
         "outcome": "Master colons to introduce lists or explanations, and semicolons to link closely related independent clauses or complex lists.",
         # Left Page
         "anchor_title": "Council Planning Executive Formal Briefing",
@@ -296,7 +296,7 @@ L2_UNITS = [
     {
         "unit_num": 4,
         "title": "Apostrophes for Possession & Contraction Mastery",
-        "strand": "Punctuation Precision (Ofqual L2.19)",
+        "strand": "Punctuation Precision (DfE L2.19)",
         "outcome": "Deploy apostrophes faultlessly for singular possession, regular and irregular plural possession, and avoid the notorious 'its vs it's' trap.",
         # Left Page
         "anchor_title": "Human Resources Employee Benefits Policy Guide",
@@ -347,7 +347,7 @@ L2_UNITS = [
     {
         "unit_num": 5,
         "title": "Speech Marks, Direct Quotes & Reported Speech in Reports",
-        "strand": "Punctuation & Reporting Conventions (Ofqual L2.19 & L2.20)",
+        "strand": "Punctuation & Reporting Conventions (DfE L2.19 & L2.20)",
         "outcome": "Punctuate direct witness quotations accurately in professional incident reports and transform them into precise reported speech.",
         # Left Page
         "anchor_title": "Ombudsman Customer Complaint Investigation",
@@ -398,7 +398,7 @@ L2_UNITS = [
     {
         "unit_num": 6,
         "title": "Subject-Verb Agreement with Complex & Compound Subjects",
-        "strand": "Grammar & Syntactical Concord (Ofqual L2.20)",
+        "strand": "Grammar & Syntactical Concord (DfE L2.20)",
         "outcome": "Ensure complete agreement between subjects and verbs when separated by prepositional phrases, collective nouns, or compound correlative structures.",
         # Left Page
         "anchor_title": "Financial Audit & Corporate Governance Advisory",
@@ -448,7 +448,7 @@ L2_UNITS = [
     {
         "unit_num": 7,
         "title": "Tense Consistency & Chronological Sequencing",
-        "strand": "Grammar & Temporal Cohesion (Ofqual L2.20)",
+        "strand": "Grammar & Temporal Cohesion (DfE L2.20)",
         "outcome": "Maintain unbroken tense consistency across paragraphs and utilise past perfect, past simple, and present tenses with chronological precision.",
         # Left Page
         "anchor_title": "Residential Care Home Clinical Incident Review",
@@ -498,7 +498,7 @@ L2_UNITS = [
     {
         "unit_num": 8,
         "title": "Pronoun Precision, Relative Clauses & Eliminating Ambiguity",
-        "strand": "Grammar, Pronoun Reference & Cohesion (Ofqual L2.20)",
+        "strand": "Grammar, Pronoun Reference & Cohesion (DfE L2.20)",
         "outcome": "Deploy subject and object pronouns accurately, distinguish 'who vs whom', and eliminate ambiguous antecedents that obscure meaning.",
         # Left Page
         "anchor_title": "IT Cyber Security & Incident Protocol Advisory",
@@ -549,7 +549,7 @@ L2_UNITS = [
     {
         "unit_num": 9,
         "title": "Formal Register, Professional Vocabulary & Tone",
-        "strand": "Register, Audience & Tone (Ofqual L2.21 & L2.22)",
+        "strand": "Register, Audience & Tone (DfE L2.21 & L2.22)",
         "outcome": "Write with an authoritative, measured, and objective formal register, eliminating colloquialisms, emotive slang, and inappropriate contractions.",
         # Left Page
         "anchor_title": "Corporate Grievance & Client Appeal Response",
@@ -600,7 +600,7 @@ L2_UNITS = [
     {
         "unit_num": 10,
         "title": "Cohesive Discourse Markers & Advanced Formatting",
-        "strand": "Organisational Markers & Cohesion (Ofqual L2.21 & L2.23)",
+        "strand": "Organisational Markers & Cohesion (DfE L2.21 & L2.23)",
         "outcome": "Use sophisticated transitional discourse markers, bulleted hierarchies, and structural signposts to guide readers logically through complex arguments.",
         # Left Page
         "anchor_title": "Facility Management Sustainable Energy Reduction Strategy",
@@ -625,14 +625,14 @@ L2_UNITS = [
         "ex1": [
             {"prompt": "1. Which discourse marker correctly introduces a contrasting counter-argument?", "options": ["A) Furthermore,", "B) Conversely,", "C) Additionally,"], "ans": "B"},
             {"prompt": "2. Choose the correct punctuation for 'therefore':", "options": ["A) Costs rose, therefore, prices increased.", "B) Costs rose; therefore, prices increased.", "C) Costs rose therefore; prices increased."], "ans": "B"},
-            {"prompt": "3. Which marker indicates a causal consequence?", "options": ["A) Subsequently,", "B) Consequently,", "C) Alternatively,"], "ans": "B"},
+            {"prompt": "3. Which marker indicates a causal consequence?", "options": ["A) Later,", "B) Consequently,", "C) Alternatively,"], "ans": "B"},
             {"prompt": "4. Is a comma required after 'In conclusion' when introducing a closing sentence?", "options": ["A) Yes, always", "B) No, never", "C) Only in informal texts"], "ans": "A"}
         ],
         "ex2": [
             {"prompt": "1. Connect these contrasting sentences using '; however,': 'Staff turnover increased. Customer satisfaction remained high.'", "hint": "Use semicolon and comma", "ans": "Staff turnover increased; however, customer satisfaction remained high."},
             {"prompt": "2. Insert a formal connective of addition: 'The new machinery boosts output. [______], it lowers noise pollution.'", "hint": "Furthermore, / Additionally,", "ans": "The new machinery boosts output. Furthermore, it lowers noise pollution."},
             {"prompt": "3. Connect with a marker of result: 'The audit identified multiple non-compliance issues. [______], the accreditation was suspended.'", "hint": "Consequently, / As a result,", "ans": "The audit identified multiple non-compliance issues. Consequently, the accreditation was suspended."},
-            {"prompt": "4. Punctuate properly: 'Moreover the facility failed its statutory legionella test.'", "hint": "Add comma after moreover", "ans": "Moreover, the facility failed its statutory legionella test."}
+            {"prompt": "4. Punctuate properly: 'Moreover the facility failed its official legionella test.'", "hint": "Add comma after moreover", "ans": "Moreover, the facility failed its official legionella test."}
         ],
         "ex3": {
             "doc_type": "SUSTAINABILITY COMMITTEE STRATEGIC POLICY PAPER",
@@ -651,7 +651,7 @@ L2_UNITS = [
     {
         "unit_num": 11,
         "title": "Advanced Homophones, Confusable Words & Proofreading Traps",
-        "strand": "Spelling, Lexical Precision & Proofreading (Ofqual L2.20 & L2.24)",
+        "strand": "Spelling, Lexical Precision & Proofreading (DfE L2.20 & L2.24)",
         "outcome": "Differentiate and spell advanced workplace homophones faultlessly (affect/effect, practice/practise, principal/principle, complement/compliment).",
         # Left Page
         "anchor_title": "Legal Contracts & Commercial Procurement Audit",
@@ -688,7 +688,7 @@ L2_UNITS = [
         "ex3": {
             "doc_type": "COMMERCIAL SUPPLIER AGREEMENT MEMORANDUM",
             "from_to": "FROM: Senior Procurement Officer | TO: Corporate Finance Director | DATE: 20 Dec 2026",
-            "body": "Following our recent tender review, we advise that the selected contractor will complementary our existing facilities team. The principal principle guiding our choice was value for money. Although supply chain disruptions may temporarily effect delivery timescales, we do not anticipate any adverse affect on statutory operations. All staff must now put the new safety practises into daily practice.",
+            "body": "Following our recent tender review, we advise that the selected contractor will complementary our existing facilities team. The principal principle guiding our choice was value for money. Although supply chain disruptions may temporarily effect delivery timescales, we do not anticipate any adverse affect on official operations. All staff must now put the new safety practises into daily practice.",
             "error_count": 6,
             "error_types": "Confused Homophones (Complement/Compliment, Principal/Principle, Affect/Effect, Practise/Practice)"
         },
@@ -758,10 +758,10 @@ L2_SPELLING_PAGE_2 = {
 L2_MOCK_TASK_1 = {
     "title": "Mixed Exam Proofreading Mock: Task 1 (6 Marks)",
     "subtitle": "Realistic Pearson / City & Guilds Calibrated Functional Workplace Scenario",
-    "scenario_title": "ESTATE SERVICES STATUTORY HEALTH & SAFETY INSPECTION REPORT",
+    "scenario_title": "ESTATE SERVICES OFFICIAL HEALTH & SAFETY INSPECTION REPORT",
     "context": "You are an assistant facilities inspector reviewing an urgent compliance briefing. The draft below contains exactly 6 deliberate SPaG errors (2 punctuation errors, 2 spelling errors, and 2 grammatical agreement/tense errors). Identify and correct all 6 errors in the correction table provided.",
     "doc_meta": "REPORT REF: H&S-L2-2026 | INSPECTOR: Marcus Vance | SITE: Central Logistics Depot",
-    "text": "During the statutory inspection of Loading Bay 3, the facilities team identified several urgent hazards, the emergency exit door was obstructed by discarded pallets. A comprehensive range of chemical spill kits were missing from their designated storage stations. Maintenance personnel had begun structural repairs yesterday however, they failed to cordon off the perimeter. Consequently all warehouse operatives was exposed to trip hazards. It is vital that the company updates it's emergency response procedures immediately. Management must seperate hazardous waste containers before statutory re-inspection on Monday.",
+    "text": "During the official inspection of Loading Bay 3, the facilities team identified several urgent hazards, the emergency exit door was obstructed by discarded pallets. A comprehensive range of chemical spill kits were missing from their designated storage stations. Maintenance personnel had begun structural repairs yesterday however, they failed to cordon off the perimeter. Consequently all warehouse operatives was exposed to trip hazards. It is vital that the company updates it's emergency response procedures immediately. Management must seperate hazardous waste containers before official re-inspection on Monday.",
     "marks": 6
 }
 
@@ -821,7 +821,7 @@ L2_ANSWERS = {
             "ex1": "1: B (Comma + Capital + Full stop inside) | 2: A (Backshifted tense + she) | 3: A (Inside speech marks) | 4: C (No speech marks in reported speech)",
             "ex2": "1. The paramedic reported, \"The patient regained consciousness after oxygen was administered.\" | 2. Officer Reed stated that he had arrived at the scene at 08:30. | 3. The customer insisted, \"I paid the invoice twice.\" | 4. \"We are ready to proceed,\" the contractor confirmed.",
             "ex3": "Errors found (4 quotation corrections): 1) ...Vance responded, \"I observed... (comma required before speech) | 2) ...stated that the CCTV cameras in Zone 3 had been... (remove quotation marks in reported speech) | 3) ...\"The alarm console indicated a false positive,\" so I... (comma inside quotes) | 4) ...confirmed that all gate locks would be replaced... (remove quotes from reported clause)",
-            "ex4_model": "During the investigation, the store supervisor affirmed, \"Both employees maintained professional conduct during the initial exchange.\" However, the customer subsequently reported that she had received conflicting pricing guidance and felt ignored at the checkout counter."
+            "ex4_model": "During the investigation, the store supervisor affirmed, \"Both employees maintained professional conduct during the initial exchange.\" However, the customer later reported that she had received conflicting pricing guidance and felt ignored at the checkout counter."
         },
         "unit_6": {
             "ex1": "1: A (has arrived) | 2: B (were notified) | 3: B (is presenting its report) | 4: A (is inspecting)",
@@ -833,7 +833,7 @@ L2_ANSWERS = {
             "ex1": "1: B (opened [past] -> examines [present]) | 2: B (had fled) | 3: A (operate) | 4: B (left)",
             "ex2": "1. The nurse took the blood pressure reading and inputted (or entered) the figures into the database. | 2. Before the inspection began, the team had already prepared the safety dossiers. | 3. The company provides training and supports all new apprentices. | 4. She unlocked the laboratory, turned on the ventilation, and checked the temperature.",
             "ex3": "Errors found (4 tense corrections): 1) ...visited Room 12 and found... (found, not finds) | 2) ...duty sister, who administered... (administered, not administers) | 3) ...levels had stabilised... (had stabilised prior to arrival) | 4) ...rests comfortably in bed and has requested... (has requested, not had requested)",
-            "ex4_model": "At 07:00 yesterday, a major pipe burst in the prep kitchen, flooding the main food storage area. Staff had isolated the mains valve before structural damage occurred, and catering technicians replaced the split copper pipe by midday. The kitchen is now fully operational and meets all statutory hygiene standards."
+            "ex4_model": "At 07:00 yesterday, a major pipe burst in the prep kitchen, flooding the main food storage area. Staff had isolated the mains valve before structural damage occurred, and catering technicians replaced the split copper pipe by midday. The kitchen is now fully operational and meets all official hygiene standards."
         }
     },
     "page_33": {
@@ -852,7 +852,7 @@ L2_ANSWERS = {
         },
         "unit_10": {
             "ex1": "1: B (Conversely,) | 2: B (; therefore,) | 3: B (Consequently,) | 4: A (Yes, always)",
-            "ex2": "1. Staff turnover increased; however, customer satisfaction remained high. | 2. The new machinery boosts output. Furthermore (or Additionally), it lowers noise pollution. | 3. The audit identified multiple non-compliance issues. Consequently, the accreditation was suspended. | 4. Moreover, the facility failed its statutory legionella test.",
+            "ex2": "1. Staff turnover increased; however, customer satisfaction remained high. | 2. The new machinery boosts output. Furthermore (or Additionally), it lowers noise pollution. | 3. The audit identified multiple non-compliance issues. Consequently, the accreditation was suspended. | 4. Moreover, the facility failed its official legionella test.",
             "ex3": "Errors found (4 cohesive/punctuation corrections): 1) ...during Q3; however, initial maintenance... (semicolon before however, comma after) | 2) Plus several -> Furthermore, several... (replace childish 'Plus') | 3) Consequently, technical teams... (comma after consequently) | 4) In addition to this, all site personnel... (comma after introductory phrase)",
             "ex4_model": "Transitioning our fleet to electric vehicles will substantially lower greenhouse gas emissions; however, the upfront procurement capital remains considerable. Furthermore, government clean-air subsidies offset charging infrastructure costs. Consequently, adopting this strategy enhances corporate sustainability while securing long-term operational cost reductions across all delivery routes."
         },
@@ -860,7 +860,7 @@ L2_ANSWERS = {
             "ex1": "1: A (affect) | 2: A (practice) | 3: B (principle) | 4: B (complement)",
             "ex2": "1. effect | 2. advise | 3. site | 4. stationary",
             "ex3": "Errors found (6 homophone corrections): 1) ...will complement our existing... (not complementary) | 2) The principal principle -> The principal principle... (first is principal [main], second is principle [rule]) | 3) ...temporarily affect delivery timescales... (affect, not effect) | 4) ...no adverse effect on... (effect, not affect) | 5) ...safety practices into... (practices [noun], not practises) | 6) ...daily practice (correct noun)",
-            "ex4_model": "We recommend appointing Apex Logistics as our primary distribution partner. This decision will positively affect our fulfillment timelines and yield an immediate cost-saving effect. Their operational practice complies fully with statutory safety standards, and their management team upholds rigorous commercial principles."
+            "ex4_model": "We recommend appointing Apex Logistics as our primary distribution partner. This decision will positively affect our fulfillment timelines and yield an immediate cost-saving effect. Their operational practice complies fully with official safety standards, and their management team upholds rigorous commercial principles."
         }
     },
     "page_34": {

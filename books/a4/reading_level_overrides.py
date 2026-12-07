@@ -35,7 +35,7 @@ L1_SPEC_POINTS = {
         ("L1.14", "Use captions, labels, and chart keys alongside written text to locate relevant practical information."),
     ],
     7: [
-        ("L1.12", "Recognise how straightforward language features (direct address, emotive words, imperatives, statistics) vary for audiences and purposes."),
+        ("L1.12", "Recognise how straightforward language features (direct address, persuasive words, imperatives, statistics) vary for audiences and purposes."),
         ("L1.16", "Recognise vocabulary typically associated with persuasive flyers, adverts, and community appeals."),
     ],
     8: [
@@ -148,7 +148,7 @@ L1_THEORY_OVERRIDES = {
         "key_concept": "Photographs, safety symbols, simple charts, and captions work together with written text to show what something looks like, warn of danger, or add a detail not written in the main paragraph.",
         "golden_rule": "Look closely at every image AND read its caption or labels. In Level 1 exams, a 1-mark retrieval fact is often printed only inside a diagram label or photo caption.",
         "examiner_trap": "Never write 'The picture is for people who cannot read'. Instead, describe what the image actually shows (e.g. 'showing knees bent while lifting a box') and why it helps the reader.",
-        "model_criterion": "Level 1 marks for L1.15 require you to explain the practical message inferred from the picture (such as safe posture or friendly service) linked to the text.",
+        "model_criterion": "Level 1 marks for L1.15 require you to explain the practical message shown clearly in the picture (such as safe posture or friendly service) linked to the text.",
     },
     7: {
         "key_concept": "Writers choose particular language devices to get a response from readers: direct address ('you'/'your'), positive or urgent adjectives, short commands (imperatives like 'Book now!'), and simple facts or numbers.",
@@ -254,7 +254,7 @@ L2_THEORY_OVERRIDES = {
         "key_concept": "The flagship Level 2 comparison task tests not only WHAT two extended texts argue, but HOW they convey opposing perspectives through evidence type, tone, and rhetorical craft.",
         "golden_rule": "Integrate Text A and Text B continuously within every paragraph using comparative connectives ('whereas', 'conversely', 'in sharp contrast', 'similarly both concede'), balancing quotations equally.",
         "examiner_trap": "Writing two separated summaries (Text A then Text B) or comparing content points while ignoring differences in tone, register, and persuasive technique.",
-        "model_criterion": "Band 4 responses (9–11 marks) synthesise agreements, contradictions, and stylistic methods seamlessly across both sources.",
+        "model_criterion": "Top-band responses (5–6 marks) bring together agreements, differences, and stylistic methods seamlessly across both texts.",
     },
     12: {
         "key_concept": "Extended Level 2 texts often operate with dual purposes: a visible primary aim (e.g. advising on energy saving or clinical safety) paired with a secondary institutional or persuasive aim.",

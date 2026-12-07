@@ -1533,14 +1533,14 @@
       series: 'Pearson Edexcel Functional Skills English Level 2',
       tutor: 'Tutor Subi',
       companionSlug: 'edexcel-english-l2-past-paper-10-writing',
-      companionLabel: 'Writing Past Paper 10 (7m 30s)',
+      companionLabel: 'Writing Past Paper 10 (5m 08s)',
       poster: 'assets/img/posters/eng-l2-p10-reading-poster.jpg'
     },
     'edexcel-english-l2-past-paper-10-writing': {
-      ytId: 'TuBYhKDZ_l4',
+      ytId: 'UtmbWpbKi-g',
       title: 'English L2 Past Paper 10 • Writing Walkthrough',
       series: 'Pearson Edexcel Functional Skills English Level 2',
-      tutor: 'Tutor Emma',
+      tutor: 'Tutor Subi',
       companionSlug: 'edexcel-english-l2-past-paper-10-reading',
       companionLabel: 'Reading Past Paper 10 (15m 58s)',
       poster: 'assets/img/posters/eng-l2-p10-writing-poster.jpg'
@@ -1571,14 +1571,14 @@
       series: 'Open Awards Functional Skills English Level 2',
       tutor: 'Tutor Emma',
       companionSlug: 'open-awards-english-l2-writing-sam',
-      companionLabel: 'Writing SAM (9m 52s)',
+      companionLabel: 'Writing SAM (5m 55s)',
       poster: 'assets/img/posters/oa-eng-l2-reading-sam-poster.jpg'
     },
     'open-awards-english-l2-writing-sam': {
-      ytId: '8CZk4y8KY14',
+      ytId: 'MuvJu-iMpM4',
       title: 'Open Awards English L2 • Writing SAM Walkthrough',
       series: 'Open Awards Functional Skills English Level 2',
-      tutor: 'Tutor Sonya',
+      tutor: 'Tutor Subi',
       companionSlug: 'open-awards-english-l2-reading-sam',
       companionLabel: 'Reading SAM (11m 58s)',
       poster: 'assets/img/posters/oa-eng-l2-writing-sam-poster.jpg'
@@ -1589,14 +1589,14 @@
       series: 'Open Awards Functional Skills English Level 1',
       tutor: 'Tutor Subi',
       companionSlug: 'open-awards-english-l1-writing-sam',
-      companionLabel: 'Writing SAM (9m 23s)',
+      companionLabel: 'Writing SAM (5m 10s)',
       poster: 'assets/img/posters/oa-eng-l1-reading-sam-poster.jpg'
     },
     'open-awards-english-l1-writing-sam': {
-      ytId: 'ly0tZXBz9ug',
+      ytId: '0svQJ1SYj7s',
       title: 'Open Awards English L1 • Writing SAM Walkthrough',
       series: 'Open Awards Functional Skills English Level 1',
-      tutor: 'Tutor Emma',
+      tutor: 'Tutor Subi',
       companionSlug: 'open-awards-english-l1-reading-sam',
       companionLabel: 'Reading SAM (11m 40s)',
       poster: 'assets/img/posters/oa-eng-l1-writing-sam-poster.jpg'

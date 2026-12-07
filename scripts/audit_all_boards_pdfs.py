@@ -1,4 +1,4 @@
-#!/home/subi/venv/bin/python
+#!/data/venv/bin/python
 """Full 6-board Model Solution PDF audit & visual sign-off pack builder (Launch Steps 4.2–4.4)."""
 
 from __future__ import annotations

@@ -126,7 +126,6 @@ VISUAL_MATHS_CSS = r"""
   border-radius: 999px;
   font-size: 8.6pt;
   font-weight: 800;
-  text-transform: uppercase;
   letter-spacing: 0.4px;
   background: #e0f2fe;
   color: #0369a1;
@@ -179,8 +178,7 @@ VISUAL_MATHS_CSS = r"""
   font-weight: 800;
   padding: 0.8mm 2.8mm;
   border-radius: 999px;
-  text-transform: uppercase;
-  letter-spacing: 0.3px;
+  letter-spacing: 0.2px;
   white-space: nowrap;
 }
 .mv-card.emerald .mv-badge { background: #dcfce7; color: #15803d; }
@@ -234,7 +232,6 @@ VISUAL_MATHS_CSS = r"""
   font-size: 8.8pt;
   font-weight: 700;
   color: #0369a1;
-  text-transform: uppercase;
   letter-spacing: 0.4px;
   margin-bottom: 1.4mm;
 }
@@ -615,7 +612,6 @@ VISUAL_MATHS_CSS = r"""
 .mv-flow-top {
   font-size: 8.6pt;
   font-weight: 800;
-  text-transform: uppercase;
   letter-spacing: 0.3px;
   opacity: 0.85;
   margin-bottom: 0.6mm;
@@ -753,7 +749,6 @@ VISUAL_MATHS_CSS = r"""
 .mv-trap-hdr {
   font-size: 9.4pt;
   font-weight: 900;
-  text-transform: uppercase;
   margin-bottom: 1mm;
 }
 
@@ -798,7 +793,6 @@ VISUAL_MATHS_CSS = r"""
   display: block;
   font-size: 8.6pt;
   font-weight: 900;
-  text-transform: uppercase;
   color: #0369a1;
   margin-bottom: 0.4mm;
 }
@@ -874,6 +868,23 @@ VISUAL_MATHS_CSS = r"""
 .mv-drill-wrap.t-emerald .mv-drill-num { background: #059669; }
 .mv-drill-wrap.t-amber .mv-drill-num { background: #d97706; }
 .mv-drill-wrap.t-purple .mv-drill-num { background: #7e22ce; }
+.body > .mv-drill-wrap.fill,
+.mv-drill-wrap.fill {
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 auto;
+  min-height: 22mm;
+}
+.mv-drill-wrap.fill .mv-drill-grid {
+  flex: 1 1 auto;
+  min-height: 0;
+  grid-auto-rows: minmax(min-content, 1fr);
+  align-content: stretch;
+}
+.mv-drill-wrap.fill .mv-drill-card {
+  height: 100%;
+  min-height: 0;
+}
 .mv-drill-wa {
   flex: 1 1 auto;
   width: 100%;
@@ -1007,9 +1018,9 @@ def bidmas_ladder() -> str:
     """Website 4-tier BIDMAS visual priority ladder."""
     tiers = [
         ("tier-b", "B", "1st", "Brackets", "Always simplify expressions inside brackets first before touching anything outside."),
-        ("tier-i", "I", "2nd", "Indices (Powers &amp; Roots)", "Evaluate squares (5&sup2; = 25), cubes (4&sup3; = 64), and roots (&radic;81 = 9) next."),
+        ("tier-i", "I", "2nd", "Indices (Powers &amp; Roots)", "Work out squares (5&sup2; = 25), cubes (4&sup3; = 64), and roots (&radic;81 = 9) next."),
         ("tier-dm", "D M", "3rd", "Division &amp; Multiplication", "Equal priority: work strictly left to right as each appears."),
-        ("tier-as", "A S", "4th", "Addition &amp; Subtraction", "Equal priority: evaluate left to right last to finish."),
+        ("tier-as", "A S", "4th", "Addition &amp; Subtraction", "Equal priority: work left to right last to finish."),
     ]
     cards = "".join(
         f'<div class="mv-bidmas-tier {cls}">'
@@ -1172,17 +1183,17 @@ def svg_wrap(svg_inner: str, caption: str = "") -> str:
 
 
 def number_line_svg(min_v: float, max_v: float, ticks: list[float], markers: list[tuple[float, str, str]], jumps: list[tuple[float, float, str, str]], title: str = "", height_mm: float = 34) -> str:
-    """Horizontal number line SVG with zero highlight and curved jump arcs."""
-    W, H = 560, 155
-    x0, x1 = 42, 518
-    y_line = 95
+    """Horizontal number line SVG with zero highlight, auto-sized jump pills, and staggered labels."""
+    W, H = 560, 184
+    x0, x1 = 46, 514
+    y_line = 114
 
     def _x(v):
         return x0 + (v - min_v) / (max_v - min_v) * (x1 - x0)
 
     elems = []
     if title:
-        elems.append(f'<text x="{W/2}" y="20" text-anchor="middle" font-family="Lexend,sans-serif" font-size="13" font-weight="800" fill="#0f172a">{title}</text>')
+        elems.append(f'<text x="{W/2}" y="19" text-anchor="middle" font-family="Lexend,sans-serif" font-size="15" font-weight="800" fill="#0f172a">{title}</text>')
     # Axis line
     elems.append(f'<line x1="{x0-12}" y1="{y_line}" x2="{x1+12}" y2="{y_line}" stroke="#0f172a" stroke-width="2.6" stroke-linecap="round"/>')
     # Ticks
@@ -1192,39 +1203,58 @@ def number_line_svg(min_v: float, max_v: float, ticks: list[float], markers: lis
         col = "#dc2626" if is_zero else "#475569"
         elems.append(f'<line x1="{tx:.1f}" y1="{y_line-8}" x2="{tx:.1f}" y2="{y_line+8}" stroke="{col}" stroke-width="{3 if is_zero else 1.8}"/>')
         lbl = f"{tv:g}"
-        elems.append(f'<text x="{tx:.1f}" y="{y_line+24}" text-anchor="middle" font-family="Lexend,sans-serif" font-size="11.5" font-weight="800" fill="{col}">{lbl}</text>')
+        elems.append(f'<text x="{tx:.1f}" y="{y_line+25}" text-anchor="middle" font-family="Lexend,sans-serif" font-size="13.5" font-weight="800" fill="{col}">{lbl}</text>')
     # Jumps
     for idx, (a, b, lbl, col) in enumerate(jumps):
         xa, xb = _x(a), _x(b)
         xm = (xa + xb) / 2
-        arc_y = 32 if idx % 2 == 0 else 56
+        arc_y = 48 if idx % 2 == 0 else 72
         elems.append(f'<path d="M {xa:.1f} {y_line-8} Q {xm:.1f} {arc_y} {xb:.1f} {y_line-8}" fill="none" stroke="{col}" stroke-width="2.5" stroke-dasharray="5,3"/>')
         elems.append(f'<circle cx="{xb:.1f}" cy="{y_line}" r="4.5" fill="{col}"/>')
-        elems.append(f'<rect x="{xm-38:.1f}" y="{arc_y-11}" width="76" height="19" rx="5" fill="#fff" stroke="{col}" stroke-width="1.5"/>')
-        elems.append(f'<text x="{xm:.1f}" y="{arc_y+2}" text-anchor="middle" font-family="Lexend,sans-serif" font-size="11" font-weight="800" fill="{col}">{lbl}</text>')
-    # Markers
-    for mv, m_lbl, m_col in markers:
+        pill_w = max(56.0, min(170.0, len(lbl) * 7.8 + 16.0))
+        fsize = 11.5 if len(lbl) > 10 else 12.5
+        elems.append(f'<rect x="{xm-pill_w/2:.1f}" y="{arc_y-11}" width="{pill_w:.1f}" height="21" rx="5" fill="#fff" stroke="{col}" stroke-width="1.5"/>')
+        elems.append(f'<text x="{xm:.1f}" y="{arc_y+3.5}" text-anchor="middle" font-family="Lexend,sans-serif" font-size="{fsize}" font-weight="800" fill="{col}">{lbl}</text>')
+    # Markers (auto-stagger close labels vertically so they never collide)
+    sorted_m = sorted(markers, key=lambda item: _x(item[0]))
+    last_x = -999.0
+    row_idx = 0
+    for mv, m_lbl, m_col in sorted_m:
         mx = _x(mv)
+        if mx - last_x < 120.0:
+            row_idx = (row_idx + 1) % 2
+        else:
+            row_idx = 0
+        last_x = mx
+        y_lbl = y_line + (43 if row_idx == 0 else 60)
+        anc = "middle"
+        if mx < 85:
+            anc = "start"
+        elif mx > W - 85:
+            anc = "end"
         elems.append(f'<circle cx="{mx:.1f}" cy="{y_line}" r="5.5" fill="{m_col}" stroke="#fff" stroke-width="1.5"/>')
-        elems.append(f'<text x="{mx:.1f}" y="{y_line+42}" text-anchor="middle" font-family="Lexend,sans-serif" font-size="11" font-weight="800" fill="{m_col}">{m_lbl}</text>')
+        if row_idx == 1:
+            elems.append(f'<line x1="{mx:.1f}" y1="{y_line+28}" x2="{mx:.1f}" y2="{y_lbl-10}" stroke="{m_col}" stroke-width="1.2" stroke-dasharray="2,2"/>')
+        elems.append(f'<text x="{mx:.1f}" y="{y_lbl}" text-anchor="{anc}" font-family="Lexend,sans-serif" font-size="11" font-weight="800" fill="{m_col}">{m_lbl}</text>')
 
     svg = f'<svg viewBox="0 0 {W} {H}" style="width:100%;height:{height_mm}mm;display:block;" xmlns="http://www.w3.org/2000/svg">{"".join(elems)}</svg>'
     return svg_wrap(svg)
 
 
 def formula_triangle_svg(top: str, left: str, right: str, title: str, accent: str = "#0284c7", height_mm: float = 34) -> str:
-    """Crisp compound-measure formula triangle (Speed, Density, or Pressure)."""
+    """Crisp compound-measure formula triangle (Speed, Density, or Pay Rate)."""
+    top_fs = "10.8" if len(top) >= 8 else "12.5"
     svg = (
-        f'<svg viewBox="0 0 220 155" style="width:100%;height:{height_mm}mm;display:block;" xmlns="http://www.w3.org/2000/svg">'
-        f'<text x="110" y="16" text-anchor="middle" font-family="Lexend,sans-serif" font-size="13" font-weight="800" fill="{accent}">{title}</text>'
-        f'<polygon points="110,28 24,142 196,142" fill="#f8fafc" stroke="{accent}" stroke-width="3" stroke-linejoin="round"/>'
-        f'<line x1="65" y1="88" x2="155" y2="88" stroke="#0f172a" stroke-width="2.5"/>'
-        f'<line x1="110" y1="88" x2="110" y2="142" stroke="#0f172a" stroke-width="2.5"/>'
-        f'<text x="110" y="72" text-anchor="middle" font-family="Lexend,sans-serif" font-size="13.5" font-weight="900" fill="#0f172a">{top}</text>'
-        f'<text x="76" y="122" text-anchor="middle" font-family="Lexend,sans-serif" font-size="13" font-weight="800" fill="{accent}">{left}</text>'
-        f'<text x="144" y="122" text-anchor="middle" font-family="Lexend,sans-serif" font-size="13" font-weight="800" fill="#15803d">{right}</text>'
-        f'<circle cx="110" cy="116" r="8" fill="#fef3c7" stroke="#d97706" stroke-width="1.2"/>'
-        f'<text x="110" y="120" text-anchor="middle" font-family="Lexend,sans-serif" font-size="11" font-weight="900" fill="#b45309">&times;</text>'
+        f'<svg viewBox="0 0 230 155" style="width:100%;height:{height_mm}mm;display:block;" xmlns="http://www.w3.org/2000/svg">'
+        f'<text x="115" y="16" text-anchor="middle" font-family="Lexend,sans-serif" font-size="12.5" font-weight="800" fill="{accent}">{title}</text>'
+        f'<polygon points="115,24 8,145 222,145" fill="#f8fafc" stroke="{accent}" stroke-width="3" stroke-linejoin="round"/>'
+        f'<line x1="61" y1="85" x2="169" y2="85" stroke="#0f172a" stroke-width="2.5"/>'
+        f'<line x1="115" y1="85" x2="115" y2="145" stroke="#0f172a" stroke-width="2.5"/>'
+        f'<text x="115" y="74" text-anchor="middle" font-family="Lexend,sans-serif" font-size="{top_fs}" font-weight="900" fill="#0f172a">{top}</text>'
+        f'<text x="71" y="124" text-anchor="middle" font-family="Lexend,sans-serif" font-size="11" font-weight="800" fill="{accent}">{left}</text>'
+        f'<text x="159" y="124" text-anchor="middle" font-family="Lexend,sans-serif" font-size="11" font-weight="800" fill="#15803d">{right}</text>'
+        f'<circle cx="115" cy="117" r="7.5" fill="#fef3c7" stroke="#d97706" stroke-width="1.2"/>'
+        f'<text x="115" y="121" text-anchor="middle" font-family="Lexend,sans-serif" font-size="10.5" font-weight="900" fill="#b45309">&times;</text>'
         f'</svg>'
     )
     return svg_wrap(svg)
@@ -1232,7 +1262,7 @@ def formula_triangle_svg(top: str, left: str, right: str, title: str, accent: st
 
 def l_shape_svg(outer_w: str, outer_h: str, top_w: str, right_cut_h: str, miss_h: str, miss_w: str, split_mode: bool = False, height_mm: float = 38) -> str:
     """Crisp L-shape perimeter/area diagram highlighting missing side lengths or A/B split."""
-    split_line = '<line x1="158" y1="30" x2="158" y2="145" stroke="#dc2626" stroke-width="2.4" stroke-dasharray="5,4"/>' if split_mode else ""
+    split_line = '<line x1="158" y1="82" x2="158" y2="145" stroke="#dc2626" stroke-width="2.4" stroke-dasharray="5,4"/>' if split_mode else ""
     ab_labels = (
         '<text x="102" y="92" text-anchor="middle" font-family="Lexend,sans-serif" font-size="13" font-weight="900" fill="#0369a1">Shape A</text>'
         '<text x="208" y="114" text-anchor="middle" font-family="Lexend,sans-serif" font-size="13" font-weight="900" fill="#15803d">Shape B</text>'
@@ -1275,7 +1305,7 @@ def circle_svg(diam_lbl: str, rad_lbl: str, semi: bool = False, title: str = "",
             f'<line x1="140" y1="105" x2="140" y2="35" stroke="#7e22ce" stroke-width="2.2" stroke-dasharray="4,3"/>'
             f'<circle cx="140" cy="105" r="4" fill="#0f172a"/>'
             f'<text x="140" y="126" text-anchor="middle" font-family="Lexend,sans-serif" font-size="12" font-weight="800" fill="#dc2626">{diam_lbl}</text>'
-            f'<text x="148" y="74" font-family="Lexend,sans-serif" font-size="11.5" font-weight="800" fill="#7e22ce">{rad_lbl}</text>'
+            f'<text x="133" y="78" text-anchor="end" font-family="Lexend,sans-serif" font-size="11.2" font-weight="800" fill="#7e22ce">{rad_lbl}</text>'
             f'</svg>'
         )
     return svg_wrap(svg)
@@ -1291,7 +1321,8 @@ def triangle_parallelogram_svg(shape: str, base_lbl: str, height_lbl: str, slant
             f'<line x1="145" y1="26" x2="145" y2="126" stroke="#dc2626" stroke-width="2.4" stroke-dasharray="5,3"/>'
             f'<rect x="145" y="114" width="12" height="12" fill="none" stroke="#dc2626" stroke-width="1.8"/>'
             f'<text x="145" y="146" text-anchor="middle" font-family="Lexend,sans-serif" font-size="12.5" font-weight="800" fill="#0f172a">{base_lbl}</text>'
-            f'<text x="138" y="84" text-anchor="end" font-family="Lexend,sans-serif" font-size="12" font-weight="800" fill="#dc2626">{height_lbl}</text>'
+            f'<rect x="92" y="71" width="50" height="16" rx="4" fill="#ffffff" fill-opacity="0.9"/>'
+            f'<text x="140" y="83" text-anchor="end" font-family="Lexend,sans-serif" font-size="11.2" font-weight="800" fill="#dc2626">{height_lbl}</text>'
             f'{slant_t}'
             f'</svg>'
         )
@@ -1395,13 +1426,15 @@ def pie_chart_svg(slices: list[tuple[str, float, str]], size_mm: float = 38) -> 
         )
         amid = math.radians(start + deg / 2)
         lx, ly_t = cx + (r * 0.62) * math.cos(amid), cy + (r * 0.62) * math.sin(amid)
+        slice_txt = "?&deg;" if "?" in lbl else f"{deg:g}&deg;"
         paths.append(
             f'<text x="{lx:.1f}" y="{ly_t+4:.1f}" text-anchor="middle" font-family="Lexend,sans-serif" '
-            f'font-size="10.5" font-weight="900" fill="#ffffff">{deg:g}&deg;</text>'
+            f'font-size="10.5" font-weight="900" fill="#ffffff">{slice_txt}</text>'
         )
+        leg_txt = lbl if ("?" in lbl or "&deg;" in lbl or "\u00b0" in lbl) else f"{lbl} ({deg:g}&deg;)"
         legends.append(
             f'<rect x="192" y="{ly-10}" width="12" height="12" rx="3" fill="{col}"/>'
-            f'<text x="210" y="{ly}" font-family="Lexend,sans-serif" font-size="11" font-weight="700" fill="#0f172a">{lbl} ({deg:g}&deg;)</text>'
+            f'<text x="210" y="{ly}" font-family="Lexend,sans-serif" font-size="11" font-weight="700" fill="#0f172a">{leg_txt}</text>'
         )
         ly += 24
         start = end
@@ -1409,10 +1442,10 @@ def pie_chart_svg(slices: list[tuple[str, float, str]], size_mm: float = 38) -> 
     return svg_wrap(svg)
 
 
-def scatter_svg(x_lbl: str, y_lbl: str, points: list[tuple[float, float]], line: tuple[tuple[float, float], tuple[float, float]], read: tuple[float, float] | None = None, outlier: tuple[float, float] | None = None, height_mm: float = 42) -> str:
-    """Annotated scatter graph SVG with Line of Best Fit, optional dotted read-off & outlier."""
-    W, H = 330, 190
-    ox, oy, pw, ph = 48, 152, 255, 126  # 0..10 normalised plot box
+def scatter_svg(x_lbl: str, y_lbl: str, points: list[tuple[float, float]], line: tuple[tuple[float, float], tuple[float, float]], read: tuple[float, float] | None = None, outlier: tuple[float, float] | None = None, height_mm: float = 42, x_ticks: list[str] | None = None, y_ticks: list[str] | None = None) -> str:
+    """Annotated scatter graph SVG with Line of Best Fit, optional axis tick numbers, read-off & outlier."""
+    W, H = 345, 200
+    ox, oy, pw, ph = 54, 150, 258, 126  # 0..10 normalised plot box
     def _px(x, y):
         return ox + (x / 10.0) * pw, oy - (y / 10.0) * ph
 
@@ -1422,9 +1455,17 @@ def scatter_svg(x_lbl: str, y_lbl: str, points: list[tuple[float, float]], line:
         "".join(f'<line x1="{ox}" y1="{oy - i*ph/5:.1f}" x2="{ox+pw}" y2="{oy - i*ph/5:.1f}" stroke="#e2e8f0" stroke-width="1"/>' for i in range(1, 6)),
         f'<line x1="{ox}" y1="{oy}" x2="{ox+pw+8}" y2="{oy}" stroke="#0f172a" stroke-width="2.2"/>',
         f'<line x1="{ox}" y1="{oy}" x2="{ox}" y2="{oy-ph-8}" stroke="#0f172a" stroke-width="2.2"/>',
-        f'<text x="{ox+pw/2}" y="{H-8}" text-anchor="middle" font-family="Lexend,sans-serif" font-size="11" font-weight="800" fill="#0f172a">{x_lbl}</text>',
-        f'<text x="16" y="{oy-ph/2}" text-anchor="middle" transform="rotate(-90 16 {oy-ph/2})" font-family="Lexend,sans-serif" font-size="11" font-weight="800" fill="#0f172a">{y_lbl}</text>',
+        f'<text x="{ox+pw/2}" y="{H-6}" text-anchor="middle" font-family="Lexend,sans-serif" font-size="11" font-weight="800" fill="#0f172a">{x_lbl}</text>',
+        f'<text x="14" y="{oy-ph/2}" text-anchor="middle" transform="rotate(-90 14 {oy-ph/2})" font-family="Lexend,sans-serif" font-size="11" font-weight="800" fill="#0f172a">{y_lbl}</text>',
     ]
+    if x_ticks:
+        for i, xt in enumerate(x_ticks):
+            tx = ox + i * (pw / max(1, len(x_ticks) - 1))
+            el.append(f'<text x="{tx:.1f}" y="{oy+14}" text-anchor="middle" font-family="Lexend,sans-serif" font-size="9.5" font-weight="700" fill="#475569">{xt}</text>')
+    if y_ticks:
+        for i, yt in enumerate(y_ticks):
+            ty = oy - i * (ph / max(1, len(y_ticks) - 1))
+            el.append(f'<text x="{ox-6}" y="{ty+3.5:.1f}" text-anchor="end" font-family="Lexend,sans-serif" font-size="9.5" font-weight="700" fill="#475569">{yt}</text>')
     (lx1, ly1), (lx2, ly2) = line
     p1x, p1y = _px(lx1, ly1)
     p2x, p2y = _px(lx2, ly2)
@@ -1458,12 +1499,12 @@ def prob_scale_svg(markers: list[tuple[float, str, str]], height_mm: float = 28)
     for pv, pl in [(0, "0 (Impossible)"), (0.25, "0.25"), (0.5, "0.5 (Evens)"), (0.75, "0.75"), (1, "1 (Certain)")]:
         tx = _x(pv)
         el.append(f'<line x1="{tx:.1f}" y1="{y-12}" x2="{tx:.1f}" y2="{y+12}" stroke="#0f172a" stroke-width="2"/>')
-        el.append(f'<text x="{tx:.1f}" y="{y+28}" text-anchor="middle" font-family="Lexend,sans-serif" font-size="10.5" font-weight="800" fill="#334155">{pl}</text>')
+        el.append(f'<text x="{tx:.1f}" y="{y+30}" text-anchor="middle" font-family="Lexend,sans-serif" font-size="13.5" font-weight="800" fill="#334155">{pl}</text>')
     for pv, mlbl, mcol in markers:
         mx = _x(pv)
         el.append(f'<circle cx="{mx:.1f}" cy="{y}" r="6" fill="{mcol}" stroke="#fff" stroke-width="1.8"/>')
         el.append(f'<line x1="{mx:.1f}" y1="{y-8}" x2="{mx:.1f}" y2="26" stroke="{mcol}" stroke-width="2"/>')
-        el.append(f'<text x="{mx:.1f}" y="20" text-anchor="middle" font-family="Lexend,sans-serif" font-size="11" font-weight="900" fill="{mcol}">{mlbl}</text>')
+        el.append(f'<text x="{mx:.1f}" y="20" text-anchor="middle" font-family="Lexend,sans-serif" font-size="14" font-weight="900" fill="{mcol}">{mlbl}</text>')
     svg = f'<svg viewBox="0 0 {W} {H}" style="width:100%;height:{height_mm}mm;display:block;" xmlns="http://www.w3.org/2000/svg">{"".join(el)}</svg>'
     return svg_wrap(svg)
 
@@ -1539,12 +1580,14 @@ def fluency_drill_grid(
     cols: int = 2,
     box_h_mm: float = 17.0,
     tone: str = "sky",
+    fill: bool = True,
 ) -> str:
     """High-volume fluency drill grid with 5mm squared workspace per card and NO Answer: line.
     drills: list of (num_label, prompt_html).
     """
     t_cls = tone if tone in ("sky", "emerald", "amber", "purple") else "sky"
     c_cls = f" c{cols}" if cols in (1, 3) else ""
+    f_cls = " fill" if fill else ""
     cards = []
     for num_lbl, prompt_html in drills:
         cards.append(
@@ -1554,7 +1597,7 @@ def fluency_drill_grid(
             f'</div>'
         )
     return (
-        f'<div class="mv-drill-wrap t-{t_cls}">'
+        f'<div class="mv-drill-wrap t-{t_cls}{f_cls}">'
         f'<div class="mv-drill-hdr"><span>{title}</span><span class="mv-badge {t_cls}">{badge}</span></div>'
         f'<div class="mv-drill-grid{c_cls}">{"".join(cards)}</div>'
         f'</div>'
@@ -1590,8 +1633,8 @@ def clock_svg(
         el.append(f'<text x="{tx:.1f}" y="{ty:.1f}" text-anchor="middle" font-family="Lexend,sans-serif" font-size="11.5" font-weight="800" fill="#0f172a">{h}</text>')
     hr_ang = math.radians(((hour % 12) + minute / 60.0) * 30 - 90)
     min_ang = math.radians(minute * 6 - 90)
-    hx, hy = cx + 36 * math.cos(hr_ang), cy + 36 * math.sin(hr_ang)
-    mx, my = cx + 54 * math.cos(min_ang), cy + 54 * math.sin(min_ang)
+    hx, hy = cx + 30 * math.cos(hr_ang), cy + 30 * math.sin(hr_ang)
+    mx, my = cx + 41 * math.cos(min_ang), cy + 41 * math.sin(min_ang)
     el.append(f'<line x1="{cx}" y1="{cy}" x2="{mx:.1f}" y2="{my:.1f}" stroke="#0284c7" stroke-width="3.5" stroke-linecap="round"/>')
     el.append(f'<line x1="{cx}" y1="{cy}" x2="{hx:.1f}" y2="{hy:.1f}" stroke="#dc2626" stroke-width="4.6" stroke-linecap="round"/>')
     el.append(f'<circle cx="{cx}" cy="{cy}" r="4.8" fill="#0f172a"/>')
@@ -1689,18 +1732,26 @@ def bar_chart_svg(
     max_y: float | None = None,
     step_y: float | None = None,
     height_mm: float = 40,
+    show_values: bool = True,
+    legend: list[tuple[str, str]] | None = None,
 ) -> str:
-    """Clean vertical colour bar chart SVG with labelled axes and bar values."""
-    W, H = 400.0, 200.0
-    ox, oy, gw, gh = 56.0, 24.0, 322.0, 140.0
+    """Clean vertical colour bar chart SVG with labelled axes, optional values, and optional legend."""
+    W, H = 450.0, 212.0 if legend else 200.0
+    ox, oy, gw, gh = 58.0, 34.0 if legend else 24.0, 370.0, 140.0
     top_v = max_y if max_y is not None else max((v for _, v, _ in bars), default=10) * 1.15
     if top_v <= 0:
         top_v = 10.0
     step = step_y if step_y is not None else max(1.0, round(top_v / 5.0))
     el = [
         f'<text x="{W/2}" y="15" text-anchor="middle" font-family="Lexend,sans-serif" font-size="11" font-weight="900" fill="#0f172a">{title}</text>',
-        f'<text x="14" y="{oy + gh/2}" text-anchor="middle" font-family="Lexend,sans-serif" font-size="10" font-weight="800" fill="#475569" transform="rotate(-90 14 {oy + gh/2})">{y_lbl}</text>',
+        f'<text x="15" y="{oy + gh/2}" text-anchor="middle" font-family="Lexend,sans-serif" font-size="10" font-weight="800" fill="#475569" transform="rotate(-90 15 {oy + gh/2})">{y_lbl}</text>',
     ]
+    if legend:
+        lx = ox + 10
+        for l_txt, l_col in legend:
+            el.append(f'<rect x="{lx}" y="20" width="10" height="10" rx="2" fill="{l_col}" stroke="#0f172a" stroke-width="0.8"/>')
+            el.append(f'<text x="{lx+14}" y="28.5" font-family="Lexend,sans-serif" font-size="9" font-weight="700" fill="#1e293b">{l_txt}</text>')
+            lx += max(68, len(l_txt) * 6.5 + 24)
     v = 0.0
     while v <= top_v + 1e-6:
         yy = oy + gh - (v / top_v) * gh
@@ -1712,14 +1763,148 @@ def bar_chart_svg(
     el.append(f'<line x1="{ox}" y1="{oy+gh}" x2="{ox+gw}" y2="{oy+gh}" stroke="#334155" stroke-width="2"/>')
     n = max(1, len(bars))
     slot = gw / n
-    bw = min(44.0, slot * 0.62)
+    bw = min(46.0, slot * 0.58)
     for i, (b_lbl, b_val, b_col) in enumerate(bars):
         bx = ox + i * slot + (slot - bw) / 2.0
         bh = max(2.0, (b_val / top_v) * gh)
         by = oy + gh - bh
         val_txt = f"{int(b_val)}" if abs(b_val - round(b_val)) < 1e-6 else f"{b_val:.1f}"
         el.append(f'<rect x="{bx:.1f}" y="{by:.1f}" width="{bw:.1f}" height="{bh:.1f}" rx="4" fill="{b_col}" stroke="#0f172a" stroke-width="1"/>')
-        el.append(f'<text x="{bx+bw/2:.1f}" y="{by-4:.1f}" text-anchor="middle" font-family="Lexend,sans-serif" font-size="9.5" font-weight="900" fill="#0f172a">{val_txt}</text>')
-        el.append(f'<text x="{bx+bw/2:.1f}" y="{oy+gh+15:.1f}" text-anchor="middle" font-family="Lexend,sans-serif" font-size="9.5" font-weight="800" fill="#1e293b">{b_lbl}</text>')
+        if show_values:
+            el.append(f'<text x="{bx+bw/2:.1f}" y="{by-4:.1f}" text-anchor="middle" font-family="Lexend,sans-serif" font-size="9.5" font-weight="900" fill="#0f172a">{val_txt}</text>')
+        el.append(f'<text x="{bx+bw/2:.1f}" y="{oy+gh+16:.1f}" text-anchor="middle" font-family="Lexend,sans-serif" font-size="9.2" font-weight="800" fill="#1e293b">{b_lbl}</text>')
     svg = f'<svg viewBox="0 0 {W:.0f} {H:.0f}" style="width:100%;height:{height_mm}mm;display:block;" xmlns="http://www.w3.org/2000/svg">{"".join(el)}</svg>'
+    return svg_wrap(svg)
+
+
+def line_graph_svg(
+    title: str,
+    y_lbl: str,
+    x_labels: list[str],
+    y_vals: list[float],
+    y_min: float,
+    y_max: float,
+    y_step: float,
+    height_mm: float = 38,
+) -> str:
+    """Clean time-series line graph SVG with horizontal/vertical gridlines for reading values."""
+    W, H = 440.0, 195.0
+    ox, oy, gw, gh = 62.0, 26.0, 352.0, 134.0
+    el = [
+        f'<text x="{W/2}" y="16" text-anchor="middle" font-family="Lexend,sans-serif" font-size="11" font-weight="900" fill="#0f172a">{title}</text>',
+        f'<text x="15" y="{oy+gh/2}" text-anchor="middle" font-family="Lexend,sans-serif" font-size="9.5" font-weight="800" fill="#475569" transform="rotate(-90 15 {oy+gh/2})">{y_lbl}</text>',
+    ]
+    v = y_min
+    while v <= y_max + 1e-6:
+        yy = oy + gh - ((v - y_min) / (y_max - y_min)) * gh
+        lbl = f"{v:.1f}" if abs(y_step - round(y_step)) > 1e-6 else f"{int(round(v))}"
+        el.append(f'<line x1="{ox}" y1="{yy:.1f}" x2="{ox+gw}" y2="{yy:.1f}" stroke="#e2e8f0" stroke-width="1"/>')
+        el.append(f'<text x="{ox-6}" y="{yy+3.5:.1f}" text-anchor="end" font-family="Lexend,sans-serif" font-size="9" font-weight="700" fill="#475569">{lbl}</text>')
+        v += y_step
+    n = max(2, len(x_labels))
+    pts = []
+    for i, (xl, yv) in enumerate(zip(x_labels, y_vals)):
+        xx = ox + (i / (n - 1)) * (gw - 24) + 12
+        yy = oy + gh - ((yv - y_min) / (y_max - y_min)) * gh
+        pts.append((xx, yy))
+        el.append(f'<line x1="{xx:.1f}" y1="{oy}" x2="{xx:.1f}" y2="{oy+gh}" stroke="#e2e8f0" stroke-width="1"/>')
+        el.append(f'<text x="{xx:.1f}" y="{oy+gh+16}" text-anchor="middle" font-family="Lexend,sans-serif" font-size="9.2" font-weight="800" fill="#1e293b">{xl}</text>')
+    el.append(f'<line x1="{ox}" y1="{oy}" x2="{ox}" y2="{oy+gh}" stroke="#334155" stroke-width="2"/>')
+    el.append(f'<line x1="{ox}" y1="{oy+gh}" x2="{ox+gw}" y2="{oy+gh}" stroke="#334155" stroke-width="2"/>')
+    p_str = " ".join(f"{x:.1f},{y:.1f}" for x, y in pts)
+    el.append(f'<polyline points="{p_str}" fill="none" stroke="#7e22ce" stroke-width="2.8"/>')
+    for x, y in pts:
+        el.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="4.5" fill="#7e22ce" stroke="#fff" stroke-width="1.5"/>')
+    svg = f'<svg viewBox="0 0 {W:.0f} {H:.0f}" style="width:100%;height:{height_mm}mm;display:block;" xmlns="http://www.w3.org/2000/svg">{"".join(el)}</svg>'
+    return svg_wrap(svg)
+
+
+def gable_wall_svg(w_str: str, rect_h_str: str, tri_h_str: str, win_str: str, height_mm: float = 34) -> str:
+    """Labelled gable house wall with rectangular base, triangular roof apex, and window cutout."""
+    svg = (
+        f'<svg viewBox="0 0 360 154" style="width:100%;height:{height_mm}mm;display:block;" xmlns="http://www.w3.org/2000/svg">'
+        '<polygon points="90,56 180,14 270,56" fill="#fef3c7" stroke="#d97706" stroke-width="2.4"/>'
+        '<rect x="90" y="56" width="180" height="76" fill="#e0f2fe" stroke="#0284c7" stroke-width="2.4"/>'
+        '<rect x="138" y="74" width="84" height="40" fill="#ffffff" stroke="#64748b" stroke-width="2" stroke-dasharray="4,2"/>'
+        f'<text x="180" y="90" text-anchor="middle" font-family="Lexend,sans-serif" font-size="9" font-weight="800" fill="#475569">Window</text>'
+        f'<text x="180" y="104" text-anchor="middle" font-family="Lexend,sans-serif" font-size="9.5" font-weight="800" fill="#0f172a">{win_str}</text>'
+        '<line x1="180" y1="14" x2="180" y2="56" stroke="#b45309" stroke-width="1.8" stroke-dasharray="3,2"/>'
+        '<rect x="184" y="34" width="34" height="14" rx="3" fill="#fef3c7" fill-opacity="0.95"/>'
+        f'<text x="186" y="45" text-anchor="start" font-family="Lexend,sans-serif" font-size="9.5" font-weight="800" fill="#b45309">{tri_h_str}</text>'
+        f'<text x="278" y="98" font-family="Lexend,sans-serif" font-size="10.5" font-weight="800" fill="#0369a1">{rect_h_str}</text>'
+        f'<text x="180" y="148" text-anchor="middle" font-family="Lexend,sans-serif" font-size="10.5" font-weight="800" fill="#0f172a">{w_str}</text>'
+        '</svg>'
+    )
+    return svg_wrap(svg)
+
+
+def scatter_grid_svg(
+    title: str,
+    x_lbl: str,
+    y_lbl: str,
+    points: list[tuple[float, float]],
+    x_max: float,
+    y_max: float,
+    x_step: float,
+    y_step: float,
+    height_mm: float = 40,
+) -> str:
+    """Crisp scatter plot SVG with gridlines so learners can draw a line of best fit."""
+    W, H = 440.0, 200.0
+    ox, oy, gw, gh = 58.0, 24.0, 354.0, 140.0
+    el = [
+        f'<text x="{W/2}" y="15" text-anchor="middle" font-family="Lexend,sans-serif" font-size="11" font-weight="900" fill="#0f172a">{title}</text>',
+        f'<text x="15" y="{oy+gh/2}" text-anchor="middle" font-family="Lexend,sans-serif" font-size="9.5" font-weight="800" fill="#475569" transform="rotate(-90 15 {oy+gh/2})">{y_lbl}</text>',
+        f'<text x="{ox+gw/2}" y="{H-4}" text-anchor="middle" font-family="Lexend,sans-serif" font-size="9.5" font-weight="800" fill="#475569">{x_lbl}</text>',
+    ]
+    v = 0.0
+    while v <= y_max + 1e-6:
+        yy = oy + gh - (v / y_max) * gh
+        el.append(f'<line x1="{ox}" y1="{yy:.1f}" x2="{ox+gw}" y2="{yy:.1f}" stroke="#e2e8f0" stroke-width="1"/>')
+        el.append(f'<text x="{ox-6}" y="{yy+3.5:.1f}" text-anchor="end" font-family="Lexend,sans-serif" font-size="9" font-weight="700" fill="#475569">{int(round(v))}</text>')
+        v += y_step
+    x = 0.0
+    while x <= x_max + 1e-6:
+        xx = ox + (x / x_max) * gw
+        el.append(f'<line x1="{xx:.1f}" y1="{oy}" x2="{xx:.1f}" y2="{oy+gh}" stroke="#e2e8f0" stroke-width="1"/>')
+        el.append(f'<text x="{xx:.1f}" y="{oy+gh+14}" text-anchor="middle" font-family="Lexend,sans-serif" font-size="9" font-weight="700" fill="#475569">{int(round(x))}</text>')
+        x += x_step
+    el.append(f'<line x1="{ox}" y1="{oy}" x2="{ox}" y2="{oy+gh}" stroke="#334155" stroke-width="2"/>')
+    el.append(f'<line x1="{ox}" y1="{oy+gh}" x2="{ox+gw}" y2="{oy+gh}" stroke="#334155" stroke-width="2"/>')
+    for px, py in points:
+        sx = ox + (px / x_max) * gw
+        sy = oy + gh - (py / y_max) * gh
+        el.append(f'<circle cx="{sx:.1f}" cy="{sy:.1f}" r="4.2" fill="#0284c7" stroke="#fff" stroke-width="1.2"/>')
+    svg = f'<svg viewBox="0 0 {W:.0f} {H:.0f}" style="width:100%;height:{height_mm}mm;display:block;" xmlns="http://www.w3.org/2000/svg">{"".join(el)}</svg>'
+    return svg_wrap(svg)
+
+
+def elevation_cubes_svg(height_mm: float = 36) -> str:
+    """3D stepped cube stack (3, 2, 1 high) rendered in painter's order with complete top & right 3D faces."""
+    el = [
+        '<rect x="6" y="6" width="146" height="128" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>',
+        '<text x="79" y="21" text-anchor="middle" font-family="Lexend,sans-serif" font-size="9.5" font-weight="800" fill="#0f172a">3D Cube Stack (6 cubes)</text>',
+    ]
+    s, dx, dy = 24, 12, -9
+    x_start, y_bottom = 26, 114
+    front_cols = ["#bae6fd", "#7dd3fc", "#38bdf8"]
+    # Painter's order: col 0 -> 2, row 0 (bottom) -> h-1 (top)
+    for col, h in [(0, 3), (1, 2), (2, 1)]:
+        for row in range(h):
+            fx = x_start + col * s
+            fy = y_bottom - (row + 1) * s
+            fc = front_cols[(row + col) % len(front_cols)]
+            # Front face
+            el.append(f'<rect x="{fx}" y="{fy}" width="{s}" height="{s}" fill="{fc}" stroke="#0284c7" stroke-width="1.6"/>')
+            # Top face
+            el.append(f'<polygon points="{fx},{fy} {fx+dx},{fy+dy} {fx+s+dx},{fy+dy} {fx+s},{fy}" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.5" stroke-linejoin="round"/>')
+            # Right side face
+            el.append(f'<polygon points="{fx+s},{fy} {fx+s+dx},{fy+dy} {fx+s+dx},{fy+s+dy} {fx+s},{fy+s}" fill="#0ea5e9" stroke="#0284c7" stroke-width="1.5" stroke-linejoin="round"/>')
+    el.append('<text x="68" y="128" text-anchor="middle" font-family="Lexend,sans-serif" font-size="9" font-weight="800" fill="#dc2626">Front &#8593;</text>')
+    for ox, title in [(170, "Front Elevation Grid"), (320, "Plan (Top View) Grid")]:
+        el.append(f'<text x="{ox+48}" y="22" text-anchor="middle" font-family="Lexend,sans-serif" font-size="9.5" font-weight="800" fill="#334155">{title}</text>')
+        for r in range(4):
+            for c in range(4):
+                el.append(f'<rect x="{ox+c*24}" y="{30+r*24}" width="24" height="24" fill="#ffffff" stroke="#94a3b8" stroke-width="1.1"/>')
+    svg = f'<svg viewBox="0 0 440 140" style="width:100%;height:{height_mm}mm;display:block;" xmlns="http://www.w3.org/2000/svg">{"".join(el)}</svg>'
     return svg_wrap(svg)

@@ -30,7 +30,7 @@ def _learn_page(
     tutor_note: str = "",
 ) -> tuple[str, str]:
     tip_block = (
-        K.tutor_tip("Abdul", tutor_note, kicker="EXAM TECHNIQUE")
+        K.tutor_tip("Subi", tutor_note, kicker="EXAM TECHNIQUE")
         if tutor_note
         else ""
     )
@@ -38,7 +38,7 @@ def _learn_page(
         K.page_title(title, kicker=kicker, badge=t_num)
         + V.concept_banner(photo_rel, caption, concept_html)
         + V.method_blueprint(bp_title, bp_badge, bp_body, tone=bp_tone)
-        + K.tip_pair(g_rule, w_rule, golden_title="Examiner Golden Rule", watch_title="Watch Out!")
+        + K.tip_pair(g_rule, w_rule, golden_title="Key Tip", watch_title="Watch Out!")
         + tip_block
     )
     return ("Learn &bull; Method", body)
@@ -118,7 +118,7 @@ def _topic_1(title, kicker, photo_rel, g_rule, w_rule) -> list[tuple[str, str]]:
         tone="amber",
     )
     tip_p2 = K.tutor_tip(
-        "Abdul",
+        "Subi",
         "In Section A (non-calculator), always verify large column subtractions by adding your answer "
         "back onto the bottom number from right to left.",
         kicker="NON-CALC CHECK",
@@ -186,7 +186,7 @@ def _topic_2(title, kicker, photo_rel, g_rule, w_rule) -> list[tuple[str, str]]:
     ], cols=3)
     zero_svg = (
         '<div style="display:flex;flex-direction:column;gap:1mm;">'
-        '<div class="mv-board-note" style="margin:0;">Zero-Crossing Blueprint: From &minus;6&deg;C to +4&deg;C = +10&deg;C total rise</div>'
+        '<div class="mv-board-note" style="margin:0;">Zero-Crossing Method: From &minus;6&deg;C to +4&deg;C = +10&deg;C total rise</div>'
         + V.number_line_svg(
             -10, 10, [-10, -5, 0, 5, 10],
             [(-6, "-6°C Start", "#0284c7"), (4, "+4°C End", "#15803d")],
@@ -216,8 +216,8 @@ def _topic_2(title, kicker, photo_rel, g_rule, w_rule) -> list[tuple[str, str]]:
         + V.number_line_svg(
             -1600, 1950,
             [-1500, -1000, -500, 0, 500, 1000, 1500],
-            [(-1450, "Start -£1,450", "#dc2626"), (1750, "+£1,750", "#15803d"), (-220, "End -£220", "#7e22ce")],
-            [(-1450, 0, "+£1,450", "#15803d"), (1750, 900, "-£850", "#d97706"), (900, -220, "-£1,120", "#dc2626")],
+            [(-1450, "Start -£1,450", "#dc2626"), (1750, "+£1,750", "#15803d"), (900, "+£900", "#d97706"), (-220, "End -£220", "#7e22ce")],
+            [(-1450, 0, "+£1,450", "#15803d"), (0, 1750, "+£1,750", "#16a34a"), (1750, 900, "-£850", "#d97706"), (900, -220, "-£1,120", "#dc2626")],
             title="",
             height_mm=31,
         )
@@ -298,7 +298,7 @@ def _topic_2(title, kicker, photo_rel, g_rule, w_rule) -> list[tuple[str, str]]:
         ], cols=3),
     )
     tip_p3 = K.tutor_tip(
-        "Abdul",
+        "Subi",
         "On bank statement questions, group all credits (+) together and all debits (&minus;) together to double-check "
         "your running balance: &pound;3,200 &minus; (&pound;1,450 + &pound;850 + &pound;1,120) = &pound;3,200 &minus; &pound;3,420 = &minus;&pound;220.",
         kicker="DOUBLE-CHECK TRICK",
@@ -386,7 +386,7 @@ def _topic_3(title, kicker, photo_rel, g_rule, w_rule) -> list[tuple[str, str]]:
         tone="amber",
     )
     tip_p2 = K.tutor_tip(
-        "Abdul",
+        "Subi",
         "Check your mixed-number addition by adding the whole parts separately: 2 + 1 = 3, then 3/12 + 8/12 = 11/12!",
         kicker="MENTAL CHECK",
     )
@@ -433,7 +433,7 @@ def _topic_3(title, kicker, photo_rel, g_rule, w_rule) -> list[tuple[str, str]]:
         ], cols=2),
     )
     tip_p3 = K.tutor_tip(
-        "Abdul",
+        "Subi",
         "In a 'how many whole cakes / boxes / lengths' question, always round <b>down</b> to the nearest whole item if there is a remainder.",
         kicker="WHOLE-PORTION RULE",
     )
@@ -514,7 +514,7 @@ def _topic_4(title, kicker, photo_rel, g_rule, w_rule) -> list[tuple[str, str]]:
         tone="amber",
     )
     tip_p2 = K.tutor_tip(
-        "Abdul",
+        "Subi",
         "If an exam question asks only for the <b>pay rise amount</b> (not the new salary), stop after multiplying by 0.045 (&pound;1,102.50).",
         kicker="READ THE QUESTION",
     )
@@ -558,7 +558,7 @@ def _topic_4(title, kicker, photo_rel, g_rule, w_rule) -> list[tuple[str, str]]:
         ], cols=2),
     )
     tip_p3_t4 = K.tutor_tip(
-        "Abdul",
+        "Subi",
         "Watch out for % decrease wording: if prices drop from &pound;400 to &pound;320, the change is 80, "
         "and the denominator is <b>400</b> (the original!), giving 80 &divide; 400 = <b>20% decrease</b>.",
         kicker="ORIGINAL IS ALWAYS THE BASE",
@@ -638,7 +638,7 @@ def _topic_5(title, kicker, photo_rel, g_rule, w_rule) -> list[tuple[str, str]]:
         tone="purple",
     )
     tip_p2 = K.tutor_tip(
-        "Abdul",
+        "Subi",
         "In Section A without a calculator, the bar method is magic: divide &pound;468 by 8 to find 10% (&pound;58.50), then &times; 10 = <b>&pound;585</b>!",
         kicker="NON-CALC BAR TRICK",
     )
@@ -683,7 +683,7 @@ def _topic_5(title, kicker, photo_rel, g_rule, w_rule) -> list[tuple[str, str]]:
         ], cols=3),
     )
     tip_p3_t5 = K.tutor_tip(
-        "Abdul",
+        "Subi",
         "Remember: the net cost before VAT (<b>&pound;165</b>) must ALWAYS be <b>smaller</b> than the VAT-inclusive total (<b>&pound;198</b>).",
         kicker="SANITY CHECK",
     )
@@ -700,7 +700,7 @@ def _topic_5(title, kicker, photo_rel, g_rule, w_rule) -> list[tuple[str, str]]:
 # =============================================================================
 def _topic_6(title, kicker, photo_rel, g_rule, w_rule) -> list[tuple[str, str]]:
     comp_cards = V.cheat_grid([
-        ("Simple Interest", "Pays the <b>same fixed &pound;</b> every year on the starting sum only:<br>Start &times; rate &times; years.", "amber"),
+        ("Simple Interest &amp; Tax", "Simple interest: <b>Start &times; rate &times; years</b>.<br>Tax/NI: only charge % on earnings <b>above</b> the tax-free allowance.", "amber"),
         ("Compound Growth", "Interest earns interest each year:<br><b>Final = Start &times; (1 + r)<sup>n</sup></b><br>+3.2% for 3 yrs &rarr; &times; 1.032&sup3;", "emerald"),
         ("Compound Depreciation", "Value drops by a % each year:<br><b>Final = Start &times; (1 &minus; r)<sup>n</sup></b><br>&minus;15% for 2 yrs &rarr; &times; 0.85&sup2;", "crimson"),
     ], cols=3)
@@ -712,23 +712,22 @@ def _topic_6(title, kicker, photo_rel, g_rule, w_rule) -> list[tuple[str, str]]:
     ])
     p1 = _learn_page(
         6, title, kicker, photo_rel,
-        "Topic 6 Applied Context: Savings Bonds &amp; Asset Depreciation",
-        "<p>Simple interest stays flat each year, whereas <b>compound interest</b> recalculates the percentage "
-        "on the updated balance every year so growth speeds up over time.</p>"
-        "<p><b>Depreciation</b> works in the exact same repeated way, using a multiplier below 1 (1 &minus; r) "
-        "because the asset loses value every year.</p>",
-        "Simple vs Compound Growth &amp; Depreciation", "Power Formula",
+        "Topic 6 Applied Context: Savings, Tax, Budgeting &amp; Asset Value",
+        "<p><b>Compound interest</b> recalculates the percentage on the updated balance every year. "
+        "<b>Depreciation</b> uses a multiplier below 1 (1 &minus; r) as an item loses value each year.</p>"
+        "<p>In <b>tax and budgeting</b>, subtract the tax-free personal allowance first before calculating 20% Income Tax and National Insurance, then subtract deductions from gross pay to get <b>net take-home pay</b>.</p>",
+        "Growth, Depreciation &amp; Tax Basics", "Power Formula",
         f'<div style="display:flex;flex-direction:column;gap:2.2mm;">{comp_cards}{comp_flow}</div>',
         g_rule, w_rule,
-        tutor_note="Always check whether the exam asks for the <b>final balance</b> (&pound;5,495.57) "
-                   "or only the <b>interest earned</b> (&pound;5,495.57 &minus; &pound;5,000 = &pound;495.57).",
+        tutor_note="Always check whether the exam asks for the <b>final balance</b> (&pound;5,495.52) "
+                   "or only the <b>interest earned</b> (&pound;5,495.52 &minus; &pound;5,000 = &pound;495.52).",
     )
 
     yr_flow1 = V.flow_boxes([
         ("Start", "&pound;5,000.00", "navy"),
         ("Yr 1 (&times;1.032)", "&pound;5,160.00", "sky"),
         ("Yr 2 (&times;1.032)", "&pound;5,325.12", "purple"),
-        ("Yr 3 (&times;1.032)", "&pound;5,495.57", "emerald"),
+        ("Yr 3 (&times;1.032)", "&pound;5,495.52", "emerald"),
     ])
     m1 = V.worked_model_box(
         badge="Exam Model 1",
@@ -737,33 +736,33 @@ def _topic_6(title, kicker, photo_rel, g_rule, w_rule) -> list[tuple[str, str]]:
         visual_html=yr_flow1,
         steps=[
             "Multiplier for +3.2%: 1 + 0.032 = <b>1.032</b>.",
-            "Apply power formula: &pound;5,000 &times; 1.032&sup3; = &pound;5,000 &times; 1.099113677 = &pound;5,495.568384.",
-            "Round at the final step to 2 decimal places: <b>&pound;5,495.57</b> (interest earned = &pound;495.57).",
+            "Apply power formula: &pound;5,000 &times; 1.032&sup3; = &pound;5,000 &times; 1.099104768 = &pound;5,495.52384.",
+            "Round at the final step to 2 decimal places: <b>&pound;5,495.52</b> (interest earned = &pound;495.52).",
         ],
-        answer_str="£5,495.57",
-        check_str="Yr1 £5,160 → Yr2 £5,325.12 → Yr3 £5,495.57",
+        answer_str="£5,495.52",
+        check_str="Yr1 £5,160 → Yr2 £5,325.12 → Yr3 £5,495.52",
         tone="sky",
         layout="stack",
     )
 
     yr_flow2 = V.flow_boxes([
-        ("New Van", "&pound;18,000.00", "navy"),
-        ("Yr 1 (&times;0.85)", "&pound;15,300.00", "amber"),
-        ("Yr 2 (&times;0.85)", "&pound;13,005.00", "emerald"),
-        ("Value Lost", "&pound;4,995.00", "crimson"),
+        ("Gross Salary", "&pound;32,570", "navy"),
+        ("Taxable (&minus;&pound;12,570)", "&pound;20,000", "amber"),
+        ("Tax 20% + NI 8%", "&pound;4,000 + &pound;1,600", "crimson"),
+        ("Monthly Net Pay", "&pound;26,970 &divide; 12 = &pound;2,247.50", "emerald"),
     ])
     m2 = V.worked_model_box(
         badge="Exam Model 2",
-        title="Compound Asset Depreciation Over 2 Years",
-        question_html="A courier van costs <b>&pound;18,000</b> new and depreciates by <b>15% each year</b>. Calculate its resale value after <b>2 years</b> and total value lost.",
+        title="Income Tax, National Insurance &amp; Monthly Budget",
+        question_html="A care worker earns <b>&pound;32,570</b> per year. The tax-free allowance is <b>&pound;12,570</b>. Income Tax is <b>20%</b> and National Insurance is <b>8%</b> on pay above &pound;12,570. Find her <b>monthly take-home pay</b>.",
         visual_html=yr_flow2,
         steps=[
-            "Multiplier for 15% yearly loss: 1 &minus; 0.15 = <b>0.85</b>.",
-            "Apply over 2 years: &pound;18,000 &times; 0.85&sup2; = &pound;18,000 &times; 0.7225 = <b>&pound;13,005.00</b>.",
-            "Total value lost: &pound;18,000 &minus; &pound;13,005 = <b>&pound;4,995.00</b> (27.75% drop, not 30%).",
+            "Find taxable pay above the allowance: &pound;32,570 &minus; &pound;12,570 = <b>&pound;20,000</b>.",
+            "Calculate deductions: Tax = 20% of &pound;20,000 = <b>&pound;4,000</b>; NI = 8% of &pound;20,000 = <b>&pound;1,600</b> (Total = &pound;5,600).",
+            "Annual net pay = &pound;32,570 &minus; &pound;5,600 = &pound;26,970. Monthly net = &pound;26,970 &divide; 12 = <b>&pound;2,247.50</b>.",
         ],
-        answer_str="£13,005.00 resale (£4,995.00 lost)",
-        check_str="18,000 × 0.85 = 15,300; 15,300 × 0.85 = 13,005",
+        answer_str="£2,247.50 per month",
+        check_str="£2,247.50 × 12 + £5,600 = £32,570",
         tone="emerald",
         layout="stack",
     )
@@ -836,7 +835,7 @@ def _topic_7(title, kicker, photo_rel, g_rule, w_rule) -> list[tuple[str, str]]:
         tone="amber",
     )
     tip_p2 = K.tutor_tip(
-        "Abdul",
+        "Subi",
         "When asked to <b>simplify</b> a ratio like 240 : 400, cancel matching zeros first (24 : 40), then divide by 8 &rarr; <b>3 : 5</b>.",
         kicker="SIMPLIFYING RATIOS",
     )
@@ -876,7 +875,7 @@ def _topic_7(title, kicker, photo_rel, g_rule, w_rule) -> list[tuple[str, str]]:
         ], cols=3),
     )
     tip_p3_t7 = K.tutor_tip(
-        "Abdul",
+        "Subi",
         "Check if the ratio is given as a <b>difference</b>: e.g. in 5 : 2, 'the larger share is &pound;1,800 more' means "
         "5 &minus; 2 = 3 parts = &pound;1,800, so 1 part = &pound;600 and total = 7 &times; &pound;600 = &pound;4,200!",
         kicker="DIFFERENCE RATIOS",
@@ -948,7 +947,7 @@ def _topic_8(title, kicker, photo_rel, g_rule, w_rule) -> list[tuple[str, str]]:
         tone="amber",
     )
     tip_p2 = K.tutor_tip(
-        "Abdul",
+        "Subi",
         "Inverse proportion also applies to <b>speed &amp; journey time</b>: Distance = Speed &times; Time stays constant!",
         kicker="COMMON CONTEXT",
     )
@@ -994,7 +993,7 @@ def _topic_8(title, kicker, photo_rel, g_rule, w_rule) -> list[tuple[str, str]]:
         ], cols=2),
     )
     tip_p3_t8 = K.tutor_tip(
-        "Abdul",
+        "Subi",
         "Check best-buy packs cleanly: e.g. 2.5 L for &pound;18.50 (&pound;7.40/L) vs 4 L for &pound;28.80 (&pound;7.20/L). "
         "Lower cost per 1 litre wins!",
         kicker="BEST-BUY CHECK",
@@ -1085,7 +1084,7 @@ def _topic_9(title, kicker, photo_rel, g_rule, w_rule) -> list[tuple[str, str]]:
         tone="amber",
     )
     tip_p2 = K.tutor_tip(
-        "Abdul",
+        "Subi",
         "Mental check for &pound;240 &minus; &pound;38.75: subtract &pound;39 first (&pound;201.00), then add back 25p &rarr; <b>&pound;201.25</b>!",
         kicker="MENTAL CHECK",
     )
@@ -1133,7 +1132,7 @@ def _topic_9(title, kicker, photo_rel, g_rule, w_rule) -> list[tuple[str, str]]:
         ], cols=2),
     )
     tip_p3_t9 = K.tutor_tip(
-        "Abdul",
+        "Subi",
         "When dividing a decimal by a decimal (e.g. 6.4 &divide; 0.2), multiply BOTH numbers by 10 first (64 &divide; 2 = <b>32</b>)!",
         kicker="DECIMAL DIVISION TRICK",
     )
@@ -1152,15 +1151,15 @@ def _topic_10(title, kicker, photo_rel, g_rule, w_rule) -> list[tuple[str, str]]
     p1 = _learn_page(
         10, title, kicker, photo_rel,
         "Topic 10 Applied Context: Engineering &amp; Finance Formulas",
-        "<p>Mathematical expressions must be evaluated in an agreed <b>priority order</b> so everyone reaches "
+        "<p>Numbers must be worked out in an agreed <b>priority order</b> so everyone reaches "
         "the exact same result, whether on paper or inside a spreadsheet formula.</p>"
-        "<p>Work through the <b>4-tier BIDMAS ladder</b> top to bottom. For ties on Tiers 3 or 4, work strictly "
+        "<p>Work through the <b>4-step BIDMAS ladder</b> top to bottom. For ties on Steps 3 or 4, work strictly "
         "from <b>left to right</b>.</p>",
-        "The 4-Tier BIDMAS Priority Ladder", "Statutory Order",
+        "The 4-Step BIDMAS Priority Ladder", "BIDMAS Order",
         f'<div style="display:flex;flex-direction:column;gap:2.2mm;">{V.bidmas_ladder()}{V.flow_boxes([("1st", "Brackets ( )", "sky"), ("2nd", "Indices x&sup2;, &radic;", "purple"), ("3rd", "Divide &amp; Multiply", "emerald"), ("4th", "Add &amp; Subtract", "amber")])}</div>',
         g_rule, w_rule,
         tutor_note="When substituting numbers into a word formula (like <b>C = 25 + 0.18u + s&sup2;</b>), "
-                   "evaluate powers (s&sup2;) and multiplications (0.18 &times; u) before adding!",
+                   "work out powers (s&sup2;) and multiplications (0.18 &times; u) before adding!",
     )
 
     sd1 = V.stepdown_board([
@@ -1172,8 +1171,8 @@ def _topic_10(title, kicker, photo_rel, g_rule, w_rule) -> list[tuple[str, str]]
     ])
     m1 = V.worked_model_box(
         badge="Exam Model 1",
-        title="Evaluating Brackets With Indices Inside",
-        question_html="Evaluate the mortgage repayment factor formula: <b>(180 &minus; 4 &times; 5&sup2;) &divide; 2</b>.",
+        title="Working Out Brackets With Powers Inside",
+        question_html="Work out the warehouse cost formula: <b>(180 &minus; 4 &times; 5&sup2;) &divide; 2</b>.",
         visual_html=sd1,
         steps=[
             "Inside the brackets, Indices come before Multiply/Subtract: 5&sup2; = <b>25</b>.",
@@ -1197,7 +1196,7 @@ def _topic_10(title, kicker, photo_rel, g_rule, w_rule) -> list[tuple[str, str]]
         tone="amber",
     )
     tip_p2 = K.tutor_tip(
-        "Abdul",
+        "Subi",
         "Rewrite the whole expression on a new line after each step, changing only the highlighted part. "
         "This guarantees 0 sign errors and earns full method marks.",
         kicker="PRESENTATION TIP",
@@ -1221,7 +1220,7 @@ def _topic_10(title, kicker, photo_rel, g_rule, w_rule) -> list[tuple[str, str]]
         question_html="Work out the exact value of <b>4&sup3; &minus; &radic;81 &times; 5</b> without a scientific calculator.",
         visual_html=sd2,
         steps=[
-            "Evaluate both Indices first: 4&sup3; = 4 &times; 4 &times; 4 = <b>64</b>, and &radic;81 = <b>9</b>.",
+            "Work out both Indices first: 4&sup3; = 4 &times; 4 &times; 4 = <b>64</b>, and &radic;81 = <b>9</b>.",
             "Multiply before subtracting: 9 &times; 5 = <b>45</b>.",
             "Subtract last: 64 &minus; 45 = <b>19</b>.",
         ],
@@ -1239,7 +1238,7 @@ def _topic_10(title, kicker, photo_rel, g_rule, w_rule) -> list[tuple[str, str]]
         ], cols=2),
     )
     tip_p3 = K.tutor_tip(
-        "Abdul",
+        "Subi",
         "Know your common powers for Section A: squares 1&sup2; to 12&sup2; (up to 144) and cubes 2&sup3;=8, 3&sup3;=27, 4&sup3;=64, 5&sup3;=125.",
         kicker="NON-CALC POWERS",
     )
@@ -1320,7 +1319,7 @@ def _topic_11(title, kicker, photo_rel, g_rule, w_rule) -> list[tuple[str, str]]
         tone="amber",
     )
     tip_p2 = K.tutor_tip(
-        "Abdul",
+        "Subi",
         "When estimating <b>50 &times; 30</b>, multiply 5 &times; 3 = 15, then append the two zeros &rarr; <b>1,500</b>.",
         kicker="ZERO-COUNTING TRICK",
     )
@@ -1368,7 +1367,7 @@ def _topic_11(title, kicker, photo_rel, g_rule, w_rule) -> list[tuple[str, str]]
         ], cols=2),
     )
     tip_p3 = K.tutor_tip(
-        "Abdul",
+        "Subi",
         "For decimals smaller than 1 (e.g. 0.48), the first non-zero digit is 4, so 1 significant figure is <b>0.5</b>.",
         kicker="SMALL DECIMALS",
     )

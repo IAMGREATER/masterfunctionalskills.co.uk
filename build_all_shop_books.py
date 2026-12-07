@@ -25,11 +25,14 @@ BOOKS_IMG_DIR = os.path.join(PROJECT_DIR, "assets", "img", "books")
 os.makedirs(BOOKS_IMG_DIR, exist_ok=True)
 
 TEXTURE_WRITING = "/home/subi/Nextcloud/NVMe469GB/Work/Pearson Writing Guide/Cover Mockups/cover_writing_hands.jpg"
+TEXTURE_E3_READING = os.path.join(PROJECT_DIR, "assets", "img", "book_photos", "reading_thematic", "mc6_comparing_texts.jpg")
+TEXTURE_READING = os.path.join(PROJECT_DIR, "assets", "img", "book_photos", "reading_thematic", "mc2_scanning_text.jpg")
 TEXTURE_MATHS_E3 = os.path.join(BOOKS_IMG_DIR, "cover_maths_e3_calculations.png")
 TEXTURE_MATHS_L1 = os.path.join(BOOKS_IMG_DIR, "cover_maths_l1_calculations.png")
 TEXTURE_MATHS_L2 = os.path.join(BOOKS_IMG_DIR, "cover_maths_l2_calculations.png")
-TEXTURE_DIGITAL = os.path.join(BOOKS_IMG_DIR, "cover_digital_tech.jpg")
-TEXTURE_BKSB = os.path.join(BOOKS_IMG_DIR, "cover_bksb_diagnostic.jpg")
+TEXTURE_DIGITAL = os.path.join(PROJECT_DIR, "assets", "img", "book_photos", "digital_thematic", "d1_hardware_workspace.jpg")
+TEXTURE_BKSB = os.path.join(PROJECT_DIR, "assets", "img", "book_photos", "bksb_remediation", "bksb_01.jpg")
+TEXTURE_SLC = os.path.join(PROJECT_DIR, "assets", "img", "book_photos", "digital_thematic", "d15_mock3_apprentice_training.jpg")
 
 def get_book_texture(book):
     book_id = book.get("id", "").lower()
@@ -39,9 +42,15 @@ def get_book_texture(book):
         return TEXTURE_MATHS_L1
     elif "maths" in book_id or "math" in book_id or "numeracy" in book_id:
         return TEXTURE_MATHS_L2
-    elif "digital" in book_id or "edsq" in book_id or "ict" in book_id:
+    elif "english_e3" in book_id:
+        return TEXTURE_E3_READING
+    elif "reading" in book_id:
+        return TEXTURE_READING
+    elif "slc" in book_id:
+        return TEXTURE_SLC
+    elif "digital" in book_id or "ict" in book_id:
         return TEXTURE_DIGITAL
-    elif "bksb" in book_id or "remediation" in book_id or "diagnostic" in book_id:
+    elif "bksb" in book_id or "skills_gap" in book_id:
         return TEXTURE_BKSB
     else:
         return TEXTURE_WRITING
@@ -64,51 +73,57 @@ BOOK_SPECS = [
         "main_title_1": "MATHEMATICS",
         "main_title_2": "ENTRY 3",
         "subtitle": "Step-by-step visual numeracy foundations for Entry 3 candidates",
-        "edition_badge": "ENTRY 3 CORE GUIDE • VISUAL STEPS",
-        "spec_text": "OFQUAL REGULATED SPECIFICATION • ENTRY 3",
-        "badge_pills": ["Entry 3 Spec", "Step-by-Step", "Number & Money", "Visual Models"],
-        "back_heading": "Build solid numeracy foundations and achieve Entry 3",
-        "back_desc": "Engineered for adult learners, apprentices, and vocational students building foundational maths skills. Takes you step-by-step through whole numbers up to 1000, addition, subtraction, multiplication grids, division remainders, decimal money, and basic clock time.",
+        "edition_badge": "ENTRY 3 CORE STUDY GUIDE • VISUAL STEPS",
+        "spec_text": "FUNCTIONAL SKILLS CURRICULUM • ENTRY 3",
+        "badge_pills": ["Entry 3 Curriculum", "Step-by-Step", "Number & Money", "Visual Models"],
+        "back_heading": "Build solid number confidence and pass Entry 3 Maths",
+        "back_desc": "Written for adult learners, apprentices, and students building everyday maths skills. Takes you step-by-step through whole numbers up to 1,000, adding, subtracting, multiplying, dividing with remainders, money, time, measures, shapes, and charts.",
         "key_features": [
             ("Dyslexia-Friendly Layout", "High-contrast visual models, chunked explanations, and generous font spacing."),
-            ("Whole Numbers & Place Value", "Clear visual place value charts (Hundreds, Tens, Units) and number line jumps."),
-            ("Everyday Practical Arithmetic", "Real-world calculations: shopping change, bus timetables, and measuring recipes."),
-            ("Illustrated Step-by-Step Models", "Step-by-step breakdowns showing learners exactly how to complete each calculation."),
-            ("Confidence-Building Checkpoints", "Self-check progress grids at the end of each unit to verify mastery.")
+            ("Whole Numbers & Place Value", "Clear place value charts (Hundreds, Tens, Units) and number line jumps."),
+            ("Everyday Practical Arithmetic", "Real-life calculations: shopping change, bus times, and measuring recipes."),
+            ("Illustrated Step-by-Step Models", "Clear worked examples showing every calculation step simply."),
+            ("8 Real-Life Workshops & 2 Practice Papers", "Hands-on everyday tasks and full practice papers with answers in the back.")
         ],
-        "isbn": "978-1-912345-78-4",
+        "omit_barcode": True,
+        "footer_edition": "INDEPENDENT STUDY GUIDE",
+        "back_badge_right": "MASTER FUNCTIONAL SKILLS EDITION",
+        "publisher_sub": "Independent Revision &amp; Practice Guide &bull; United Kingdom",
         "companion_note_title": "Progress to Functional Skills Level 1:",
-        "companion_note_text": "Once Entry 3 is mastered, learners transition directly to the <em>Functional Skills Maths Level 1 Core Study Guide</em> for accredited Level 1 qualification."
+        "companion_note_text": "Once Entry 3 feels comfortable, move straight on to the <em>Maths Level 1 Core Study Guide</em> for Level 1."
     },
     {
         "id": "english_e3_core",
         "level_num": "E3",
         "level_label": "ENTRY 3",
         "is_white": False,
-        "bg_color": "#881337",          # Deep Rosewood / Crimson Red for Entry 3
-        "accent_color": "#fde047",      # Bright Sunshine Gold
+        "bg_color": "#881337",
+        "accent_color": "#fde047",
         "gold_accent": "#fbbf24",
         "series_title": "MASTER FUNCTIONAL SKILLS",
         "series_sub": "FUNCTIONAL SKILLS ENGLISH",
         "knockout_word": "LITERACY",
         "main_title_1": "ENGLISH SKILLS",
         "main_title_2": "ENTRY 3",
-        "subtitle": "Clear sentence building, workplace reading, and basic writing guide",
-        "edition_badge": "ENTRY 3 CORE GUIDE • STEP-BY-STEP",
-        "spec_text": "OFQUAL REGULATED SPECIFICATION • ENTRY 3",
-        "badge_pills": ["Entry 3 Spec", "Sentence Building", "Workplace Notes", "Spelling Rules"],
-        "back_heading": "Master fundamental reading and writing with complete confidence",
-        "back_desc": "The supportive step-by-step guide for Entry 3 English candidates. Covers compound sentence formation with connectives (and, but, because), fundamental punctuation, high-frequency spelling lists, and simple workplace emails, notes, and forms.",
+        "subtitle": "Clear sentence building, workplace reading, and everyday writing guide",
+        "edition_badge": "ENTRY 3 CORE STUDY GUIDE • STEP-BY-STEP",
+        "spec_text": "FUNCTIONAL SKILLS CURRICULUM • ENTRY 3",
+        "badge_pills": ["Entry 3 Topics", "Sentence Building", "Workplace Notes", "Spelling Rules"],
+        "back_heading": "Build clear reading and writing skills with confidence",
+        "back_desc": "A warm, plain-English guide for Entry 3 English learners. Covers joining sentences with linking words (and, but, because), everyday punctuation, common spelling words, and practical workplace emails, notes, and forms.",
         "key_features": [
-            ("Scaffolded Sentence Construction", "Guided frameworks to write clear, grammatically accurate sentences."),
-            ("Practical Everyday Formats", "Short emails to colleagues, community messages, filling out application forms."),
-            ("Essential Punctuation", "Capital letters, full stops, question marks, and commas in lists made simple."),
-            ("High-Frequency Spelling Banks", "Master the 100 most common words tested in Entry 3 exams."),
-            ("Reading Comprehension Strategies", "Extracting key facts from notices, signs, schedules, and instructions.")
+            ("Step-by-Step Sentence Building", "Clear guides to writing complete, accurate sentences in plain English."),
+            ("Practical Everyday Formats", "Short emails, workplace notes, messages, and filling out everyday forms."),
+            ("Essential Punctuation", "Capital letters, full stops, question marks, and list commas made simple."),
+            ("Common Test Spellings", "Memory tips and practice for the everyday words tested at Entry 3."),
+            ("Workplace Reading & 2 Practice Papers", "Finding key facts in notices, timetables, and leaflets with answers in the back.")
         ],
-        "isbn": "978-1-912345-79-1",
-        "companion_note_title": "Gateway to Level 1 English:",
-        "companion_note_text": "Prepares candidates with the core literacy foundation required before embarking on the <em>Functional Skills English Level 1 Writing Core Guide</em>."
+        "omit_barcode": True,
+        "footer_edition": "INDEPENDENT STUDY GUIDE",
+        "back_badge_right": "MASTER FUNCTIONAL SKILLS EDITION",
+        "publisher_sub": "Independent Revision &amp; Practice Guide &bull; United Kingdom",
+        "companion_note_title": "Ready for Level 1 English:",
+        "companion_note_text": "Builds the everyday reading and writing confidence you need before moving on to the <em>English Level 1 Core Guides</em>."
     },
 
     # =========================================================================
@@ -124,25 +139,28 @@ BOOK_SPECS = [
         "gold_accent": "#fde047",
         "series_title": "MASTER FUNCTIONAL SKILLS",
         "series_sub": "FUNCTIONAL SKILLS MATHEMATICS",
-        "knockout_word": "NUMERACY",
+        "knockout_word": "MATHEMATICS",
         "main_title_1": "MATHEMATICS",
-        "main_title_2": "FOUNDATIONS",
+        "main_title_2": "CORE STUDY GUIDE",
         "subtitle": "A step-by-step visual guide to building confidence and passing Level 1 Maths",
-        "edition_badge": "CORE REVISION GUIDE • VISUAL METHODS",
-        "spec_text": "OFQUAL REGULATED SPECIFICATION • LEVEL 1",
-        "badge_pills": ["Level 1 Spec", "Emerald Series", "Non-Calc Skills", "Real-Life Scenarios"],
-        "back_heading": "Build solid numerical confidence and pass Level 1 Maths",
-        "back_desc": "Tailored specifically for Level 1 candidates. Breaks down daunting arithmetic into friendly, visual steps: place value, times tables, decimals, fractions of amounts, simple percentages, metric unit conversions, perimeter, area, and bar charts.",
+        "edition_badge": "LEVEL 1 CORE STUDY GUIDE • VISUAL METHODS",
+        "spec_text": "FUNCTIONAL SKILLS CURRICULUM • LEVEL 1",
+        "badge_pills": ["Level 1 Topics", "37 Lessons", "Non-Calc & Calc", "Real-Life Scenarios"],
+        "back_heading": "Build solid maths confidence and pass Level 1 Maths",
+        "back_desc": "Written specifically for Level 1 learners. Breaks down tricky arithmetic into friendly, visual steps: place value, decimals, fractions of amounts, percentages, metric conversions, perimeter, area, volume, charts, and probability.",
         "key_features": [
-            ("Visual, Dyslexia-Friendly Layout", "Clear diagrams, colour-coded arithmetic steps, and simplified chunked explanations."),
-            ("Non-Calculator Mental Strategies", "Multiplication grids, division remainders, and fraction models that demystify Section A."),
-            ("Everyday Practical Contexts", "Real-world problems: budgeting wages, train timetables, shopping deals, tiling and fencing."),
-            ("Clear Step-by-Step Exemplars", "Over 50 illustrated model answers demonstrating how to lay out workings cleanly."),
-            ("Key Formulas & Conversions", "Quick recall conversion charts for length (mm/cm/m/km), weight (g/kg), and time.")
+            ("Visual, Dyslexia-Friendly Layout", "Clear diagrams, colour-coded arithmetic steps, and short plain-English explanations."),
+            ("Section A Non-Calculator Skills", "Multiplication methods, division remainders, and fraction steps for Section A."),
+            ("Everyday Practical Contexts", "Real-life problems: wages, train timetables, shopping discounts, tiling, and fencing."),
+            ("Clear Step-by-Step Worked Examples", "Illustrated model answers showing how to set out your working clearly."),
+            ("Key Formulas & Conversions", "Quick recall charts for length (mm/cm/m/km), weight (g/kg), capacity (ml/L), and time.")
         ],
-        "isbn": "978-1-912345-82-1",
-        "companion_note_title": "Pair with the Level 1 Practice Companion:",
-        "companion_note_text": "Strengthen your numeracy skills by combining this Core Guide with the <em>Functional Skills Maths Level 1 Companion Practice Workbook</em> for structured, stepped exercises."
+        "omit_barcode": True,
+        "footer_edition": "INDEPENDENT STUDY GUIDE",
+        "back_badge_right": "MASTER FUNCTIONAL SKILLS EDITION",
+        "publisher_sub": "Independent Revision &amp; Practice Guide &bull; United Kingdom",
+        "companion_note_title": "Pair with the Level 1 Companion Workbook:",
+        "companion_note_text": "Strengthen your skills by pairing this Core Study Guide with the <em>Maths Level 1 Companion Workbook</em> for extra guided drills and practice papers."
     },
     {
         "id": "maths_l1_companion",
@@ -154,54 +172,60 @@ BOOK_SPECS = [
         "comp_accent": "#059669",
         "series_title": "MASTER FUNCTIONAL SKILLS",
         "series_sub": "FUNCTIONAL SKILLS MATHEMATICS",
-        "knockout_word": "PRACTICE",
-        "main_title_1": "PRACTICE",
-        "main_title_2": "COMPANION",
-        "subtitle": "Guided calculation frames & real-life workplace maths scenarios",
-        "edition_badge": "COMPANION PRACTICE WORKBOOK • STEPPED DRILLS",
-        "spec_text": "OFQUAL REGULATED SPECIFICATION • LEVEL 1",
-        "badge_pills": ["Scaffolded Grids", "Real Scenarios", "Step-by-Step", "Answer Key Included"],
-        "back_heading": "The supportive independent practice workbook for Level 1 Maths",
-        "back_desc": "Designed to build learner confidence through scaffolded calculations. Eliminates maths anxiety with guided working frames, intermediate checkpoints, and realistic workplace calculations.",
+        "knockout_word": "WORKBOOK",
+        "main_title_1": "COMPANION",
+        "main_title_2": "WORKBOOK",
+        "subtitle": "Guided working boxes & real-life workplace maths practice",
+        "edition_badge": "LEVEL 1 COMPANION WORKBOOK • STEPPED DRILLS",
+        "spec_text": "FUNCTIONAL SKILLS CURRICULUM • LEVEL 1",
+        "badge_pills": ["Guided Working Grids", "Real Scenarios", "Step-by-Step", "Answers Included"],
+        "back_heading": "The supportive practice workbook for Level 1 Maths",
+        "back_desc": "Designed to build learner confidence through step-by-step calculations. Removes maths stress with guided working grids, unit checkpoints, real-life tasks, and practice papers.",
         "key_features": [
-            ("Scaffolded Calculation Frames", "Step-by-step boxes that guide you through every calculation without feeling overwhelmed."),
-            ("Real-Life Workplace Tasks", "Practical scenarios: calculating hours and pay, stock-taking, decorating measurements, and bills."),
-            ("Essential Number Workouts", "Targeted drills for addition, subtraction, multiplication, and non-calculator fractions."),
-            ("Clear Visual Charts & Tables", "Hands-on practice reading timetables, tally charts, pictograms, and simple graphs."),
-            ("Complete Worked Answers Included", "Full answers provided in the back for self-checking or tutor feedback.")
+            ("Guided Working Boxes", "Clear squared boxes that help you set out every step without feeling lost."),
+            ("Real-Life Workplace Tasks", "Practical scenarios: hours and pay, stock-taking, decorating sizes, and household bills."),
+            ("Essential Number Workouts", "Targeted drills for adding, subtracting, multiplying, dividing, and non-calculator fractions."),
+            ("Clear Visual Charts & Tables", "Hands-on practice reading timetables, tally charts, pictograms, bar charts, and line graphs."),
+            ("Worked Answers & Progress Check", "Step-by-step answers and a self-check progress grid included in the back.")
         ],
-        "isbn": "978-1-912345-83-8",
-        "companion_note_title": "Use Alongside the Level 1 Core Guide:",
-        "companion_note_text": "Study the methods in the <em>Functional Skills Maths Level 1 Core Study Guide</em> first, then practice independently in this companion workbook."
+        "omit_barcode": True,
+        "footer_edition": "INDEPENDENT PRACTICE WORKBOOK",
+        "back_badge_right": "MASTER FUNCTIONAL SKILLS EDITION",
+        "publisher_sub": "Independent Revision &amp; Practice Guide &bull; United Kingdom",
+        "companion_note_title": "Use Alongside the Level 1 Core Study Guide:",
+        "companion_note_text": "Learn the methods in the <em>Maths Level 1 Core Study Guide</em> first, then practice on your own in this Companion Workbook."
     },
     {
         "id": "level1_core",
         "level_num": "1",
         "level_label": "LEVEL 1",
         "is_white": False,
-        "bg_color": "#0c4e45",          # Classic Deep Forest Teal Green for English L1
-        "accent_color": "#ffe500",      # Sunshine Yellow
+        "bg_color": "#0c4e45",
+        "accent_color": "#ffe500",
         "gold_accent": "#facc15",
         "series_title": "MASTER FUNCTIONAL SKILLS",
         "series_sub": "FUNCTIONAL SKILLS ENGLISH",
         "knockout_word": "WRITING",
         "main_title_1": "WRITING",
         "main_title_2": "SKILLS",
-        "subtitle": "A step-by-step guide to a high Level 1 writing score",
-        "edition_badge": "CORE REVISION GUIDE • MODEL ANSWERS",
-        "spec_text": "OFQUAL REGULATED SPECIFICATION • LEVEL 1",
-        "badge_pills": ["All Formats", "Model Answers", "SPaG Rules", "Assessment Criteria"],
-        "back_heading": "Everything you need to master Functional Skills English Level 1 Writing",
-        "back_desc": "Designed specifically for candidates preparing for Functional Skills English Level 1 examination. Takes you step-by-step through every required writing format with exam-standard tasks and fully annotated high-scoring model answers.",
+        "subtitle": "Clear layout guides, full model answers & 2 practice papers for Level 1",
+        "edition_badge": "CORE STUDY GUIDE • 11 FORMATS & MODEL ANSWERS",
+        "spec_text": "FUNCTIONAL SKILLS CURRICULUM • LEVEL 1",
+        "badge_pills": ["11 Formats", "Model Answers", "SPaG Rules", "36 Marks Guide"],
+        "back_heading": "Everything you need to pass Functional Skills English Level 1 Writing",
+        "back_desc": "Written in plain English for learners preparing for Level 1 Writing. Takes you step-by-step through 11 everyday exam formats with 22 practice tasks, full annotated model answers, SPaG rules, and 2 practice papers.",
         "key_features": [
-            ("Core Writing Formats", "Formal letters, emails, community articles, reviews, leaflets, speeches."),
-            ("12 Full Exemplar Model Answers", "Step-by-step deconstructions of top-scoring student responses."),
-            ("Targeted SPaG & Vocabulary Lists", "Essential Level 1 spelling lists, punctuation rules, and vocabulary banks."),
-            ("Official Assessment Criteria", "Detailed mark scheme breakdowns: Composition (15 marks) + SPaG (10 marks).")
+            ("11 Essential Writing Formats", "Articles, emails, formal letters, reports, incident logs, leaflets, reviews, feedback forms, forums, newsletters, and diary accounts."),
+            ("11 Full Annotated Model Answers", "Step-by-step model responses inside official Level 1 word-count ranges (150–250 words)."),
+            ("Targeted SPaG & Vocabulary Lists", "Clear Level 1 spelling tips, sentence punctuation rules, and workplace word banks."),
+            ("Real Mark Breakdown (36 Marks)", "Clear guides to Composition (21 marks across 2 tasks) and SPaG (15 marks).")
         ],
-        "isbn": "978-1-912345-67-8",
-        "companion_note_title": "Pair with the Practice Companion Booklet:",
-        "companion_note_text": "For complete exam readiness, pair this Core Study Guide with the <em>Level 1 Writing Practice Companion Booklet</em>, offering 24 additional independent exam tasks with zero model answers."
+        "omit_barcode": True,
+        "footer_edition": "INDEPENDENT STUDY GUIDE",
+        "back_badge_right": "MASTER FUNCTIONAL SKILLS EDITION",
+        "publisher_sub": "Independent Revision &amp; Practice Guide &bull; United Kingdom",
+        "companion_note_title": "Pair with the Level 1 Writing Companion Workbook:",
+        "companion_note_text": "Practise independently with the <em>Level 1 Writing Companion Workbook</em> containing 22 unseen exam tasks, proofreading drills, and 4 practice papers."
     },
     {
         "id": "level1_companion",
@@ -209,28 +233,31 @@ BOOK_SPECS = [
         "level_label": "LEVEL 1",
         "is_white": True,
         "bg_color": "#ffffff",
-        "accent_color": "#0c4e45",      # Forest Teal accent
+        "accent_color": "#0c4e45",
         "comp_accent": "#0c4e45",
         "series_title": "MASTER FUNCTIONAL SKILLS",
         "series_sub": "FUNCTIONAL SKILLS ENGLISH",
         "knockout_word": "PRACTICE",
-        "main_title_1": "PRACTICE",
-        "main_title_2": "COMPANION",
-        "subtitle": "24 independent exam tasks for complete mock assessment",
-        "edition_badge": "PRACTICE COMPANION BOOKLET • ZERO MODEL ANSWERS",
-        "spec_text": "OFQUAL REGULATED SPECIFICATION • LEVEL 1",
-        "badge_pills": ["24 Tasks", "Zero Models", "Exam Layout", "Mark Rubrics"],
-        "back_heading": "The essential independent practice companion for Level 1 Writing",
-        "back_desc": "The official companion to the Core Revision Guide. Provides 24 brand-new, unseen exam-standard writing tasks across all 12 assessment formats with zero model answers — designed specifically for homework and mock examinations.",
+        "main_title_1": "COMPANION",
+        "main_title_2": "WORKBOOK",
+        "subtitle": "22 unseen exam writing tasks, planning frames & 4 practice papers",
+        "edition_badge": "LEVEL 1 COMPANION WORKBOOK • GUIDED PRACTICE",
+        "spec_text": "FUNCTIONAL SKILLS CURRICULUM • LEVEL 1",
+        "badge_pills": ["22 Tasks", "4 Practice Papers", "Planning Frames", "Answer Key"],
+        "back_heading": "Hands-on independent writing practice for Level 1 English",
+        "back_desc": "Designed to go alongside the Level 1 Core Writing Guide. Offers 22 unseen exam-style writing tasks across 11 formats, 8 proofreading drills, and 4 timed practice papers with model answers in the back.",
         "key_features": [
-            ("24 Unseen Exam Practice Tasks", "Two complete, authentic writing tasks for every one of the 12 Functional Skills formats."),
-            ("Zero Model Answers Provided", "Engineered specifically for timed exam conditions and diagnostic progress tracking."),
-            ("Full Mark Scheme Rubrics", "Complete assessment grids for Composition (15 Marks) and SPaG (10 Marks)."),
-            ("Task Planning & Self-Check Grids", "Pre-writing planning spaces and proofreading checklists tailored to every format.")
+            ("22 Unseen Writing Tasks (11 Formats)", "Two fresh workplace and everyday writing prompts for every Level 1 format."),
+            ("4 Full Timed Practice Papers", "Realistic 60-minute exam papers (Task 1: 200–250 words; Task 2: 150–200 words) with model answers at the back."),
+            ("Real 36-Mark Self-Check Grids", "Clear marking checklists for Composition (21 marks) and SPaG (15 marks)."),
+            ("Planning Frames & Ruled Booklets", "Step-by-step planning grids and full A4 lined pages so you write comfortably.")
         ],
-        "isbn": "978-1-912345-68-5",
-        "companion_note_title": "Use Alongside the Core Revision Guide:",
-        "companion_note_text": "Study the exemplar models first in the Core Revision Guide, then test your skills independently with these 24 tasks."
+        "omit_barcode": True,
+        "footer_edition": "INDEPENDENT PRACTICE WORKBOOK",
+        "back_badge_right": "MASTER FUNCTIONAL SKILLS EDITION",
+        "publisher_sub": "Independent Revision &amp; Practice Guide &bull; United Kingdom",
+        "companion_note_title": "Use Alongside the Level 1 Core Writing Guide:",
+        "companion_note_text": "Learn each format and study the annotated examples in the Core Guide first, then test yourself independently with these 22 tasks and 4 practice papers."
     },
 
     # =========================================================================
@@ -249,22 +276,25 @@ BOOK_SPECS = [
         "knockout_word": "MATHEMATICS",
         "main_title_1": "MATHEMATICS",
         "main_title_2": "CORE STUDY GUIDE",
-        "subtitle": "All 28 spec statements across 32 lessons with Section A & Section B model solutions",
-        "edition_badge": "CORE REVISION GUIDE • MODEL ANSWERS",
-        "spec_text": "OFQUAL REGULATED SPECIFICATION • LEVEL 2",
+        "subtitle": "All 28 Level 2 topics across 32 lessons with worked solutions and 2 practice exams",
+        "edition_badge": "LEVEL 2 CORE STUDY GUIDE • WORKED SOLUTIONS",
+        "spec_text": "FUNCTIONAL SKILLS CURRICULUM • LEVEL 2",
         "badge_pills": ["32 Lessons", "Sec A Non-Calc", "Sec B Calculator", "Worked Solutions"],
         "back_heading": "Everything you need to pass Functional Skills Maths Level 2",
-        "back_desc": "The definitive preparation manual for candidates aiming for a pass at Level 2 (GCSE 4/C Equivalent). Master non-calculator mental arithmetic, multi-step compound calculations, fractions, decimals, percentages, perimeter, area, volume, scatter graphs, and probability.",
+        "back_desc": "A complete study guide for learners preparing for Functional Skills Maths Level 2. Build confidence with non-calculator arithmetic, multi-step problems, fractions, decimals, percentages, perimeter, area, volume, scatter graphs, and probability.",
         "key_features": [
-            ("All 28 Spec Statements Across 32 Lessons", "Comprehensive coverage of Number, Measures & Shapes, and Handling Data mapped to Pearson Edexcel and City & Guilds."),
-            ("Section A Non-Calculator Strategy", "Fast-track mental arithmetic, grid multiplication, long division, and fraction manipulations."),
-            ("Section B Multi-Step Problems", "Stepped breakdowns of 4-to-6 mark complex workplace scenarios showing exact method mark allocation."),
-            ("Official Examiner Trap Alerts", "Highlighting frequent calculation blunders, unit omission errors, and rounding pitfalls."),
-            ("Complete Worked Model Answers", "Every question includes full intermediate workings so you know exactly how marks are earned.")
+            ("All 28 Level 2 Topics Across 32 Lessons", "Full coverage of Number, Measures & Shapes, and Handling Data aligned with the DfE Level 2 curriculum."),
+            ("Section A Non-Calculator Methods", "Clear step-by-step arithmetic, column multiplication, long division, and fraction methods."),
+            ("Section B Multi-Step Problems", "Guided breakdowns of multi-step real-life scenarios showing every calculation clearly."),
+            ("Key Tips & Watch-Out Alerts", "Helpful alerts pointing out common mistakes, missing units, and rounding errors."),
+            ("Worked Solutions & 2 Practice Papers", "Clear worked answers for every lesson, checkpoint, and full practice exam.")
         ],
-        "isbn": "978-1-912345-80-7",
-        "companion_note_title": "Pair with the Companion Practice Workbook:",
-        "companion_note_text": "For extensive hands-on calculation practice, pair this Core Study Guide with the <em>Functional Skills Maths Level 2 Companion Practice Workbook</em> containing 120+ stepped drills and blank method workspaces."
+        "omit_barcode": True,
+        "footer_edition": "INDEPENDENT STUDY GUIDE",
+        "back_badge_right": "MASTER FUNCTIONAL SKILLS EDITION",
+        "publisher_sub": "Independent Revision &amp; Practice Guide &bull; United Kingdom",
+        "companion_note_title": "Pair with the Level 2 Companion Workbook:",
+        "companion_note_text": "For extra hands-on practice, pair this Core Study Guide with the <em>Maths Level 2 Companion Workbook</em> containing stepped drills and working boxes."
     },
     {
         "id": "maths_l2_companion",
@@ -276,54 +306,60 @@ BOOK_SPECS = [
         "comp_accent": "#0284c7",      # Sky Blue accent
         "series_title": "MASTER FUNCTIONAL SKILLS",
         "series_sub": "FUNCTIONAL SKILLS MATHEMATICS",
-        "knockout_word": "PRACTICE",
-        "main_title_1": "PRACTICE",
-        "main_title_2": "COMPANION",
-        "subtitle": "120+ stepped exam drills & full method mark workspaces",
-        "edition_badge": "COMPANION PRACTICE WORKBOOK • STEPPED DRILLS",
-        "spec_text": "OFQUAL REGULATED SPECIFICATION • LEVEL 2",
-        "badge_pills": ["120+ Drills", "Method Workspaces", "Non-Calc & Calc", "Worked Solutions"],
-        "back_heading": "The essential calculation practice companion for Maths Level 2",
-        "back_desc": "Designed to accompany the Core Study Guide. Provides targeted problem-solving frames and dedicated calculation workspaces for every syllabus topic, training learners to secure every single method mark on exam day.",
+        "knockout_word": "WORKBOOK",
+        "main_title_1": "COMPANION",
+        "main_title_2": "WORKBOOK",
+        "subtitle": "Stepped practice drills, diagrams & full working spaces",
+        "edition_badge": "LEVEL 2 COMPANION WORKBOOK • STEPPED DRILLS",
+        "spec_text": "FUNCTIONAL SKILLS CURRICULUM • LEVEL 2",
+        "badge_pills": ["38 Worksheets", "Working Boxes", "Non-Calc & Calc", "Worked Solutions"],
+        "back_heading": "The essential calculation practice workbook for Maths Level 2",
+        "back_desc": "Designed to go alongside the Level 2 Core Study Guide. Gives you targeted drills, visual diagrams, and clear working boxes for every topic so you show every step clearly on exam day.",
         "key_features": [
-            ("120+ Stepped Exam Drills", "Authentic workplace and life problem-solving questions calibrated to Level 2 exam standards."),
-            ("Dedicated Method Working Boxes", "Structured calculation frames ensuring learners write down every intermediate step."),
-            ("Targeted Weak-Spot Drills", "Specialist practice sections for percentages, ratio, compound interest, volume, and density."),
-            ("Full Step-by-Step Mark Schemes", "Complete answer keys detailing precisely where method (M) and accuracy (A) marks are scored."),
-            ("Self-Assessment Checklists", "Progress review grids to track topic mastery before sitting the official exam.")
+            ("38 Topic Worksheets & Drills", "Real-life and workplace maths questions pitched at Level 2 exam standard."),
+            ("Dedicated Working Boxes", "Clear squared workspaces helping you lay out every intermediate step neatly."),
+            ("Targeted Practice Sections", "Focused practice for percentages, ratio, compound interest, volume, density, and charts."),
+            ("Step-by-Step Worked Solutions", "Clear worked answers in the back showing how every answer and mark is reached."),
+            ("Self-Check Progress Tracker", "Progress checklist to track your confidence across all topics before exam day.")
         ],
-        "isbn": "978-1-912345-81-4",
-        "companion_note_title": "Use Alongside the Core Study Guide:",
-        "companion_note_text": "This companion workbook is designed to be used alongside the <em>Functional Skills Maths Level 2 Core Study Guide</em>. Master the formulas and methods first, then complete these stepped workouts independently."
+        "omit_barcode": True,
+        "footer_edition": "INDEPENDENT PRACTICE WORKBOOK",
+        "back_badge_right": "MASTER FUNCTIONAL SKILLS EDITION",
+        "publisher_sub": "Independent Revision &amp; Practice Guide &bull; United Kingdom",
+        "companion_note_title": "Use Alongside the Level 2 Core Study Guide:",
+        "companion_note_text": "This Companion Workbook is designed to be used alongside the <em>Maths Level 2 Core Study Guide</em>. Learn the methods first, then practice them step by step here."
     },
     {
         "id": "level2_core",
         "level_num": "2",
         "level_label": "LEVEL 2",
         "is_white": False,
-        "bg_color": "#003366",          # Classic Oxford Royal Blue for English L2
-        "accent_color": "#fbbf24",      # Warm Academic Gold
+        "bg_color": "#003366",
+        "accent_color": "#fbbf24",
         "gold_accent": "#f59e0b",
         "series_title": "MASTER FUNCTIONAL SKILLS",
         "series_sub": "FUNCTIONAL SKILLS ENGLISH",
         "knockout_word": "WRITING",
         "main_title_1": "WRITING",
         "main_title_2": "SKILLS",
-        "subtitle": "A step-by-step guide to a high Level 2 writing score",
-        "edition_badge": "CORE REVISION GUIDE • MODEL ANSWERS",
-        "spec_text": "OFQUAL REGULATED SPECIFICATION • LEVEL 2",
-        "badge_pills": ["All 12 Formats", "Model Answers", "Rhetoric & SPaG", "Exemplar Mark Schemes"],
-        "back_heading": "Everything you need to master Functional Skills English Level 2 Writing",
-        "back_desc": "The definitive preparation manual for candidates aiming for a pass at Level 2 (GCSE 4/C Equivalent). Master advanced organisational markers, persuasive rhetoric, sophisticated register, and complex sentence structures across all 12 exam formats.",
+        "subtitle": "Clear layout guides, full model answers & 2 practice papers for Level 2",
+        "edition_badge": "CORE STUDY GUIDE • 11 FORMATS & MODEL ANSWERS",
+        "spec_text": "FUNCTIONAL SKILLS CURRICULUM • LEVEL 2",
+        "badge_pills": ["11 Formats", "Model Answers", "Tone & SPaG", "36 Marks Guide"],
+        "back_heading": "Everything you need to pass Functional Skills English Level 2 Writing",
+        "back_desc": "A clear, practical guide for learners aiming for a solid pass at Level 2 (GCSE grade 4/C equivalent). Learn how to organise paragraphs, choose the right formal or friendly tone, and sharpen your SPaG across 11 key formats.",
         "key_features": [
-            ("All 12 Level 2 Formats", "Articles, Emails, Letters, Reports, Incident Reports, Leaflets, Reviews, Feedback Forms, Forums/Blogs, Newsletters, Diaries & Speeches."),
-            ("24 High-Challenge Exam Tasks", "Realistic workplace, civic, and academic scenarios calibrated to the Level 2 standard."),
-            ("12 Full Exemplar Model Answers", "Comprehensive model answers demonstrating sophisticated vocabulary and varied syntax."),
-            ("Full Mark Scheme Breakdown", "Exhaustive criteria for Composition & Effect (21 Marks) and SPaG (15 Marks).")
+            ("11 Key Level 2 Formats", "Articles, Emails, Formal Letters, Reports, Incident Reports, Leaflets, Reviews, Feedback Forms, Forums/Blogs, Newsletters & Diaries."),
+            ("22 Exam-Style Practice Tasks", "Realistic UK workplace and everyday scenarios inside 200–300 word bands."),
+            ("11 Full Annotated Model Answers", "Clear model answers showing how to meet official layout, tone, and paragraph goals."),
+            ("Full Mark Breakdown (36 Marks)", "Clear guides for Composition & Effect (21 marks) and SPaG (15 marks).")
         ],
-        "isbn": "978-1-912345-71-5",
-        "companion_note_title": "Pair with the Practice Companion Booklet:",
-        "companion_note_text": "For maximum exam confidence, use this Core Revision Guide alongside the <em>Level 2 Writing Practice Companion Booklet</em>."
+        "omit_barcode": True,
+        "footer_edition": "INDEPENDENT STUDY GUIDE",
+        "back_badge_right": "MASTER FUNCTIONAL SKILLS EDITION",
+        "publisher_sub": "Independent Revision &amp; Practice Guide &bull; United Kingdom",
+        "companion_note_title": "Pair with the Level 2 Writing Companion Workbook:",
+        "companion_note_text": "Put every format into timed exam practice with the <em>Level 2 Writing Companion Workbook</em>."
     },
     {
         "id": "level2_companion",
@@ -331,190 +367,292 @@ BOOK_SPECS = [
         "level_label": "LEVEL 2",
         "is_white": True,
         "bg_color": "#ffffff",
-        "accent_color": "#003366",      # Oxford Royal Blue accent
+        "accent_color": "#003366",
         "comp_accent": "#003366",
         "series_title": "MASTER FUNCTIONAL SKILLS",
         "series_sub": "FUNCTIONAL SKILLS ENGLISH",
         "knockout_word": "PRACTICE",
-        "main_title_1": "PRACTICE",
-        "main_title_2": "COMPANION",
-        "subtitle": "24 independent exam tasks for complete mock assessment",
-        "edition_badge": "PRACTICE COMPANION BOOKLET • ZERO MODEL ANSWERS",
-        "spec_text": "OFQUAL REGULATED SPECIFICATION • LEVEL 2",
-        "badge_pills": ["24 Exam Tasks", "Zero Models", "Planning Boxes", "Full Rubrics"],
-        "back_heading": "The essential independent practice companion for Level 2 Writing",
-        "back_desc": "The dedicated mock testing resource for Level 2 candidates. Contains 24 brand-new, unseen exam tasks covering all 12 formats with zero model answers — allowing students to simulate genuine exam conditions.",
+        "main_title_1": "COMPANION",
+        "main_title_2": "WORKBOOK",
+        "subtitle": "22 unseen exam tasks, planning grids & 4 timed practice papers",
+        "edition_badge": "LEVEL 2 COMPANION WORKBOOK • GUIDED PRACTICE",
+        "spec_text": "FUNCTIONAL SKILLS CURRICULUM • LEVEL 2",
+        "badge_pills": ["22 Exam Tasks", "4 Practice Papers", "Planning Grids", "Answer Key"],
+        "back_heading": "Independent timed writing practice for Level 2 English",
+        "back_desc": "Built to pair with the Level 2 Core Writing Guide. Includes 22 fresh exam-style tasks across 11 formats, 8 proofreading upgrade drills, and 4 full 60-minute practice papers with model answers in the back.",
         "key_features": [
-            ("24 Rigorous Level 2 Exam Tasks", "Two challenging, independent writing prompts for every format."),
-            ("Zero Model Answers for Clean Assessment", "Ideal for homework, timed classroom mock examinations, and self-evaluation."),
-            ("Full 36-Mark Assessment Rubrics", "Authentic marking criteria covering Composition (21 Marks) and SPaG (15 Marks)."),
-            ("Audience & Purpose Planning Boxes", "Dedicated structural planning templates for establishing tone and paragraphs.")
+            ("22 Unseen Level 2 Tasks (11 Formats)", "Two fresh workplace and civic writing prompts for every format."),
+            ("4 Full Timed Practice Papers", "Complete 60-minute test papers (Task 1: 250–300 words; Task 2: 200–250 words) with model answers at the back."),
+            ("Clear 36-Mark Self-Check Matrix", "Track Composition (21 marks) and SPaG (15 marks) across every task and mock."),
+            ("Audience, Purpose & Paragraph Planners", "Structured planning grids and full A4 lined pages for realistic timed writing.")
         ],
-        "isbn": "978-1-912345-72-2",
-        "companion_note_title": "Use Alongside the Core Revision Guide:",
-        "companion_note_text": "Study the full exemplar models and examiner notes first in the Core Revision Guide, then practice independently."
+        "omit_barcode": True,
+        "footer_edition": "INDEPENDENT PRACTICE WORKBOOK",
+        "back_badge_right": "MASTER FUNCTIONAL SKILLS EDITION",
+        "publisher_sub": "Independent Revision &amp; Practice Guide &bull; United Kingdom",
+        "companion_note_title": "Use Alongside the Level 2 Core Writing Guide:",
+        "companion_note_text": "Study the annotated models first in the Core Guide, then practise independently here."
     },
-
-    # =========================================================================
-    # DIGITAL SKILLS: HIGH-TECH CYBER MIDNIGHT & ELECTRIC CYAN (#090d16 / #00e5ff)
-    # =========================================================================
     {
         "id": "digital_skills",
-        "level_num": "EDSQ",
-        "level_label": "EDSQ L1 / E3",
+        "level_num": "DFS",
+        "level_label": "DFSQ E3 & L1",
         "is_white": False,
-        "bg_color": "#090d16",          # High-Tech Cyber Slate Midnight
-        "accent_color": "#00e5ff",      # Electric Neon Cyan
+        "bg_color": "#090d16",
+        "accent_color": "#00e5ff",
         "gold_accent": "#38bdf8",
         "series_title": "MASTER FUNCTIONAL SKILLS",
-        "series_sub": "ESSENTIAL DIGITAL SKILLS QUALIFICATIONS",
+        "series_sub": "DIGITAL FUNCTIONAL SKILLS (DFSQ)",
         "knockout_word": "DIGITAL",
         "main_title_1": "DIGITAL SKILLS",
         "main_title_2": "PRACTICAL HANDBOOK",
-        "subtitle": "Complete practical handbook for Entry 3 & Level 1 EDSQ across all 5 National Standards",
-        "edition_badge": "PRACTICAL STUDY HANDBOOK • 5 NATIONAL STANDARDS",
+        "subtitle": "Clear step-by-step handbook for Entry 3 & Level 1 Digital Functional Skills",
+        "edition_badge": "PRACTICAL HANDBOOK • 5 NATIONAL SKILL AREAS",
         "spec_text": "NATIONAL DIGITAL STANDARDS • ENTRY 3 & LEVEL 1",
-        "badge_pills": ["5 Standards", "Cloud & Security", "Workplace Tools", "Exam Tasks"],
-        "back_heading": "Master essential digital skills for work, study, and daily life",
-        "back_desc": "Mapped directly to the Department for Education (DfE) National Standards for Essential Digital Skills. Features visual, screenshot-guided instructions for navigating devices, operating cloud systems, communicating professionally, and staying secure online.",
+        "badge_pills": ["5 Skill Areas", "Real Screenshots", "Online Safety", "Practice Mocks"],
+        "back_heading": "Build practical digital skills for work, study, and everyday life",
+        "back_desc": "Mapped to the UK National Standards for Digital Functional Skills at Entry 3 and Level 1. Features real app screenshots, plain-English walkthroughs, and clearly badged Entry 3 and Level 1 practice tasks.",
         "key_features": [
-            ("All 5 National Digital Standards", "Using Devices & Handling Information, Creating & Editing, Communicating, Transacting, and Being Safe Online."),
-            ("Hands-On Workplace Practicality", "File management, spreadsheets, formatting documents, email attachments, and online collaboration tools."),
-            ("Cybersecurity & Online Safety", "Recognizing phishing emails, password hygiene, two-factor authentication, and data privacy rights."),
-            ("Digital Transaction Protocols", "Booking appointments, online banking safely, evaluating credible web sources, and public services."),
-            ("Authentic Practical Assessment Tasks", "Simulated exam scenarios calibrated to Gateway, Pearson, and NCFE EDSQ standards.")
+            ("All 5 National Digital Skill Areas", "Using Devices & Handling Information, Creating & Editing, Communicating, Transacting, and Being Safe & Responsible Online."),
+            ("Genuine Step-by-Step Screenshots", "Visual walkthroughs for files, folders, word processing, spreadsheets, emails, and cloud tools."),
+            ("Everyday Online Safety", "Spotting scam emails and texts, strong passwords, 2-step sign-in checks, and UK privacy rules."),
+            ("Clear E3 vs L1 Level Badges", "Separate Entry 3 and Level 1 depth markers on every unit and practical lab."),
+            ("Practice Exams & Answer Key", "Realistic practical assessment papers aligned with UK awarding bodies.")
         ],
-        "isbn": "978-1-912345-86-9",
-        "companion_note_title": "Official EDSQ Curriculum Alignment:",
-        "companion_note_text": "Aligned with the statutory National Standards for Essential Digital Skills at Entry 3 and Level 1. Ideal for college courses, adult education, and corporate digital literacy programs."
+        "omit_barcode": True,
+        "footer_edition": "INDEPENDENT PRACTICAL HANDBOOK",
+        "back_badge_right": "MASTER FUNCTIONAL SKILLS EDITION",
+        "publisher_sub": "Independent Revision &amp; Practice Guide &bull; United Kingdom",
+        "companion_note_title": "Clear Entry 3 & Level 1 Support:",
+        "companion_note_text": "Mapped directly to the UK Digital Functional Skills standards for adult learners, apprentices, and college students."
     },
-
-    # =========================================================================
-    # SPECIALIST & DIAGNOSTIC: VIOLET & COBALT/AMBER
-    # =========================================================================
     {
         "id": "spag_mastery",
         "level_num": "1 & 2",
         "level_label": "LEVELS 1 & 2",
         "is_white": False,
-        "bg_color": "#581c87",          # Imperial Royal Violet
-        "accent_color": "#fbbf24",      # Warm Academic Gold
+        "bg_color": "#581c87",
+        "accent_color": "#fbbf24",
         "gold_accent": "#fde047",
         "series_title": "MASTER FUNCTIONAL SKILLS",
-        "series_sub": "FUNCTIONAL SKILLS ENGLISH SPECIALIST",
+        "series_sub": "FUNCTIONAL SKILLS ENGLISH",
         "knockout_word": "GRAMMAR",
-        "main_title_1": "SPaG HANDBOOK",
+        "main_title_1": "SPaG GUIDE",
         "main_title_2": "& DRILLS",
-        "subtitle": "Eliminate errors, master punctuation, and write with professional precision",
-        "edition_badge": "SPECIALIST HANDBOOK • 25 TARGETED UNITS & DRILLS",
-        "spec_text": "OFQUAL REGULATED SPECIFICATION • LEVELS 1 & 2",
-        "badge_pills": ["25 Core Units", "150+ Drills", "Colon & Semicolon", "Workplace Vocab"],
-        "back_heading": "Conquer Spelling, Punctuation and Grammar once and for all",
-        "back_desc": "Up to 42% of marks in Functional Skills English Writing depend on SPaG accuracy. This definitive handbook breaks down every essential rule into digestible, memorable formulas with high-impact before-and-after corrections.",
+        "subtitle": "Fix common errors, use punctuation clearly, and write with confidence",
+        "edition_badge": "STEP-BY-STEP HANDBOOK • 25 CORE UNITS",
+        "spec_text": "FUNCTIONAL SKILLS CURRICULUM • LEVELS 1 & 2",
+        "badge_pills": ["25 Core Units", "150+ Drills", "Colons & Commas", "Workplace Words"],
+        "back_heading": "Build accurate spelling, punctuation and grammar for exam success",
+        "back_desc": "Over 40% of marks in Functional Skills English Writing depend on SPaG accuracy. This plain-English handbook explains every rule simply with clear before-and-after examples and practical drills.",
         "key_features": [
-            ("25 Targeted SPaG Units", "Comma splices, run-on sentences, subject-verb agreement, apostrophes, homophones, and tense consistency."),
-            ("Master High-Level Punctuation", "Foolproof rules for colons, semicolons, dashes, and parenthetical commas that examiners reward."),
-            ("150+ Rapid Correction Sentences", "Immediate hands-on drills to identify and fix errors in authentic student writing."),
-            ("Workplace & Academic Vocabulary", "Subject-specific glossaries and sophisticated linking adverbs to elevate register."),
-            ("Pre-Exam Proofreading Checklist", "A fast, 5-minute pre-submission inspection routine to prevent losing easy marks.")
+            ("25 Clear SPaG Units", "Fix comma splices, run-on sentences, subject-verb agreement, apostrophes, homophones, and tenses."),
+            ("Clear Punctuation Guides", "Simple step-by-step rules for commas, apostrophes, colons, semicolons, and brackets."),
+            ("150+ Quick Practice Sentences", "Spot and correct everyday mistakes in realistic workplace writing."),
+            ("Helpful Word Lists", "Common exam spellings and clear linking words to improve flow."),
+            ("Pre-Exam Proofreading Checklist", "A quick 5-minute checking routine so you keep easy marks.")
         ],
-        "isbn": "978-1-912345-85-2",
-        "companion_note_title": "Essential for Both Level 1 and Level 2:",
-        "companion_note_text": "Designed as the universal grammar partner for both Level 1 and Level 2 writing guides. Suitable for apprentices, adult learners, and vocational students."
+        "omit_barcode": True,
+        "footer_edition": "INDEPENDENT STUDY GUIDE",
+        "back_badge_right": "MASTER FUNCTIONAL SKILLS EDITION",
+        "publisher_sub": "Independent Revision &amp; Practice Guide &bull; United Kingdom",
+        "companion_note_title": "Built for Level 1 and Level 2 Learners:",
+        "companion_note_text": "Designed as a plain-English grammar companion alongside our Level 1 and Level 2 Writing Guides."
     },
     {
         "id": "bksb_remediation",
         "level_num": "L1 & L2",
-        "level_label": "DIAGNOSTIC",
+        "level_label": "SKILLS GAP",
         "is_white": False,
-        "bg_color": "#1d4ed8",          # Electric Cobalt Blue
-        "accent_color": "#f59e0b",      # Safety Amber Gold
+        "bg_color": "#1d4ed8",
+        "accent_color": "#f59e0b",
         "gold_accent": "#fbbf24",
         "series_title": "MASTER FUNCTIONAL SKILLS",
-        "series_sub": "DIAGNOSTIC MASTERY & GAP REMEDIATION",
-        "knockout_word": "REMEDIATION",
-        "main_title_1": "DIAGNOSTIC GAP",
-        "main_title_2": "REMEDIATION WORKBOOK",
-        "subtitle": "The two-stage bridge workbook to conquer BKSB & OneAdvanced assessments",
-        "edition_badge": "DIAGNOSTIC MASTERY WORKBOOK • TWO-STAGE METHOD",
-        "spec_text": "BKSB & ONEADVANCED ALIGNED • 2026/2027 EDITION",
-        "badge_pills": ["Two-Stage Method", "Error Repair", "Maths & English", "Exit Milestones"],
-        "back_heading": "Bridge diagnostic skill gaps and unlock Level 2 qualification success",
-        "back_desc": "Compiled specifically for apprentices and healthcare learners who have taken BKSB or OneAdvanced assessments and need to repair flagged weaknesses. Implements our proven Two-Stage Remediation System to build competence and retention.",
+        "series_sub": "BKSB & ONEADVANCED SUPPORT SERIES",
+        "knockout_word": "SKILLS GAP",
+        "main_title_1": "BKSB & ONEADVANCED",
+        "main_title_2": "SKILLS GAP WORKBOOK",
+        "subtitle": "Two-stage practice workbook to close BKSB & OneAdvanced skills gaps",
+        "edition_badge": "SKILLS GAP WORKBOOK • TWO-STAGE PRACTICE",
+        "spec_text": "BKSB & ONEADVANCED SUPPORT • 2026/2027 EDITION",
+        "badge_pills": ["Two-Stage Method", "24 Topic Modes", "Maths & English", "Exit Checks"],
+        "back_heading": "Close skills check gaps and get ready for Level 2 success",
+        "back_desc": "Written for apprentices and adult learners working through BKSB or OneAdvanced skills checks. Uses a clear Two-Stage Practice System: try Stage 1 questions on your own, then check step-by-step worked answers at the back.",
         "key_features": [
-            ("Targeted Weak-Spot Diagnostics", "Covers the most frequently failed question archetypes across BKSB and OneAdvanced platforms."),
-            ("Stage 1: Independent Retry Sheets", "Retry questions without worked answers to test understanding under simulated assessment conditions."),
-            ("Stage 2: Tutor Step-by-Step Solutions", "Exhaustive tutor diagnostic explanations, underlying rules, and method proofs."),
-            ("Both Maths & English Covered", "Addresses numerical calculations and reading/writing formatting criteria in one cohesive volume."),
-            ("Exit Milestone Verification", "Milestone practice assessments to ensure learners are ready to sit their gateway exam.")
+            ("24 High-Priority Gap Topics", "Focuses on the exact Maths and English question types learners miss most often on BKSB and OneAdvanced."),
+            ("Stage 1: Independent Retry Sheets", "Fresh practice questions with generous squared and lined working spaces."),
+            ("Stage 2: Clear Worked Answers", "Step-by-step tutor explanations, simple golden rules, and online input formatting tips."),
+            ("Both Maths & English Included", "Covers numbers, fractions, percentages, shapes, charts, SPaG, and writing formats."),
+            ("Readiness Practice Papers", "Final check papers to confirm you are ready for your Functional Skills exam.")
         ],
-        "isbn": "978-1-912345-87-6",
-        "companion_note_title": "Proven Two-Stage Remediation Routine:",
-        "companion_note_text": "Specifically structured to bridge the gap from Entry 3 to Level 2. Used by apprentices and training providers nationwide."
+        "omit_barcode": True,
+        "footer_edition": "INDEPENDENT PRACTICE WORKBOOK",
+        "back_badge_right": "MASTER FUNCTIONAL SKILLS EDITION",
+        "publisher_sub": "Independent Revision &amp; Practice Guide &bull; United Kingdom",
+        "companion_note_title": "Two-Stage Confidence Builder:",
+        "companion_note_text": "Used by adult learners, apprentices, and tutors across the UK to turn weak spots into exam strengths."
     },
-
-    # =========================================================================
-    # PRINTED MOCK PACKS: OFFICIAL EXAM SLATE (#18181b)
-    # =========================================================================
     {
         "id": "mock_pack_maths_l2",
         "level_num": "2",
         "level_label": "MOCK PACK",
         "is_white": False,
-        "bg_color": "#18181b",          # Official Examination Slate
-        "accent_color": "#38bdf8",      # Cyan Blue Accent
+        "bg_color": "#18181b",
+        "accent_color": "#38bdf8",
         "gold_accent": "#fbbf24",
         "series_title": "MASTER FUNCTIONAL SKILLS",
-        "series_sub": "OFFICIAL EXAM SIMULATION SERIES",
+        "series_sub": "EXAM PRACTICE PAPER SERIES",
         "knockout_word": "MOCK EXAMS",
-        "main_title_1": "5 FULL EXAM PAPERS",
+        "main_title_1": "8 FULL EXAM PAPERS",
         "main_title_2": "MATHS LEVEL 2",
-        "subtitle": "Authentic Section A (Non-Calc) & Section B (Calc) booklets with complete mark schemes",
-        "edition_badge": "OFFICIAL SIMULATION PACK • 5 COMPLETE TESTS",
-        "spec_text": "PEARSON EDEXCEL & CITY & GUILDS ALIGNED • 2026/2027",
-        "badge_pills": ["5 Full Papers", "Section A & B", "Mark Schemes", "Method Criteria"],
-        "back_heading": "Realistic exam simulation for guaranteed first-time pass",
-        "back_desc": "Contains 5 complete, authentic Functional Skills Maths Level 2 mock exam papers. Formatted identically to official examination booklets, allowing candidates to practice under realistic timed conditions.",
+        "subtitle": "8 Section A (Non-Calc) & Section B (Calc) booklets with stepped mark schemes",
+        "edition_badge": "PRACTICE EXAM PACK • 8 COMPLETE 64-MARK TESTS",
+        "spec_text": "PEARSON EDEXCEL & CITY & GUILDS ALIGNED • LEVEL 2",
+        "badge_pills": ["8 Full Papers", "Section A & B", "Visual Diagrams", "Stepped Solutions"],
+        "back_heading": "Realistic timed Maths Level 2 practice papers with full worked solutions",
+        "back_desc": "Contains 8 full 64-mark Functional Skills Maths Level 2 practice papers, matching real exam structure with Section A (Non-Calculator, 16 marks) and Section B (Calculator, 48 marks), clear diagrams, and full stepped solutions.",
         "key_features": [
-            ("5 Complete Mock Examinations", "5 x Section A (Non-Calculator, 25 mins) + 5 x Section B (Calculator, 1 hr 30 mins)."),
-            ("Authentic Exam Booklet Layout", "Real question structures, multi-step problem spaces, and official answer lines."),
-            ("Comprehensive Mark Schemes", "Clear breakdown of Method (M), Accuracy (A), and Process (P) marks for every question."),
-            ("Grade Boundary Thresholds", "Realistic pass mark boundaries to accurately evaluate exam readiness."),
-            ("Examiner Notes & Tips", "Guidance on how examiners award marks and common errors to avoid.")
+            ("8 Complete 64-Mark Papers", "Section A (Non-Calculator, 25 mins, 16 marks) + Section B (Calculator, 1 hr 30 mins, 48 marks)."),
+            ("Authentic Diagrams & Tables", "Clear scaled diagrams, 3D solids, grouped tables, and multi-step working boxes."),
+            ("Full Stepped Mark Schemes", "Detailed [M], [A], and [P] method and accuracy mark breakdowns for all 8 papers."),
+            ("Pass Mark & Check Guides", "Realistic pass-score targets and plain-English checking tips after every test."),
+            ("Essential Formulas & Conversions", "Quick reference sheets inside the cover so key rules stay fresh.")
         ],
-        "isbn": "978-1-912345-88-3",
-        "companion_note_title": "The Ultimate Exam Readiness Benchmark:",
-        "companion_note_text": "Complete these 5 full-length papers under timed exam conditions to ensure total confidence before exam day."
+        "omit_barcode": True,
+        "footer_edition": "INDEPENDENT MOCK EXAM PACK",
+        "back_badge_right": "MASTER FUNCTIONAL SKILLS EDITION",
+        "publisher_sub": "Independent Revision &amp; Practice Guide &bull; United Kingdom",
+        "companion_note_title": "Complete Exam Readiness:",
+        "companion_note_text": "Work through these 8 timed 64-mark papers to build speed, accuracy, and exam confidence."
     },
     {
         "id": "mock_pack_english_l2",
         "level_num": "2",
         "level_label": "MOCK PACK",
         "is_white": False,
-        "bg_color": "#18181b",          # Official Examination Slate
-        "accent_color": "#c084fc",      # Indigo Violet Accent
+        "bg_color": "#18181b",
+        "accent_color": "#c084fc",
         "gold_accent": "#facc15",
         "series_title": "MASTER FUNCTIONAL SKILLS",
-        "series_sub": "OFFICIAL EXAM SIMULATION SERIES",
+        "series_sub": "EXAM PRACTICE PAPER SERIES",
         "knockout_word": "MOCK EXAMS",
-        "main_title_1": "5 FULL EXAM PAPERS",
+        "main_title_1": "6 FULL EXAM PAPERS",
         "main_title_2": "ENGLISH LEVEL 2",
-        "subtitle": "Authentic Reading source booklets & Writing answer booklets with examiner rubrics",
-        "edition_badge": "OFFICIAL SIMULATION PACK • 5 COMPLETE TESTS",
-        "spec_text": "PEARSON EDEXCEL & CITY & GUILDS ALIGNED • 2026/2027",
-        "badge_pills": ["5 Reading Tests", "5 Writing Tests", "Multi-Text Inserts", "Model Benchmarks"],
-        "back_heading": "Master both Reading and Writing under genuine exam conditions",
-        "back_desc": "Contains 5 complete Reading and Writing examination papers formatted to official exam board standards. Features authentic multi-text source inserts and ruled writing booklets.",
+        "subtitle": "6 Reading papers & 6 Writing papers (12 tasks) with full model answers",
+        "edition_badge": "PRACTICE EXAM PACK • 6 READING & 6 WRITING TESTS",
+        "spec_text": "PEARSON EDEXCEL & CITY & GUILDS ALIGNED • LEVEL 2",
+        "badge_pills": ["6 Reading Tests", "6 Writing Tests", "Multi-Text Inserts", "Model Answers"],
+        "back_heading": "Complete Level 2 Reading and Writing practice under real exam timing",
+        "back_desc": "Contains 6 full Reading papers (3 texts each, 30 marks) and 6 full Writing papers (12 tasks, 36 marks each) with lined exam booklets, mark schemes, and full model answers.",
         "key_features": [
-            ("5 Complete Reading Papers", "Authentic multi-text source inserts with questions assessing comprehension, comparison, and organizational features."),
-            ("5 Complete Writing Papers", "Authentic 2-task writing papers covering letters, emails, articles, speeches, and reports."),
-            ("Exemplar Benchmark Responses", "Model answers showing Level 2 pass standard for every writing task."),
-            ("Official Marking Criteria Rubrics", "Detailed criteria for Composition & Effect (21 Marks) and SPaG (15 Marks)."),
-            ("Timed Condition Practice", "Calibrated to 1 hour for Reading and 1 hour 20 minutes for Writing.")
+            ("6 Full Reading Papers (30 Marks Each)", "Realistic 3-text source inserts testing retrieval, comparison, tone, bias, and layout features."),
+            ("6 Full Writing Papers (12 Tasks)", "Timed 2-task papers covering formal letters, emails, articles, reports, leaflets, and speeches."),
+            ("Full Model Answers (Exam Word Counts)", "Complete pass-standard Writing models inside 200–250 and 250–300 word bands."),
+            ("Clear 36-Mark & 30-Mark Guides", "Breakdown of Reading marks plus Writing Composition (21 marks) and SPaG (15 marks)."),
+            ("Real Exam Timing", "Aligned to 60 minutes for Reading and 60 minutes for Writing.")
         ],
-        "isbn": "978-1-912345-89-0",
-        "companion_note_title": "Simulate Real Exam Day Experience:",
-        "companion_note_text": "Use these 5 full test papers to practice time management, text analysis, and sustained writing under realistic exam constraints."
+        "omit_barcode": True,
+        "footer_edition": "INDEPENDENT MOCK EXAM PACK",
+        "back_badge_right": "MASTER FUNCTIONAL SKILLS EDITION",
+        "publisher_sub": "Independent Revision &amp; Practice Guide &bull; United Kingdom",
+        "companion_note_title": "Practise Real Exam Timing:",
+        "companion_note_text": "Use these 6 complete Reading and Writing papers to practise pacing, source comparison, and timed writing."
+    },
+    {
+        "id": "reading_l1_core",
+        "level_num": "1",
+        "level_label": "LEVEL 1",
+        "is_white": False,
+        "bg_color": "#064e3b",
+        "accent_color": "#34d399",
+        "gold_accent": "#fbbf24",
+        "series_title": "MASTER FUNCTIONAL SKILLS",
+        "series_sub": "FUNCTIONAL SKILLS ENGLISH",
+        "knockout_word": "READING",
+        "main_title_1": "READING",
+        "main_title_2": "SKILLS",
+        "subtitle": "Step-by-step retrieval, layout features, fact vs opinion & 2 full mocks",
+        "edition_badge": "LEVEL 1 CORE STUDY GUIDE • 2 FULL MOCK PAPERS",
+        "spec_text": "FUNCTIONAL SKILLS CURRICULUM • LEVEL 1",
+        "badge_pills": ["12 Core Topics", "Fact vs Opinion", "Layout Features", "2 Full Mocks"],
+        "back_heading": "Everything you need to pass Functional Skills English Level 1 Reading",
+        "back_desc": "Written in plain English for Level 1 learners. Builds step-by-step skills across all 12 Level 1 Reading topics using realistic workplace emails, notices, leaflets, and web articles, plus 2 complete 30-mark mock papers.",
+        "key_features": [
+            ("12 Level 1 Reading Topics", "Main ideas, finding key details, organisational features, word meanings, fact vs opinion, and comparing short texts."),
+            ("Realistic Everyday Extracts", "Workplace emails, staff notices, health & safety sheets, travel boards, and articles."),
+            ("2 Complete 30-Mark Mock Papers", "Built to match 60-minute exam timing, including paper dictionary exam guidance."),
+            ("Clear Worked Answers", "Step-by-step mark guides showing where to find evidence in the text.")
+        ],
+        "omit_barcode": True,
+        "footer_edition": "INDEPENDENT STUDY GUIDE",
+        "back_badge_right": "MASTER FUNCTIONAL SKILLS EDITION",
+        "publisher_sub": "Independent Revision &amp; Practice Guide &bull; United Kingdom",
+        "companion_note_title": "Complete Exam Preparation:",
+        "companion_note_text": "Pair with the <em>Level 1 Writing Core Guide</em> and <em>SPaG Guide</em> for complete Level 1 English confidence."
+    },
+    {
+        "id": "reading_l2_core",
+        "level_num": "2",
+        "level_label": "LEVEL 2",
+        "is_white": False,
+        "bg_color": "#3b0764",
+        "accent_color": "#fde047",
+        "gold_accent": "#fbbf24",
+        "series_title": "MASTER FUNCTIONAL SKILLS",
+        "series_sub": "FUNCTIONAL SKILLS ENGLISH",
+        "knockout_word": "READING",
+        "main_title_1": "READING",
+        "main_title_2": "SKILLS",
+        "subtitle": "Implicit meaning, bias, tone, comparing texts & 2 full mock exams",
+        "edition_badge": "LEVEL 2 CORE STUDY GUIDE • 2 FULL MOCK PAPERS",
+        "spec_text": "FUNCTIONAL SKILLS CURRICULUM • LEVEL 2",
+        "badge_pills": ["12 Core Topics", "Implicit & Bias", "Compare Texts", "2 Full Mocks"],
+        "back_heading": "Everything you need to pass Functional Skills English Level 2 Reading",
+        "back_desc": "A clear, practical study guide for Level 2 Reading. Covers hidden (implied) meaning, writer bias, tone and style, language features, comparing three source texts, and 2 complete mock papers with worked mark guides.",
+        "key_features": [
+            ("All 12 Level 2 Reading Skills", "Explicit vs implied meaning, spotting bias, tone, language techniques, layout, and multi-text comparison."),
+            ("Comparing Texts Made Simple", "Step-by-step comparison tables to help you contrast Text A, Text B, and Text C clearly."),
+            ("2 Complete Mock Exam Papers", "Authentic multi-text reading passages with ruled answer lines and clear timing plans."),
+            ("Step-by-Step Mark Guides", "Clear sample answers and mark checklists for every question.")
+        ],
+        "omit_barcode": True,
+        "footer_edition": "INDEPENDENT STUDY GUIDE",
+        "back_badge_right": "MASTER FUNCTIONAL SKILLS EDITION",
+        "publisher_sub": "Independent Revision &amp; Practice Guide &bull; United Kingdom",
+        "companion_note_title": "Complete Exam Preparation:",
+        "companion_note_text": "Pair with the <em>Level 2 Writing Core Guide</em> for full Level 2 English readiness."
+    },
+    {
+        "id": "slc_mastery",
+        "level_num": "E3–L2",
+        "level_label": "E3 • L1 • L2",
+        "is_white": False,
+        "bg_color": "#083344",
+        "accent_color": "#fbbf24",
+        "gold_accent": "#fde68a",
+        "series_title": "MASTER FUNCTIONAL SKILLS",
+        "series_sub": "FUNCTIONAL SKILLS ENGLISH • SLC",
+        "knockout_word": "SPEAKING",
+        "main_title_1": "SPEAKING, LISTENING",
+        "main_title_2": "& COMMUNICATING",
+        "subtitle": "Presentations, Q&A, group discussions & printable cue-card toolkit (E3, L1 & L2)",
+        "edition_badge": "COMPLETE GUIDE & PRINTABLE TOOLKIT • E3, L1 & L2",
+        "spec_text": "FUNCTIONAL SKILLS CURRICULUM • ENTRY 3, LEVEL 1 & LEVEL 2",
+        "badge_pills": ["E3–L2 Criteria", "5-Card Cue Kit", "Listening Grids", "Sample Scripts"],
+        "back_heading": "Speak clearly, answer questions & pass Speaking, Listening & Communicating",
+        "back_desc": "A plain-English practical guide and printable toolkit covering Entry 3, Level 1, and Level 2 SLC. Includes full talk models, group discussion transcripts, Teams/Zoom webcam tips, and tear-out cue cards and listening grids.",
+        "key_features": [
+            ("Entry 3, Level 1 & Level 2 Covered", "Clear step-by-step checklists for short talks, formal presentations, Q&A, and group discussions."),
+            ("Printable 5-Card Cue Kit & Listening Grids", "Worked and blank 5-card presentation cards, 2-column listening grids, and research sheets."),
+            ("Real Talk & Discussion Scripts", "Annotated examples showing how to signpost ideas, invite others in, and answer follow-up questions."),
+            ("Online Webcam & Mock Exam Packs", "Practical camera/screen-share tips plus worked practice scenarios for Pearson Edexcel and Open Awards.")
+        ],
+        "omit_barcode": True,
+        "footer_edition": "INDEPENDENT STUDY GUIDE",
+        "back_badge_right": "MASTER FUNCTIONAL SKILLS EDITION",
+        "publisher_sub": "Independent Revision &amp; Practice Guide &bull; United Kingdom",
+        "companion_note_title": "All Three English Components:",
+        "companion_note_text": "Use alongside our Reading and Writing Core Guides to prepare for every part of your Functional Skills English qualification."
     }
 ]
 
@@ -1013,7 +1151,7 @@ def build_cover_html(book):
 
   <div class="front-footer">
     <div class="footer-spec">{book["spec_text"]}</div>
-    <div class="footer-edition">OFFICIAL STUDY MANUAL</div>
+    <div class="footer-edition">{book.get("footer_edition", "OFFICIAL STUDY MANUAL")}</div>
   </div>
 </div>
 
@@ -1022,7 +1160,7 @@ def build_cover_html(book):
   <div class="back-top">
     <div class="back-header">
       <div class="back-badge">{book["series_title"]} &bull; {book["level_label"]}</div>
-      <div class="back-badge">OFFICIAL PUBLICATION</div>
+      <div class="back-badge">{book.get("back_badge_right", "OFFICIAL PUBLICATION")}</div>
     </div>
     <h3 class="back-headline">{book["back_heading"]}</h3>
     <p class="back-desc">{book["back_desc"]}</p>
@@ -1040,13 +1178,11 @@ def build_cover_html(book):
 
   <div class="back-footer">
     <div class="publisher-block">
-      <strong>Master Functional Skills Publishing</strong><br>
-      Approved Assessment Support Materials &bull; Great Britain<br>
-      Registered Office: Oxford &bull; London &bull; United Kingdom
+      <strong>Published by Master Functional Skills</strong><br>
+      {book.get("publisher_sub", "Independent Revision &amp; Practice Guide &bull; United Kingdom")}<br>
+      masterfunctionalskills.co.uk &bull; United Kingdom
     </div>
-    <div class="barcode-wrapper">
-      {generate_svg_barcode(book["isbn"])}
-    </div>
+    {"" if book.get("omit_barcode") else f'<div class="barcode-wrapper">{generate_svg_barcode(book["isbn"])}</div>'}
   </div>
 </div>
 
@@ -1172,11 +1308,14 @@ def create_bundle_mockup(book_mockup_paths, output_path):
 def main():
     print("=== Master Functional Skills Level-Based Color Harmonization ===")
     
+    print("Generating new covers & 3D mockups for updated books...")
     temp_dir = os.path.join(PROJECT_DIR, "scratch", "book_build_v2")
     os.makedirs(temp_dir, exist_ok=True)
     
     for book in BOOK_SPECS:
         b_id = book["id"]
+        if b_id.startswith("maths_"):
+            continue
         print(f"\nProcessing book: {b_id} ({book['main_title_1']} {book['main_title_2']}) [{book['level_label']}]...")
         
         html_content = build_cover_html(book)

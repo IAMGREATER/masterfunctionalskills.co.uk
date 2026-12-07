@@ -351,7 +351,7 @@ def build_english_l2_core():
             "<div style='font-size:9.8pt; /* hf-ok */ line-height:1.35;'>"
             "<p style='margin:0 0 1mm 0;'><b>Examination Structure:</b> The Pearson Edexcel Functional Skills English Level 2 Writing examination is a <b>60-minute</b> externally assessed paper comprising two compulsory writing tasks:</p>"
             "<ul style='margin:0 0 1mm 4mm;padding:0;'>"
-            "<li><b>Task 1 (Extended Functional Writing &bull; 21 Marks &bull; 35 Minutes):</b> Workplace, civic, or community scenario requiring <b>250&ndash;350 words</b>. Assessed across Composition &amp; Effect (12 marks) and SPaG (9 marks).</li>"
+            "<li><b>Task 1 (Extended Functional Writing &bull; 21 Marks &bull; 35 Minutes):</b> Workplace, civic, or community scenario requiring <b>250&ndash;300 words</b>. Assessed across Composition &amp; Effect (12 marks) and SPaG (9 marks).</li>"
             "<li><b>Task 2 (Structured Functional Writing &bull; 15 Marks &bull; 25 Minutes):</b> Targeted response of <b>200&ndash;250 words</b> to a realistic brief. Assessed across Composition &amp; Effect (9 marks) and SPaG (6 marks).</li>"
             "</ul>"
             "<p style='margin:0;'><b>Total Marks: 36 Marks &bull; SPaG Weighting: 41.7% (15/36 marks).</b> Typical pass threshold: <b>22&ndash;24 marks (approx. 61&ndash;67%)</b>.</p>"
@@ -896,7 +896,10 @@ def build_english_l2_core():
         p_curr += 1
 
         # Unit Page 2: Applied Sentence Calibration Drill
-        inputs_html = "<br><br>".join(f"<b>{escape_html(inp)}</b>" for inp in sp_inputs)
+        inputs_html = "<br><br>".join(
+            f"<b>{escape_html(inp).replace(chr(10), '<br>')}</b>"
+            for inp in sp_inputs
+        )
         sp_img_html = ""
         if sp_idx in SPAG_WRITING_PHOTOS:
             sp_rel, sp_cap = SPAG_WRITING_PHOTOS[sp_idx]
@@ -934,7 +937,7 @@ def build_english_l2_core():
                 f"<div style='background:#f8fafc;padding:3mm 3.5mm;border:1.5px solid var(--soft);border-radius:6px;font-size:11pt;line-height:1.45;'>"
                 f"{inputs_html}"
                 f"</div>",
-                title=f"Workplace Sentences to Calibrate ({len(sp_inputs)} Items)"
+                title=f"Workplace Sentences to Calibrate ({len(sp_inputs)} Item{'s' if len(sp_inputs) != 1 else ''})"
             )
             + K.fill_lines(f"Write your calibrated responses below (check worked answers on p. {ref_section_start_page}):", min_mm=25, gap_mm=9.5)
         )
@@ -956,7 +959,7 @@ def build_english_l2_core():
             "<p><b>Instructions to Candidates:</b></p>"
             "<ul>"
             "<li>Total time: <b>60 minutes</b>. Total marks: <b>36 marks</b>.</li>"
-            "<li>You must complete <b>BOTH</b> tasks: Task 1 (21 marks, 250–350 words) and Task 2 (15 marks, 200–250 words).</li>"
+            "<li>You must complete <b>BOTH</b> tasks: Task 1 (21 marks, 250–300 words) and Task 2 (15 marks, 200–250 words).</li>"
             "<li>Use an English dictionary and spellchecker if completing on-screen.</li>"
             "<li>Plan your time carefully: spend 35 minutes on Task 1 and 25 minutes on Task 2.</li>"
             "<li>Check all work carefully: 41.7% of marks are awarded for Spelling, Punctuation and Grammar.</li>"
@@ -974,11 +977,11 @@ def build_english_l2_core():
 
     # Mock 1: Task 1 Brief (21 Marks)
     p66_body = (
-        K.page_title(f"Mock 1 &bull; {t1_1['title']}", kicker="Task 1 (Extended Writing) &bull; 21 Marks &bull; 250–350 Words", badge="T1")
+        K.page_title(f"Mock 1 &bull; {t1_1['title']}", kicker="Task 1 (Extended Writing) &bull; 21 Marks &bull; 250–300 Words", badge="T1")
         + K.box_html(
             f"<p style='font-size:12.5pt;line-height:1.5;'><b>Scenario:</b> {escape_html(t1_1['scenario'])}</p>"
             + K.bullets([escape_html(b) for b in t1_1["bullets"]])
-            + f"<p style='font-size:11pt;color:#64748b;margin-top:2mm;'><b>Recommended Time:</b> 35 Minutes &emsp; <b>Target:</b> 250&ndash;350 words</p>",
+            + f"<p style='font-size:11pt;color:#64748b;margin-top:2mm;'><b>Recommended Time:</b> 35 Minutes &emsp; <b>Target:</b> 250&ndash;300 words</p>",
             title="Task 1 Brief &bull; 21 Marks"
         )
         + K.fill_notes("Task 1 Planning Matrix (Audience &bull; Register &bull; Paragraph Outlines &bull; Vocabulary)", min_mm=40)
@@ -989,7 +992,7 @@ def build_english_l2_core():
     # Mock 1: Task 1 Response (Lined Page)
     p67_body = (
         K.page_title("Mock 1 &bull; Task 1 Candidate Response", kicker="Official Lined Response Booklet &bull; 21 Marks")
-        + K.fill_lines("Write your Task 1 response below (250–350 words):", min_mm=210, gap_mm=9.5)
+        + K.fill_lines("Write your Task 1 response below (250–300 words):", min_mm=210, gap_mm=9.5)
     )
     pages.append(K.page(p67_body, header=(BOOK, "Mock 1 &bull; Task 1 Response"), footer=BOOK, page_no=p_curr))
     p_curr += 1
@@ -1022,7 +1025,7 @@ def build_english_l2_core():
         + K.box_html(
             f"<p>Audit your Mock 1 responses against Pearson criteria before consulting the model answers on p. {ref_section_start_page + 1}:</p>"
             + K.bullets([
-                "<b>Word Count Audit:</b> Did you hit 250–350 words on Task 1 and 200–250 words on Task 2?",
+                "<b>Word Count Audit:</b> Did you hit 250–300 words on Task 1 and 200–250 words on Task 2?",
                 "<b>Coverage:</b> Did you address every single bullet point in both tasks?",
                 "<b>Punctuation Check:</b> Are all sentences demarcated correctly? Have you eliminated all comma splices?",
                 "<b>Discourse Markers:</b> Did you use a range of linking phrases (Consequently, However, In addition)?"
@@ -1058,11 +1061,11 @@ def build_english_l2_core():
 
     # Mock 2: Task 1 Brief
     p72_body = (
-        K.page_title(f"Mock 2 &bull; {t2_1['title']}", kicker="Task 1 (Extended Writing) &bull; 21 Marks &bull; 250–350 Words", badge="T1")
+        K.page_title(f"Mock 2 &bull; {t2_1['title']}", kicker="Task 1 (Extended Writing) &bull; 21 Marks &bull; 250–300 Words", badge="T1")
         + K.box_html(
             f"<p style='font-size:12.5pt;line-height:1.5;'><b>Scenario:</b> {escape_html(t2_1['scenario'])}</p>"
             + K.bullets([escape_html(b) for b in t2_1["bullets"]])
-            + f"<p style='font-size:11pt;color:#64748b;margin-top:2mm;'><b>Recommended Time:</b> 35 Minutes &emsp; <b>Target:</b> 250&ndash;350 words</p>",
+            + f"<p style='font-size:11pt;color:#64748b;margin-top:2mm;'><b>Recommended Time:</b> 35 Minutes &emsp; <b>Target:</b> 250&ndash;300 words</p>",
             title="Task 1 Brief &bull; 21 Marks"
         )
         + K.fill_notes("Task 1 Planning Matrix (Audience &bull; Register &bull; Facts &bull; Actions)", min_mm=40)
@@ -1073,7 +1076,7 @@ def build_english_l2_core():
     # Mock 2: Task 1 Response
     p73_body = (
         K.page_title("Mock 2 &bull; Task 1 Candidate Response", kicker="Official Lined Response Booklet &bull; 21 Marks")
-        + K.fill_lines("Write your Task 1 response below (250–350 words):", min_mm=210, gap_mm=9.5)
+        + K.fill_lines("Write your Task 1 response below (250–300 words):", min_mm=210, gap_mm=9.5)
     )
     pages.append(K.page(p73_body, header=(BOOK, "Mock 2 &bull; Task 1 Response"), footer=BOOK, page_no=p_curr))
     p_curr += 1
@@ -1172,42 +1175,60 @@ def build_english_l2_core():
 
     # Mock Exam Benchmark Commentary
     m1_t1_model = (
-        "Dear Councillor Jenkins,<br><br>"
-        "I am writing on behalf of the Greendale Residents' Association to submit a formal grant proposal for the establishment of a community healthcare and wellbeing clinic in our district. Over recent months, local healthcare services have experienced unprecedented demand, leaving many vulnerable residents without immediate access to essential services.<br><br>"
-        "Our proposal focuses on repurposing the vacant municipal hall on St. Mary's Road into a multi-disciplinary community hub. This facility will provide weekly outpatient clinics, preventative health screenings, and mental health counselling sessions. Furthermore, by partnering with regional clinical networks, we ensure that clinical governance and safeguarding standards are rigorously maintained.<br><br>"
-        "Securing this funding will deliver immediate, tangible benefits to our town, reducing pressure on local emergency departments and fostering greater community cohesion. We look forward to discussing this proposal at the upcoming council meeting.<br><br>"
-        "Yours sincerely,<br>Alex Vance<br>Chair, Greendale Residents' Association"
+        "<div style='text-align:right;font-weight:700;'>Greendale Community Health Clinic<br>14 St Mary's Road, Greendale, GD2 4PT<br>18 October 2026</div><br>"
+        "Dr Angela Simmons, Board Director<br>Regional Health Board, 22 Civic House, Greendale, GD1 1AA<br><br>"
+        "Dear Dr Simmons,<br><br>"
+        "<b>Re: Proposal for £5,000 Community Healthcare Access &amp; Wellbeing Grant</b><br><br>"
+        "I am writing on behalf of the Greendale Community Health Clinic to submit a formal proposal for the £5,000 community investment grant recently announced by the Regional Health Board. Over the past twelve months, local appointment demand has surged, yet several physical accessibility barriers at our rented clinic building currently prevent older and disabled residents from accessing essential support.<br><br>"
+        "Specifically, our main courtyard entrance suffers from narrow, uneven paving and heavy manual doors that wheelchair users and parents with pushchairs struggle to navigate independently. In addition, our upper consultation room lacks a hearing induction loop, which leaves patients with hearing loss disadvantaged during private health discussions.<br><br>"
+        "Should our clinic receive the £5,000 grant, we would implement two targeted improvements immediately. Firstly, £3,200 would fund an automated push-button entrance door and a slip-resistant threshold ramp installed by accredited local contractors next month. Secondly, £1,800 would finance a fitted counter hearing loop alongside an ergonomic low-height reception desk so all residents can check in with dignity and privacy.<br><br>"
+        "To evaluate impact rigorously over the next twelve months, our administrative team will track monthly disabled appointment attendance, record quarterly patient feedback surveys, and review access logs alongside our Patient Participation Group before submitting an annual impact summary to the Board.<br><br>"
+        "Thank you for considering our application. We welcome the chance to discuss this proposal in greater detail.<br><br>"
+        "Yours sincerely,<br>Alex Vance<br>Administrative Coordinator, Greendale Community Health Clinic"
     )
     ref_blocks.append(K.ref_block("Mock Exam 1 &bull; Task 1 Benchmark Solution (21 Marks)",
-                                  K.ref_qa("T1", m1_t1_model, marks="21/21", working="Band 4 Composition (12/12): Perfect letter conventions, persuasive rhetoric, clear paragraphs. Band 3 SPaG (9/9): Flawless complex sentence demarcation, zero comma splices, wide specialist vocabulary.")))
+                                  K.ref_qa("T1", m1_t1_model, marks="21/21", working="Band 4 Composition (12/12): Full UK letter layout, covers access barriers, two costed initiatives, and 12-month evaluation. Band 3 SPaG (9/9): Zero comma splices, varied complex syntax, formal register.")))
 
     m1_t2_model = (
-        "Electric Urban Travel: The Green Commuter Revolution<br>By Jordan Reed<br><br>"
-        "As traffic congestion and air quality concerns mount in our urban centres, electric transport has emerged as a transformative solution for everyday commuters. From battery-powered buses to shared e-bike networks, green travel options are rapidly reshaping how we navigate our towns.<br><br>"
-        "The environmental advantages are undeniable. Transitioning from fossil-fuel vehicles directly cuts carbon emissions and urban smog, creating cleaner, healthier neighbourhoods for residents. Furthermore, commuters report significant cost savings on fuel and parking, alongside reduced travel stress.<br><br>"
-        "However, realising this potential requires substantial infrastructure investment. Local councils must expand segregated cycle lanes, install abundant charging hubs, and ensure affordable pricing for low-income workers. Embracing sustainable transit today is essential to building liveable, future-proof communities tomorrow."
+        "<b>Electric Urban Travel: Ready for Everyday Families?</b><br><i>By Jordan Reed &bull; Motoring Correspondent</i><br><br>"
+        "As clean-air zones expand and fuel costs fluctuate across British towns, many drivers are asking whether electric cars are finally ready for ordinary family life. Switching away from petrol or diesel feels daunting; however, looking closely at practical benefits alongside honest drawbacks reveals a balanced picture.<br><br>"
+        "<b>Financial and Environmental Gains</b><br>"
+        "For motorists with home driveways, overnight off-peak tariffs can slash running costs to roughly a third of petrol expenditure. Furthermore, drivers avoid low-emission charges, benefit from quieter cabin comfort, and drastically cut urban exhaust pollutants around local schools and high streets.<br><br>"
+        "<b>Addressing Public Concerns</b><br>"
+        "Nevertheless, anxieties over range, charging queues, and battery longevity remain understandable. Motorway rapid chargers are still uneven in rural areas, and kerbside charging remains awkward for terraced households without driveways. Encouragingly, modern batteries retain over 85% capacity after eight years and cover 220 to 280 miles per charge—comfortably exceeding typical weekly family commuting.<br><br>"
+        "<b>The Verdict for 2030</b><br>"
+        "Overall, motorists who can charge at home or work can switch confidently today. Drivers relying solely on public street chargers, meanwhile, should consider an affordable hybrid until local council lamppost networks expand."
     )
     ref_blocks.append(K.ref_block("Mock Exam 1 &bull; Task 2 Benchmark Solution (15 Marks)",
-                                  K.ref_qa("T2", m1_t2_model, marks="15/15", working="Band 3 Composition (9/9): Engaging headline, byline, structured subheadings, compelling persuasive arguments. Band 3 SPaG (6/6): Sophisticated register, complex punctuation.")))
+                                  K.ref_qa("T2", m1_t2_model, marks="15/15", working="Band 3 Composition (9/9): Engaging headline, byline, structured subheadings, balanced evaluation. Band 3 SPaG (6/6): Sophisticated register, accurate semicolons and dashes.")))
 
     m2_t1_model = (
-        "CONFIDENTIAL WORKPLACE INVESTIGATION REPORT<br>"
-        "Incident ID: INC-2026-084 &bull; Date: 14 October 2026 &bull; Location: Logistics Hub Bay 4<br><br>"
-        "<b>Executive Summary:</b> On Tuesday 14 October at approximately 09:15, warehouse operative Jordan Taylor sustained an injury to their right ankle following a slip incident in Storage Bay 4. This report investigates the immediate circumstances, root causes, and corrective actions required to prevent recurrence.<br><br>"
-        "<b>Chronological Sequence:</b> Prior to the incident, an industrial packaging drum containing liquid surfactant developed a seal failure during automated transit. Although the spill was noted by floor personnel, no hazard signage was erected. Operative Taylor subsequently traversed the aisle and slipped.<br><br>"
-        "<b>Recommendations:</b> All liquid storage must immediately incorporate secondary containment bunds. Mandatory spill-response refresher training must be completed by all warehouse personnel within fourteen days."
+        "<b>WORKPLACE INCIDENT &amp; FORKLIFT SAFETY INVESTIGATION REPORT</b><br>"
+        "To: Mr Robert Keane, Regional Operations Director | From: Senior Logistics Team Leader | Location: Apex Express Distribution Hub, Leeds (Loading Bay C) | Date: 14 October 2026<br><br>"
+        "<b>1. Factual Incident Summary:</b><br>"
+        "At approximately 10:15 am on Tuesday 13 October 2026, a serious forklift near-miss and collision occurred inside Loading Bay C. While reversing toward dispatch lane 3, a counterbalance forklift truck clipped the corner of an unbanded stack, dislodging four heavy pallets of boxed consumer electronics across the adjacent pedestrian walkway. Operative David Clarke jumped clear of the falling load but fell awkwardly, sustaining a medically confirmed right wrist sprain.<br><br>"
+        "<b>2. Contributing Site &amp; Human Factors:</b><br>"
+        "Immediate inspection identified three root causes. Firstly, yellow floor markings separating forklift lanes from the pedestrian walkway had faded beneath heavy tyre wear. Secondly, temporary agency loaders had stacked four tall cartons without shrink-wrap stabilisation. Thirdly, Bay C's overhead corner mirror was misaligned, reducing reversing visibility during peak morning dispatch.<br><br>"
+        "<b>3. Mandatory Preventative Measures:</b><br>"
+        "&bull; Re-paint high-visibility pedestrian walkways and install steel safety bollards along Loading Bay C by Friday 24 October (Owner: Facilities Lead).<br>"
+        "&bull; Enforce double shrink-wrapping and a three-tier height cap on all palletised stock immediately (Owner: Shift Supervisors).<br>"
+        "&bull; Deliver mandatory thirty-minute forklift reversing refresher briefings for every warehouse operative within fourteen days (Owner: Health &amp; Safety Coordinator)."
     )
     ref_blocks.append(K.ref_block("Mock Exam 2 &bull; Task 1 Benchmark Solution (21 Marks)",
-                                  K.ref_qa("T1", m2_t1_model, marks="21/21", working="Band 4 Composition (12/12): Impeccable incident report formatting, objective passive voice, clear chronological sections. Band 3 SPaG (9/9): Complex syntax, precise technical terminology.")))
+                                  K.ref_qa("T1", m2_t1_model, marks="21/21", working="Band 4 Composition (12/12): Impeccable incident report formatting, objective voice, covers facts, contributing factors, and dated actions. Band 3 SPaG (9/9): Complex syntax, precise technical terminology.")))
 
     m2_t2_model = (
-        "Workplace Apprenticeships: Fueling Innovation in Regional Enterprise<br>By Marcus Vance<br><br>"
-        "In an increasingly competitive global economy, regional businesses face an urgent imperative: cultivating skilled, adaptable talent tailored to emerging industry demands. While traditional graduate recruitment remains viable, modern apprenticeships provide a superior pathway to sustainable growth.<br><br>"
-        "Apprenticeships allow enterprises to mold high-potential learners according to proprietary workflows, fostering deep institutional knowledge and long-term staff loyalty. In addition, government co-funding significantly lowers training expenditure while injecting fresh, innovative perspectives into established teams.<br><br>"
-        "To capitalise on this opportunity, regional business leaders must partner proactively with vocational colleges to co-design dynamic curricula. Investing in vocational learners today ensures our regional commercial leadership tomorrow."
+        "<b>Workplace Apprenticeships: Fuelling Innovation in Regional Enterprise</b><br><i>By Marcus Vance &bull; Regional Industry Columnist</i><br><br>"
+        "Across manufacturing, logistics, and digital services, regional firms face an urgent operational imperative: resolving stubborn technical skill shortages before growth stalls. Relying solely on costly external recruitment agencies inflates wage bills and triggers high turnover. Forward-thinking employers, however, are discovering that modern apprenticeships offer a far more resilient alternative.<br><br>"
+        "<b>Closing the Skills Gap Sustainably</b><br>"
+        "Traditional short-term hiring frequently leaves workshops short of practical, site-ready engineers. By contrast, apprenticeships allow businesses to mould ambitious local learners directly around proprietary workflows, safety cultures, and emerging technologies. As apprentices apply classroom theory on the shop floor, seasoned technicians strengthen supervisory skills while productivity rises steadily.<br><br>"
+        "<b>Improving Retention and Return on Investment</b><br>"
+        "Furthermore, government levy co-funding significantly reduces upfront training costs. Crucially, apprentices who feel invested in early in their careers demonstrate substantially stronger loyalty than agency recruits, cutting expensive recruitment churn across busy regional depots.<br><br>"
+        "<b>Commit Today for Tomorrow's Workforce</b><br>"
+        "Rather than competing for an ever-shrinking pool of seasoned specialists, regional directors should partner with local training colleges this quarter. Investing in vocational talent today safeguards regional competitiveness for years to come."
     )
     ref_blocks.append(K.ref_block("Mock Exam 2 &bull; Task 2 Benchmark Solution (15 Marks)",
-                                  K.ref_qa("T2", m2_t2_model, marks="15/15", working="Band 3 Composition (9/9): Executive journalistic style, clear paragraph progression, compelling call to action. Band 3 SPaG (6/6): Flawless formal register.")))
+                                  K.ref_qa("T2", m2_t2_model, marks="15/15", working="Band 3 Composition (9/9): Persuasive journalistic register, clear subheadings, compelling call to action. Band 3 SPaG (6/6): Accurate complex punctuation and UK spelling.")))
 
     # Glossary (split into 3 balanced blocks so no block overflows a single column)
     g_part1 = "".join(f"<dl><dt>{escape_html(t)}</dt><dd>{escape_html(d)}</dd></dl>" for t, d in GLOSSARY_L2[:10])
@@ -1217,15 +1238,31 @@ def build_english_l2_core():
     ref_blocks.append(K.ref_block("Functional Writing Glossary (C–N)", g_part2))
     ref_blocks.append(K.ref_block("Functional Writing Glossary (P–T)", g_part3))
 
-    # Index (split into 2 balanced blocks so each fits comfortably within a single column)
+    # Index (computed dynamically from tracked page numbers — zero Format 12 ghosts)
+    dyn_index_l2 = [
+        ("A", [("Active and passive voice", f"{spag_start_pages[3]}–{spag_start_pages[3]+1}"), ("Advice leaflet format", f"{format_start_pages[6]}–{format_start_pages[6]+4}"), ("Apostrophes of omission & possession", f"{spag_start_pages[6]}–{spag_start_pages[6]+1}"), ("Article writing format", f"{format_start_pages[1]}–{format_start_pages[1]+4}"), ("Assessment criteria & marking guides", f"{rubric_start_page}–{rubric_start_page+3}")]),
+        ("B", [("Band 1 to 4 marking descriptors", f"{rubric_start_page}–{rubric_start_page+3}"), ("Bullet points & parallel syntax", f"{spag_start_pages[5]}–{spag_start_pages[5]+1}"), ("Byline conventions", f"{format_start_pages[1]}, {format_start_pages[10]}")]),
+        ("C", [("Cohesive discourse markers", f"4, {spag_start_pages[7]}–{spag_start_pages[7]+1}"), ("Colons & commas in lists/clauses", f"{spag_start_pages[5]}–{spag_start_pages[5]+1}"), ("Comma splice elimination", f"{spag_start_pages[1]}–{spag_start_pages[1]+1}"), ("Complex sentence structures", f"{spag_start_pages[2]}–{spag_start_pages[2]+1}")]),
+        ("D", [("DAFOREST persuasive toolkit", f"4, {format_start_pages[1]}"), ("Diary & reflective log format", f"{format_start_pages[11]}–{format_start_pages[11]+4}")]),
+        ("E", [("Email (formal & informal) format", f"{format_start_pages[2]}–{format_start_pages[2]+4}"), ("Exam timing & mark distribution (21m/15m)", f"3, {mock1_start_page}, {mock2_start_page}"), ("Eye-witness account format", f"{format_start_pages[5]}–{format_start_pages[5]+4}")]),
+        ("F", [("Feedback form (online) format", f"{format_start_pages[8]}–{format_start_pages[8]+4}"), ("Formal & informal letter format", f"{format_start_pages[3]}–{format_start_pages[3]+4}"), ("Forum and blog post format", f"{format_start_pages[9]}–{format_start_pages[9]+4}")]),
+        ("G", [("Glossary of writing terminology", f"{ref_actual_start+3}–{ref_actual_start+4}")]),
+        ("H", [("Homophones & common spelling traps", f"4, {spag_start_pages[8]}–{spag_start_pages[8]+1}")]),
+        ("M", [("Mock Examination Paper 1", f"{mock1_start_page}–{mock1_start_page+5}"), ("Mock Examination Paper 2", f"{mock2_start_page}–{mock2_start_page+5}"), ("Modal verbs & persuasive tone", f"{spag_start_pages[4]}–{spag_start_pages[4]+1}"), ("Model answers (Band 4 benchmarks)", f"7–{spag_start_pages[1]-1}, {ref_actual_start}–{ref_actual_start+3}")]),
+        ("N", [("Newsletter writing format", f"{format_start_pages[10]}–{format_start_pages[10]+4}"), ("Nominalisation & formal register", f"{spag_start_pages[8]}–{spag_start_pages[8]+1}")]),
+        ("P", [("Paragraph structure & topic sentences", f"4, {spag_start_pages[7]}–{spag_start_pages[7]+1}"), ("Pre-exam readiness checklist", f"4, {ref_actual_start+5}")]),
+        ("R", [("Report writing (business/investigation)", f"{format_start_pages[4]}–{format_start_pages[4]+4}"), ("Review format (evaluative)", f"{format_start_pages[7]}–{format_start_pages[7]+4}")]),
+        ("S", [("Semicolons in linked clauses", f"{spag_start_pages[1]}–{spag_start_pages[1]+1}"), ("Specialist vocabulary banks (12 per unit)", f"5–{spag_start_pages[1]-1}"), ("Subordinating conjunctions", f"{spag_start_pages[2]}–{spag_start_pages[2]+1}")]),
+        ("T", [("TAP planning method (Text, Audience, Purpose)", f"4, 6, {format_start_pages[2]+1}, {format_start_pages[3]+1}")])
+    ]
     idx_part1 = ""
-    for letter, entries in INDEX_L2[:9]:
+    for letter, entries in dyn_index_l2[:8]:
         items = "".join(f"<div class='ix'><span>{escape_html(t)}</span><span>{escape_html(p)}</span></div>" for t, p in entries)
         idx_part1 += f"<div class='ix-letter'>{letter}</div>{items}"
-    ref_blocks.append(K.ref_block("Subject, Format &amp; Alphabetical Index (A–I)", idx_part1))
+    ref_blocks.append(K.ref_block("Subject, Format &amp; Alphabetical Index (A–H)", idx_part1))
 
     idx_part2 = ""
-    for letter, entries in INDEX_L2[9:]:
+    for letter, entries in dyn_index_l2[8:]:
         items = "".join(f"<div class='ix'><span>{escape_html(t)}</span><span>{escape_html(p)}</span></div>" for t, p in entries)
         idx_part2 += f"<div class='ix-letter'>{letter}</div>{items}"
     ref_blocks.append(K.ref_block("Alphabetical Index (M–T)", idx_part2))
@@ -1264,7 +1301,7 @@ def build_english_l2_core():
             ("SPEC", "Pearson Edexcel Level 2 Syllabus (W20–W28)", "3"),
             ("STRAT", "TAP, Planning, Paragraphs, DAFOREST &amp; Proofreading", "4"),
         ]),
-        ("Part 2", "All 12 Level 2 Writing Formats (60 Pages)", [
+        ("Part 2", "All 11 Level 2 Writing Formats (55 Pages)", [
             (f"F{f['idx']}", f"Format {f['idx']}: {escape_html(f['title'])}", f"{format_start_pages[f['idx']]}&ndash;{format_start_pages[f['idx']]+4}")
             for f in FORMATS_L2
         ]),
@@ -1289,7 +1326,7 @@ def build_english_l2_core():
     pages[1] = K.standard_toc_page(
         book_title="Functional Skills English &bull; Writing Level 2 Core Guide",
         level_kicker="Master Functional Skills &bull; Reformed English Writing",
-        subtitle="Complete Curriculum &amp; 12-Format Mastery Manual (W20–W28)",
+        subtitle="Complete Curriculum &amp; 11-Format Mastery Manual (W20–W28)",
         sections=toc_left_secs,
         footer_book=BOOK,
         page_no=2,
@@ -1363,12 +1400,12 @@ def build_english_l2_companion():
         + K.page_title("Level 2 Companion Workbook &bull; Syllabus &amp; Practice Methodology",
                        kicker="Pearson Edexcel Functional Skills English (W20–W28) &bull; Pure Exam Simulation", badge="GUIDE")
         + K.box_html(
-            "<p style='font-size:9.6pt; /* hf-ok */ margin:0 0 1.2mm 0;line-height:1.34;'>This Companion Workbook contains <b>24 brand-new, unseen examination tasks</b> (two unique tasks for every one of the 12 official Level 2 functional writing formats), followed by <b>4 complete 60-minute mock papers</b> (8 exam tasks) and <b>8 workplace proofreading drills</b>. Every task in this workbook is 100% unique to this publication.</p>"
+            "<p style='font-size:9.6pt; /* hf-ok */ margin:0 0 1.2mm 0;line-height:1.34;'>This Companion Workbook contains <b>22 brand-new, unseen examination tasks</b> (two unique tasks for every one of the 11 official Level 2 functional writing formats), followed by <b>4 complete 60-minute mock papers</b> (8 exam tasks) and <b>8 workplace proofreading drills</b>. Every task in this workbook is 100% unique to this publication.</p>"
             "<table class='t compact'>"
             "<thead><tr><th>Assessment Component</th><th>Task 1: Longer Writing</th><th>Task 2: Shorter Writing</th><th>Total Exam</th></tr></thead>"
             "<tbody>"
             "<tr><td><b>Recommended Timing</b></td><td><b>35 Minutes</b> (5m plan, 25m write, 5m check)</td><td><b>25 Minutes</b> (4m plan, 17m write, 4m check)</td><td><b>60 Minutes</b></td></tr>"
-            "<tr><td><b>Target Word Count</b></td><td><b>250&ndash;350 words</b></td><td><b>200&ndash;250 words</b></td><td>450&ndash;600 words</td></tr>"
+            "<tr><td><b>Target Word Count</b></td><td><b>250&ndash;300 words</b></td><td><b>200&ndash;250 words</b></td><td>450&ndash;550 words</td></tr>"
             "<tr><td><b>Composition Marks (W23–W28)</b></td><td>12 Marks (Band 1–4)</td><td>9 Marks (Band 1–3)</td><td><b>21 Marks (58.3%)</b></td></tr>"
             "<tr><td><b>SPaG Marks (W20–W22)</b></td><td>9 Marks (Band 1–3)</td><td>6 Marks (Band 1–3)</td><td><b>15 Marks (41.7%)</b></td></tr>"
             "<tr><td><b>Total Task Marks</b></td><td><b>21 Marks</b></td><td><b>15 Marks</b></td><td><b>36 Marks (100%)</b></td></tr>"
@@ -1400,6 +1437,7 @@ def build_english_l2_companion():
     pages.append(K.page(p3_body, header=(BOOK, "Syllabus &bull; Practice Methodology"), footer=BOOK, page_no=3))
 
     # p4 to p51: 22 Independent Workbook Tasks across all 11 Formats x 2 pages = 44 pages
+    e3_ref_start = 80
     p_curr = 4
     format_task_pages = {}
     for t in WORKBOOK_L2_TASKS:
@@ -1531,7 +1569,7 @@ def build_english_l2_companion():
             [
                 "<b>Task 1 (Persuasive Article):</b> Catchy headline and byline, acknowledged the 18% footfall drop, explained the £15/month loyalty card, and ended with a call to sign up.",
                 "<b>Task 2 (Formal Report):</b> Included To/From/Date header, numbered sections (Incident, Risks, Recommendations), and mandatory contractor sign-in and permit controls.",
-                "<b>Timing &amp; Word Count:</b> Completed Task 1 (250–350 words) in 35 minutes and Task 2 (200–250 words) in 25 minutes."
+                "<b>Timing &amp; Word Count:</b> Completed Task 1 (250–300 words) in 35 minutes and Task 2 (200–250 words) in 25 minutes."
             ])
     }
 
@@ -1657,7 +1695,7 @@ def build_english_l2_companion():
         d_key = f"d{d_idx + 1}"
         if d_key in W2C_PHOTOS:
             d_rel = W2C_PHOTOS[d_key]
-            d_cap = SPAG_WRITING_PHOTOS[d_idx + 1][1] if (d_idx + 1) in SPAG_WRITING_PHOTOS else d_title
+            d_cap = "Direct &amp; Polite Workplace Email" if d_idx == 3 else (SPAG_WRITING_PHOTOS[d_idx + 1][1] if (d_idx + 1) in SPAG_WRITING_PHOTOS else d_title)
             d_photo_html = writing_float_photo_card(d_rel, d_cap, height_mm=47, width_mm=84)
         d_body = (
             K.page_title(f"Targeted Diagnostic Drill {d_idx+1}", kicker=d_title, badge=f"D{d_idx+1}")
@@ -1678,8 +1716,8 @@ def build_english_l2_companion():
     ref_actual_start = p_curr
     ref_blocks = []
 
-    # 1. Indicative Content & Examiner Checklists for all 24 Workbook Tasks (grouped into 8 balanced blocks of 3 tasks each)
-    for chunk_idx in range(0, 24, 3):
+    # 1. Indicative Content & Examiner Checklists for all 22 Workbook Tasks (grouped into balanced blocks)
+    for chunk_idx in range(0, len(WORKBOOK_L2_TASKS), 3):
         t_slice = WORKBOOK_L2_TASKS[chunk_idx:chunk_idx + 3]
         qa_html = ""
         for offset_i, t in enumerate(t_slice):
@@ -1693,7 +1731,7 @@ def build_english_l2_companion():
                 f"<b>F{f_i} ({escape_html(t['format_name'])}) Task {qn} &ndash; {escape_html(t['topic'])}</b> ({escape_html(t['audience'])}): {b_summary} <b>Vocab:</b> <i>{v_str}</i>.",
                 marks=f"{t['marks']}m"
             )
-        ref_blocks.append(K.ref_block(f"Workbook Practice Tasks {chunk_idx+1}&ndash;{chunk_idx+3} Guidance", qa_html))
+        ref_blocks.append(K.ref_block(f"Workbook Practice Tasks {chunk_idx+1}&ndash;{chunk_idx+len(t_slice)} Guidance", qa_html))
 
     # 2. Worked Solutions for all 8 Diagnostic Proofreading Drills (2 balanced blocks of 4 drills each, 1 block per column)
     d_html_1 = "".join(
@@ -1742,20 +1780,21 @@ def build_english_l2_companion():
         "<dl><dt>3. Forensic SPaG Sweep</dt><dd>Cross-check homophones (their/there, its/it's, practice/practise), plural vs possessive apostrophes, and agreement.</dd></dl>"
     ))
 
-    # 5. Companion Workbook Index (split into 2 balanced blocks with exact Companion Workbook page numbers)
+    # 5. Companion Workbook Index (dynamically computed from actual Workbook page numbers — zero Format 12 ghosts)
+    d_all_rng = f"{drill_start_pages[1]}–{drill_start_pages[8]}"
+    m_all_rng = f"{mock_start_pages[1]}–{mock_start_pages[4]+5}"
     comp_index_l2 = [
-        ("A", [("Advice & Guidance Leaflets (Format 5)", "20–23, 55"), ("Articles & Columns (Format 3)", "12–15, 67"), ("Audience & Register (W23)", "3")]),
-        ("B", [("Blog & Forum Posts (Format 11)", "44–47"), ("Bullet Points & Parallel Lists", "20, 55, 80")]),
-        ("C", [("Colons & Semicolons (W20)", "3, 76, 84"), ("Comma Splices (Eliminating)", "3, 76"), ("Critical Reviews (Format 7)", "28–31, 61")]),
-        ("D", [("Diagnostic Proofreading Drills (D1–D8)", "76–83"), ("Discursive Essays (Format 9)", "36–39")]),
-        ("E", [("Emails: Formal Workplace (Format 2)", "8–11, 65"), ("Executive Register Toolkit", f"{ref_actual_start+5}–{ref_actual_start+6}"), ("Ergonomics Leaflet (Mock 1 T2)", "55")]),
-        ("F", [("Feedback & Online Forms (Format 8)", "32–35, 82"), ("Formal Letters (Format 1)", "4–7, 53")]),
-        ("G", [("Guided Planning Templates (TAP)", "4–51")]),
-        ("I", [("Investigation & Management Reports (Format 4)", "16–19, 59")]),
-        ("M", [("Memorandums & Directives (Format 12)", "48–51, 73"), ("Minutes of Meetings (Format 6)", "24–27"), ("Mock Examinations 1–4", "52–75")]),
-        ("N", [("Newsletters & Community Reports (Format 10)", "40–43, 83")]),
-        ("P", [("Planning & TAP Framework (W24)", "3"), ("Proofreading Solutions", f"{ref_actual_start+1}")]),
-        ("S", [("Specialist Vocabulary Banks", "4–50")])
+        ("A", [("Advice & Guidance Leaflets (Format 6)", f"{format_task_pages[6]}–{format_task_pages[6]+3}"), ("Articles & Columns (Format 1)", f"{format_task_pages[1]}–{format_task_pages[1]+3}, {mock_start_pages[3]+3}, {mock_start_pages[4]+1}"), ("Audience & Register (W24)", "3")]),
+        ("B", [("Blog & Forum Posts (Format 9)", f"{format_task_pages[9]}–{format_task_pages[9]+3}"), ("Bullet Points & Parallel Syntax", f"{drill_start_pages[5]}, {ref_actual_start+5}")]),
+        ("C", [("Colons & Semicolons (W27)", f"3, {drill_start_pages[1]}, {ref_actual_start+5}"), ("Comma Splices (Eliminating)", f"3, {drill_start_pages[1]}"), ("Critical Reviews (Format 7)", f"{format_task_pages[7]}–{format_task_pages[7]+3}, {mock_start_pages[2]+3}")]),
+        ("D", [("Diagnostic Proofreading Drills (D1–D8)", d_all_rng), ("Diary & Reflective Logs (Format 11)", f"{format_task_pages[11]}–{format_task_pages[11]+3}")]),
+        ("E", [("Emails: Formal Workplace (Format 2)", f"{format_task_pages[2]}–{format_task_pages[2]+3}, {mock_start_pages[3]+1}"), ("Executive Register Toolkit", f"{ref_actual_start+5}–{ref_actual_start+6}"), ("Eye-witness Accounts (Format 5)", f"{format_task_pages[5]}–{format_task_pages[5]+3}")]),
+        ("F", [("Feedback Forms (Format 8)", f"{format_task_pages[8]}–{format_task_pages[8]+3}, {drill_start_pages[7]}"), ("Formal & Informal Letters (Format 3)", f"{format_task_pages[3]}–{format_task_pages[3]+3}, {mock_start_pages[1]+1}")]),
+        ("I", [("Investigation & Management Reports (Format 4)", f"{format_task_pages[4]}–{format_task_pages[4]+3}, {mock_start_pages[2]+1}, {mock_start_pages[4]+3}")]),
+        ("M", [("Mock Examinations 1–4", m_all_rng)]),
+        ("N", [("Newsletters & Community Bulletins (Format 10)", f"{format_task_pages[10]}–{format_task_pages[10]+3}, {drill_start_pages[8]}")]),
+        ("P", [("Planning & TAP Framework (W22)", f"3, 4–{format_task_pages[11]+3}"), ("Proofreading Solutions", f"{ref_actual_start+1}")]),
+        ("S", [("Specialist Vocabulary Banks (W28)", f"4–{mock_start_pages[1]-2}")])
     ]
     idx_part1 = ""
     for letter, entries in comp_index_l2[:6]:
@@ -1767,7 +1806,7 @@ def build_english_l2_companion():
     for letter, entries in comp_index_l2[6:]:
         items = "".join(f"<div class='ix'><span>{escape_html(t)}</span><span>{escape_html(p)}</span></div>" for t, p in entries)
         idx_part2 += f"<div class='ix-letter'>{letter}</div>{items}"
-    ref_blocks.append(K.ref_block("Companion Subject &amp; Format Index (G–S)", idx_part2))
+    ref_blocks.append(K.ref_block("Companion Subject &amp; Format Index (I–S)", idx_part2))
 
     cover_theme = K.theme_from_cover(front_cov)
     ref_page_list = K.ref_pages("Companion Reference: Solutions, Models, Glossary &amp; Index", ref_blocks,
@@ -1781,14 +1820,19 @@ def build_english_l2_companion():
     p_audit_body = (
         K.page_title("Candidate Writing Self-Assessment &amp; Grading Matrix", kicker="Final Independent Evaluation &bull; Band 4 Verification", badge="AUDIT")
         + K.box_html(
-            "<p>Grade your completed companion practice tasks and four mock papers against the official Pearson Edexcel Level 2 standards:</p>"
-            + K.bullets([
-                "<b>Band 4 Composition (Task 1: 10–12m / Task 2: 7–9m):</b> Communicates complex ideas effectively; completely fit for purpose and audience; sophisticated register; logical paragraphing with cohesive transitions.",
-                "<b>Band 3 SPaG (Task 1: 7–9m / Task 2: 5–6m):</b> Wide range of punctuation (colons, semicolons, apostrophes, dashes) used accurately; zero comma splices; accurate spelling of specialist vocabulary; varied complex syntax."
-            ]),
-            title="Pearson Edexcel Level 2 Top-Band Standards"
+            "<p style='margin:0 0 1.5mm 0;'>Score your <b>4 Mock Exams</b> and <b>22 Unseen Tasks</b> against the official Pearson Edexcel Level 2 bands:</p>"
+            + "<table class='t compact' style='font-size:8.8pt;'>"
+            "<thead><tr><th style='width:24%;'>Assessment Criterion</th><th style='width:48%;'>Top-Band Target Standard (Pearson L2)</th><th style='width:14%;'>Max Marks</th><th style='width:14%;'>Self-Score</th></tr></thead>"
+            "<tbody>"
+            "<tr><td><b>Task 1 Composition (Band 4)</b></td><td>All 3+ bullets developed; right tone/audience; logical paragraphs; full format features; 250–300 words.</td><td><b>12</b></td><td>&square;&nbsp;___ / 12</td></tr>"
+            "<tr><td><b>Task 1 SPaG (Band 3)</b></td><td>Zero comma splices; accurate semicolons/colons; varied complex sentences; correct specialist spelling.</td><td><b>9</b></td><td>&square;&nbsp;___ / 9</td></tr>"
+            "<tr><td><b>Task 2 Composition (Band 3)</b></td><td>Clear register, cohesive links, appropriate structure/headings, 200–250 words covering every bullet.</td><td><b>9</b></td><td>&square;&nbsp;___ / 9</td></tr>"
+            "<tr><td><b>Task 2 SPaG (Band 3)</b></td><td>Consistent tense &amp; subject-verb agreement; accurate apostrophes, commas, and homophones.</td><td><b>6</b></td><td>&square;&nbsp;___ / 6</td></tr>"
+            "<tr style='background:#eff6ff;'><td><b>Total Mock Paper Score</b></td><td>Benchmark Pass Guide: <b>22–24 / 36 marks</b> &bull; Band 4 Target: <b>30+ / 36</b>.</td><td><b>36</b></td><td><b>___ / 36</b></td></tr>"
+            "</tbody></table>",
+            title="Pearson Edexcel Level 2 Band Scoring Matrix"
         )
-        + K.fill_notes("Personal Skill Progression &amp; Weakness Remediation Log", min_mm=45)
+        + K.fill_notes("Personal Skill Progression &amp; Focus Targets Before Exam Day", min_mm=28)
     )
     pages.append(K.page(p_audit_body, header=(BOOK, "My Confidence Check"), footer=BOOK, page_no=p_curr))
     p_curr += 1
@@ -1818,7 +1862,7 @@ def build_english_l2_companion():
         ("Part 1", "Syllabus &amp; Timed Practice Strategy", [
             ("GUIDE", "Pearson Level 2 Syllabus (W20–W28) &amp; 4-Step Method", "3"),
         ]),
-        ("Part 2", "24 Unseen Format Practice Tasks (48 Pages)", [
+        ("Part 2", "22 Unseen Format Practice Tasks (44 Pages)", [
             (f"F{f['idx']}", f"Format {f['idx']}: {escape_html(f['title'])} (Tasks 1 &amp; 2)", f"{format_task_pages[f['idx']]}&ndash;{format_task_pages[f['idx']]+3}")
             for f in FORMATS_L2
         ]),
@@ -1835,7 +1879,7 @@ def build_english_l2_companion():
             for d_i in range(8)
         ]),
         ("Part 5", "Reference Solutions, Register Toolkit &amp; Index", [
-            ("SOL", "24 Task Guides, 8 Drill Keys &amp; 8 Mock Models", f"{ref_actual_start}&ndash;{ref_actual_start+4}"),
+            ("SOL", "22 Task Guides, 8 Drill Keys &amp; 8 Mock Models", f"{ref_actual_start}&ndash;{ref_actual_start+4}"),
             ("TOOL", "Executive Register &amp; Band 4 Self-Audit Toolkit", f"{ref_actual_start+5}&ndash;{ref_actual_start+6}"),
             ("IDX", "Companion Subject &amp; Format Index", f"{ref_actual_start+6}&ndash;{audit_matrix_page-1}"),
             ("AUD", "My Confidence Check &amp; Portfolio Sign-Off", f"{audit_matrix_page}&ndash;{p_curr-1}"),
@@ -1844,7 +1888,7 @@ def build_english_l2_companion():
     pages[1] = K.standard_toc_page(
         book_title="Functional Skills English &bull; Writing Level 2 Companion Workbook",
         level_kicker="Master Functional Skills &bull; Reformed English Writing",
-        subtitle="24 Unseen Format Tasks, 4 Full 60-Minute Mock Exams &amp; Proofreading Drills",
+        subtitle="22 Unseen Format Tasks, 4 Full 60-Minute Mock Exams &amp; Proofreading Drills",
         sections=toc_left_secs,
         footer_book=BOOK,
         page_no=2,
@@ -1957,8 +2001,8 @@ def build_english_l1_core():
             "<div style='font-size:9.8pt; /* hf-ok */ line-height:1.35;'>"
             "<p style='margin:0 0 1mm 0;'><b>Examination Structure:</b> The Pearson Edexcel Functional Skills English Level 1 Writing examination is a <b>60-minute</b> externally assessed paper (no dictionary or spellchecker allowed) comprising two compulsory writing tasks:</p>"
             "<ul style='margin:0 0 1mm 4mm;padding:0;'>"
-            "<li><b>Task 1 (Extended Functional Writing &bull; 21 Marks &bull; 35 Minutes):</b> Everyday, community, or workplace scenario requiring <b>150&ndash;250 words</b>. Assessed across Composition &amp; Effect (12 marks) and SPaG (9 marks).</li>"
-            "<li><b>Task 2 (Shorter Functional Writing &bull; 15 Marks &bull; 25 Minutes):</b> Targeted response of <b>100&ndash;180 words</b> to a realistic prompt. Assessed across Composition &amp; Effect (9 marks) and SPaG (6 marks).</li>"
+            "<li><b>Task 1 (Extended Functional Writing &bull; 21 Marks &bull; 35 Minutes):</b> Everyday, community, or workplace scenario requiring <b>200&ndash;250 words</b>. Assessed across Composition &amp; Effect (12 marks) and SPaG (9 marks).</li>"
+            "<li><b>Task 2 (Shorter Functional Writing &bull; 15 Marks &bull; 25 Minutes):</b> Targeted response of <b>150&ndash;200 words</b> to a realistic prompt. Assessed across Composition &amp; Effect (9 marks) and SPaG (6 marks).</li>"
             "</ul>"
             "<p style='margin:0;'><b>Total Marks: 36 Marks &bull; SPaG Weighting: 41.7% (15/36 marks).</b> Typical pass threshold: <b>21&ndash;23 marks (approx. 58&ndash;64%)</b>.</p>"
             "</div>",
@@ -2010,7 +2054,7 @@ def build_english_l1_core():
             "<div style='background:#f8fafc;border:1px solid var(--soft);border-left:3.5px solid var(--primary);padding:1.6mm 2.2mm;border-radius:4px;'>"
             "<b style='color:var(--primary);font-size:9.3pt; /* hf-ok */'>3. Making Your Writing Engaging &amp; Persuasive</b><br>"
             "&bull; <b>Direct Address:</b> Speak directly to the reader using <i>you, your, we,</i> and <i>our community</i> in leaflets, articles, and talks.<br>"
-            "&bull; <b>Rhetorical Questions:</b> Ask a question to hook the reader (<i>Have you noticed how busy our park has become?</i>).<br>"
+            "&bull; <b>Engaging Questions:</b> Ask a clear opening question to interest the reader (<i>Have you noticed how busy our park has become?</i>).<br>"
             "&bull; <b>Facts &amp; Examples:</b> Give realistic details (times, prices, dates, and practical examples) to develop each bullet point.<br>"
             "&bull; <b>Rule of Three:</b> Group three adjectives together (<i>cleaner, safer, and more welcoming</i>)."
             "</div>"
@@ -2312,7 +2356,7 @@ def build_english_l1_core():
                 "<thead><tr><th>Punctuation / Capital Rule</th><th>When to Use It at Level 1</th><th>Model Exam Example</th></tr></thead>"
                 "<tbody>"
                 "<tr><td><b>Full Stop ( . )</b></td><td>Marks the end of every complete statement sentence</td><td><i>The community centre opens at 9:00 am.</i></td></tr>"
-                "<tr><td><b>Question Mark ( ? )</b></td><td>Marks the end of any direct or rhetorical question</td><td><i>How can we make our local park safer?</i></td></tr>"
+                "<tr><td><b>Question Mark ( ? )</b></td><td>Marks the end of any direct question</td><td><i>How can we make our local park safer?</i></td></tr>"
                 "<tr><td><b>Exclamation Mark ( ! )</b></td><td>Shows strong welcome, encouragement, or an urgent warning</td><td><i>Come along and join the fun this Saturday!</i></td></tr>"
                 "<tr><td><b>Capital Letters ( A–Z )</b></td><td>First word of a sentence, pronoun <b>I</b>, names, places, days, months</td><td><i>On <b>Friday</b>, <b>Mr Patel</b> visited <b>Oakfield College</b>.</i></td></tr>"
                 "</tbody></table>"
@@ -2501,7 +2545,10 @@ def build_english_l1_core():
         p_curr += 1
 
         # Unit Page 2: Applied Sentence Calibration Drill
-        inputs_html = "<br><br>".join(f"<b>{escape_html(inp)}</b>" for inp in sp_inputs)
+        inputs_html = "<br><br>".join(
+            f"<b>{escape_html(inp).replace(chr(10), '<br>')}</b>"
+            for inp in sp_inputs
+        )
         sp_img_html = ""
         if 1 <= sp_idx <= len(W1_CORE_SPAG_PHOTOS):
             sp_rel = W1_CORE_SPAG_PHOTOS[sp_idx - 1]
@@ -2560,7 +2607,7 @@ def build_english_l1_core():
             "<p><b>Instructions to Candidates:</b></p>"
             "<ul>"
             "<li>Total time: <b>60 minutes</b>. Total marks: <b>36 marks</b>.</li>"
-            "<li>Complete <b>BOTH</b> tasks: Task 1 (21 marks, 150–250 words, 35 minutes) and Task 2 (15 marks, 100–180 words, 25 minutes).</li>"
+            "<li>Complete <b>BOTH</b> tasks: Task 1 (21 marks, 200–250 words, 35 minutes) and Task 2 (15 marks, 150–200 words, 25 minutes).</li>"
             "<li>You must <b>not</b> use a dictionary or spellchecker.</li>"
             "<li>Write in complete sentences with capital letters and full stops, and organise your ideas into clear paragraphs.</li>"
             "<li>Check your work carefully: 41.7% of marks are awarded for Spelling, Punctuation and Grammar.</li>"
@@ -2577,11 +2624,11 @@ def build_english_l1_core():
     p_curr += 1
 
     p66_body = (
-        K.page_title(f"Mock 1 &bull; {t1_l1_1['title']}", kicker="Task 1 (Extended Writing) &bull; 21 Marks &bull; 150–250 Words", badge="T1")
+        K.page_title(f"Mock 1 &bull; {t1_l1_1['title']}", kicker="Task 1 (Extended Writing) &bull; 21 Marks &bull; 200–250 Words", badge="T1")
         + K.box_html(
             f"<p style='font-size:12.5pt;line-height:1.5;'><b>Scenario:</b> {escape_html(t1_l1_1['scenario'])}</p>"
             + K.bullets([escape_html(b) for b in t1_l1_1["bullets"]])
-            + f"<p style='font-size:11pt;color:#64748b;margin-top:2mm;'><b>Recommended Time:</b> 35 Minutes &emsp; <b>Target Length:</b> 150&ndash;250 words</p>",
+            + f"<p style='font-size:11pt;color:#64748b;margin-top:2mm;'><b>Recommended Time:</b> 35 Minutes &emsp; <b>Target Length:</b> 200&ndash;250 words</p>",
             title="Task 1 Brief &bull; 21 Marks"
         )
         + K.fill_notes("Task 1 Planning Frame (Addresses &bull; Salutation &bull; Paragraph 1 &bull; Paragraph 2 &bull; Sign-Off)", min_mm=40)
@@ -2591,17 +2638,17 @@ def build_english_l1_core():
 
     p67_body = (
         K.page_title("Mock 1 &bull; Task 1 Candidate Response", kicker="Official Lined Response Booklet &bull; 21 Marks")
-        + K.fill_lines("Write your Task 1 response below (150–250 words):", min_mm=210, gap_mm=9.5)
+        + K.fill_lines("Write your Task 1 response below (200–250 words):", min_mm=210, gap_mm=9.5)
     )
     pages.append(K.page(p67_body, header=(BOOK, "Mock 1 &bull; Task 1 Response"), footer=BOOK, page_no=p_curr))
     p_curr += 1
 
     p68_body = (
-        K.page_title(f"Mock 1 &bull; {t1_l1_2['title']}", kicker="Task 2 (Shorter Writing) &bull; 15 Marks &bull; 100–180 Words", badge="T2")
+        K.page_title(f"Mock 1 &bull; {t1_l1_2['title']}", kicker="Task 2 (Shorter Writing) &bull; 15 Marks &bull; 150–200 Words", badge="T2")
         + K.box_html(
             f"<p style='font-size:12.5pt;line-height:1.5;'><b>Scenario:</b> {escape_html(t1_l1_2['scenario'])}</p>"
             + K.bullets([escape_html(b) for b in t1_l1_2["bullets"]])
-            + f"<p style='font-size:11pt;color:#64748b;margin-top:2mm;'><b>Recommended Time:</b> 25 Minutes &emsp; <b>Target Length:</b> 100&ndash;180 words</p>",
+            + f"<p style='font-size:11pt;color:#64748b;margin-top:2mm;'><b>Recommended Time:</b> 25 Minutes &emsp; <b>Target Length:</b> 150&ndash;200 words</p>",
             title="Task 2 Brief &bull; 15 Marks"
         )
         + K.fill_notes("Task 2 Planning Frame (Headline &bull; Byline &bull; Subheadings &bull; Key Points)", min_mm=40)
@@ -2611,7 +2658,7 @@ def build_english_l1_core():
 
     p69_body = (
         K.page_title("Mock 1 &bull; Task 2 Candidate Response", kicker="Official Lined Response Booklet &bull; 15 Marks")
-        + K.fill_lines("Write your Task 2 response below (100–180 words):", min_mm=210, gap_mm=9.5)
+        + K.fill_lines("Write your Task 2 response below (150–200 words):", min_mm=210, gap_mm=9.5)
     )
     pages.append(K.page(p69_body, header=(BOOK, "Mock 1 &bull; Task 2 Response"), footer=BOOK, page_no=p_curr))
     p_curr += 1
@@ -2621,7 +2668,7 @@ def build_english_l1_core():
         + K.box_html(
             f"<p>Check your Mock 1 answers against the official Level 1 checklist before reading the benchmark solutions on p. {ref_section_start_page + 1}:</p>"
             + K.bullets([
-                "<b>Word Count Check:</b> Did you write 150–250 words for Task 1 and 100–180 words for Task 2?",
+                "<b>Word Count Check:</b> Did you write 200–250 words for Task 1 and 150–200 words for Task 2?",
                 "<b>Format Check:</b> Did Task 1 include both postal addresses, the date, 'Dear Mr Green,' and 'Yours sincerely,'? Did Task 2 have a headline and subheadings?",
                 "<b>Bullet Points:</b> Did you answer every single bullet point in clear paragraphs?",
                 "<b>SPaG Check:</b> Does every sentence start with a capital letter and end with a full stop or question mark?"
@@ -2661,11 +2708,11 @@ def build_english_l1_core():
     p_curr += 1
 
     p72_body = (
-        K.page_title(f"Mock 2 &bull; {t2_l1_1['title']}", kicker="Task 1 (Extended Writing) &bull; 21 Marks &bull; 150–250 Words", badge="T1")
+        K.page_title(f"Mock 2 &bull; {t2_l1_1['title']}", kicker="Task 1 (Extended Writing) &bull; 21 Marks &bull; 200–250 Words", badge="T1")
         + K.box_html(
             f"<p style='font-size:12.5pt;line-height:1.5;'><b>Scenario:</b> {escape_html(t2_l1_1['scenario'])}</p>"
             + K.bullets([escape_html(b) for b in t2_l1_1["bullets"]])
-            + f"<p style='font-size:11pt;color:#64748b;margin-top:2mm;'><b>Recommended Time:</b> 35 Minutes &emsp; <b>Target Length:</b> 150&ndash;250 words</p>",
+            + f"<p style='font-size:11pt;color:#64748b;margin-top:2mm;'><b>Recommended Time:</b> 35 Minutes &emsp; <b>Target Length:</b> 200&ndash;250 words</p>",
             title="Task 1 Brief &bull; 21 Marks"
         )
         + K.fill_notes("Task 1 Planning Frame (To/Subject &bull; Greeting &bull; Paragraphs &bull; Sign-Off)", min_mm=40)
@@ -2675,17 +2722,17 @@ def build_english_l1_core():
 
     p73_body = (
         K.page_title("Mock 2 &bull; Task 1 Candidate Response", kicker="Official Lined Response Booklet &bull; 21 Marks")
-        + K.fill_lines("Write your Task 1 response below (150–250 words):", min_mm=210, gap_mm=9.5)
+        + K.fill_lines("Write your Task 1 response below (200–250 words):", min_mm=210, gap_mm=9.5)
     )
     pages.append(K.page(p73_body, header=(BOOK, "Mock 2 &bull; Task 1 Response"), footer=BOOK, page_no=p_curr))
     p_curr += 1
 
     p74_body = (
-        K.page_title(f"Mock 2 &bull; {t2_l1_2['title']}", kicker="Task 2 (Shorter Writing) &bull; 15 Marks &bull; 100–180 Words", badge="T2")
+        K.page_title(f"Mock 2 &bull; {t2_l1_2['title']}", kicker="Task 2 (Shorter Writing) &bull; 15 Marks &bull; 150–200 Words", badge="T2")
         + K.box_html(
             f"<p style='font-size:12.5pt;line-height:1.5;'><b>Scenario:</b> {escape_html(t2_l1_2['scenario'])}</p>"
             + K.bullets([escape_html(b) for b in t2_l1_2["bullets"]])
-            + f"<p style='font-size:11pt;color:#64748b;margin-top:2mm;'><b>Recommended Time:</b> 25 Minutes &emsp; <b>Target Length:</b> 100&ndash;180 words</p>",
+            + f"<p style='font-size:11pt;color:#64748b;margin-top:2mm;'><b>Recommended Time:</b> 25 Minutes &emsp; <b>Target Length:</b> 150&ndash;200 words</p>",
             title="Task 2 Brief &bull; 15 Marks"
         )
         + K.fill_notes("Task 2 Planning Frame (Bold Heading &bull; Date/Time/Venue &bull; Activity Bullets &bull; Refreshments)", min_mm=40)
@@ -2695,7 +2742,7 @@ def build_english_l1_core():
 
     p75_body = (
         K.page_title("Mock 2 &bull; Task 2 Candidate Response", kicker="Official Lined Response Booklet &bull; 15 Marks")
-        + K.fill_lines("Write your Task 2 response below (100–180 words):", min_mm=210, gap_mm=9.5)
+        + K.fill_lines("Write your Task 2 response below (150–200 words):", min_mm=210, gap_mm=9.5)
     )
     pages.append(K.page(p75_body, header=(BOOK, "Mock 2 &bull; Task 2 Response"), footer=BOOK, page_no=p_curr))
     p_curr += 1
@@ -2768,14 +2815,14 @@ def build_english_l1_core():
 
     # Mock 1 & Mock 2 Benchmark Solutions (All 4 Tasks)
     m1_l1_t1_model = (
-        "14 Oakwood Close, Greendale, GD2 4PT<br>15 November 2026<br><br>"
+        "<div style='text-align:right;font-weight:700;'>14 Oakwood Close, Greendale, GD2 4PT<br>15 November 2026</div><br>"
         "Mr Robert Green, Store Manager<br>Greendale Garden Centre, High Street, Greendale, GD2 1AB<br><br>"
         "Dear Mr Green,<br><br>"
         "<b>Re: Application for Part-Time Weekend Customer &amp; Stock Assistant</b><br><br>"
-        "I am writing to apply for the position of Part-Time Weekend Customer and Stock Assistant, which I saw advertised on the Greendale Garden Centre noticeboard. I am a keen gardener with a strong knowledge of outdoor plants, composts, and garden tools.<br><br>"
-        "For the past two years, I have worked as a volunteer assistant at a busy charity shop. In this role, I served customers at the till, answered questions politely, and priced new stock in the storage room. I enjoy working as part of a friendly team and am physically fit and happy to lift heavy bags of compost safely.<br><br>"
-        "I am available to work every Saturday and Sunday from 8:00 am to 5:00 pm, as well as Thursday evenings if required. I can attend an interview on any weekday afternoon.<br><br>"
-        "Thank you for considering my application. I look forward to hearing from you.<br><br>"
+        "I am writing to apply for the position of Part-Time Weekend Customer and Stock Assistant, which I saw advertised on the Greendale Garden Centre noticeboard. I am a keen amateur gardener with good everyday knowledge of outdoor bedding plants, organic composts, and basic garden tools, and I would love to work in a busy local centre.<br><br>"
+        "For the past two years, I have worked as a weekend volunteer assistant at a busy community charity shop on Market Road. In this role, I served customers politely at the till, wrapped fragile ornaments safely, answered questions about product prices, and organised new stock neatly in the back storage room. I genuinely enjoy working as part of a supportive team, and I am physically fit and confident lifting heavy bags of compost safely.<br><br>"
+        "I am available to work every Saturday and Sunday from 8:00 am to 5:00 pm, as well as Thursday evenings during spring deliveries if helpful. I can attend an interview on any weekday afternoon.<br><br>"
+        "Thank you for considering my application. I look forward to hearing from you soon.<br><br>"
         "Yours sincerely,<br>Alex Smith"
     )
     ref_blocks.append(K.ref_block("Level 1 Mock 1 &bull; Task 1 Benchmark Solution (21 Marks)",
@@ -2783,11 +2830,11 @@ def build_english_l1_core():
 
     m1_l1_t2_model = (
         "<b>Why We Should All Love Our Local High Street!</b><br>By Alex Smith | Local Resident<br><br>"
-        "Independent shops and family-run cafés are the heart of our town. If we want our high street to stay lively and welcoming, we must support our local businesses before they disappear.<br><br>"
+        "Independent shops, traditional bakers, and family-run cafés sit right at the heart of our town. If we want our high street to stay lively, friendly, and inviting for generations to come, we must support our local businesses before more familiar shops close down.<br><br>"
         "<b>Why Shopping Locally Is Great</b><br>"
-        "Personally, I love visiting our local bakery and greengrocer on Saturday mornings. The fresh bread and local vegetables taste much better than supermarket food, and the shopkeepers always greet customers with a warm smile and helpful advice.<br><br>"
-        "<b>How We Can Help</b><br>"
-        "Firstly, residents can help by buying their weekly fruit, gifts, and coffee from local independent traders. Secondly, the town council should offer one hour of free car parking on Saturdays to attract more shoppers into town. Let's support our local high street together!"
+        "Personally, I love visiting our local bakery and greengrocer every Saturday morning. The warm crusty loaves and seasonal local vegetables taste far fresher than pre-packed supermarket food, and the shopkeepers always greet customers with a warm smile, friendly chat, and honest advice.<br><br>"
+        "<b>How We Can All Help</b><br>"
+        "Firstly, residents can help by buying weekly fruit, birthday gifts, and takeaway coffee from independent traders rather than online giants. Secondly, the local council should provide one hour of free morning parking on Saturdays to encourage more shoppers into town. Pop into your high street this weekend and keep our town thriving!"
     )
     ref_blocks.append(K.ref_block("Level 1 Mock 1 &bull; Task 2 Benchmark Solution (15 Marks)",
                                   K.ref_qa("T2", m1_l1_t2_model, marks="15/15", working="Full marks: Catchy headline, writer's byline, two clear subheadings, engaging tone, and practical recommendations.")))
@@ -2796,10 +2843,10 @@ def build_english_l1_core():
         "<b>To:</b> susan.clark@megastore.co.uk<br>"
         "<b>Subject:</b> Proposal for Short Till and Returns Refresher Training<br><br>"
         "Dear Mrs Clark,<br><br>"
-        "I am writing to suggest a short training refresher session for our new customer service assistants who joined the store this month.<br><br>"
-        "Over the past week, several new colleagues have told me that they find the computer till screen and the customer refund process confusing. Because they have to wait for a supervisor to authorise returns, long queues are building up at the main checkouts during busy lunchtime periods.<br><br>"
-        "Running a practical 30-minute training workshop would boost staff confidence, reduce till mistakes, and help us serve customers much faster. I suggest holding the session on Tuesday morning between 8:30 am and 9:00 am before the store opens, so it does not disrupt trading.<br><br>"
-        "I would be happy to help demonstrate the returns system. Please let me know if you think this is a good idea.<br><br>"
+        "I am writing to suggest holding a short, practical training refresher session for the new customer service assistants who joined our store this month.<br><br>"
+        "Over the past ten days, several new colleagues have told me that they find the updated computer till screen and the customer refund process confusing—especially when exchanging faulty items or checking paper gift receipts. Because newer assistants often have to wait several minutes for a supervisor to walk over and authorise simple returns, long queues are building up at the main checkouts during busy lunchtime periods, which makes customers frustrated.<br><br>"
+        "Running a friendly 30-minute training workshop would quickly boost new staff confidence, cut checkout mistakes, and help our whole team serve customers much faster. I suggest holding the session next Tuesday morning between 8:30 am and 9:00 am before the main doors open, so it causes zero disruption to shopping hours.<br><br>"
+        "I would be happy to prepare simple step-by-step till cards and help demonstrate the returns menu on the day. Please let me know what you think.<br><br>"
         "Kind regards,<br>Sam Taylor (Customer Service Assistant)"
     )
     ref_blocks.append(K.ref_block("Level 1 Mock 2 &bull; Task 1 Benchmark Solution (21 Marks)",
@@ -2808,14 +2855,14 @@ def build_english_l1_core():
     m2_l1_t2_model = (
         "<b>OAKWOOD COMMUNITY CENTRE: FREE FAMILY OPEN DAY!</b><br>"
         "<b>When:</b> Saturday 24th October | 10:00 am – 3:00 pm<br>"
-        "<b>Where:</b> Oakwood Community Centre, Station Road (Free Admission!)<br><br>"
-        "Come along and discover the exciting new clubs and classes running in your neighbourhood this autumn!<br><br>"
+        "<b>Where:</b> Oakwood Community Centre, Station Road (Free Entry!)<br><br>"
+        "Come along this Saturday with your friends and family to discover all the friendly new clubs, sports groups, and adult learning classes starting in your neighbourhood this autumn!<br><br>"
         "<b>Free Taster Sessions &amp; Activities on the Day:</b><br>"
-        "&bull; <b>Try a New Sport:</b> Join our free 30-minute beginner badminton, table tennis, and yoga sessions in the main hall.<br>"
-        "&bull; <b>Digital Skills Drop-In:</b> Visit our computer suite for friendly advice on using laptops, emails, and online banking.<br>"
-        "&bull; <b>Arts, Crafts &amp; Youth Club:</b> Fun painting workshops for children and teenagers all afternoon.<br><br>"
-        "<b>Visitor Information:</b><br>"
-        "Enjoy free tea, coffee, juice, and homemade biscuits in our café area! Free car parking and secure bike racks are available right outside the main entrance. Everyone is welcome!"
+        "&bull; <b>Try a New Sport:</b> Join our fun 30-minute beginner badminton, table tennis, and gentle yoga taster sessions inside the newly painted main sports hall.<br>"
+        "&bull; <b>Digital Skills Drop-In:</b> Visit our quiet computer room for patient, friendly help using laptops, emails, smartphones, and online council services.<br>"
+        "&bull; <b>Arts, Crafts &amp; Youth Club:</b> Enjoy free face painting, autumn badge making, and board games for children and teenagers all afternoon.<br><br>"
+        "<b>Refreshments &amp; Visitor Information:</b><br>"
+        "Help yourself to free hot tea, coffee, orange squash, and homemade traybakes in our ground-floor café! Free car parking and covered bike racks are available directly outside the main front entrance. Everyone is welcome!"
     )
     ref_blocks.append(K.ref_block("Level 1 Mock 2 &bull; Task 2 Benchmark Solution (15 Marks)",
                                   K.ref_qa("T2", m2_l1_t2_model, marks="15/15", working="Full marks: Eye-catching flyer heading, clear date/time/venue block, bulleted taster sessions, and complete refreshment/parking information.")))
@@ -2832,15 +2879,31 @@ def build_english_l1_core():
         g_html = "".join(f"<dl><dt>{escape_html(t)}</dt><dd>{escape_html(d)}</dd></dl>" for t, d in g_items)
         ref_blocks.append(K.ref_block(g_title, g_html))
 
-    # Index — split into 2 balanced column blocks (A–I and M–T)
+    # Dynamic Alphabetical Index (computed from tracked page numbers — zero Format 12 ghosts)
+    dyn_index_l1 = [
+        ("A", [("Advice & information leaflet format", f"{format_start_pages[6]}–{format_start_pages[6]+4}"), ("Apostrophes (possession & omission)", f"{spag_start_pages[4]}–{spag_start_pages[4]+1}"), ("Article writing format & headline", f"{format_start_pages[1]}–{format_start_pages[1]+4}"), ("Assessment criteria & marking grids", f"{rubric_start_page}–{rubric_start_page+3}")]),
+        ("B", [("Band marking descriptors", f"{rubric_start_page}–{rubric_start_page+3}"), ("Bullet points & subheadings", f"{format_start_pages[4]}, {format_start_pages[6]}, {format_start_pages[10]}"), ("Byline conventions", f"{format_start_pages[1]}, {format_start_pages[10]}")]),
+        ("C", [("Capital letters & full stops", f"{spag_start_pages[1]}–{spag_start_pages[1]+1}"), ("Commas in lists & starter clauses", f"{spag_start_pages[2]}–{spag_start_pages[2]+1}"), ("Complex sentences & joining words", f"{spag_start_pages[5]}–{spag_start_pages[5]+1}")]),
+        ("D", [("Diary & reflective learning log format", f"{format_start_pages[11]}–{format_start_pages[11]+4}")]),
+        ("E", [("Email (workplace, formal & informal) format", f"{format_start_pages[2]}–{format_start_pages[2]+4}"), ("Exam timing & mark distribution (21m/15m)", f"3, {mock1_start_page}, {mock2_start_page}"), ("Eye-witness account format", f"{format_start_pages[5]}–{format_start_pages[5]+4}")]),
+        ("F", [("Feedback form (online) format", f"{format_start_pages[8]}–{format_start_pages[8]+4}"), ("Formal & informal letter format", f"{format_start_pages[3]}–{format_start_pages[3]+4}"), ("Formal vs informal language", f"{spag_start_pages[7]}–{spag_start_pages[7]+1}"), ("Forum & blog post format", f"{format_start_pages[9]}–{format_start_pages[9]+4}")]),
+        ("G", [("Glossary of Level 1 writing terminology", f"{ref_actual_start+3}–{ref_actual_start+4}")]),
+        ("H", [("Homophones & common spelling traps", f"4, {spag_start_pages[6]}–{spag_start_pages[6]+1}")]),
+        ("M", [("Mock Examination Paper 1", f"{mock1_start_page}–{mock1_start_page+5}"), ("Mock Examination Paper 2", f"{mock2_start_page}–{mock2_start_page+5}"), ("Model answers (Full-marks benchmarks)", f"7–{spag_start_pages[1]-1}, {ref_actual_start}–{ref_actual_start+3}")]),
+        ("N", [("Newsletter writing format", f"{format_start_pages[10]}–{format_start_pages[10]+4}")]),
+        ("P", [("Paragraph structure & TiPToP rule", f"4, {spag_start_pages[5]}–{spag_start_pages[5]+1}"), ("Plurals & prefixes (-ies, -ves, un-, dis-)", f"{spag_start_pages[6]}–{spag_start_pages[6]+1}"), ("Proofreading 5-minute routine", f"4, {spag_start_pages[8]}–{spag_start_pages[8]+1}")]),
+        ("R", [("Report writing (workplace & college)", f"{format_start_pages[4]}–{format_start_pages[4]+4}"), ("Review format (café, service & venue)", f"{format_start_pages[7]}–{format_start_pages[7]+4}")]),
+        ("S", [("Specialist vocabulary banks (12 per unit)", f"5–{spag_start_pages[1]-1}"), ("Subject-verb agreement & verb tenses", f"{spag_start_pages[3]}–{spag_start_pages[3]+1}")]),
+        ("T", [("TAP planning method (Text, Audience, Purpose)", f"4, 6, {format_start_pages[2]+1}, {format_start_pages[3]+1}")])
+    ]
     idx_part1 = ""
-    for letter, entries in INDEX_L1[:9]:
+    for letter, entries in dyn_index_l1[:8]:
         items = "".join(f"<div class='ix'><span>{escape_html(t)}</span><span>{escape_html(p)}</span></div>" for t, p in entries)
         idx_part1 += f"<div class='ix-letter'>{letter}</div>{items}"
-    ref_blocks.append(K.ref_block("Subject, Format &amp; Alphabetical Index (A–I)", idx_part1))
+    ref_blocks.append(K.ref_block("Subject, Format &amp; Alphabetical Index (A–H)", idx_part1))
 
     idx_part2 = ""
-    for letter, entries in INDEX_L1[9:]:
+    for letter, entries in dyn_index_l1[8:]:
         items = "".join(f"<div class='ix'><span>{escape_html(t)}</span><span>{escape_html(p)}</span></div>" for t, p in entries)
         idx_part2 += f"<div class='ix-letter'>{letter}</div>{items}"
     ref_blocks.append(K.ref_block("Alphabetical Index (M–T)", idx_part2))
@@ -2878,7 +2941,7 @@ def build_english_l1_core():
             ("SPEC", "Pearson Edexcel Level 1 Syllabus (W19–W25)", "3"),
             ("STRAT", "TAP, Planning, Paragraphs, Connectives &amp; Checking", "4"),
         ]),
-        ("Part 2", "All 12 Level 1 Writing Formats (60 Pages)", [
+        ("Part 2", "All 11 Level 1 Writing Formats (55 Pages)", [
             (f"F{f['idx']}", f"Format {f['idx']}: {escape_html(f['title'])}", f"{format_start_pages[f['idx']]}&ndash;{format_start_pages[f['idx']]+4}")
             for f in FORMATS_L1
         ]),
@@ -2903,7 +2966,7 @@ def build_english_l1_core():
     pages[1] = K.standard_toc_page(
         book_title="Functional Skills English &bull; Writing Level 1 Core Guide",
         level_kicker="Master Functional Skills &bull; Reformed English Writing",
-        subtitle="Complete Curriculum &amp; 12-Format Mastery Manual (W19–W25)",
+        subtitle="Complete Curriculum &amp; 11-Format Mastery Manual (W19–W25)",
         sections=toc_left_secs,
         footer_book=BOOK,
         page_no=2,
@@ -2977,12 +3040,12 @@ def build_english_l1_companion():
         + K.page_title("Level 1 Companion Workbook &bull; Syllabus &amp; Practice Guide",
                        kicker="Pearson Edexcel Functional Skills English (W19–W25) &bull; Independent Exam Practice", badge="GUIDE")
         + K.box_html(
-            "<p style='font-size:9.6pt; /* hf-ok */ margin:0 0 1.2mm 0;line-height:1.34;'>This Companion Workbook contains <b>24 brand-new, unseen examination tasks</b> (two unique tasks for every one of the 12 official Level 1 functional writing formats), followed by <b>4 complete 60-minute mock papers</b> (8 exam tasks) and <b>8 everyday proofreading drills</b>. Every task in this workbook is 100% unique to this publication.</p>"
+            "<p style='font-size:9.6pt; /* hf-ok */ margin:0 0 1.2mm 0;line-height:1.34;'>This Companion Workbook contains <b>22 brand-new, unseen examination tasks</b> (two unique tasks for every one of the 11 official Level 1 functional writing formats), followed by <b>4 complete 60-minute mock papers</b> (8 exam tasks) and <b>8 everyday proofreading drills</b>. Every task in this workbook is 100% unique to this publication.</p>"
             "<table class='t compact'>"
             "<thead><tr><th>Assessment Component</th><th>Task 1: Longer Writing</th><th>Task 2: Shorter Writing</th><th>Total Exam</th></tr></thead>"
             "<tbody>"
             "<tr><td><b>Recommended Timing</b></td><td><b>35 Minutes</b> (5m plan, 25m write, 5m check)</td><td><b>25 Minutes</b> (4m plan, 17m write, 4m check)</td><td><b>60 Minutes</b></td></tr>"
-            "<tr><td><b>Target Word Count</b></td><td><b>150&ndash;250 words</b></td><td><b>100&ndash;180 words</b></td><td>250&ndash;430 words</td></tr>"
+            "<tr><td><b>Target Word Count</b></td><td><b>200&ndash;250 words</b></td><td><b>150&ndash;200 words</b></td><td>350&ndash;450 words</td></tr>"
             "<tr><td><b>Composition Marks (W22–W24)</b></td><td>12 Marks</td><td>9 Marks</td><td><b>21 Marks (58.3%)</b></td></tr>"
             "<tr><td><b>SPaG Marks (W19–W21, W25)</b></td><td>9 Marks</td><td>6 Marks</td><td><b>15 Marks (41.7%)</b></td></tr>"
             "<tr><td><b>Total Task Marks</b></td><td><b>21 Marks</b></td><td><b>15 Marks</b></td><td><b>36 Marks (100%)</b></td></tr>"
@@ -3014,6 +3077,7 @@ def build_english_l1_companion():
     pages.append(K.page(p3_body, header=(BOOK, "Syllabus &bull; Practice Guide"), footer=BOOK, page_no=3))
 
     # p4 to p51: 22 Independent Workbook Tasks across all 11 Formats x 2 pages = 44 pages
+    e3_ref_start = 80
     p_curr = 4
     format_task_pages = {}
     for t in WORKBOOK_L1_TASKS:
@@ -3144,7 +3208,7 @@ def build_english_l1_companion():
             [
                 "<b>Task 1 (Volunteer Email):</b> Included To: and Subject: lines, 'Dear Ms Shah,', explained why you want to help, described your practical skills and driving licence, and gave your free days/hours.",
                 "<b>Task 2 (Launderette Review):</b> Clear review title, star rating, positive comments on the fast machines and helpful attendant, one fair downside (broken coin machine), and final recommendation.",
-                "<b>Overall Timing:</b> Completed Task 1 (150–250 words) in 35 minutes and Task 2 (100–180 words) in 25 minutes."
+                "<b>Overall Timing:</b> Completed Task 1 (200–250 words) in 35 minutes and Task 2 (150–200 words) in 25 minutes."
             ])
     }
 
@@ -3233,32 +3297,32 @@ def build_english_l1_companion():
         pages.append(K.page(p_audit, header=(BOOK, f"Mock {pnum} &bull; Audit"), footer=BOOK, page_no=p_curr))
         p_curr += 1
 
-    # p76 to p83: 8 Targeted Everyday Proofreading Drills
+    # p72 to p79: 8 Expanded Everyday Proofreading Drills (6 errors each, ~60-80 words)
     proof_passages_l1 = [
         ("Diagnostic 1: Capital Letters &amp; Full Stops",
-         "last monday i visited the jobcentre on west street the advisor gave me three job forms to fill in i need to return them before friday afternoon",
-         "<b>L</b>ast <b>M</b>onday<b>, I</b> visited the <b>J</b>obcentre on <b>W</b>est <b>S</b>treet<b>. T</b>he advisor gave me three job forms to fill in<b>. I</b> need to return them before <b>F</b>riday afternoon<b>.</b>"),
+         "last monday i visited the new jobcentre on west street to collect three job application forms. the friendly careers advisor asked if i could bring my passport back on friday morning i wrote down the opening times carefully so i would not miss the busy afternoon slot at victoria square",
+         "<b>L</b>ast <b>M</b>onday<b>, I</b> visited the new <b>J</b>obcentre on <b>W</b>est <b>S</b>treet to collect three job application forms. <b>T</b>he friendly careers advisor asked if <b>I</b> could bring my passport back on <b>F</b>riday morning<b>. I</b> wrote down the opening times carefully so <b>I</b> would not miss the busy afternoon slot at <b>V</b>ictoria <b>S</b>quare<b>.</b>"),
         ("Diagnostic 2: Question Marks &amp; Exclamation Marks",
-         "Can you tell me what time the shift begins. Do we need to bring our own safety boots. Don't forget your security pass or you cannot enter the warehouse.",
-         "Can you tell me what time the shift begins<b>?</b> Do we need to bring our own safety boots<b>?</b> Don't forget your security pass or you cannot enter the warehouse<b>!</b>"),
+         "Can you tell me what time the early warehouse shift begins tomorrow. Do all temporary packers need to bring steel-toe safety boots from home. How long does the induction video last. Don't forget to scan your plastic security pass at the gate or you cannot enter the loading bay. What a busy week this is going to be.",
+         "Can you tell me what time the early warehouse shift begins tomorrow<b>?</b> Do all temporary packers need to bring steel-toe safety boots from home<b>?</b> How long does the induction video last<b>?</b> Don't forget to scan your plastic security pass at the gate or you cannot enter the loading bay<b>!</b> What a busy week this is going to be<b>!</b>"),
         ("Diagnostic 3: Everyday Spelling Corrections",
-         "We recieved your aplicasion yesterday. Pleas bring your passport and proff of adress to the intervun on Teusday morning.",
-         "We <b>received</b> your <b>application</b> yesterday. <b>Please</b> bring your passport and <b>proof</b> of <b>address</b> to the <b>interview</b> on <b>Tuesday</b> morning."),
+         "We recieved your online aplicasion for the receptionist post yesterday morning. Pleas remember to bring your valid passport and recent proff of adress to the main office intervun on Teusday at ten o'clock. Please let our team know immediatly if you need wheelchair access.",
+         "We <b>received</b> your online <b>application</b> for the receptionist post yesterday morning. <b>Please</b> remember to bring your valid passport and recent <b>proof</b> of <b>address</b> to the main office <b>interview</b> on <b>Tuesday</b> at ten o'clock. Please let our team know <b>immediately</b> if you need wheelchair access."),
         ("Diagnostic 4: Subject-Verb Agreement",
-         "The delivery drivers was late because the motorway were closed. The parcels is sitting in the sorting room waiting for inspection.",
-         "The delivery drivers <b>were</b> late because the motorway <b>was</b> closed. The parcels <b>are</b> sitting in the sorting room waiting for inspection."),
+         "Three evening delivery drivers was delayed today because the eastbound motorway were closed for emergency barrier repairs. Meanwhile, forty chilled supermarket parcels is sitting inside the rear sorting room waiting for temperature checks. Fortunately, the night supervisors was able to reschedule every town drop.",
+         "Three evening delivery drivers <b>were</b> delayed today because the eastbound motorway <b>was</b> closed for emergency barrier repairs. Meanwhile, forty chilled supermarket parcels <b>are</b> sitting inside the rear sorting room waiting for temperature checks. Fortunately, the night supervisors <b>were</b> able to reschedule every town drop."),
         ("Diagnostic 5: Joining Sentences with Conjunctions",
-         "I wanted to apply for the warehouse role. I did not have a forklift licence. I enrolled on a training course. Now I am fully certified.",
-         "I wanted to apply for the warehouse role<b>, but</b> I did not have a forklift licence<b>. Therefore,</b> I enrolled on a training course <b>and</b> now I am fully certified."),
+         "I really wanted to apply for the full-time forklift driver role. I did not hold a current safety licence. My cousin told me about a funded college training course. I enrolled last September. I passed my practical test first time. Now I am fully certified to operate all warehouse trucks.",
+         "I really wanted to apply for the full-time forklift driver role<b>, but</b> I did not hold a current safety licence<b>, so</b> my cousin told me about a funded college training course<b>.</b> I enrolled last September <b>and</b> passed my practical test first time<b>; therefore,</b> now I am fully certified to operate all warehouse trucks."),
         ("Diagnostic 6: Email Salutations and Tone",
-         "Hey mate, where is my payslip from last week? Send it now coz I need to pay my rent today. Bye.",
-         "<b>Dear Payroll Team,</b> Could you please send me a copy of my payslip from last week<b>?</b> I need it urgently today <b>because</b> my rent payment is due. <b>Thank you for your help. Kind regards, Alex.</b>"),
+         "Hey mate, where is my payslip from last Friday? You lot forgot to put my overtime hours on it again and I am dead annoyed. Send it over right now coz I need to pay my landlord before five o'clock. Cheers, Alex.",
+         "<b>Dear Payroll Team,</b><br>Could you please send me a copy of my payslip from last Friday<b>?</b> My recorded overtime hours appear to be missing, and I need confirmation urgently today <b>because</b> my rent payment is due before 5:00 pm. <b>Thank you for your help. Kind regards, Alex Patel.</b>"),
         ("Diagnostic 7: Organising Information into Two Paragraphs",
-         "Our sports centre is offering discounted gym memberships for healthcare workers throughout November. You can sign up online or at reception. Remember to bring your healthcare staff badge. The discount applies to both gym facilities and swimming pool sessions.",
-         "<b>Paragraph 1 (The Offer):</b> Our sports centre is offering discounted gym memberships for healthcare workers throughout November. The discount applies to both gym facilities and swimming pool sessions.<br><b>Paragraph 2 (How to Join):</b> You can sign up online or at reception. Remember to bring your healthcare staff badge."),
+         "Our local leisure centre is offering half-price winter gym passes for apprentices and adult students throughout November and December. You can collect an application form from the main reception desk or register online through the town council website. Remember to bring one photo ID card when activating your wristband. Your pass covers both the fitness studio and all daytime lane swimming sessions.",
+         "<b>Paragraph 1 (The Winter Offer):</b> Our local leisure centre is offering half-price winter gym passes for apprentices and adult students throughout November and December. Your pass covers both the fitness studio and all daytime lane swimming sessions.<br><b>Paragraph 2 (How to Join):</b> You can collect an application form from the main reception desk or register online through the town council website. Remember to bring one photo ID card when activating your wristband."),
         ("Diagnostic 8: Checking Details in Workplace Notes",
-         "Meeting on Wensday at 2:00 in Room 4. Bring your project update. Tea and biscuits will be provyded. Contact Sarah if you cant come.",
-         "There is a team meeting on <b>Wednesday</b> at <b>2:00 pm</b> in Room 4. Please bring your project update. Tea and biscuits will be <b>provided</b>. Contact Sarah if you <b>cannot (can't)</b> attend.")
+         "Quick reminder for everyone on Floor 2: the weekly team meeting is on Wensday afternoon at 2:00 in Room 4. Please bring your updated client spreadsheet and a pen. Hot tea and orange biscuits will be provyded at the break. Remember to text or email Sarah in Reception before noon if you cant come.",
+         "Quick reminder for everyone on Floor 2: the weekly team meeting is on <b>Wednesday</b> afternoon at <b>2:00 pm</b> in Room 4. Please bring your updated client spreadsheet and a pen. Hot tea and orange biscuits will be <b>provided</b> at the break. Remember to text or email Sarah in Reception before noon if you <b>cannot (can't)</b> attend.")
     ]
 
     drill_start_pages = {}
@@ -3272,13 +3336,13 @@ def build_english_l1_companion():
             K.page_title(f"Proofreading Drill {d_idx+1}", kicker=d_title, badge=f"D{d_idx+1}")
             + K.box_html(
                 f"{d_photo_html}"
-                f"<p style='font-size:12pt;margin-top:0;'><b>Extract:</b> Find and fix every error in the passage below:</p>"
-                f"<div style='background:#f8fafc;padding:3.5mm;border:1.5px solid var(--soft);border-radius:6px;font-size:11.5pt;line-height:1.55;clear:both;'>"
+                f"<p style='font-size:12pt;margin-top:0;'><b>Extract:</b> Find and fix 6 errors in the passage below:</p>"
+                f"<div style='background:#f8fafc;padding:3.5mm;border:1.5px solid var(--soft);border-radius:6px;font-size:11pt;line-height:1.5;clear:both;'>"
                 f"{d_text}"
                 f"</div>",
                 title=f"Find the Errors &bull; Drill {d_idx+1}"
             )
-            + K.fill_lines(f"Write the corrected version below (worked solution on p. {ref_section_start_page + 1}):", min_mm=115, gap_mm=9.5)
+            + K.fill_lines(f"Write the corrected version below (worked solution on p. {ref_section_start_page + 1}):", min_mm=105, gap_mm=9.5)
         )
         pages.append(K.page(d_body, header=(BOOK, f"Diagnostic {d_idx+1}"), footer=BOOK, page_no=p_curr))
         p_curr += 1
@@ -3355,21 +3419,22 @@ def build_english_l1_companion():
         "<dl><dt>Pass 3: Common Tricky Words</dt><dd>Double-check 'separate', 'necessary', 'definitely', 'recommend', 'receive', 'accommodation', and 'business'.</dd></dl>"
     ))
 
-    # 5. Companion Workbook Index (split into 2 balanced blocks with exact Companion Workbook page numbers)
+    # 5. Companion Workbook Index (dynamically computed, strictly alphabetical A-S, zero double-escapes, zero Format 12 ghosts)
+    d1_all = f"{drill_start_pages[1]}–{drill_start_pages[8]}"
+    m1_all = f"{mock_start_pages[1]}–{mock_start_pages[4]+5}"
     comp_index_l1 = [
-        ("A", [("Advice & Information Leaflets (Format 5)", "20–23, 55"), ("Articles for Magazines/Web (Format 3)", "12–15, 67"), ("Audience & Tone (W22)", "3")]),
-        ("B", [("Bullet Points & Numbered Steps", "20, 48, 55, 61")]),
-        ("C", [("Capital Letters & Full Stops (W19)", "3, 76"), ("Community Notices & Adverts (Format 11)", "44–47, 61"), ("Customer Reviews (Format 7)", "28–31, 73")]),
-        ("D", [("Diagnostic Proofreading Drills (D1–D8)", "76–83")]),
-        ("E", [("Emails: Formal & Informal (Format 2)", "8–11, 59, 71")]),
-        ("F", [("Feedback & Application Forms (Format 8)", "32–35"), ("Formal Letters (Format 1)", "4–7, 53, 65"), ("Format Checklists &amp; Upgrade Toolkit", f"{ref_actual_start+5}–{ref_actual_start+6}"), ("Forum & Blog Posts (Format 9)", "36–39")]),
+        ("A", [("Advice & Information Leaflets (Format 6)", f"{format_task_pages[6]}–{format_task_pages[6]+3}"), ("Articles for Magazines/Web (Format 1)", f"{format_task_pages[1]}–{format_task_pages[1]+3}, {mock_start_pages[3]+3}"), ("Audience & Tone (W24)", "3")]),
+        ("B", [("Bullet Points & Clear Headings", f"{format_task_pages[4]}, {format_task_pages[6]}, {mock_start_pages[2]+3}")]),
+        ("C", [("Capital Letters & Full Stops (W19)", f"3, {drill_start_pages[1]}"), ("Customer Reviews (Format 7)", f"{format_task_pages[7]}–{format_task_pages[7]+3}, {mock_start_pages[4]+3}")]),
+        ("D", [("Diagnostic Proofreading Drills (D1–D8)", d1_all), ("Diary & Learning Logs (Format 11)", f"{format_task_pages[11]}–{format_task_pages[11]+3}")]),
+        ("E", [("Emails: Formal & Informal (Format 2)", f"{format_task_pages[2]}–{format_task_pages[2]+3}, {mock_start_pages[2]+1}, {mock_start_pages[4]+1}"), ("Eye-witness Accounts (Format 5)", f"{format_task_pages[5]}–{format_task_pages[5]+3}")]),
+        ("F", [("Feedback Forms (Format 8)", f"{format_task_pages[8]}–{format_task_pages[8]+3}"), ("Formal Letters (Format 3)", f"{format_task_pages[3]}–{format_task_pages[3]+3}, {mock_start_pages[1]+1}, {mock_start_pages[3]+1}"), ("Format Checklists & Upgrade Toolkit", f"{ref_actual_start+5}–{ref_actual_start+6}"), ("Forum & Blog Posts (Format 9)", f"{format_task_pages[9]}–{format_task_pages[9]+3}")]),
+        ("J", [("Joining Words / Connectives (W25)", f"3, {drill_start_pages[5]}")]),
         ("L", [("Layout Verification Guide", f"{ref_actual_start+5}")]),
-        ("I", [("Instruction Guides & How-To Sheets (Format 12)", "48–51")]),
-        ("J", [("Joining Words / Connectives (W25)", "3, 80")]),
-        ("M", [("Mock Examinations 1–4", "52–75")]),
-        ("N", [("Newsletters & Club Updates (Format 10)", "40–43")]),
-        ("R", [("Reports: Workplace & Community (Format 4)", "16–19")]),
-        ("S", [("Spelling & Subject-Verb Agreement", "78–79")])
+        ("M", [("Mock Examinations 1–4", m1_all)]),
+        ("N", [("Newsletters & Club Updates (Format 10)", f"{format_task_pages[10]}–{format_task_pages[10]+3}")]),
+        ("R", [("Reports: Workplace & Community (Format 4)", f"{format_task_pages[4]}–{format_task_pages[4]+3}")]),
+        ("S", [("Spelling & Subject-Verb Agreement", f"{drill_start_pages[3]}–{drill_start_pages[4]}")])
     ]
     idx_part1 = ""
     for letter, entries in comp_index_l1[:6]:
@@ -3381,7 +3446,7 @@ def build_english_l1_companion():
     for letter, entries in comp_index_l1[6:]:
         items = "".join(f"<div class='ix'><span>{escape_html(t)}</span><span>{escape_html(p)}</span></div>" for t, p in entries)
         idx_part2 += f"<div class='ix-letter'>{letter}</div>{items}"
-    ref_blocks.append(K.ref_block("Companion Subject &amp; Format Index (G–S)", idx_part2))
+    ref_blocks.append(K.ref_block("Companion Subject &amp; Format Index (J–S)", idx_part2))
 
     cover_theme = K.theme_from_cover(front_cov)
     ref_page_list = K.ref_pages("Companion Reference: Solutions, Models, Glossary &amp; Index", ref_blocks,
@@ -3395,7 +3460,7 @@ def build_english_l1_companion():
     p_audit_body = (
         K.page_title("Candidate Writing Self-Assessment &amp; Progress Chart", kicker="Level 1 Writing Targets &bull; Final Check", badge="AUDIT")
         + K.box_html(
-            "<p>Check off your skills across the 24 practice tasks and 4 mock exams against Pearson Edexcel Level 1 standards:</p>"
+            "<p>Check off your skills across the 22 practice tasks and 4 mock exams against Pearson Edexcel Level 1 standards:</p>"
             + K.bullets([
                 "<b>Clear Composition (W22–W24):</b> Wrote clearly and stayed on topic, used the right layout features for each format, and organised ideas into logical paragraphs.",
                 "<b>Accurate SPaG (W19–W21, W25):</b> Used capital letters, full stops, question marks, commas, and apostrophes accurately, joined complex sentences smoothly, and spelled everyday words correctly."
@@ -3412,7 +3477,7 @@ def build_english_l1_companion():
         p_ibc_body = (
             K.page_title("Level 1 Companion Completion Sign-Off", kicker="Pearson Edexcel Writing Standards &bull; Portfolio Record", badge="SIGN-OFF")
             + K.rule_box("Writing Achievement Checklist",
-                         "<p style='font-size:12pt;line-height:1.5;'>Congratulations on completing your Level 1 Writing Companion Workbook across <b>24 unseen format tasks</b>, <b>4 full mock exams</b>, and <b>8 proofreading drills</b>! Confirm your mastery of these essentials:</p>"
+                         "<p style='font-size:12pt;line-height:1.5;'>Congratulations on completing your Level 1 Writing Companion Workbook across <b>22 unseen format tasks</b>, <b>4 full mock exams</b>, and <b>8 proofreading drills</b>! Confirm your mastery of these essentials:</p>"
                          + K.bullets([
                              "<b>Format Familiarity:</b> Completed practice tasks across all 11 official Edexcel writing formats.",
                              "<b>Accurate Demarcation:</b> Checked full stops, capital letters, question marks, and apostrophes on every page.",
@@ -3432,7 +3497,7 @@ def build_english_l1_companion():
         ("Part 1", "Syllabus &amp; Timed Practice Strategy", [
             ("GUIDE", "Pearson Level 1 Syllabus (W19–W25) &amp; 4-Step Method", "3"),
         ]),
-        ("Part 2", "24 Unseen Format Practice Tasks (48 Pages)", [
+        ("Part 2", "22 Unseen Format Practice Tasks (44 Pages)", [
             (f"F{f['idx']}", f"Format {f['idx']}: {escape_html(f['title'])} (Tasks 1 &amp; 2)", f"{format_task_pages[f['idx']]}&ndash;{format_task_pages[f['idx']]+3}")
             for f in FORMATS_L1
         ]),
@@ -3449,7 +3514,7 @@ def build_english_l1_companion():
             for d_i in range(8)
         ]),
         ("Part 5", "Reference Solutions, Format Toolkits &amp; Index", [
-            ("SOL", "24 Task Guides, 8 Drill Keys &amp; 8 Mock Models", f"{ref_actual_start}&ndash;{ref_actual_start+4}"),
+            ("SOL", "22 Task Guides, 8 Drill Keys &amp; 8 Mock Models", f"{ref_actual_start}&ndash;{ref_actual_start+4}"),
             ("TOOL", "Format Checklists &amp; Proofreading Upgrade Toolkit", f"{ref_actual_start+5}&ndash;{ref_actual_start+6}"),
             ("IDX", "Companion Subject &amp; Format Index", f"{ref_actual_start+6}&ndash;{audit_matrix_page-1}"),
             ("AUD", "Self-Assessment Chart &amp; Portfolio Sign-Off", f"{audit_matrix_page}&ndash;{p_curr-1}"),
@@ -3458,7 +3523,7 @@ def build_english_l1_companion():
     pages[1] = K.standard_toc_page(
         book_title="Functional Skills English &bull; Writing Level 1 Companion Workbook",
         level_kicker="Master Functional Skills &bull; Reformed English Writing",
-        subtitle="24 Unseen Format Tasks, 4 Full 60-Minute Mock Exams &amp; Proofreading Drills",
+        subtitle="22 Unseen Format Tasks, 4 Full 60-Minute Mock Exams &amp; Proofreading Drills",
         sections=toc_left_secs,
         footer_book=BOOK,
         page_no=2,
@@ -3584,7 +3649,7 @@ def build_english_e3_core():
             "</div>"
             "<div style='background:#f8fafc;border:1px solid #cbd5e1;border-radius:5px;padding:1.4mm 2.2mm;'>"
             "<b style='color:var(--primary);'>Component 2: Writing Assessment (50 Mins &bull; 36 Marks)</b><br>"
-            "&bull; <b>56% of marks (20/36)</b> are awarded for accurate <b>Spelling (Annexe D), Punctuation &amp; Grammar (SPaG)</b>.<br>"
+            "&bull; <b>56% of marks (20/36)</b> are awarded for accurate <b>Spelling (Entry 3 Word List), Punctuation &amp; Grammar (SPaG)</b>.<br>"
             "&bull; Write <b>two functional texts</b> (e.g. email, letter, note, notice, form, or short feedback report) of <b>50&ndash;100 words</b>."
             "</div>"
             "</div>"
@@ -3600,7 +3665,7 @@ def build_english_e3_core():
             "<tr style='border-bottom:1px solid #e2e8f0;background:#f8fafc;'><td><b>E3.W14</b></td><td>Form <b>regular plurals</b> (<i>-s, -es</i>) and <b>irregular plurals</b> (<i>-ies, -ves, children, people, men, women</i>).</td><td>Writing Unit W7 &amp; Spelling SP4 (pp. 40, 58)</td></tr>"
             "<tr style='border-bottom:1px solid #e2e8f0;background:#ffffff;'><td><b>E3.W15</b></td><td>Use correct grammar: <b>subject-verb agreement</b>, consistent <b>past/present tense</b>, and <b>articles</b> (<i>a, an, the</i>).</td><td>Writing Units W6 &amp; W7 (pp. 38&ndash;41)</td></tr>"
             "<tr style='border-bottom:1px solid #e2e8f0;background:#f8fafc;'><td><b>E3.W16</b></td><td>Use the <b>first and second letters</b> to sequence words in <b>alphabetical order</b>.</td><td>Reading R5, Writing W8 &amp; Spelling SP6</td></tr>"
-            "<tr style='border-bottom:1px solid #e2e8f0;background:#ffffff;'><td><b>E3.W17</b></td><td>Spell correctly words designated for Entry 3 (<b>Official Annexe D Word List</b> prefixes, suffixes, silent letters).</td><td>Spelling Units SP1&ndash;SP6 (pp. 52&ndash;63)</td></tr>"
+            "<tr style='border-bottom:1px solid #e2e8f0;background:#ffffff;'><td><b>E3.W17</b></td><td>Spell correctly words designated for Entry 3 (<b>Official Entry 3 Word List</b> prefixes, suffixes, silent letters).</td><td>Spelling Units SP1&ndash;SP6 (pp. 52&ndash;63)</td></tr>"
             "<tr style='border-bottom:1px solid #e2e8f0;background:#f8fafc;'><td><b>E3.W18&ndash;W19</b></td><td>Communicate information, ideas and opinions clearly in a <b>logical sequence</b> and appropriate detail/length.</td><td>Writing Units W8&ndash;W12 (pp. 42&ndash;51)</td></tr>"
             "<tr style='border-bottom:1px solid #e2e8f0;background:#ffffff;'><td><b>E3.W20</b></td><td>Use appropriate <b>format and structure</b> (<b>emails, letters, notes, notices, forms, feedback</b>) with <b>headings &amp; bullets</b>.</td><td>Writing Units W9&ndash;W12 (pp. 44&ndash;51)</td></tr>"
             "<tr style='background:#f8fafc;'><td><b>E3.W21&ndash;W22</b></td><td>Write in <b>complete and compound sentences</b> (<i>and, but, or, so, because</i>), use <b>paragraphs</b>, and suit <b>audience/purpose</b>.</td><td>Writing Units W4, W5, W8&ndash;W12</td></tr>"
@@ -3609,7 +3674,7 @@ def build_english_e3_core():
             title="Official Pearson Edexcel Entry 3 Specification &amp; Syllabus Map"
         )
         + K.tip_pair("In Writing, tick off every bullet point in the question prompt and write in complete, punctuated sentences.",
-                     "Check the 5-Point SPaG Scan: (1) Capital letters, (2) End marks (. ? !), (3) Commas &amp; apostrophes, (4) Tense &amp; plurals, (5) Annexe D spellings.",
+                     "Check the 5-Point SPaG Scan: (1) Capital letters, (2) End marks (. ? !), (3) Commas &amp; apostrophes, (4) Tense &amp; plurals, (5) Entry 3 Word List spellings.",
                      golden_title="Full-Marks Writing Strategy", watch_title="5-Point SPaG Proofreading Scan")
     )
     pages.append(K.page(p3_body, header=(BOOK, "Exam &bull; Syllabus Overview"), footer=BOOK, page_no=3))
@@ -3661,14 +3726,14 @@ def build_english_e3_core():
          "Look for numbers and capital letters to find room codes (Room B14), times (09:30), and phone numbers.",
          "Check whether a question asks for the room number, the document to bring, or the item issued.",
          "Email: Student ID Cards and Enrolment Confirmation",
-         "Dear Learner, Welcome to Oxford City College. Your functional skills induction takes place on Monday 15 September at 09:30 in Room B14. Please bring your photographic ID (passport or driving licence) so reception can issue your electronic security lanyard. If you cannot attend, notify your tutor Abdul on 01865 554100.",
+         "Dear Learner, Welcome to Oxford City College. Your functional skills induction takes place on Monday 15 September at 09:30 in Room B14. Please bring your photographic ID (passport or driving licence) so reception can issue your electronic security lanyard. If you cannot attend, notify your tutor Subi on 01865 554100.",
          [("1.", "What room does the induction take place in? [1 mark]"),
           ("2.", "What document must you bring to reception? [1 mark]"),
           ("3.", "What telephone number should you call if you cannot attend? [1 mark]"),
           ("4.", "What item will reception issue to you? [1 mark]")]),
 
         ("Following Simple Instructions and Recipes",
-         "Instructional texts use <b>numbered steps (1, 2, 3...)</b> in chronological order and <b>bossy/imperative verbs</b> (<i>Plug, Wait, Insert, Feed, Allow</i>) so you complete a task safely (Syllabus <b>E3.R9, E3.R10, E3.R12</b>).",
+         "Instructional texts use <b>numbered steps (1, 2, 3...)</b> in clear time order and <b>bossy/command verbs</b> (<i>Plug, Wait, Insert, Feed, Allow</i>) so you complete a task safely (Syllabus <b>E3.R9, E3.R10, E3.R12</b>).",
          [("laminator", "machine that seals paper inside protective clear plastic"),
           ("illuminates", "lights up or shines brightly"),
           ("pouch", "clear plastic pocket that holds the paper sheet"),
@@ -3729,7 +3794,7 @@ def build_english_e3_core():
          "Underline the clinic number, date, time, and the word 'bring' so you do not miss two-part questions.",
          "When a question asks for TWO items to bring, make sure you write down two separate items.",
          "Community Health Appointment Confirmation Letter",
-         "Dear Mr Taylor, Please attend Outpatient Clinic 3 at the Churchill Hospital on Thursday 27 November at 11:15am for your scheduled physiotherapy review. Please arrive 15 minutes before your appointment time. You should bring your appointment letter, a list of your current prescribed medications, and wear loose comfortable clothing.",
+         "Dear Mr Taylor, Please attend Outpatient Clinic 3 at Oakwood Health Centre on Thursday 27 November at 11:15am for your scheduled physiotherapy review. Please arrive 15 minutes before your appointment time. You should bring your appointment letter, a list of your current prescribed medications, and wear loose comfortable clothing.",
          [("1.", "Which hospital clinic must Mr Taylor attend? [1 mark]"),
           ("2.", "What time is the physiotherapy appointment? [1 mark]"),
           ("3.", "How many minutes early should the patient arrive? [1 mark]"),
@@ -3827,6 +3892,7 @@ def build_english_e3_core():
           ("4.", "What part of the body must you avoid contact with? [1 mark]")])
     ]
 
+    e3_ref_start = 80
     p_curr = 4
     for r_idx, (r_title, r_desc, r_vocab, r_gold, r_watch, p2_title, p2_passage, p2_qs) in enumerate(reading_units_e3, 1):
         photo_rel, photo_cap = E3_READING_PHOTOS[r_idx]
@@ -3844,7 +3910,7 @@ def build_english_e3_core():
                          f"<p style='font-size:10.8pt;line-height:1.42;margin:0 0 1.8mm 0;'>{r_desc}</p>"
                          f"<div style='display:grid;grid-template-columns:1fr 1fr;gap:1.5mm;'>{vocab_html}</div>")
             + K.tip_pair(r_gold, r_watch, golden_title="Search Strategy", watch_title="Examiner Watch Out")
-            + K.fill_notes(f"Important Words &amp; Meanings (Unit {r_idx})", min_mm=20)
+            + K.fill_notes(f"Key Words I Want to Remember (Unit {r_idx})", min_mm=14)
         )
         pages.append(K.page(p1_r, header=(BOOK, f"Reading {r_idx} &bull; Learn"), footer=BOOK, page_no=p_curr))
         p_curr += 1
@@ -3878,7 +3944,7 @@ def build_english_e3_core():
                 f"</div>",
                 title=f"Practice Text &bull; Unit {r_idx}"
             )
-            + K.fill_lines("Write your answers below (worked solutions on p. 80):", min_mm=60, gap_mm=10)
+            + K.fill_lines(f"Write your answers below (worked solutions on p. {e3_ref_start}):", min_mm=60, gap_mm=10)
         )
         pages.append(K.page(p2_r, header=(BOOK, f"Reading {r_idx} &bull; Questions"), footer=BOOK, page_no=p_curr))
         p_curr += 1
@@ -3984,18 +4050,18 @@ def build_english_e3_core():
          "Paragraphs &amp; Alphabetical Order Practice (E3.W16, W18, W21)",
          "<b>Part A:</b> Divide this text into <b>two clear paragraphs</b> (Paragraph 1: <i>The Training Course</i>; Paragraph 2: <i>Lunch &amp; Parking</i>):<br>"
          "<i>Our customer service training takes place on Wednesday in Room 2. The course runs from 9:30am to 3:30pm and covers telephone skills. A buffet lunch and hot drinks are provided in the cafeteria. Free parking is available in the visitors car park.</i><br>"
-         "<b>Part B:</b> Write these 4 Annexe D words in <b>alphabetical order</b>: <i><b>s</b>ystem, <b>s</b>afety, <b>s</b>chedule, <b>s</b>ervice</i>.",
+         "<b>Part B:</b> Write these 4 Entry 3 spelling words in <b>alphabetical order</b>: <i><b>s</b>ystem, <b>s</b>afety, <b>s</b>chedule, <b>s</b>ervice</i>.",
          "Write your two paragraphs and the 4 alphabetised words below:"),
 
         ("Format 1: Writing a Formal or Informal Email (E3.W18–W22)",
          "Syllabus <b>E3.W20 &amp; E3.W22</b> require emails to match the audience: use a clear <b>Subject Line</b>, an appropriate greeting (<b>Dear Mr/Ms [Name],</b> for a manager/tutor; <b>Hi [Name],</b> for a friend/colleague), 2&ndash;3 short paragraphs covering every bullet point, and a matching sign-off (<b>Kind regards,</b> or <b>Best wishes,</b> + your full name).<br>"
          "<b>Specialist Vocabulary:</b> <i>appointment, reschedule, worksheet, grateful, attached, convenient, attend, sincerely</i>.",
          "hey send me the sheet i missed class on tuesday cos of the dentist thanks",
-         "<b>Subject:</b> Absence on Tuesday &amp; Request for Maths Worksheet<br><b>Dear</b> Abdul,<br>I am writing to explain that I missed Tuesday's class because I had an urgent dental <b>appointment</b>.<br>Could you please email me the revision <b>worksheet</b> so I can catch up before next week?<br><b>Kind regards,</b><br>Samira Khan",
+         "<b>Subject:</b> Absence on Tuesday &amp; Request for Maths Worksheet<br><b>Dear</b> Subi,<br>I am writing to explain that I missed Tuesday's class because I had an urgent dental <b>appointment</b>.<br>Could you please email me the revision <b>worksheet</b> so I can catch up before next week?<br><b>Kind regards,</b><br>Samira Khan",
          "Always include a clear Subject line and address every bullet point in the question.",
          "Never use text-speak ('u', 'cos', 'thx') or lower-case 'i' in an email.",
          "Writing an Email to Request Course Notes (E3.W18–W22)",
-         "Write a polite email (<b>50&ndash;70 words</b>) to your tutor <b>Abdul</b> (<i>abdul@oxfordcollege.ac.uk</i>). In your email you must:<br>"
+         "Write a polite email (<b>50&ndash;70 words</b>) to your tutor <b>Subi</b> (<i>subi@oakwoodcollege.ac.uk</i>). In your email you must:<br>"
          "&bull; Include a clear <b>Subject line</b> and polite greeting.<br>"
          "&bull; Explain why you missed Tuesday's class (e.g. a medical or dental appointment).<br>"
          "&bull; Ask for the revision worksheet and say when you will hand it in.<br>"
@@ -4004,7 +4070,7 @@ def build_english_e3_core():
 
         ("Format 2: Writing a Formal Letter or Workplace Note (E3.W18–W22)",
          "Syllabus <b>E3.W20 &amp; E3.W22</b> test both <b>Letters</b> and <b>Workplace Notes</b>:<br>"
-         "&bull; <b>Formal Letter Rules:</b> Put your address &amp; date at the top. If you open with <b>Dear Sir/Madam,</b> close with <b>Yours faithfully,</b>. If you open with a named person (<b>Dear Mr Green,</b>), close with <b>Yours sincerely,</b>.<br>"
+         "&bull; <b>Formal Letter Rules:</b> Put your own address in the <b>top right</b> with the date underneath it, then write their name and address on the <b>left</b>. If you open with <b>Dear Sir/Madam,</b> close with <b>Yours faithfully,</b>. If you open with a named person (<b>Dear Mr Green,</b>), close with <b>Yours sincerely,</b>.<br>"
          "&bull; <b>Workplace Note / Message Rules:</b> Include <b>To:</b>, <b>Date/Time:</b>, a clear factual message (who called, phone number, action needed), and <b>From:</b>.<br>"
          "<b>Specialist Vocabulary:</b> <i>urgent, colleague, message, telephoned, quotation, delivery, confirm, faithfully</i>.",
          "mr green called at lunch call him back before 3 on 07700900123",
@@ -4089,7 +4155,7 @@ def build_english_e3_core():
                 f"</div>",
                 title=f"Practice Task &bull; Unit {w_idx}"
             )
-            + K.fill_lines(f"{p2_prompt} (worked model on p. 80):", min_mm=25, gap_mm=9.5)
+            + K.fill_lines(f"{p2_prompt} (worked model on p. {e3_ref_start}):", min_mm=25, gap_mm=9.5)
         )
         pages.append(K.page(p2_w, header=(BOOK, f"Writing {w_idx} &bull; Task"), footer=BOOK, page_no=p_curr))
         p_curr += 1
@@ -4097,7 +4163,7 @@ def build_english_e3_core():
     # p52 to p63: 6 Official Annexe D Spelling & Phonics Drills (12 pages: 2 pages each)
     spelling_drills_e3 = [
         ("Prefixes 'Un-', 'Dis-', 'Re-' and 'Pre-'",
-         "Official Annexe D Rule (<b>E3.R8, E3.W17</b>): A <b>prefix</b> is added to the start of a root word without changing the root spelling. <b>un-</b> and <b>dis-</b> mean <i>not / opposite of</i>; <b>re-</b> means <i>again</i>; <b>pre-</b> means <i>before</i>.",
+         "Official Entry 3 Word List Rule (<b>E3.R8, E3.W17</b>): A <b>prefix</b> is added to the start of a root word without changing the root spelling. <b>un-</b> and <b>dis-</b> mean <i>not / opposite of</i>; <b>re-</b> means <i>again</i>; <b>pre-</b> means <i>before</i>.",
          ["unhappy", "unfair", "unwell", "unlock", "disagree", "disappear", "dislike", "reopen", "rebuild", "rewrite", "recycle", "prepare"],
          "Keep every letter of the root word intact when adding a prefix (dis + appear = disappear; un + necessary = unnecessary).",
          "Never drop the 's' when adding 'dis-' to a word starting with 's' (dis + satisfied = dissatisfied).",
@@ -4109,7 +4175,7 @@ def build_english_e3_core():
           ("recycle", "Please wash glass jars before placing them in the _______ bin.")]),
 
         ("Suffixes '-ful', '-less', '-ly', '-ness' and '-ment'",
-         "Official Annexe D Rule (<b>E3.R8, E3.W17</b>): A <b>suffix</b> is added to the end of a root word: <b>-ful</b> (full of — <i>always spelled with ONE 'l'</i>), <b>-less</b> (without — <i>two 's's</i>), <b>-ly</b> (how something is done), <b>-ness</b> and <b>-ment</b> (forming nouns).",
+         "Official Entry 3 Word List Rule (<b>E3.R8, E3.W17</b>): A <b>suffix</b> is added to the end of a root word: <b>-ful</b> (full of — <i>always spelled with ONE 'l'</i>), <b>-less</b> (without — <i>two 's's</i>), <b>-ly</b> (how something is done), <b>-ness</b> and <b>-ment</b> (forming nouns).",
          ["helpful", "careful", "painful", "grateful", "careless", "homeless", "quickly", "quietly", "politely", "kindness", "equipment", "appointment"],
          "Remember: the word 'full' has two L's, but the suffix '-ful' NEVER has two L's (helpful, careful, grateful, wonderful).",
          "When a root word ends in consonant + 'y' (happy, busy), change 'y' to 'i' before adding '-ly' or '-ness' (happily, happiness, business).",
@@ -4121,7 +4187,7 @@ def build_english_e3_core():
           ("politely", "The receptionist greeted every visitor _______ at the front desk.")]),
 
         ("Silent Letters 'K', 'W', 'G', 'B' and 'L'",
-         "Official Annexe D Rule (<b>E3.R8, E3.W17</b>): Many high-frequency Entry 3 Annexe D words contain <b>silent letters</b> that you cannot hear when speaking: silent <b>k</b> before <i>n</i> (<i>knee, knife, knock, know</i>), silent <b>w</b> before <i>r</i> (<i>write, wrong, wrist, wrap</i>), silent <b>g</b> (<i>sign, design, foreign</i>), silent <b>b</b> (<i>thumb, climb, doubt</i>), and silent <b>l</b> (<i>could, should, would, half, calm</i>).",
+         "Official Entry 3 Word List Rule (<b>E3.R8, E3.W17</b>): Many high-frequency Entry 3 spelling words contain <b>silent letters</b> that you cannot hear when speaking: silent <b>k</b> before <i>n</i> (<i>knee, knife, knock, know</i>), silent <b>w</b> before <i>r</i> (<i>write, wrong, wrist, wrap</i>), silent <b>g</b> (<i>sign, design, foreign</i>), silent <b>b</b> (<i>thumb, climb, doubt</i>), and silent <b>l</b> (<i>could, should, would, half, calm</i>).",
          ["knife", "knee", "knock", "know", "write", "wrong", "wrist", "answer", "sign", "design", "doubt", "should"],
          "Group silent-letter words into families in your notebook (kn- family: know, knee, knife; wr- family: write, wrist, wrong; -ould family: could, would, should).",
          "Do not forget the silent 'w' in 'answer' and 'two', or the silent 'g' before 'n' in 'sign' and 'design'.",
@@ -4133,7 +4199,7 @@ def build_english_e3_core():
           ("should", "You _______ arrive 15 minutes before your hospital appointment.")]),
 
         ("Double Consonants and Plural Spelling Rules",
-         "Official Annexe D Rule (<b>E3.W14, E3.W17</b>): Double a single consonant after a short vowel sound before adding <i>-ing, -ed, -er</i> (<i>stop &rarr; stopped, plan &rarr; planning, run &rarr; runner</i>), and learn high-frequency double-consonant words (<i>address, traffic, accident, different, difficult, community, tomorrow</i>).",
+         "Official Entry 3 Word List Rule (<b>E3.W14, E3.W17</b>): Double a single consonant after a short vowel sound before adding <i>-ing, -ed, -er</i> (<i>stop &rarr; stopped, plan &rarr; planning, run &rarr; runner</i>), and learn high-frequency double-consonant words (<i>address, traffic, accident, different, difficult, community, tomorrow</i>).",
          ["address", "traffic", "summer", "accident", "different", "difficult", "tomorrow", "accommodation", "business", "success", "stopped", "planned"],
          "Break tricky double-letter words into chunks: AD-DRESS (double d, double s), TO-MOR-ROW (one m, double r), AC-CI-DENT (double c).",
          "Watch out for 'tomorrow' (only ONE 'm', TWO 'r's) and 'address' (TWO 'd's, TWO 's's).",
@@ -4145,7 +4211,7 @@ def build_english_e3_core():
           ("tomorrow", "The maintenance engineer will repair the heating boiler _______ morning.")]),
 
         ("Words Ending in '-tion', '-sion', '-sure' and '-ture'",
-         "Official Annexe D Rule (<b>E3.R8, E3.W17</b>): The <b>/shun/</b> sound at the end of a noun is usually spelled <b>-tion</b> (<i>action, station, question, section, information, instruction, qualification, reception</i>) or <b>-sion</b> (<i>decision, discussion, television, permission</i>). The <b>/cher/</b> sound is spelled <b>-ture</b> (<i>picture, future, furniture, temperature</i>).",
+         "Official Entry 3 Word List Rule (<b>E3.R8, E3.W17</b>): The <b>/shun/</b> sound at the end of a noun is usually spelled <b>-tion</b> (<i>action, station, question, section, information, instruction, qualification, reception</i>) or <b>-sion</b> (<i>decision, discussion, television, permission</i>). The <b>/cher/</b> sound is spelled <b>-ture</b> (<i>picture, future, furniture, temperature</i>).",
          ["station", "question", "section", "action", "information", "instruction", "reception", "application", "decision", "discussion", "picture", "temperature"],
          "Most nouns formed from verbs ending in '-t' or '-te' use '-tion' (instruct -> instruction, inform -> information, educate -> education).",
          "Use '-sion' for words built from verbs ending in '-d', '-de', or '-ss' (decide -> decision, discuss -> discussion).",
@@ -4157,7 +4223,7 @@ def build_english_e3_core():
           ("temperature", "Store the antiseptic cream at a room _______ below 25°C.")]),
 
         ("Everyday Confusing Homophones and Alphabetical Order",
-         "Official Annexe D Rule (<b>E3.W16, E3.W17</b>): <b>Homophones</b> sound identical but have different spellings and meanings: <b>there</b> (place) / <b>their</b> (belongs to them) / <b>they're</b> (they are); <b>to</b> (direction/verb) / <b>two</b> (number 2) / <b>too</b> (also or excessive); <b>where</b> (place) / <b>wear</b> (clothes) / <b>were</b> (past tense of are); <b>hear</b> (with your ear) / <b>here</b> (this place); <b>accept</b> (receive) / <b>except</b> (not including).",
+         "Official Entry 3 Word List Rule (<b>E3.W16, E3.W17</b>): <b>Homophones</b> sound identical but have different spellings and meanings: <b>there</b> (place) / <b>their</b> (belongs to them) / <b>they're</b> (they are); <b>to</b> (direction/verb) / <b>two</b> (number 2) / <b>too</b> (also or excessive); <b>where</b> (place) / <b>wear</b> (clothes) / <b>were</b> (past tense of are); <b>hear</b> (with your ear) / <b>here</b> (this place); <b>accept</b> (receive) / <b>except</b> (not including).",
          ["there", "their", "they're", "two", "too", "where", "wear", "were", "here", "hear", "weather", "whether"],
          "Memory tricks: 'THERE' has 'HERE' inside it (for a place); 'THEIR' has 'HEIR' (a person who owns things); 'HEAR' has 'EAR' inside it!",
          "Always expand contractions in your head to test them: only write 'they're' if 'they are' makes sense in the sentence.",
@@ -4178,11 +4244,11 @@ def build_english_e3_core():
         )
         # Page 1: Learn
         p1_s = (
-            K.page_title(f"Annexe D Spelling Drill {s_idx}", kicker=f"{s_title} &bull; Syllabus E3.W17", badge=f"SP{s_idx}")
+            K.page_title(f"Entry 3 Spelling Drill {s_idx}", kicker=f"{s_title} &bull; Syllabus E3.W17", badge=f"SP{s_idx}")
             + K.hero_image(photo_path, photo_cap, 64, fill=True, pos="center center")
-            + K.rule_box("Official Pearson Edexcel Annexe D Spelling &amp; Phonics Rule",
+            + K.rule_box("Official Entry 3 Word List &amp; Phonics Rule",
                          f"<p style='font-size:10.5pt;line-height:1.42;margin:0 0 1.8mm 0;'>{s_rule}</p>"
-                         f"<div style='margin-top:1mm;'><b style='font-size:9.2pt;color:#475569;'>12 Core Annexe D Target Words:</b><br>{chips_html}</div>")
+                         f"<div style='margin-top:1mm;'><b style='font-size:9.2pt;color:#475569;'>12 Core Entry 3 Spelling Words:</b><br>{chips_html}</div>")
             + K.tip_pair(s_gold, s_watch, golden_title="Memory &amp; Phonics Strategy", watch_title="Examiner Spelling Trap")
             + K.fill_notes(f"Look, Say, Cover, Write, Check Practice (Drill {s_idx})", min_mm=20)
         )
@@ -4202,15 +4268,15 @@ def build_english_e3_core():
         word_bank = ", ".join(w for w, _ in s_sentences)
         sp_card = e3_task_photo_card(E3_SPELLING_PRAC_PHOTOS[s_idx], f"Drill {s_idx}: {s_title}")
         p2_s = (
-            K.page_title(f"Spelling Drill {s_idx} &bull; Practice Sentences", kicker="Annexe D Sentence Completion &bull; 6 Marks", badge="DRILL")
+            K.page_title(f"Spelling Drill {s_idx} &bull; Practice Sentences", kicker="Entry 3 Word List Practice &bull; 6 Marks", badge="DRILL")
             + K.box_html(
                 f"<div style='background:#f8fafc;padding:2mm 2.5mm;border:1.5px solid var(--soft);border-radius:6px;font-size:10.3pt;margin-bottom:1.5mm;'>"
-                f"<strong style='color:var(--primary);'>Official Annexe D Word Bank:</strong> <b>{word_bank}</b>"
+                f"<strong style='color:var(--primary);'>Official Entry 3 Word Bank:</strong> <b>{word_bank}</b>"
                 f"</div>"
                 f"<div style='overflow:hidden;'>{sp_card}{sent_html}</div>",
                 title=f"Sentence Completion &bull; Drill {s_idx}"
             )
-            + K.fill_lines("Write out your 6 completed sentences below (answers on p. 81):", min_mm=130, gap_mm=9.5)
+            + K.fill_lines(f"Write out your 6 completed sentences below (answers on p. {e3_ref_start + 1}):", min_mm=130, gap_mm=9.5)
         )
         pages.append(K.page(p2_s, header=(BOOK, f"Spelling {s_idx} &bull; Drill"), footer=BOOK, page_no=p_curr))
         p_curr += 1
@@ -4226,17 +4292,17 @@ def build_english_e3_core():
             "<li><b>Section A: Reading Assessment (45 Minutes &bull; 24 Marks):</b> Read Texts 1, 2, and 3 carefully and answer all 12 comprehension questions (Questions 1&ndash;12).</li>"
             "<li><b>Section B: Writing Assessment (50 Minutes &bull; 36 Marks):</b>"
             "<ul>"
-            "<li><b>Part 1 &mdash; Spelling, Punctuation &amp; Grammar (10 Marks):</b> Annexe D spelling corrections, sentence punctuation, plurals, and conjunctions.</li>"
+            "<li><b>Part 1 &mdash; Spelling, Punctuation &amp; Grammar (10 Marks):</b> Entry 3 word list corrections, sentence punctuation, plurals, and conjunctions.</li>"
             "<li><b>Task 1 &mdash; Formal Job Application Email (13 Marks &bull; 50&ndash;70 Words):</b> Email to Oxford Logistics HR Manager covering all 3 bullet points.</li>"
             "<li><b>Task 2 &mdash; Community Notice with Heading &amp; Bullets (13 Marks &bull; 50&ndash;70 Words):</b> Notice for the community centre noticeboard covering all 3 bullet points.</li>"
             "</ul></li>"
             "</ul>"
-            "<p>Check all answers carefully before consulting the full benchmark solutions in the Reference section (p. 82).</p>"
+            f"<p>Check all answers carefully before consulting the full benchmark solutions in the Reference section (p. {e3_ref_start + 2}).</p>"
             "</div>",
             title="Mock Examination 1 Instructions &amp; Mark Breakdown"
         )
         + K.tip_pair("Read each text twice and copy key names, dates, times, and prices accurately.",
-                     "Leave 5 minutes at the end to check capital letters, full stops, and Annexe D spellings.",
+                     "Leave 5 minutes at the end to check capital letters, full stops, and Entry 3 spelling words.",
                      golden_title="Reading Exam Tip", watch_title="Writing Exam Tip")
         + K.fill_notes("Candidate Exam Goals &amp; Timing Plan (Paper 1)", min_mm=30),
         header=(BOOK, "Mock 1 &bull; Overview"), footer=BOOK, page_no=p_curr
@@ -4324,7 +4390,7 @@ def build_english_e3_core():
         K.page_title("Mock 1 &bull; Writing Section A", kicker="Spelling, Punctuation &amp; Grammar &bull; 10 Marks", badge="WRITING")
         + K.box_html(
             "<div style='font-size:10.2pt;line-height:1.42;'>"
-            "<p style='margin:0 0 1.5mm 0;'><b>Q1. Annexe D Spelling Corrections [4 marks]:</b> Find and correct the <b>4 spelling mistakes</b> in this workplace memo:<br>"
+            "<p style='margin:0 0 1.5mm 0;'><b>Q1. Entry 3 Spelling Corrections [4 marks]:</b> Find and correct the <b>4 spelling mistakes</b> in this workplace memo:<br>"
             "<i>Please write your full home <u>adress</u> on the application form. If you have a <u>qestion</u> about the training <u>secshun</u>, ask the manager <u>tomorow</u>.</i></p>"
             "<p style='margin:0 0 1.5mm 0;'><b>Q2. Capital Letters &amp; End Punctuation [3 marks]:</b> Rewrite this sentence adding <b>4 capital letters</b> and the correct <b>end mark (? or .)</b>:<br>"
             "<i>what time does mr patel arrive in oxford on tuesday</i></p>"
@@ -4387,7 +4453,7 @@ def build_english_e3_core():
             "<p style='margin:0 0 1.5mm 0;'><b>Check your Mock Examination 1 script against the Pearson Edexcel Entry 3 assessment criteria:</b></p>"
             "<ul>"
             "<li><b>Reading (24 marks &mdash; Pass guide: 16/24):</b> Located exact facts, times, prices, and purposes across all 3 texts without guessing.</li>"
-            "<li><b>Writing Section A (10 marks):</b> Corrected all 4 Annexe D spellings (<i>address, question, section, tomorrow</i>), added capitals/question mark, and formed plurals accurately (<i>boxes, duties, children</i>).</li>"
+            "<li><b>Writing Section A (10 marks):</b> Corrected all 4 Entry 3 spelling words (<i>address, question, section, tomorrow</i>), added capitals/question mark, and formed plurals accurately (<i>boxes, duties, children</i>).</li>"
             "<li><b>Writing Tasks 1 &amp; 2 (26 marks &mdash; Pass guide: 22/36 total Writing):</b> Addressed every bullet point, used email headers in Task 1, used a bold heading and bullet points in Task 2, and wrote in complete, punctuated sentences.</li>"
             "</ul>"
             "</div>",
@@ -4408,12 +4474,12 @@ def build_english_e3_core():
             "<li><b>Section A: Reading Assessment (45 Minutes &bull; 24 Marks):</b> Read Texts 1, 2, and 3 carefully and answer all 12 comprehension questions (Questions 1&ndash;12).</li>"
             "<li><b>Section B: Writing Assessment (50 Minutes &bull; 36 Marks):</b>"
             "<ul>"
-            "<li><b>Part 1 &mdash; Spelling, Punctuation &amp; Grammar (10 Marks):</b> Annexe D spelling corrections, list commas, past tense verbs, and alphabetical order.</li>"
+            "<li><b>Part 1 &mdash; Spelling, Punctuation &amp; Grammar (10 Marks):</b> Entry 3 word list corrections, list commas, past tense verbs, and alphabetical order.</li>"
             "<li><b>Task 1 &mdash; Course Enquiry Email (13 Marks &bull; 50&ndash;70 Words):</b> Email to Oxford Adult Learning Centre covering all 3 bullet points.</li>"
             "<li><b>Task 2 &mdash; Sports Centre Feedback Report (13 Marks &bull; 50&ndash;70 Words):</b> Customer feedback note covering all 3 bullet points.</li>"
             "</ul></li>"
             "</ul>"
-            "<p>Check all answers carefully before consulting the full benchmark solutions in the Reference section (p. 82).</p>"
+            f"<p>Check all answers carefully before consulting the full benchmark solutions in the Reference section (p. {e3_ref_start + 2}).</p>"
             "</div>",
             title="Mock Examination 2 Instructions &amp; Mark Breakdown"
         )
@@ -4505,7 +4571,7 @@ def build_english_e3_core():
         K.page_title("Mock 2 &bull; Writing Section A", kicker="Spelling, Punctuation &amp; Grammar &bull; 10 Marks", badge="WRITING")
         + K.box_html(
             "<div style='font-size:10.2pt;line-height:1.42;'>"
-            "<p style='margin:0 0 1.5mm 0;'><b>Q1. Annexe D Spelling Corrections [4 marks]:</b> Find and correct the <b>4 spelling mistakes</b> in this college email:<br>"
+            "<p style='margin:0 0 1.5mm 0;'><b>Q1. Entry 3 Spelling Corrections [4 marks]:</b> Find and correct the <b>4 spelling mistakes</b> in this college email:<br>"
             "<i>Thank you for your <u>helpfull</u> advice at <u>recepshun</u>. I would like to book an <u>apointment</u> to discuss <u>difrent</u> evening courses.</i></p>"
             "<p style='margin:0 0 1.5mm 0;'><b>Q2. Commas in Lists &amp; Apostrophes [3 marks]:</b> Add the missing <b>commas</b> and <b>apostrophe</b>:<br>"
             "<i>Please bring a pen notebook folder ruler and calculator, because we cant lend spare equipment.</i></p>"
@@ -4568,11 +4634,11 @@ def build_english_e3_core():
             "<p style='margin:0 0 1.5mm 0;'><b>Check your Mock Examination 2 script against the Pearson Edexcel Entry 3 standards:</b></p>"
             "<ul>"
             "<li><b>Reading (24 marks &mdash; Pass guide: 16/24):</b> Extracted accurate answers for all 12 questions across the Open Evening, Smartcard, and Community Health App texts.</li>"
-            "<li><b>Writing Section A (10 marks):</b> Corrected all 4 Annexe D spellings (<i>helpful, reception, appointment, different</i>), punctuated the equipment list, used irregular past verbs (<i>went, spoke</i>), and alphabetised by 2nd/3rd letters (<i>canteen, certificate, college, course</i>).</li>"
+            "<li><b>Writing Section A (10 marks):</b> Corrected all 4 Entry 3 spelling words (<i>helpful, reception, appointment, different</i>), punctuated the equipment list, used irregular past verbs (<i>went, spoke</i>), and alphabetised by 2nd/3rd letters (<i>canteen, certificate, college, course</i>).</li>"
             "<li><b>Writing Tasks 1 &amp; 2 (26 marks):</b> Used clear email conventions in Task 1 and a 2-paragraph balanced feedback report in Task 2.</li>"
             "</ul>"
             "</div>",
-            title="Entry 3 Marking Marking Guide &amp; Review"
+            title="Entry 3 Marking Guide &amp; Review"
         )
         + K.fill_notes("Personal Reflections, Score &amp; Target Words for Mock 2", min_mm=45),
         header=(BOOK, "Mock 2 &bull; Audit"), footer=BOOK, page_no=p_curr
@@ -4585,11 +4651,11 @@ def build_english_e3_core():
     READING_E3_SOLUTIONS = {
         1: ["Assembly Point B is on the south car park.", "The routine alarm is tested every Tuesday at 10:00am.", "The fire warden for Bay 4 is Mrs Helen Patel.", "You must NOT use the lifts during an evacuation."],
         2: ["The community garden reopens on Saturday 11 October at 10:00am.", "Free gardening gloves and seed packets are provided.", "A sensory garden with raised vegetable beds has been built.", "Tea and homemade cakes will be served in the pavilion."],
-        3: ["The induction takes place in Room B14.", "You must bring photographic ID (passport or driving licence).", "Call tutor Abdul on 01865 554100 if you cannot attend.", "Reception will issue an electronic security lanyard."],
+        3: ["The induction takes place in Room B14.", "You must bring photographic ID (passport or driving licence).", "Call tutor Subi on 01865 554100 if you cannot attend.", "Reception will issue an electronic security lanyard."],
         4: ["The green READY light shows the machine is ready.", "The sealed edge of the pouch must enter first.", "Let the document cool for 60 seconds on the rear tray.", "The machine takes 4 minutes to heat up."],
         5: ["Citizens Advice Bureau number: 01865 245200.", "Jobcentre Plus Office helps with Universal Credit enquiries.", "Citizens Advice Bureau is listed immediately before Dental Access Clinic.", "Call 01865 255800 to renew a library book."],
         6: ["The memo is addressed to All Warehouse Operatives.", "Final deadline for holiday requests: Friday 21 November at 17:00.", "Submit holiday requests to your team leader.", "Uniform hoodies and thermal gloves will be distributed next Monday."],
-        7: ["Mr Taylor must attend Outpatient Clinic 3 at Churchill Hospital.", "The physiotherapy appointment is at 11:15am.", "He should arrive 15 minutes early.", "Bring: (1) appointment letter and (2) list of current prescribed medications."],
+        7: ["Mr Taylor must attend Outpatient Clinic 3 at Oakwood Health Centre.", "The physiotherapy appointment is at 11:15am.", "He should arrive 15 minutes early.", "Bring: (1) appointment letter and (2) list of current prescribed medications."],
         8: ["A single ticket on Bus Route 40 costs £2.30.", "The City Express Train is faster (16 minutes vs 42 minutes).", "The train departs twice per hour from Central Station.", "Free Wi-Fi on board is available on Bus Route 40."],
         9: ["Lane Swimming starts at 07:00 on Monday.", "Studio 2 hosts the Pilates Class on Wednesday.", "Family Fun Swim costs £3.50 on Saturday.", "Aqua Aerobics is held on Friday (10:00–11:00)."],
         10: ["The Oxford Cycle Scheme launched in 2024.", "Over 15,000 residents use the cycle paths each weekday.", "Opinion: 'Cycling is definitely the most enjoyable and relaxing way to travel to work.'", "Helmets or high-visibility jackets are available at discounted rates."],
@@ -4606,7 +4672,7 @@ def build_english_e3_core():
         6: "Yesterday, the courier delivered three boxes to reception. I signed the receipt and took them into the storeroom. Later, our supervisor spoke to the driver and found the missing invoice.",
         7: "(1) The shift supervisor explains the safety rules to an apprentice. (2) Two delivery drivers have unloaded four heavy boxes. (3) We were tidying the storage shelves for the three women.",
         8: "Para 1: Our customer service training takes place on Wednesday in Room 2... [blank line] Para 2: A buffet lunch and hot drinks are provided... | Alphabetical order: safety, schedule, service, system.",
-        9: "Model Email — Subject: Missed Tuesday Class & Maths Worksheet | Dear Abdul, I am sorry I missed Tuesday's class because I had a dentist appointment. Could you please send me the maths revision worksheet? I will complete it before Monday. Kind regards, [Candidate Name].",
+        9: "Model Email — Subject: Missed Tuesday Class & Maths Worksheet | Dear Subi, I am sorry I missed Tuesday's class because I had a dentist appointment. Could you please send me the maths revision worksheet? I will complete it before Monday. Kind regards, [Candidate Name].",
         10: "Model Note — To: Sam | Time: 1:15pm | Hi Sam, A client named Mr Green called while you were at lunch about his order. Please call him back urgently before 3:00pm today on 07700 900123. Thanks, [Name].",
         11: "Model Notice — STAFF KITCHEN CLEANLINESS | Please keep our breakroom clean: • Wash and dry your mugs and plates immediately after eating. • Wipe the worktops after preparing food. • Remove all items from the fridge before Friday at 4:00pm.",
         12: "Model Feedback — Bus Route 15 Feedback: I used Bus Route 15 on Tuesday morning at 8:30am. The driver was very polite, patient, and helpful to passengers. However, the service could be improved by adding clearer audio announcements for each bus stop."
@@ -4676,10 +4742,10 @@ def build_english_e3_core():
 
     # Index
     index_e3 = [
-        ("A", [("Alphabetical order (E3.R11/W16)", "12, 42, 62"), ("Annexe D spelling drills (E3.W17)", "52–63"), ("Apostrophes & commas (E3.W13)", "32–33"), ("Appointment letters", "16–17"), ("Articles (a/an/the)", "40–41")]),
+        ("A", [("Alphabetical order (E3.R11/W16)", "12, 42, 62"), ("Apostrophes & commas (E3.W13)", "32–33"), ("Appointment letters", "16–17"), ("Articles (a/an/the)", "40–41")]),
         ("C", [("Capital letters (E3.W13)", "28–29"), ("Commas in lists (E3.W13)", "32–33"), ("Comparing two texts", "18–19"), ("Compound sentences (E3.W21)", "34–37")]),
         ("D", [("Double consonants", "58–59")]),
-        ("E", [("Emails (reading & writing)", "8, 44–45"), ("Exclamation & question marks", "30–31")]),
+        ("E", [("Emails (reading & writing)", "8, 44–45"), ("Entry 3 spelling drills (E3.W17)", "52–63"), ("Exclamation & question marks", "30–31")]),
         ("F", [("Fact vs opinion", "22–23"), ("Feedback reports & forms", "50–51"), ("Full stops (E3.W13)", "30–31")]),
         ("H", [("Homophones (there/their/they're)", "62–63")]),
         ("I", [("Instructions & numbered steps", "10–11"), ("Irregular plurals & past verbs", "38–41")]),
@@ -4697,6 +4763,7 @@ def build_english_e3_core():
 
     cover_theme = K.theme_from_cover(front_cov)
     ref_start_page = p_curr
+    assert ref_start_page == e3_ref_start, f"Expected ref_start_page={e3_ref_start}, got {ref_start_page}"
     ref_page_list = K.ref_pages("Entry 3 Reference: Solutions, Spelling Keys &amp; Index", ref_blocks,
                                 BOOK, start_page=p_curr, subtitle="Worked Solutions, Model Texts, Glossary &amp; Index",
                                 cols=2, theme=cover_theme, notes_title="Candidate Entry 3 Log")
@@ -4715,7 +4782,7 @@ def build_english_e3_core():
             "<li><b>Reading Mastery (E3.R8&ndash;R12):</b> Can locate main points, facts, dates, and prices; use alphabetical order (1st &amp; 2nd letters); read tables/timetables; and distinguish fact from opinion.</li>"
             "<li><b>Sentence &amp; Punctuation Accuracy (E3.W13&ndash;W15, W21):</b> Secure with capital letters, full stops, question marks, exclamation marks, commas in lists, apostrophes, regular/irregular plurals, articles (<i>a/an</i>), and joining clauses with <i>and, but, or, so, because</i>.</li>"
             "<li><b>Functional Writing Formats (E3.W18&ndash;W22):</b> Can write clear 50&ndash;100 word emails, formal/informal letters, workplace notes, notices with headings &amp; bullet points, and short feedback reports divided into paragraphs.</li>"
-            "<li><b>Annexe D Spelling (E3.W17):</b> Confident with prefixes, suffixes (<i>-ful, -less, -tion, -sion</i>), silent letters, double consonants, and homophones.</li>"
+            "<li><b>Entry 3 Spelling List (E3.W17):</b> Confident with prefixes, suffixes (<i>-ful, -less, -tion, -sion</i>), silent letters, double consonants, and homophones.</li>"
             "<li><b>Mock Exams:</b> Completed Mock Examination 1 and Mock Examination 2 under timed exam conditions.</li>"
             "</ul></div>",
             title="Entry 3 Complete Learning Journey Checklist"
@@ -4737,7 +4804,7 @@ def build_english_e3_core():
                              "<b>Functional Formats:</b> Writing clear emails, letters, notes, notices with headings/bullets, and feedback reports.",
                              "<b>Preparation for Level 1:</b> Ready to progress smoothly onto Level 1 Functional Skills English."
                          ]))
-            + K.tip_pair("Keep practising your reading and Annexe D spelling drills every week to consolidate your skills.",
+            + K.tip_pair("Keep practising your reading and Entry 3 spelling drills every week to consolidate your skills.",
                          "Celebrate your progress with your tutor as you move to the next level of study.",
                          golden_title="Next Steps", watch_title="Progression")
             + K.fill_notes("Tutor Endorsement &amp; Next Stage Plan", min_mm=28)
@@ -4767,7 +4834,7 @@ def build_english_e3_core():
             ("R11", "Reading Online Forms &amp; Council Web Pages", "24–25"),
             ("R12", "Reading Product Labels, Dosage &amp; Warnings", "26–27"),
         ]),
-        ("Part 4", "Official Annexe D Spelling (6 Units &bull; 12p)", [
+        ("Part 4", "Official Entry 3 Spelling List (6 Units &bull; 12p)", [
             ("SP1", "Prefixes: 'Un-', 'Dis-', 'Re-' &amp; 'Pre-'", "52–53"),
             ("SP2", "Suffixes: '-ful', '-less', '-ly', '-ness' &amp; '-ment'", "54–55"),
             ("SP3", "Silent Letters: 'K', 'W', 'G', 'B' &amp; 'L'", "56–57"),
@@ -4799,7 +4866,7 @@ def build_english_e3_core():
         ]),
         ("Part 6", "Reference Solutions, Glossary &amp; Index", [
             ("SOL", "Reading (R1–R12) &amp; Writing (W1–W12) Key", f"{ref_start_page}–{ref_start_page+1}"),
-            ("KEY", "Annexe D Spelling Keys &amp; Mock 1–2 Models", f"{ref_start_page+1}–{ref_end_page}"),
+            ("KEY", "Entry 3 Spelling Keys &amp; Mock 1–2 Models", f"{ref_start_page+1}–{ref_end_page}"),
             ("GLOS", "Entry 3 Functional Writing Glossary &amp; Index", f"{ref_end_page}"),
             ("PASS", "Candidate Progress &amp; Completion Record", f"{readiness_page}"),
         ]),
@@ -4807,7 +4874,7 @@ def build_english_e3_core():
     pages[1] = K.standard_toc_page(
         book_title="Functional Skills English &bull; Entry 3 Core Study Guide",
         level_kicker="Pearson Edexcel Functional Skills English &bull; Entry 3",
-        subtitle="Reading Masterclass, Writing Formats, Annexe D Spelling &amp; 2 Full Mock Exams",
+        subtitle="Reading Masterclass, Writing Formats, Entry 3 Spelling &amp; 2 Full Mock Exams",
         sections=toc_left_secs,
         footer_book=BOOK,
         page_no=2,

@@ -170,7 +170,6 @@ GLOSSARY_L2 = [
     ("Passive voice", "A sentence structure where the object becomes the subject and receives the action (e.g. 'The audit was conducted by the supervisor'). Promotes objectivity."),
     ("Purpose", "The primary communicative goal of writing (e.g. to inform, persuade, complain, explain, instruct, evaluate)."),
     ("Register", "The degree of formality and linguistic style adopted to suit a specific audience and context."),
-    ("Rhetorical question", "A question asked for effect or emphasis without expecting an answer, used to engage readers in articles and speeches."),
     ("Salutation", "The opening greeting of a letter or email (e.g. 'Dear Mr Davies', 'Dear Sir or Madam', 'Dear Colleagues')."),
     ("Semicolon", "A punctuation mark (;) used to join two closely related independent clauses or to separate complex items in a list containing internal commas."),
     ("Sign-off", "The closing valediction of a correspondence (e.g. 'Yours sincerely' when recipient is named, 'Yours faithfully' when unnamed)."),
@@ -204,7 +203,7 @@ GLOSSARY_L1 = [
     ("Paragraph", "A group of sentences about one main point, separated from the next paragraph by a clear line space."),
     ("Proofreading", "Carefully checking your finished writing in the last 5 minutes to fix spelling, punctuation, and grammar mistakes."),
     ("Purpose", "The main reason why you are writing a text (e.g. to complain, apply, inform, persuade, or advise)."),
-    ("Question mark", "A punctuation mark (?) placed at the end of any sentence that asks a direct or rhetorical question."),
+    ("Question mark", "A punctuation mark (?) placed at the end of any sentence that asks a question."),
     ("Review", "A balanced piece of writing that rates a café, service, or product and gives a final recommendation."),
     ("Salutation", "The opening greeting at the start of a letter, email, or talk (e.g. 'Dear Mr Green,', 'Good morning everyone,')."),
     ("Sign-off", "The polite closing words of a letter or email ('Yours sincerely' when named, 'Yours faithfully' when 'Sir/Madam')."),
@@ -227,7 +226,7 @@ INDEX_L2 = [
     ("N", [("Newsletter writing format", "50–54"), ("Nominalisation & formal register", "79, 80, 98")]),
     ("P", [("Paragraph structure & topic sentences", "4, 77, 78"), ("Pre-exam candidate readiness checklist", "4, 103")]),
     ("R", [("Report writing (business/investigation)", "20–24"), ("Review format (evaluative)", "35–39")]),
-    ("S", [("Semicolons in linked clauses", "65, 66, 97"), ("Specialist vocabulary banks (12 per unit)", "5–64"), ("Speech & presentation talk format", "60–64"), ("Subordinating conjunctions", "67, 68, 97")]),
+    ("S", [("Semicolons in linked clauses", "65, 66, 97"), ("Specialist vocabulary banks (12 per unit)", "5–64"), ("Subordinating conjunctions", "67, 68, 97")]),
     ("T", [("TAP planning method (Text, Audience, Purpose)", "4, 6, 11, 16")])
 ]
 
@@ -245,6 +244,6 @@ INDEX_L1 = [
     ("N", [("Newsletter writing format", "50–54")]),
     ("P", [("Paragraph structure & TiPToP rule", "4, 73, 74"), ("Plurals & prefixes (-ies, -ves, un-, dis-)", "75, 76, 98"), ("Proofreading 5-minute routine", "4, 79, 80, 98")]),
     ("R", [("Report writing (workplace & college)", "20–24"), ("Review format (café, service & venue)", "35–39")]),
-    ("S", [("Specialist vocabulary banks (12 per unit)", "5–64"), ("Speech & presentation talk format", "60–64"), ("Subject-verb agreement & verb tenses", "69, 70, 97")]),
+    ("S", [("Specialist vocabulary banks (12 per unit)", "5–64"), ("Subject-verb agreement & verb tenses", "69, 70, 97")]),
     ("T", [("TAP planning method (Text, Audience, Purpose)", "4, 6, 11, 16")])
 ]

@@ -41,9 +41,9 @@ EXAM_MOCKS = [
         "title": "Exam Mock 3: Health & Safety Information Circular & Staff Notice",
         "scenario": "You are the facilities and compliance manager at a regional college. New chemical handling regulations come into force next month. Part 1 requires you to proofread the draft staff notice (5 deliberate errors). Part 2 requires you to draft a 150-word advisory health and safety circular to all technical and cleaning staff.",
         "proofreading_title": "DRAFT POLICY NOTICE: SAFE STORAGE OF CHEMICAL SUBSTANCES",
-        "proofreading_text": """All science and facilities personnel must adhere with statutory COSHH regulations when storing cleaning reagents. The college health and safety committee have approved new ventilated storage lockers for Block C. Technicians must not store chemical containers on high shelves, or leave hazardous acids unattended. The environmental lead whom inspected the laboratories advised staff on best practise. Its mandatory that all secondary containers display their original hazard warning labels.""",
+        "proofreading_text": """All science and facilities personnel must adhere with official COSHH regulations when storing cleaning reagents. The college health and safety committee have approved new ventilated storage lockers for Block C. Technicians must not store chemical containers on high shelves, or leave hazardous acids unattended. The environmental lead whom inspected the laboratories advised staff on best practise. Its mandatory that all secondary containers display their original hazard warning labels.""",
         "proofreading_target": 5,
-        "writing_task_prompt": "Write a <strong>comprehensive staff safety circular</strong> (approx. 150 words) regarding safe chemical handling. Your circular must: (1) begin with a fronted adverbial stating statutory context, (2) outline mandatory staff duties using 'must' and 'shall', (3) provide a three-point parallel instruction list preceded by a colon, and (4) ensure accurate distinction between 'practice' (noun) and 'practise' (verb)."
+        "writing_task_prompt": "Write a <strong>comprehensive staff safety circular</strong> (approx. 150 words) regarding safe chemical handling. Your circular must: (1) begin with a fronted adverbial stating official context, (2) outline mandatory staff duties using 'must' and 'shall', (3) provide a three-point parallel instruction list preceded by a colon, and (4) ensure accurate distinction between 'practice' (noun) and 'practise' (verb)."
     },
     {
         "mock_num": 4,
@@ -110,8 +110,8 @@ ANSWER_KEYS_DATA = {
                 "ex_b": "3. ...at mid-day, the team finished paving by hand. 4. ...were working overtime...",
                 "ex_3_proof": "1. Attached 'Because' clause to sentence. 2. Added 'was' to 'Pumping equipment was deployed'. 3. Fixed comma splice with '; he certified'. 4. Corrected 'operatives failed to attach'. 5. Fixed comma splice with ', and mandatory'."},
             2: {"ex_a": "1: A, 2: B",
-                "ex_b": "3. ...arrived late; the doctor... 4. ...rhythms, so the consultant...",
-                "ex_3_proof": "1. '; recovery has been' 2. '; oral analgesics were' 3. '; the on-call doctor' 4. '; he recommended' 5. '; mobility equipment'"},
+                "ex_b": "3. ...arrived late; the supervisor... 4. ...loaded the yard, so the dispatch team...",
+                "ex_3_proof": "1. '; the return cages' 2. '; fuel cards were' 3. '; the duty electrician' 4. '; he fitted' 5. '; loading aisles'"},
             3: {"ex_a": "1: A, 2: B",
                 "ex_b": "3. ...by noon, but... 4. [No comma in compound predicate]",
                 "ex_3_proof": "1. Added comma: 'by 12%, yet' 2. Removed comma: 'gantries and commissioned' 3. Fixed comma: 'closure, but fuel' 4. Validated: ', and they also passed' 5. Added comma: 'before 16:00, or goods'"},
@@ -127,7 +127,7 @@ ANSWER_KEYS_DATA = {
         "units": {
             5: {"ex_a": "1: C, 2: A",
                 "ex_b": "3. ...procurement, Mr David Davies, will... 4. ...conduct, published in January, prohibits...",
-                "ex_3_proof": "1. Added pair of commas: 'officer, who should be entirely independent of the department concerned, must' 2. Added closing comma: 'if requested, must' 3. Added pair of commas: 'statutory guidelines, which set out national dispute resolution standards, require' 4. Added closing comma: 'accompanied by right-of-appeal notifications, must' 5. Added opening comma: 'The final investigation outcome, accompanied by'"},
+                "ex_3_proof": "1. Added pair of commas: 'officer, who should be entirely independent of the department concerned, must' 2. Added closing comma: 'if requested, must' 3. Added pair of commas: 'official guidelines, which set out national dispute resolution standards, require' 4. Added closing comma: 'accompanied by right-of-appeal notifications, must' 5. Added opening comma: 'The final investigation outcome, accompanied by'"},
             6: {"ex_a": "1: B, 2: C",
                 "ex_b": "3. ...out of service; consequently, residents... 4. ...improved noticeably; sickness absence...",
                 "ex_3_proof": "1. Fixed comma splice: 'resident files; nine demonstrated' 2. Removed bad semicolon: 'maintained, with no documented' 3. Fixed splice: 'throughout the facility; moreover, hand' 4. Added comma after 'however, fire door' 5. Fixed splice: 'acknowledged these oversights; an urgent action plan'"},
@@ -239,7 +239,7 @@ ANSWER_KEYS_DATA = {
         "exam_mocks_proof_summary": {
             1: "1. Missing comma after 'Tuesday,'. 2. Comma splice: '; he suffered'. 3. Past Simple with past time marker: 'inspected the drive belt last Friday'. 4. Subject-verb agreement: 'stop buttons were not'. 5. Contraction apostrophe: 'It's vital'.",
             2: "1. Double-conjunction: remove 'but' after 'Although'. 2. Confusable pair: 'cannot accept'. 3. Missing comma after conditional: 'scanners, order processing'. 4. Agreement with 'Each': 'centres has reported'. 5. Confusable pair: 'will not lose'.",
-            3: "1. Collocation: 'adhere to statutory'. 2. Collective noun agreement: 'committee has approved'. 3. Comma in compound predicate: remove comma before 'or leave'. 4. Relative pronoun case and noun form: 'who inspected' and 'best practice'. 5. Contraction: 'It's mandatory'.",
+            3: "1. Collocation: 'adhere to official'. 2. Collective noun agreement: 'committee has approved'. 3. Comma in compound predicate: remove comma before 'or leave'. 4. Relative pronoun case and noun form: 'who inspected' and 'best practice'. 5. Contraction: 'It's mandatory'.",
             4: "1. Informal register: 'formally express our dissatisfaction'. 2. Comma splice: '; this has caused'. 3. Irregular verb: 'nothing was done'. 4. Phonetic modal: 'would have switched'. 5. Possessive apostrophe: 'managing director's office'.",
             5: "1. Subject-verb agreement: 'Everyone who joins the company receives'. 2. Non-defining commas: remove bad comma before 'who'. 3. Possessive noun: 'supervisor's advice' and remove comma in compound predicate. 4. Validated paired dashes. 5. Homophone: 'The overall effect'.",
             6: "1. Collocation: 'comply with the following'. 2. Parallel structure: 'Don sterile protective gowns'. 3. Terminal punctuation: change semicolon to full stop '.'. 4. Parenthetical commas: 'environment, which operates at ISO Class 5 standards, must'. 5. Modal syntax: 'must halt production'."

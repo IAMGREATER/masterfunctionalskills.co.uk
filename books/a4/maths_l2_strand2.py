@@ -36,7 +36,7 @@ def _p1(
         K.page_title(title, kicker=kicker, badge=t_num)
         + V.concept_banner(photo_rel, caption, concept_html)
         + V.method_blueprint(bp_title, bp_badge, bp_body, tone=bp_tone)
-        + K.tip_pair(g_rule, w_rule, golden_title="Examiner Golden Rule", watch_title="Watch Out!")
+        + K.tip_pair(g_rule, w_rule, golden_title="Key Tip", watch_title="Watch Out!")
         + extra_tip
     )
     return ("Learn &bull; Method", body)
@@ -70,13 +70,13 @@ def _topic_13(title: str, kicker: str, photo_rel: str, g_rule: str, w_rule: str)
         caption="Topic 13 Applied Context: Converting Length, Mass &amp; Capacity",
         concept_html=(
             "<p>Functional Skills Level 2 tests both <strong>metric conversions</strong> (decimal steps of "
-            "10, 100, and 1,000) and <strong>imperial benchmarks</strong> used in UK transport, retail, "
+            "10, 100, and 1,000) and <strong>common imperial units</strong> used in UK transport, retail, "
             "and health clinics (miles, gallons, stone, pounds, inches, and feet).</p>"
             "<p>Always decide the <strong>direction</strong> before calculating: converting from a "
             "<strong>larger unit to a smaller unit</strong> needs <strong>multiplication (&times;)</strong>; "
             "converting from a <strong>smaller unit to a larger unit</strong> needs <strong>division (&divide;)</strong>.</p>"
         ),
-        bp_title="Metric Ladder &amp; Imperial Conversion Benchmarks",
+        bp_title="Metric Ladder &amp; Imperial Conversions",
         bp_badge="Core Reference",
         bp_tone="sky",
         bp_body=(
@@ -98,7 +98,7 @@ def _topic_13(title: str, kicker: str, photo_rel: str, g_rule: str, w_rule: str)
         ),
         g_rule=g_rule,
         w_rule=w_rule,
-        extra_tip=K.tutor_tip("Abdul", "Before touching your calculator, convert mixed measurements into a single unit (e.g. 2 m 35 cm = 2.35 m, or 14 st 5 lbs = 201 lbs)."),
+        extra_tip=K.tutor_tip("Subi", "Before touching your calculator, convert mixed measurements into a single unit (e.g. 2 m 35 cm = 2.35 m, or 14 st 5 lbs = 201 lbs)."),
     )
 
     m1 = V.worked_model_box(
@@ -135,7 +135,7 @@ def _topic_13(title: str, kicker: str, photo_rel: str, g_rule: str, w_rule: str)
         13, title, "Worked Model 1", "Mass &amp; Metric-Imperial",
         m1,
         extra_html=metric_tbl,
-        tutor_html=K.tutor_tip("Abdul", "Never write 14 stone 5 lbs as 14.5 stone! There are 14 pounds in a stone (not 10), so always convert stones &times; 14 first."),
+        tutor_html=K.tutor_tip("Subi", "Never write 14 stone 5 lbs as 14.5 stone! There are 14 pounds in a stone (not 10), so always convert stones &times; 14 first."),
     )
 
     m2 = V.worked_model_box(
@@ -177,35 +177,35 @@ def _topic_13(title: str, kicker: str, photo_rel: str, g_rule: str, w_rule: str)
         13, title, "Worked Model 2", "Distance &amp; Fuel Capacity",
         m2,
         extra_html=trap12,
-        tutor_html=K.tutor_tip("Abdul", "For 5 miles = 8 km, remember the quick ratio chain: km &rarr; miles is (&divide; 8 &times; 5), while miles &rarr; km is (&divide; 5 &times; 8)."),
+        tutor_html=K.tutor_tip("Subi", "For 5 miles = 8 km, remember the quick ratio chain: km &rarr; miles is (&divide; 8 &times; 5), while miles &rarr; km is (&divide; 5 &times; 8)."),
     )
     return [p1, p2, p3]
 
 
 # =============================================================================
-# Topic 13: Compound Units: Speed, Density & Pressure
+# Topic 14: Compound Units: Speed, Density & Rates of Pay
 # =============================================================================
 def _topic_14(title: str, kicker: str, photo_rel: str, g_rule: str, w_rule: str) -> list[tuple[str, str]]:
     triangles_grid = (
         '<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:2.4mm;">'
         + V.formula_triangle_svg("Distance", "Speed", "Time", "Speed Triangle", "#0284c7", height_mm=34)
         + V.formula_triangle_svg("Mass", "Density", "Volume", "Density Triangle", "#15803d", height_mm=34)
-        + V.formula_triangle_svg("Force", "Pressure", "Area", "Pressure Triangle", "#7e22ce", height_mm=34)
+        + V.formula_triangle_svg("Total Pay", "Pay Rate", "Hours", "Pay Rate Triangle", "#7e22ce", height_mm=34)
         + "</div>"
         + '<div style="margin-top:2mm;font-size:10pt;font-weight:700;color:#0f172a;text-align:center;">'
           'Cover the quantity you want: <span style="color:#0369a1;">Top &divide; Bottom</span> &nbsp;|&nbsp; '
-          '<span style="color:#15803d;">Bottom &times; Bottom</span>'
+          '<span style="color:#15803d;">Left &times; Right</span>'
           '</div>'
     )
     p1 = _p1(
         14, title, kicker, photo_rel,
-        caption="Topic 14 Applied Context: Speed, Density &amp; Pressure Rates",
+        caption="Topic 14 Applied Context: Speed, Density &amp; Rates of Pay",
         concept_html=(
-            "<p><strong>Compound measures</strong> combine two different measurements into a single rate: "
+            "<p><strong>Compound measures</strong> link two different measurements into one rate: "
             "<strong>Speed</strong> compares distance to time (mph or km/h), <strong>Density</strong> compares "
-            "mass to volume (g/cm&sup3; or kg/m&sup3;), and <strong>Pressure</strong> compares force to area (N/m&sup2;).</p>"
-            "<p>The biggest exam trap is <strong>mixed time units</strong>: hours and minutes use base 60, not base 100. "
-            "Always divide minutes by 60 before using the Speed formula.</p>"
+            "mass to volume (g/cm&sup3; or kg/m&sup3;), and <strong>Rates of Pay</strong> compare money earned to hours worked (&pound;/hour).</p>"
+            "<p>The biggest exam trap is <strong>mixed time units</strong>: hours and minutes use 60 minutes per hour, not 100. "
+            "Always divide minutes by 60 before using Speed or Pay formulas.</p>"
         ),
         bp_title="The Three Compound Measure Formula Triangles",
         bp_badge="Visual Formulas",
@@ -213,7 +213,7 @@ def _topic_14(title: str, kicker: str, photo_rel: str, g_rule: str, w_rule: str)
         bp_body=triangles_grid,
         g_rule=g_rule,
         w_rule=w_rule,
-        extra_tip=K.tutor_tip("Abdul", "Quick decimal hours check: 15 mins = 0.25 h, 30 mins = 0.5 h, 45 mins = 0.75 h, 6 mins = 0.1 h. Divide any minute value by 60!"),
+        extra_tip=K.tutor_tip("Subi", "Quick decimal hours check: 15 mins = 0.25 h, 30 mins = 0.5 h, 45 mins = 0.75 h, 6 mins = 0.1 h. Divide any minute value by 60!"),
     )
 
     m1 = V.worked_model_box(
@@ -250,7 +250,7 @@ def _topic_14(title: str, kicker: str, photo_rel: str, g_rule: str, w_rule: str)
         14, title, "Worked Model 1", "Average Speed &amp; Decimal Time",
         m1,
         extra_html=trap13,
-        tutor_html=K.tutor_tip("Abdul", "If your answer needs minutes from decimal hours (e.g. 1.35 hours), multiply the decimal part by 60: 0.35 &times; 60 = 21 minutes &rarr; 1h 21m."),
+        tutor_html=K.tutor_tip("Subi", "If your answer needs minutes from decimal hours (e.g. 1.35 hours), multiply the decimal part by 60: 0.35 &times; 60 = 21 minutes &rarr; 1h 21m."),
     )
 
     m2 = V.worked_model_box(
@@ -280,16 +280,16 @@ def _topic_14(title: str, kicker: str, photo_rel: str, g_rule: str, w_rule: str)
             [
                 ["Speed (S, D, T)", "S = D &divide; T &nbsp;|&nbsp; D = S &times; T &nbsp;|&nbsp; T = D &divide; S", ("mph, km/h, m/s", "hl-sky")],
                 ["Density (D, M, V)", "D = M &divide; V &nbsp;|&nbsp; M = D &times; V &nbsp;|&nbsp; V = M &divide; D", ("g/cm&sup3;, kg/m&sup3;", "hl-emerald")],
-                ["Pressure (P, F, A)", "P = F &divide; A &nbsp;|&nbsp; F = P &times; A &nbsp;|&nbsp; A = F &divide; P", ("N/m&sup2; (Pa), N/cm&sup2;", "hl-purple")],
+                ["Rates of Pay (P, R, H)", "Pay = Rate &times; Hours &nbsp;|&nbsp; Rate = Pay &divide; Hours", ("&pound;/hr, overtime &times;1.5", "hl-purple")],
             ],
         )
         + "</div>"
     )
     p3 = _model_page(
-        14, title, "Worked Model 2", "Density, Mass &amp; Pressure",
+        14, title, "Worked Model 2", "Density, Mass &amp; Rates of Pay",
         m2,
         extra_html=unit_tbl,
-        tutor_html=K.tutor_tip("Abdul", "The unit itself tells you the formula! <b>kg/m&sup3;</b> literally means kg &divide; m&sup3; (Mass &divide; Volume), and <b>miles/hour</b> means miles &divide; hours."),
+        tutor_html=K.tutor_tip("Subi", "The unit itself tells you the formula! <b>kg/m&sup3;</b> means kg &divide; m&sup3;, <b>miles/hour</b> means miles &divide; hours, and <b>&pound;/hour</b> means pay &divide; hours."),
     )
     return [p1, p2, p3]
 
@@ -317,13 +317,13 @@ def _topic_15(title: str, kicker: str, photo_rel: str, g_rule: str, w_rule: str)
             "<p>Exam L-shapes always leave <strong>two outer sides unlabelled</strong>. You must calculate those "
             "missing lengths by subtracting parallel opposite edges before adding all sides together.</p>"
         ),
-        bp_title="Missing Side Derivation Blueprint (L-Shapes)",
+        bp_title="Missing Side Guide (L-Shapes)",
         bp_badge="Boundary Method",
         bp_tone="sky",
         bp_body=bp_html,
         g_rule=g_rule,
         w_rule=w_rule,
-        extra_tip=K.tutor_tip("Abdul", "Perimeter vs Area: Perimeter is the <b>fence around the outside (m)</b>; Area is the <b>turf covering the inside (m&sup2;)</b>."),
+        extra_tip=K.tutor_tip("Subi", "Perimeter vs Area: Perimeter is the <b>fence around the outside (m)</b>; Area is the <b>turf covering the inside (m&sup2;)</b>."),
     )
 
     m1 = V.worked_model_box(
@@ -360,7 +360,7 @@ def _topic_15(title: str, kicker: str, photo_rel: str, g_rule: str, w_rule: str)
         15, title, "Worked Model 1", "Finding Missing Sides",
         m1,
         extra_html=pair_chk,
-        tutor_html=K.tutor_tip("Abdul", "For any simple L-shape with one inner corner, the perimeter equals the full enclosing rectangle: 2 &times; (18 + 14) = 64 m. Use that as a fast reverse check!"),
+        tutor_html=K.tutor_tip("Subi", "For any simple L-shape with one inner corner, the perimeter equals the full enclosing rectangle: 2 &times; (18 + 14) = 64 m. Use that as a fast reverse check!"),
     )
 
     m2 = V.worked_model_box(
@@ -398,7 +398,7 @@ def _topic_15(title: str, kicker: str, photo_rel: str, g_rule: str, w_rule: str)
         15, title, "Worked Model 2", "Gate Gaps &amp; Fencing Costs",
         m2,
         extra_html=trap14,
-        tutor_html=K.tutor_tip("Abdul", "Watch out if fencing is sold in fixed rolls (e.g. 10 m rolls): divide total metres by roll length and always round UP to whole rolls."),
+        tutor_html=K.tutor_tip("Subi", "Watch out if fencing is sold in fixed rolls (e.g. 10 m rolls): divide total metres by roll length and always round UP to whole rolls."),
     )
     return [p1, p2, p3]
 
@@ -410,7 +410,7 @@ def _topic_16(title: str, kicker: str, photo_rel: str, g_rule: str, w_rule: str)
     bp_html = (
         '<div style="display:grid;grid-template-columns:1fr 1fr;gap:3mm;">'
         + V.circle_svg("d = 2 &times; r (Full width)", "r (Half)", semi=False, title="Full Circle: C = 3.142 &times; d", height_mm=42)
-        + V.circle_svg("Flat base = d (MUST ADD!)", "Arc = (&pi;&times;d)&divide;2", semi=True, title="Semicircle: (3.142 &times; d &divide; 2) + d", height_mm=42)
+        + V.circle_svg("Flat base = d (MUST ADD!)", "r (Half)", semi=True, title="Semicircle Arc = (&pi; &times; d) &divide; 2", height_mm=42)
         + "</div>"
         + '<div style="margin-top:2.2mm;">'
         + V.flow_boxes([
@@ -429,13 +429,13 @@ def _topic_16(title: str, kicker: str, photo_rel: str, g_rule: str, w_rule: str)
             "<p>Exam questions often give you the <strong>radius (r)</strong> instead of the <strong>diameter (d)</strong>. "
             "Always check which line is shown: radius goes half-way across; diameter goes right through the centre.</p>"
         ),
-        bp_title="Circle &amp; Semicircle Circumference Blueprint (&pi; = 3.142)",
+        bp_title="Circle &amp; Semicircle Circumference Guide (&pi; = 3.142)",
         bp_badge="C = &pi; &times; d",
         bp_tone="sky",
         bp_body=bp_html,
         g_rule=g_rule,
         w_rule=w_rule,
-        extra_tip=K.tutor_tip("Abdul", "If an exam gives you the <b>circumference</b> and asks for the diameter, reverse the formula: <b>diameter = Circumference &divide; 3.142</b>."),
+        extra_tip=K.tutor_tip("Subi", "If an exam gives you the <b>circumference</b> and asks for the diameter, reverse the formula: <b>diameter = Circumference &divide; 3.142</b>."),
     )
 
     m1 = V.worked_model_box(
@@ -478,7 +478,7 @@ def _topic_16(title: str, kicker: str, photo_rel: str, g_rule: str, w_rule: str)
         16, title, "Worked Model 1", "Full Circle Circumference",
         m1,
         extra_html=extra15_1,
-        tutor_html=K.tutor_tip("Abdul", "A quick mental check: &pi; is just over 3, so the circumference is always slightly more than 3 times the diameter (3 &times; 24 = 72 m, and 75.41 m is right!)."),
+        tutor_html=K.tutor_tip("Subi", "A quick mental check: &pi; is just over 3, so the circumference is always slightly more than 3 times the diameter (3 &times; 24 = 72 m, and 75.41 m is right!)."),
     )
 
     m2 = V.worked_model_box(
@@ -516,7 +516,7 @@ def _topic_16(title: str, kicker: str, photo_rel: str, g_rule: str, w_rule: str)
         16, title, "Worked Model 2", "Semicircle Perimeter",
         m2,
         extra_html=trap15,
-        tutor_html=K.tutor_tip("Abdul", "Watch out for wheels rolling along a road: 1 full turn of a wheel travels a distance equal to 1 full circumference (&pi; &times; d)."),
+        tutor_html=K.tutor_tip("Subi", "Watch out for wheels rolling along a road: 1 full turn of a wheel travels a distance equal to 1 full circumference (&pi; &times; d)."),
     )
     return [p1, p2, p3]
 
@@ -557,7 +557,7 @@ def _topic_17(title: str, kicker: str, photo_rel: str, g_rule: str, w_rule: str)
         bp_body=bp_html,
         g_rule=g_rule,
         w_rule=w_rule,
-        extra_tip=K.tutor_tip("Abdul", "When buying carpet tiles, paint tins, or turf rolls, divide total area by coverage per pack and always <b>round UP</b> to whole packs."),
+        extra_tip=K.tutor_tip("Subi", "When buying carpet tiles, paint tins, or turf rolls, divide total area by coverage per pack and always <b>round UP</b> to whole packs."),
     )
 
     m1 = V.worked_model_box(
@@ -595,7 +595,7 @@ def _topic_17(title: str, kicker: str, photo_rel: str, g_rule: str, w_rule: str)
         17, title, "Worked Model 1", "Triangle Area &amp; Slant Trap",
         m1,
         extra_html=extra16_1,
-        tutor_html=K.tutor_tip("Abdul", "Examiners love adding the sloping side length as a distractor. Cross it out lightly on the diagram as soon as you spot it!"),
+        tutor_html=K.tutor_tip("Subi", "Examiners love adding the sloping side length as a distractor. Cross it out lightly on the diagram as soon as you spot it!"),
     )
 
     m2 = V.worked_model_box(
@@ -633,7 +633,7 @@ def _topic_17(title: str, kicker: str, photo_rel: str, g_rule: str, w_rule: str)
         17, title, "Worked Model 2", "Parallelogram Area &amp; Units",
         m2,
         extra_html=unit_area,
-        tutor_html=K.tutor_tip("Abdul", "Imagine slicing the left triangle off a parallelogram and sliding it to the right side &mdash; it forms an exact rectangle of base &times; upright height!"),
+        tutor_html=K.tutor_tip("Subi", "Imagine slicing the left triangle off a parallelogram and sliding it to the right side &mdash; it forms an exact rectangle of base &times; upright height!"),
     )
     return [p1, p2, p3]
 
@@ -673,13 +673,13 @@ def _topic_18(title: str, kicker: str, photo_rel: str, g_rule: str, w_rule: str)
             "<p>For <strong>composite L-shapes</strong>, split the plan cleanly into non-overlapping rectangles or triangles "
             "(Shape A and Shape B), or subtract the corner cutout from the full outer rectangle.</p>"
         ),
-        bp_title="Trapezium Formula &amp; Composite Splitting Blueprint",
+        bp_title="Trapezium Formula &amp; Composite Splitting Guide",
         bp_badge="Shape Splitting",
         bp_tone="sky",
         bp_body=bp_html,
         g_rule=g_rule,
         w_rule=w_rule,
-        extra_tip=K.tutor_tip("Abdul", "A trapezium does NOT have to look symmetrical &mdash; any 4-sided shape with one pair of parallel edges uses <b>((a + b) &divide; 2) &times; h</b>."),
+        extra_tip=K.tutor_tip("Subi", "A trapezium does NOT have to look symmetrical &mdash; any 4-sided shape with one pair of parallel edges uses <b>((a + b) &divide; 2) &times; h</b>."),
     )
 
     m1 = V.worked_model_box(
@@ -717,7 +717,7 @@ def _topic_18(title: str, kicker: str, photo_rel: str, g_rule: str, w_rule: str)
         18, title, "Worked Model 1", "Trapezium Area",
         m1,
         extra_html=extra17_1,
-        tutor_html=K.tutor_tip("Abdul", "Wait until you have added (a + b) BEFORE dividing by 2! On a calculator, always press equals after 4.5 + 6.5 before pressing &divide; 2."),
+        tutor_html=K.tutor_tip("Subi", "Wait until you have added (a + b) BEFORE dividing by 2! On a calculator, always press equals after 4.5 + 6.5 before pressing &divide; 2."),
     )
 
     m2 = V.worked_model_box(
@@ -755,7 +755,7 @@ def _topic_18(title: str, kicker: str, photo_rel: str, g_rule: str, w_rule: str)
         18, title, "Worked Model 2", "Composite L-Shape Splitting",
         m2,
         extra_html=trap17,
-        tutor_html=K.tutor_tip("Abdul", "Using the Cutout Method (49 &minus; 15 = 34 m&sup2;) takes 10 seconds and confirms your Shape A + Shape B total is 100% accurate."),
+        tutor_html=K.tutor_tip("Subi", "Using the Cutout Method (49 &minus; 15 = 34 m&sup2;) takes 10 seconds and confirms your Shape A + Shape B total is 100% accurate."),
     )
     return [p1, p2, p3]
 
@@ -767,7 +767,7 @@ def _topic_19(title: str, kicker: str, photo_rel: str, g_rule: str, w_rule: str)
     bp_html = (
         '<div style="display:grid;grid-template-columns:1fr 1fr;gap:3mm;">'
         + V.circle_svg("d = 2 &times; r (halve first!)", "r (r &times; r)", semi=False, title="Circle Area = 3.142 &times; r&sup2;", height_mm=42)
-        + V.circle_svg("d (halve to r)", "Area = (3.142 &times; r&sup2;) &divide; 2", semi=True, title="Semicircle = Half Circle Area", height_mm=42)
+        + V.circle_svg("d (halve to r)", "r = d &divide; 2", semi=True, title="Semicircle Area = (3.142 &times; r&sup2;) &divide; 2", height_mm=42)
         + "</div>"
         + '<div style="margin-top:2.2mm;">'
         + V.flow_boxes([
@@ -787,13 +787,13 @@ def _topic_19(title: str, kicker: str, photo_rel: str, g_rule: str, w_rule: str)
             "<p>Two rules prevent lost marks: first, if given the <strong>diameter (d)</strong>, always halve it "
             "(<strong>r = d &divide; 2</strong>); second, <strong>r&sup2; means r &times; r</strong>, never r &times; 2!</p>"
         ),
-        bp_title="Circle &amp; Semicircle Area Blueprint (&pi; = 3.142)",
+        bp_title="Circle &amp; Semicircle Area Guide (&pi; = 3.142)",
         bp_badge="Area = &pi; r&sup2;",
         bp_tone="sky",
         bp_body=bp_html,
         g_rule=g_rule,
         w_rule=w_rule,
-        extra_tip=K.tutor_tip("Abdul", "For shaded ring or cutout problems (e.g. a circular pond inside a rectangular lawn), calculate <b>Outer Area &minus; Inner Circle Area</b>."),
+        extra_tip=K.tutor_tip("Subi", "For shaded ring or cutout problems (e.g. a circular pond inside a rectangular lawn), calculate <b>Outer Area &minus; Inner Circle Area</b>."),
     )
 
     m1 = V.worked_model_box(
@@ -831,7 +831,7 @@ def _topic_19(title: str, kicker: str, photo_rel: str, g_rule: str, w_rule: str)
         19, title, "Worked Model 1", "Full Circle Area",
         m1,
         extra_html=extra18_1,
-        tutor_html=K.tutor_tip("Abdul", "Mental check for circle area: a circle fills roughly three-quarters of the square around it (7.2 &times; 7.2 = 51.84; 3/4 of 52 &asymp; 39 m&sup2;, matching 40.72 m&sup2;!)."),
+        tutor_html=K.tutor_tip("Subi", "Mental check for circle area: a circle fills roughly three-quarters of the square around it (7.2 &times; 7.2 = 51.84; 3/4 of 52 &asymp; 39 m&sup2;, matching 40.72 m&sup2;!)."),
     )
 
     m2 = V.worked_model_box(
@@ -860,7 +860,7 @@ def _topic_19(title: str, kicker: str, photo_rel: str, g_rule: str, w_rule: str)
         19, title, "Worked Model 2", "Semicircle Area &amp; Coverage",
         m2,
         extra_html=flow18,
-        tutor_html=K.tutor_tip("Abdul", "For a semicircle <b>area</b>, simply divide the full circle area by 2. Do NOT add the diameter &mdash; you only add the diameter for <em>perimeter</em>!"),
+        tutor_html=K.tutor_tip("Subi", "For a semicircle <b>area</b>, simply divide the full circle area by 2. Do NOT add the diameter &mdash; you only add the diameter for <em>perimeter</em>!"),
     )
     return [p1, p2, p3]
 
@@ -878,9 +878,8 @@ def _topic_20(title: str, kicker: str, photo_rel: str, g_rule: str, w_rule: str)
         + '<div style="margin-top:2.2mm;">'
         + V.flow_boxes([
             ("2 Circular Ends", "2 &times; 3.142 &times; r&sup2;", "sky"),
-            ("+", "", "navy"),
-            ("Curved Wall", "3.142 &times; d &times; h", "purple"),
-            ("Cylinder TSA", "Add all 3 faces (m&sup2;)", "emerald"),
+            ("Curved Wall (+)", "3.142 &times; d &times; h", "purple"),
+            ("Cylinder TSA (Add Both)", "2&pi;r&sup2; + &pi;dh (m&sup2;)", "emerald"),
         ], with_arrows=False)
         + "</div>"
     )
@@ -899,7 +898,7 @@ def _topic_20(title: str, kicker: str, photo_rel: str, g_rule: str, w_rule: str)
         bp_body=bp_html,
         g_rule=g_rule,
         w_rule=w_rule,
-        extra_tip=K.tutor_tip("Abdul", "Think of a soup tin label: when you peel it off flat, it is a <b>rectangle</b> with width = circumference (&pi; &times; d) and height = h!"),
+        extra_tip=K.tutor_tip("Subi", "Think of a soup tin label: when you peel it off flat, it is a <b>rectangle</b> with width = circumference (&pi; &times; d) and height = h!"),
     )
 
     m1 = V.worked_model_box(
@@ -939,7 +938,7 @@ def _topic_20(title: str, kicker: str, photo_rel: str, g_rule: str, w_rule: str)
         20, title, "Worked Model 1", "Closed Cylinder Surface Area",
         m1,
         extra_html=cyl_tbl,
-        tutor_html=K.tutor_tip("Abdul", "If the exam states the water tank is <b>open at the top</b>, use only 1 circle (&pi;r&sup2; = 7.07 m&sup2;) instead of 2 circles!"),
+        tutor_html=K.tutor_tip("Subi", "If the exam states the water tank is <b>open at the top</b>, use only 1 circle (&pi;r&sup2; = 7.07 m&sup2;) instead of 2 circles!"),
     )
 
     m2 = V.worked_model_box(
@@ -980,7 +979,7 @@ def _topic_20(title: str, kicker: str, photo_rel: str, g_rule: str, w_rule: str)
         20, title, "Worked Model 2", "Cuboid Surface Area",
         m2,
         extra_html=extra19_2,
-        tutor_html=K.tutor_tip("Abdul", "Use the quick pairing trick for cuboids: multiply every pair of numbers (5&times;4, 5&times;3, 4&times;3), add them up, then double!"),
+        tutor_html=K.tutor_tip("Subi", "Use the quick pairing trick for cuboids: multiply every pair of numbers (5&times;4, 5&times;3, 4&times;3), add them up, then double!"),
     )
     return [p1, p2, p3]
 
@@ -1026,14 +1025,14 @@ def _topic_21(title: str, kicker: str, photo_rel: str, g_rule: str, w_rule: str)
         bp_body=bp_html,
         g_rule=g_rule,
         w_rule=w_rule,
-        extra_tip=K.tutor_tip("Abdul", "Watch out for flow-rate follow-up questions: divide total litres by the pump speed (litres/minute) to find filling time!"),
+        extra_tip=K.tutor_tip("Subi", "Watch out for flow-rate follow-up questions: divide total litres by the pump speed (litres/minute) to find filling time!"),
     )
 
     m1 = V.worked_model_box(
         badge="Section B &bull; Capacity",
         title="Worked Model 1: Swimming Pool Volume in Litres",
         question_html="A rectangular swimming pool is <b>25 m long</b>, <b>10 m wide</b>, and has an average <b>depth of 1.8 m</b>. Calculate how many <b>litres</b> of water it holds. (1 m&sup3; = 1,000 litres)",
-        visual_html=V.solid_svg("cuboid", {"l": "l = 25 m", "w": "w = 10 m", "h": "1.8 m"}, height_mm=49),
+        visual_html=V.solid_svg("cuboid", {"l": "l = 25 m", "w": "w = 10 m", "h": "h = 1.8 m"}, height_mm=49),
         steps=[
             "Find the water surface area: <b>25 &times; 10 = 250 m&sup2;</b>.",
             "Multiply by depth to get volume in m&sup3;: <b>250 &times; 1.8 = 450 m&sup3;</b>.",
@@ -1063,14 +1062,14 @@ def _topic_21(title: str, kicker: str, photo_rel: str, g_rule: str, w_rule: str)
         21, title, "Worked Model 1", "Cuboid Pool &amp; Litres",
         m1,
         extra_html=extra20_1,
-        tutor_html=K.tutor_tip("Abdul", "A cubic metre (1 m &times; 1 m &times; 1 m) is huge &mdash; it holds 1,000 one-litre milk cartons! Never multiply m&sup3; by 100."),
+        tutor_html=K.tutor_tip("Subi", "A cubic metre (1 m &times; 1 m &times; 1 m) is huge &mdash; it holds 1,000 one-litre milk cartons! Never multiply m&sup3; by 100."),
     )
 
     m2 = V.worked_model_box(
         badge="Section B &bull; Cylinder",
-        title="Worked Model 2: Cylindrical Oil Drum Volume &amp; Litres",
+        title="Worked Model 2: Cylindrical Tank Volume &amp; Litres",
         question_html="A large cylindrical industrial tank has <b>radius 1.5 m</b> and <b>height 4 m</b>. Calculate its volume in <b>m&sup3;</b> (to 2 d.p.) and its capacity in <b>litres</b>. (Use &pi; = 3.142)",
-        visual_html=V.solid_svg("cylinder", {"r": "r = 1.5 m", "h": "h = 4 m", "sub": "Cylindrical Oil Drum"}, height_mm=43),
+        visual_html=V.solid_svg("cylinder", {"r": "r = 1.5 m", "h": "h = 4 m", "sub": "Cylindrical Industrial Tank"}, height_mm=43),
         steps=[
             "Square the radius first: <b>1.5&sup2; = 1.5 &times; 1.5 = 2.25</b>.",
             "Find circular cross-section area: <b>3.142 &times; 2.25 = 7.0695 m&sup2;</b>.",
@@ -1102,13 +1101,13 @@ def _topic_21(title: str, kicker: str, photo_rel: str, g_rule: str, w_rule: str)
         21, title, "Worked Model 2", "Cylinder Volume &amp; Capacity",
         m2,
         extra_html=extra20_2,
-        tutor_html=K.tutor_tip("Abdul", "If a tank is only <b>filled to 80%</b> or <b>3/4 full</b>, find the full volume first, then multiply by 0.8 or 0.75 at the end."),
+        tutor_html=K.tutor_tip("Subi", "If a tank is only <b>filled to 80%</b> or <b>3/4 full</b>, find the full volume first, then multiply by 0.8 or 0.75 at the end."),
     )
     return [p1, p2, p3]
 
 
 # =============================================================================
-# Topic 21: Scale Drawings, Maps & Bearings
+# Topic 22: Scale Drawings, Maps & Scale Diagrams
 # =============================================================================
 def _topic_22(title: str, kicker: str, photo_rel: str, g_rule: str, w_rule: str) -> list[tuple[str, str]]:
     bp_html = (
@@ -1116,13 +1115,17 @@ def _topic_22(title: str, kicker: str, photo_rel: str, g_rule: str, w_rule: str)
             ("Plan &rarr; Real", "Measure &times; Scale Factor", "sky"),
             ("Convert cm &rarr; m", "&divide; 100", "purple"),
             ("Convert m &rarr; km", "&divide; 1,000", "emerald"),
-            ("Real &rarr; Plan", "Real (cm) &divide; Scale Factor", "amber"),
         ])
+        + '<div style="margin-top:1.6mm;">'
+        + V.flow_boxes([
+            ("Reverse (Real &rarr; Plan)", "Real (cm) &divide; Scale Factor", "amber"),
+        ], with_arrows=False)
+        + '</div>'
         + '<div style="margin-top:2.4mm;">'
         + V.cheat_grid([
-            ("Rule 1: From North", "Always start measuring at the <b>North arrow (000&deg;)</b> pointing straight up.", "sky"),
-            ("Rule 2: Clockwise", "Turn <b>clockwise</b> (like clock hands: East = 090&deg;, South = 180&deg;, West = 270&deg;).", "amber"),
-            ("Rule 3: Three Digits", "Always write 3 figures: write <b>065&deg;</b> or <b>045&deg;</b>, never 65&deg; or 45&deg;.", "emerald"),
+            ("Rule 1: Same Units", "A ratio like <b>1 : 50</b> means 1 cm on paper equals <b>50 cm</b> (0.5 m) in real life.", "sky"),
+            ("Rule 2: Scale Up to Real", "To go from drawing to real life, <b>multiply</b> by the scale number, then change cm to m or km.", "amber"),
+            ("Rule 3: Scale Down to Draw", "To draw a scale diagram, change real metres to cm first (&times; 100), then <b>divide</b> by the scale.", "emerald"),
         ], cols=3)
         + "</div>"
         + '<div style="margin-top:2.2mm;">'
@@ -1136,21 +1139,20 @@ def _topic_22(title: str, kicker: str, photo_rel: str, g_rule: str, w_rule: str)
     )
     p1 = _p1(
         22, title, kicker, photo_rel,
-        caption="Topic 22 Applied Context: Ordnance Survey Maps, Plans &amp; Navigation",
+        caption="Topic 22 Applied Context: Maps, Room Plans &amp; Scale Diagrams",
         concept_html=(
-            "<p><strong>Scale ratios</strong> such as <strong>1 : 50</strong> or <strong>1 : 25,000</strong> mean 1 unit "
-            "on the drawing equals 50 or 25,000 identical units in real life. For rectangular rooms, convert "
-            "both length and width into real metres <em>before</em> multiplying for area.</p>"
-            "<p><strong>Bearings</strong> give a precise compass direction using three strict rules: measure "
-            "<strong>from North</strong>, turn <strong>clockwise</strong>, and write <strong>three digits</strong>.</p>"
+            "<p><strong>Scale ratios</strong> such as <strong>1 : 50</strong> or <strong>1 : 25,000</strong> show how much smaller a drawing is than real life: "
+            "1 cm on paper stands for 50 cm or 25,000 cm in real life.</p>"
+            "<p>For room or garden areas, always convert both <strong>length</strong> and <strong>width</strong> into real metres "
+            "<em>before</em> multiplying to find area. To draw on a squared grid, divide real centimetres by the scale factor.</p>"
         ),
-        bp_title="Scale Ratio Chain &amp; Three Bearings Golden Rules",
-        bp_badge="Navigation",
+        bp_title="Scale Ratio Chain &amp; 3 Golden Scale Rules",
+        bp_badge="Scale Diagrams",
         bp_tone="sky",
         bp_body=bp_html,
         g_rule=g_rule,
         w_rule=w_rule,
-        extra_tip=K.tutor_tip("Abdul", "Compass points as 3-figure bearings: North = <b>000&deg;</b>, East = <b>090&deg;</b>, South = <b>180&deg;</b>, West = <b>270&deg;</b>."),
+        extra_tip=K.tutor_tip("Subi", "Quick scale check: on a <b>1 : 100</b> plan, 1 cm = 1 m. On a <b>1 : 50</b> plan, 2 cm = 1 m. On a <b>1 : 200</b> plan, 1 cm = 2 m."),
     )
 
     m1 = V.worked_model_box(
@@ -1177,7 +1179,7 @@ def _topic_22(title: str, kicker: str, photo_rel: str, g_rule: str, w_rule: str)
         ["Common Scale", "1 cm on Paper Represents", "Typical Exam Context"],
         [
             ["1 : 50", ("50 cm = 0.5 m", "hl-sky"), "Kitchen / furniture room plan"],
-            ["1 : 100", ("100 cm = 1 m", "hl-emerald"), "Garden patio or house blueprint"],
+            ["1 : 100", ("100 cm = 1 m", "hl-emerald"), "Garden patio or house plan"],
             ["1 : 25,000", ("25,000 cm = 250 m = 0.25 km", "hl-amber"), "Walking &amp; local village map"],
             ["1 : 50,000", ("50,000 cm = 500 m = 0.5 km", "hl-purple"), "Regional driving / cycling map"],
         ],
@@ -1186,45 +1188,57 @@ def _topic_22(title: str, kicker: str, photo_rel: str, g_rule: str, w_rule: str)
         22, title, "Worked Model 1", "Map Scale &amp; Unit Chains",
         m1,
         extra_html=scale_tbl,
-        tutor_html=K.tutor_tip("Abdul", "Shortcut for 1 : 25,000: every 4 cm on the map equals 1 km in real life! Here 6.4 &divide; 4 = 1.6 km."),
+        tutor_html=K.tutor_tip("Subi", "Shortcut for 1 : 25,000: every 4 cm on the map equals 1 km in real life! Here 6.4 &divide; 4 = 1.6 km."),
     )
 
+    plan_svg = V.svg_wrap(
+        '<svg viewBox="0 0 260 155" style="width:100%;height:44mm;display:block;" xmlns="http://www.w3.org/2000/svg">'
+        '<rect x="14" y="10" width="232" height="135" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>'
+        '<g stroke="#e2e8f0" stroke-width="0.9">'
+        + "".join(f'<line x1="{30+i*22}" y1="22" x2="{30+i*22}" y2="128"/>' for i in range(10))
+        + "".join(f'<line x1="30" y1="{22+j*21}" x2="228" y2="{22+j*21}"/>' for j in range(6))
+        + '</g>'
+        '<rect x="52" y="43" width="154" height="63" fill="#dcfce7" fill-opacity="0.7" stroke="#15803d" stroke-width="2.5"/>'
+        '<text x="129" y="72" text-anchor="middle" font-family="Lexend,sans-serif" font-size="11" font-weight="800" fill="#0f172a">7 cm &times; 3 cm</text>'
+        '<text x="129" y="88" text-anchor="middle" font-family="Lexend,sans-serif" font-size="9.5" font-weight="700" fill="#15803d">(Real: 14 m &times; 6 m)</text>'
+        '<text x="129" y="140" text-anchor="middle" font-family="Lexend,sans-serif" font-size="9" font-weight="800" fill="#0369a1">Scale 1 : 200 (1 cm = 2 m)</text>'
+        '</svg>'
+    )
     m2 = V.worked_model_box(
-        badge="Section B &bull; Bearings",
-        title="Worked Model 2: Three-Figure Bearing &amp; Back Bearing",
-        question_html="A survey drone flies from Point A to Point B on a bearing of <b>065&deg;</b>. What <b>three-figure back bearing</b> must it fly to return straight from Point B back to Point A?",
-        visual_html=V.bearing_compass_svg(65, "065&deg; (A to B)", "Back: 245&deg;", height_mm=50),
+        badge="Section B &bull; Scale Diagram",
+        title="Worked Model 2: Drawing a Room on a 1 : 200 Scale Plan",
+        question_html="A community hall measures <b>14 m long by 6 m wide</b>. Work out its length and width on a <b>1 : 200</b> scale drawing, then find its real floor area.",
+        visual_html=plan_svg,
         steps=[
-            "Check the forward bearing is written with 3 digits clockwise from North: <b>065&deg;</b>.",
-            "Since <b>065&deg; is less than 180&deg;</b>, add 180&deg; to turn completely around (reverse direction).",
-            "Calculate the back bearing: <b>065&deg; + 180&deg; = 245&deg;</b>.",
-            "Verify: 245&deg; is already 3 digits and subtracting 180&deg; returns cleanly to <b>065&deg;</b>.",
+            "Convert real metres to centimetres: 14 m = <b>1,400 cm</b>; 6 m = <b>600 cm</b>.",
+            "Divide by scale factor 200: Plan length = 1,400 &divide; 200 = <b>7 cm</b>; Plan width = 600 &divide; 200 = <b>3 cm</b>.",
+            "Real floor area (use real metres!): <b>14 m &times; 6 m = 84 m&sup2;</b>.",
         ],
-        answer_str="245&deg;",
-        check_str="245&deg; &ge; 180&deg;, so 245&deg; &minus; 180&deg; = 065&deg;",
+        answer_str="Plan size = 7 cm &times; 3 cm &nbsp;|&nbsp; Real area = 84 m&sup2;",
+        check_str="7 &times; 3 = 21 cm&sup2; on paper, NOT 84 m&sup2;; always convert sides first",
         tone="emerald",
         layout="side",
     )
     extra21_2 = (
         V.flow_boxes([
-            ("Forward Bearing", "065&deg; (under 180&deg;)", "sky"),
-            ("Reverse (+ 180&deg;)", "065&deg; + 180&deg;", "amber"),
-            ("Back Bearing", "245&deg;", "emerald"),
+            ("Real Length", "14 m = 1,400 cm", "sky"),
+            ("Divide by 200", "1,400 &divide; 200 = 7 cm", "amber"),
+            ("Draw on Grid", "7 cm &times; 3 cm box", "emerald"),
         ])
         + '<div style="margin-top:2mm;">'
         + V.trap_pair(
-            "Common Bearing &amp; Scale Area Traps",
-            "1. Writing <b>65&deg;</b> instead of <b>065&deg;</b> (loses a mark!).<br>2. Multiplying plan area directly by scale factor (e.g. 12 cm&sup2; &times; 50 = 600 cm&sup2; is WRONG!).",
-            "Back-Bearing &amp; Area Rules",
-            "<b>Back Bearing:</b> &lt; 180&deg; &rarr; + 180&deg;; &ge; 180&deg; &rarr; &minus; 180&deg;.<br><b>Plan Area:</b> Scale length &amp; width into real metres FIRST, then multiply.",
+            "Forgetting to Convert Metres to Centimetres",
+            "Doing 14 &divide; 200 = <b>0.07</b> gives metres, not cm. Always convert metres to cm (&times; 100) before dividing!",
+            "Scale Diagram &amp; Area Rules",
+            "<b>Drawing:</b> Real (m) &times; 100 &divide; scale = cm on grid.<br><b>Area:</b> Scale length &amp; width into real metres FIRST, then multiply.",
         )
         + "</div>"
     )
     p3 = _model_page(
-        22, title, "Worked Model 2", "Bearings &amp; Back Bearings",
+        22, title, "Worked Model 2", "Creating a Scale Diagram",
         m2,
         extra_html=extra21_2,
-        tutor_html=K.tutor_tip("Abdul", "When a question says 'bearing of B <b>from</b> A', put your compass North line at <b>A</b> (the word after 'from' is always your starting point!)."),
+        tutor_html=K.tutor_tip("Subi", "Always label your scale diagram with the scale (e.g. <b>1 : 200</b>) or grid key (e.g. <b>1 square = 2 m</b>) so the marker can see how you drew it."),
     )
     return [p1, p2, p3]
 

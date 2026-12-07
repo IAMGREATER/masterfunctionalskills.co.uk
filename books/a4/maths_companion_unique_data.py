@@ -95,7 +95,7 @@ L1_COMPANION_CHECKPOINTS = {
         {"q": "<b>Four-Digit Operations:</b> A printing press produces 275 booklets in each batch. How many booklets are produced in 24 batches?", "marks": 3},
     ],
     (0, 3): [
-        {"q": "<b>Monthly Cashflow:</b> A café starts the week with &pound;680, pays supplier bills of &pound;245 and &pound;188, and banks &pound;310. Find the closing balance.", "marks": 2},
+        {"q": "<b>Weekly Cashflow:</b> A café starts the week with &pound;680, pays supplier bills of &pound;245 and &pound;188, and banks &pound;310. Find the closing balance.", "marks": 2},
         {"q": "<b>Bakery Recipe Scaling:</b> A scone recipe for 6 people needs 240 g self-raising flour. How much flour is needed for 15 people?", "marks": 3},
         {"q": "<b>Reverse Addition Check:</b> A clerk writes: 742 &minus; 289 = 453. Show a reverse addition check to prove whether this answer is correct.", "marks": 2},
     ],
@@ -105,7 +105,7 @@ L1_COMPANION_CHECKPOINTS = {
         {"q": "<b>Noticeboard Border:</b> A rectangular staff noticeboard measures 2.4 m wide by 1.3 m high. Calculate its total perimeter.", "marks": 2},
     ],
     (1, 1): [
-        {"q": "<b>Tilled Floor Area:</b> A rectangular laundry room floor measures 5.5 m long by 3.2 m wide. Calculate the floor area in m&sup2;.", "marks": 2},
+        {"q": "<b>Tiled Floor Area:</b> A rectangular laundry room floor measures 5.5 m long by 3.2 m wide. Calculate the floor area in m&sup2;.", "marks": 2},
         {"q": "<b>Cash Change Check:</b> A shopper buys groceries costing &pound;3.65, &pound;4.20, and &pound;5.90, paying with a &pound;20 note. Calculate the change due.", "marks": 2},
         {"q": "<b>Weight Total Check:</b> A parcel contains four books weighing 450 g each and a folder weighing 320 g. What is the total weight in kilograms?", "marks": 3},
     ],
@@ -132,7 +132,7 @@ L1_COMPANION_CHECKPOINTS = {
     (2, 2): [
         {"q": "<b>Courier Parcel Tariff:</b> Delivery costs &pound;3.80 up to 2 kg, &pound;5.90 for 2.1&ndash;5 kg, and &pound;8.50 over 5 kg. A customer posts one 3.4 kg parcel and one 1.8 kg parcel. Find the total postage cost.", "marks": 3},
         {"q": "<b>Quiz Average Target:</b> Four team quiz scores are 14, 18, 12, and 20. What is the mean score?", "marks": 2},
-        {"q": "<b>Sales Difference:</b> Weekly café income was &pound;640 on Monday and &pound;895 on Saturday. Work out the Saturday increase.", "marks": 2},
+        {"q": "<b>Daily Sales Difference:</b> Daily café income was &pound;640 on Monday and &pound;895 on Saturday. Work out the Saturday increase.", "marks": 2},
     ],
     (2, 3): [
         {"q": "<b>Marble Bag Probability:</b> A bag holds 5 green, 3 blue, and 2 yellow marbles. What is the likelihood word and percentage chance of picking a green marble?", "marks": 3},
@@ -163,76 +163,76 @@ L1_COMPANION_PRACTICE_PAPERS = [
     {
         "sec_a": [
             [
-                {"q": "<b>Non-Calculator Column Multiply:</b> Calculate 514 &times; 16 without using a calculator.", "marks": 3},
-                {"q": "<b>Overdraft Addition:</b> An apprentice's account is at &minus;&pound;85. She pays in &pound;240 and withdraws &pound;60. What is her new balance?", "marks": 2},
+                {"q": "<b>Hardware Order:</b> Calculate 514 &times; 16 without using a calculator.", "marks": 3},
+                {"q": "<b>Account Balance:</b> An apprentice's account is at &minus;&pound;85. She pays in &pound;240 and withdraws &pound;60. What is her new balance?", "marks": 2},
             ],
             [
-                {"q": "<b>Bus Stop Division (Non-Calc):</b> Work out 1,944 &divide; 8 without a calculator.", "marks": 3},
-                {"q": "<b>Mental Fraction Finding:</b> Work out 3/5 of 45 minutes.", "marks": 2},
+                {"q": "<b>Warehouse Packing:</b> Work out 1,944 &divide; 8 without a calculator.", "marks": 3},
+                {"q": "<b>Break Schedule:</b> Work out 3/5 of 45 minutes.", "marks": 2},
             ],
             [
-                {"q": "<b>Order of Operations:</b> Work out: 30 &minus; 4 &times; 5 + 3.", "marks": 2},
-                {"q": "<b>Ratio Division:</b> Divide &pound;360 in the ratio 4 : 5. State the value of the smaller share.", "marks": 2},
+                {"q": "<b>Stock Adjustment:</b> Work out: 30 &minus; 4 &times; 5 + 3.", "marks": 2},
+                {"q": "<b>Commission Split:</b> Divide &pound;360 in the ratio 4 : 5. State the value of the smaller share.", "marks": 2},
             ],
         ],
         "sec_b": [
             [
-                {"q": "<b>Trade Discount:</b> A toolbox priced at &pound;160.00 is reduced by 25%. Calculate the new discounted price.", "marks": 3},
-                {"q": "<b>Catering Recipe:</b> A pasta sauce for 4 people uses 320 g tomatoes and 120 g onions. Work out the weights needed for 10 people.", "marks": 4},
+                {"q": "<b>Toolbox Offer:</b> A toolbox priced at &pound;160.00 is reduced by 25%. Calculate the new discounted price.", "marks": 3},
+                {"q": "<b>Catering Sauce:</b> A pasta sauce for 4 people uses 320 g tomatoes and 120 g onions. Work out the weights needed for 10 people.", "marks": 4},
             ],
             [
-                {"q": "<b>Volume Capacity Conversion:</b> A catering order requires 32 bottles of water holding 750 ml each. Convert the total volume into litres.", "marks": 3},
-                {"q": "<b>Carpet Fitting Budget:</b> A corridor measures 9.5 m by 2.4 m. Heavy-duty carpet costs &pound;22.00 per m&sup2;. Delivery adds &pound;25.00. What is the total cost?", "marks": 5, "weight": 1.2},
+                {"q": "<b>Drinks Supply:</b> A catering order needs 32 bottles of water holding 750 ml each. Convert the total volume into litres.", "marks": 3},
+                {"q": "<b>Hallway Carpet Quote:</b> A corridor measures 9.5 m by 2.4 m. Carpet costs &pound;22.00 per m&sup2;. Delivery adds &pound;25.00. What is the total cost?", "marks": 5, "weight": 1.2},
             ],
             [
-                {"q": "<b>Retail Weekly Earnings:</b> A cashier works 28 basic hours at &pound;11.40/hr plus 5 Sunday hours at &pound;14.20/hr. Calculate her gross weekly pay.", "marks": 4, "weight": 1.2},
-                {"q": "<b>Cistern Capacity:</b> A rectangular tank measures 2.0 m long, 0.9 m wide, and 0.5 m deep. How many litres does it hold when completely full?", "marks": 4, "weight": 1.2},
+                {"q": "<b>Cashier Pay Check:</b> A cashier works 28 basic hours at &pound;11.40/hr plus 5 Sunday hours at &pound;14.20/hr. Calculate her gross weekly pay.", "marks": 4, "weight": 1.2},
+                {"q": "<b>Water Tank:</b> A rectangular water tank measures 2.0 m long, 0.9 m wide, and 0.5 m deep. How many litres does it hold when completely full?", "marks": 4, "weight": 1.2},
             ],
             [
-                {"q": "<b>Delivery Journey Time:</b> A courier van leaves Oxford at 08:19 and reaches Reading at 09:34. Calculate the travel time in hours and minutes.", "marks": 4, "weight": 1.2},
-                {"q": "<b>Warehouse Throughput:</b> Pallets loaded over 5 days: Mon 28, Tue 35, Wed 31, Thu 39, Fri 32. Find: a) Mean per day &emsp; b) Range.", "marks": 5, "weight": 1.2},
+                {"q": "<b>Van Delivery Time:</b> A courier van leaves Oxford at 08:19 and reaches Reading at 09:34. Calculate the travel time in hours and minutes.", "marks": 4, "weight": 1.2},
+                {"q": "<b>Depot Pallets Check:</b> Pallets loaded over 5 days: Mon 28, Tue 35, Wed 31, Thu 39, Fri 32. Find: a) Mean per day &emsp; b) Range.", "marks": 5, "weight": 1.2},
             ],
             [
-                {"q": "<b>Scale Plan Workshop:</b> On a 1 : 50 architectural plan, a rectangular workshop is 14 cm by 10 cm. Work out the real perimeter in metres and real area in m&sup2;.", "marks": 5, "weight": 1.2},
-                {"q": "<b>Training Course Audit:</b> 60 learners sit an exam: 40 study Maths and 20 study English. 32 Maths learners pass and 16 English learners pass. Find the overall probability that a random learner passed.", "marks": 5, "weight": 1.2},
+                {"q": "<b>Workshop Plan:</b> On a 1 : 50 plan, a rectangular workshop is 14 cm by 10 cm. Work out the real perimeter in metres and real area in m&sup2;.", "marks": 5, "weight": 1.2},
+                {"q": "<b>Course Pass Check:</b> 60 learners sit an exam: 40 study Maths and 20 study English. 32 Maths learners pass and 16 English learners pass. Find the overall probability that a random learner passed.", "marks": 5, "weight": 1.2},
             ],
         ],
     },
     {
         "sec_a": [
             [
-                {"q": "<b>Non-Calculator Column Multiply:</b> Work out 287 &times; 23 without using a calculator.", "marks": 3},
-                {"q": "<b>Temperature Drop:</b> Overnight outside temperature drops from +4&deg;C by 11&deg;C. What is the midnight temperature?", "marks": 2},
+                {"q": "<b>Supplies Order:</b> Work out 287 &times; 23 without using a calculator.", "marks": 3},
+                {"q": "<b>Midnight Temperature:</b> Overnight outside temperature drops from +4&deg;C by 11&deg;C. What is the midnight temperature?", "marks": 2},
             ],
             [
-                {"q": "<b>Short Division (Non-Calc):</b> Work out 1,755 &divide; 15 without a calculator.", "marks": 3},
-                {"q": "<b>Equivalent Percentages:</b> Write 18/25 as a percentage without a calculator.", "marks": 2},
+                {"q": "<b>Batch Packing:</b> Work out 1,755 &divide; 15 without a calculator.", "marks": 3},
+                {"q": "<b>Attendance Share:</b> Write 18/25 as a percentage without a calculator.", "marks": 2},
             ],
             [
-                {"q": "<b>Rounding Estimate:</b> Estimate 58 &times; 31 by rounding each number to the nearest 10 first.", "marks": 2},
-                {"q": "<b>Paint Ratio:</b> Mix blue and white paint in ratio 2 : 3. How many litres of blue paint are in 30 litres of mix?", "marks": 2},
+                {"q": "<b>Quick Budget Check:</b> Estimate 58 &times; 31 by rounding each number to the nearest 10 first.", "marks": 2},
+                {"q": "<b>Paint Mixing:</b> Mix blue and white paint in ratio 2 : 3. How many litres of blue paint are in 30 litres of mix?", "marks": 2},
             ],
         ],
         "sec_b": [
             [
-                {"q": "<b>Energy Bill Reduction:</b> A monthly bill of &pound;120.00 drops by 10%. What is the new monthly charge?", "marks": 3},
-                {"q": "<b>Biscuit Batch Scaling:</b> Baking 12 biscuits needs 180 g butter and 240 g flour. How much of each is needed for 18 biscuits?", "marks": 4},
+                {"q": "<b>Energy Bill Change:</b> A monthly bill of &pound;120.00 drops by 10%. What is the new monthly charge?", "marks": 3},
+                {"q": "<b>Bakery Biscuits:</b> Baking 12 biscuits needs 180 g butter and 240 g flour. How much of each is needed for 18 biscuits?", "marks": 4},
             ],
             [
-                {"q": "<b>Parcel Weight Check:</b> Four boxes weigh 1.45 kg each inside a carton weighing 600 g. Find total parcel weight in kilograms.", "marks": 3},
-                {"q": "<b>Patio Slabs Cost:</b> A patio measures 6.0 m by 4.5 m. Slabs measure 0.5 m by 0.5 m and cost &pound;5.20 each. How many slabs are needed and what do they cost?", "marks": 5, "weight": 1.2},
+                {"q": "<b>Parcel Weight:</b> Four boxes weigh 1.45 kg each inside a carton weighing 600 g. Find total parcel weight in kilograms.", "marks": 3},
+                {"q": "<b>Garden Patio Slabs:</b> A patio measures 6.0 m by 4.5 m. Slabs measure 0.5 m by 0.5 m and cost &pound;5.20 each. How many slabs are needed and what do they cost?", "marks": 5, "weight": 1.2},
             ],
             [
-                {"q": "<b>Overtime Shift Pay:</b> A driver earns &pound;13.00/hr for 35 standard hours and time-and-a-half (&pound;19.50/hr) for 4 overtime hours. Calculate gross pay.", "marks": 4, "weight": 1.2},
-                {"q": "<b>Fish Pond Capacity:</b> A rectangular garden pond is 2.5 m long, 1.4 m wide, and 0.4 m deep. Convert its full capacity into litres.", "marks": 4, "weight": 1.2},
+                {"q": "<b>Driver Pay Slip:</b> A driver earns &pound;13.00/hr for 35 standard hours and time-and-a-half (&pound;19.50/hr) for 4 overtime hours. Calculate gross pay.", "marks": 4, "weight": 1.2},
+                {"q": "<b>Garden Pond:</b> A rectangular garden pond is 2.5 m long, 1.4 m wide, and 0.4 m deep. Convert its full capacity into litres.", "marks": 4, "weight": 1.2},
             ],
             [
-                {"q": "<b>Bus Timetable Calculation:</b> A bus departs 14:46 and arrives 16:12. Work out the journey duration.", "marks": 4, "weight": 1.2},
-                {"q": "<b>Sales Mean &amp; Range:</b> Shop daily sales: Tue &pound;310, Wed &pound;285, Thu &pound;340, Fri &pound;425. Find the mean daily takings and the range.", "marks": 5, "weight": 1.2},
+                {"q": "<b>Coach Journey:</b> A bus departs 14:46 and arrives 16:12. Work out the journey duration.", "marks": 4, "weight": 1.2},
+                {"q": "<b>Shop Takings:</b> Shop daily sales: Tue &pound;310, Wed &pound;285, Thu &pound;340, Fri &pound;425. Find the mean daily takings and the range.", "marks": 5, "weight": 1.2},
             ],
             [
-                {"q": "<b>Playground Perimeter &amp; Area:</b> On a 1 : 200 scale plan, a rectangular play area is 8 cm by 5 cm. Find the real perimeter (m) and area (m&sup2;).", "marks": 5, "weight": 1.2},
-                {"q": "<b>Staff Travel Survey:</b> Out of 50 staff, 22 walk, 18 take the bus, and the rest drive. Express the probability that a random staff member drives as a percentage and fraction.", "marks": 5, "weight": 1.2},
+                {"q": "<b>Sports Play Area:</b> On a 1 : 200 scale plan, a rectangular play area is 8 cm by 5 cm. Find the real perimeter (m) and area (m&sup2;).", "marks": 5, "weight": 1.2},
+                {"q": "<b>Staff Travel Survey:</b> Out of 50 staff, 22 walk, 18 take the bus, and the rest drive. Write the probability that a random staff member drives as a percentage and fraction.", "marks": 5, "weight": 1.2},
             ],
         ],
     },
@@ -283,13 +283,13 @@ L2_COMPANION_CHECKPOINTS = {
     ],
     (0, 3): [
         {"q": "<b>Mortar Stock Audit:</b> Mortar mixes cement, lime, and sand in ratio 1 : 2 : 6 by mass. A builder prepares 4.5 tonnes of mortar. How many tonnes of lime are needed?", "marks": 3},
-        {"q": "<b>Two-Stage Equipment Depreciation:</b> Plant machinery costing &pound;40,000 loses 20% of its value in Year 1 and 15% of its remaining value in Year 2. Find its Year 2 book value.", "marks": 3},
+        {"q": "<b>Two-Stage Value Drop:</b> Plant machinery costing &pound;40,000 loses 20% of its value in Year 1 and 15% of its remaining value in Year 2. Find its Year 2 value.", "marks": 3},
         {"q": "<b>Commercial Catering Invoice:</b> Order: 16 trays at &pound;32.50 each plus &pound;40 delivery. Deduct a 5% trade discount from the total, then add 20% VAT. Find final total.", "marks": 3},
     ],
     (1, 0): [
         {"q": "<b>Average Courier Speed:</b> A parcel van travels 162 miles in 2 hours 42 minutes. Calculate its average speed in mph.", "marks": 2},
         {"q": "<b>Metric &amp; Imperial Conversions:</b> Convert: a) 5.8 kg to g &emsp; b) 45 miles to km (5 mi = 8 km).", "marks": 2},
-        {"q": "<b>Circular Track Border:</b> A circular courtyard has diameter 21 cm on a scale plan. Using &pi; = 22/7, find its circumference.", "marks": 2},
+        {"q": "<b>Circular Sign Border:</b> A circular sign has diameter 21 cm. Using &pi; = 22/7, find its circumference.", "marks": 2},
     ],
     (1, 1): [
         {"q": "<b>Cutout Courtyard Area:</b> A rectangular terrace 14 m by 9 m has a central rectangular planter 4 m by 2.5 m cut out. Find the paved terrace area.", "marks": 2},
@@ -309,20 +309,20 @@ L2_COMPANION_CHECKPOINTS = {
     (2, 0): [
         {"q": "<b>Daily Admissions Mean &amp; Range:</b> Walk-in clinic patients: Mon 42, Tue 56, Wed 49, Thu 61, Fri 47. Calculate: a) Mean &emsp; b) Range.", "marks": 2},
         {"q": "<b>Sector Angle Allocation:</b> Out of 90 gym members, 36 choose swimming. What pie chart angle represents swimming?", "marks": 2},
-        {"q": "<b>Complementary Probability:</b> A spinner has 12 equal sectors: 4 green, 5 yellow, 3 red. Write the probability of NOT spinning yellow as a simplified fraction.", "marks": 2},
+        {"q": "<b>Chance Check:</b> A spinner has 12 equal sectors: 4 green, 5 yellow, 3 red. Write the probability of NOT spinning yellow as a simplified fraction.", "marks": 2},
     ],
     (2, 1): [
-        {"q": "<b>Median &amp; Range Check:</b> Weekly overtime minutes: 15, 22, 25, 30, 34, 41, 48, 52, 60. Identify: a) Median &emsp; b) Range.", "marks": 2},
-        {"q": "<b>Correlation Description:</b> State the likely correlation between: a) Ambient temperature and winter coat sales &emsp; b) Daily coffee cups sold and rainfall.", "marks": 2},
-        {"q": "<b>Weighted Mean Combine:</b> Group A (10 staff) mean score is 74. Group B (15 staff) mean score is 64. Calculate the overall mean across all 25 staff.", "marks": 3},
+        {"q": "<b>Weekly Overtime Check:</b> Weekly overtime minutes: 15, 22, 25, 30, 34, 41, 48, 52, 60. Identify: a) Median &emsp; b) Range.", "marks": 2},
+        {"q": "<b>Trend Check:</b> State the likely correlation between: a) Daily temperature and winter coat sales &emsp; b) A person's birth month and their shoe size.", "marks": 2},
+        {"q": "<b>Combined Staff Average:</b> Group A (10 staff) mean score is 74. Group B (15 staff) mean score is 64. Calculate the overall mean across all 25 staff.", "marks": 3},
     ],
     (2, 2): [
-        {"q": "<b>Grouped Delivery Mean:</b> Parcel weights (kg): 0&lt;w&le;4 (10), 4&lt;w&le;8 (18), 8&lt;w&le;12 (12). Work out the estimated mean parcel weight.", "marks": 3},
-        {"q": "<b>Line of Best Fit Prediction:</b> A scatter line passes through (20, 45) and (60, 25). Estimate y when x = 40.", "marks": 3},
-        {"q": "<b>Assembly Quality Tree:</b> Machine X (70% output) has 3% defect rate; Machine Y (30% output) has 4% defect rate. Find overall defect probability.", "marks": 3},
+        {"q": "<b>Delivery Weight Estimate:</b> Parcel weights (kg): 0&lt;w&le;4 (10), 4&lt;w&le;8 (18), 8&lt;w&le;12 (12). Work out the estimated mean parcel weight.", "marks": 3},
+        {"q": "<b>Scatter Graph Estimate:</b> A scatter line of best fit passes through (20, 45) and (60, 25). Estimate y when x = 40.", "marks": 3},
+        {"q": "<b>Quality Inspection Check:</b> In a batch of 1,000 parts, 21 have a scratch fault and 12 have a crack fault (no part has both). Find the probability a randomly picked part has a scratch or crack.", "marks": 3},
     ],
     (2, 3): [
-        {"q": "<b>Two-Way Quality Audit:</b> Of 160 components, 90 come from Line A (81 pass) and 70 from Line B (56 pass). A component passes. Find probability it came from Line A.", "marks": 3},
+        {"q": "<b>Factory Quality Audit:</b> Of 160 parts, 90 come from Line A (81 pass) and 70 from Line B (56 pass). A part is picked at random from all 160. Find the probability it is from Line A AND passes.", "marks": 3},
         {"q": "<b>Consistency Analysis:</b> Courier A averages 52 drops (range 18); Courier B averages 51 drops (range 5). Advise a manager prioritising predictable schedules.", "marks": 3},
         {"q": "<b>Combined Delay Risk:</b> Bus 1 has 0.12 delay probability; Bus 2 has 0.10 delay probability (independent). Calculate the probability BOTH buses run on time.", "marks": 3},
     ],
@@ -334,92 +334,92 @@ L2_COMPANION_CHECKPOINT_SOLUTIONS = {
         "<b>Q4:</b> 4,536 &divide; 18 = <b>252</b> [2m]. <b>Q5:</b> 650 &times; 1.20 = <b>&pound;780.00</b> [2m]. <b>Q6:</b> 3,600 &divide; 9 &times; 3 = <b>&pound;1,200</b> [2m]. "
         "<b>Q7:</b> 574 &divide; 0.82 = <b>&pound;700.00</b> [3m]. <b>Q8:</b> 18,000 &times; (1.045)&sup3; = <b>&pound;20,540.99</b> [3m]. <b>Q9:</b> 72 &divide; 8 = <b>9 electricians</b> [3m]. "
         "<b>Q10:</b> 4.5 &divide; 9 &times; 2 = <b>1.0 tonne lime</b> [3m]. <b>Q11:</b> 40,000 &times; 0.80 &times; 0.85 = <b>&pound;27,200.00</b> [3m]. <b>Q12:</b> (520 + 40) &times; 0.95 &times; 1.20 = <b>&pound;638.40</b> [3m]."),
-    2: ("Companion Checkpoint 2: Measures, Shape & Space",
+    2: ("Companion Checkpoint 2: Measures, Shapes & Space",
         "<b>Q1:</b> 162 &divide; 2.7 = <b>60 mph</b> [2m]. <b>Q2:</b> a) <b>5,800 g</b>; b) <b>72 km</b> [2m]. <b>Q3:</b> 22/7 &times; 21 = <b>66 cm</b> [2m]. "
         "<b>Q4:</b> 126 &minus; 10 = <b>116 m&sup2;</b> [2m]. <b>Q5:</b> <b>15:21</b> [2m]. <b>Q6:</b> 532 + 105 = <b>&pound;637.00</b> [2m]. "
         "<b>Q7:</b> 3.142 &times; 1.96 &times; 3.5 = 21.554 m&sup3; = <b>21,554 litres</b> [3m]. <b>Q8:</b> 6,160 &divide; 700 = <b>8.8 g/cm&sup3;</b> [3m]. <b>Q9:</b> 12.8 &times; 0.5 = <b>6.4 km</b> [3m]. "
         "<b>Q10:</b> Taxable 26,000; Tax 5,200 + NI 2,080 = 7,280 &rarr; Net 31,290/12 = <b>&pound;2,607.50</b> [3m]. <b>Q11:</b> 66 m&sup2; &times; 26.50 = <b>&pound;1,749.00</b> [3m]. <b>Q12:</b> 2&pi;(0.16) + &pi;(0.8)(1.5) = <b>4.78 m&sup2;</b> [3m]."),
     3: ("Companion Checkpoint 3: Handling Data & Probability",
         "<b>Q1:</b> Mean = 255 &divide; 5 = <b>51</b>; Range = <b>19</b> [2m]. <b>Q2:</b> (36/90) &times; 360&deg; = <b>144&deg;</b> [2m]. <b>Q3:</b> 7/12 [2m]. "
-        "<b>Q4:</b> Median = <b>34</b>; Range = <b>45</b> [2m]. <b>Q5:</b> a) <b>Negative</b>; b) <b>Zero/None</b> [2m]. <b>Q6:</b> (740 + 960) &divide; 25 = <b>68</b> [3m]. "
-        "<b>Q7:</b> (20 + 108 + 120) &divide; 40 = <b>6.2 kg</b> [3m]. <b>Q8:</b> <b>35</b> [3m]. <b>Q9:</b> 0.021 + 0.012 = <b>0.033</b> (3.3%) [3m]. "
-        "<b>Q10:</b> Total passes = 137 &rarr; <b>81/137</b> (59.1%) [3m]. <b>Q11:</b> <b>Courier B</b> (range 5 vs 18, near-identical mean) [3m]. <b>Q12:</b> 0.88 &times; 0.90 = <b>0.792</b> [3m]."),
+        "<b>Q4:</b> Median = <b>34</b>; Range = <b>45</b> [2m]. <b>Q5:</b> a) <b>Negative</b>; b) <b>No correlation</b> [2m]. <b>Q6:</b> (740 + 960) &divide; 25 = <b>68</b> [3m]. "
+        "<b>Q7:</b> (20 + 108 + 120) &divide; 40 = <b>6.2 kg</b> [3m]. <b>Q8:</b> <b>35</b> [3m]. <b>Q9:</b> 21/1,000 + 12/1,000 = <b>0.033</b> (3.3%) [3m]. "
+        "<b>Q10:</b> 81/160 = <b>0.50625 (50.6%)</b> [3m]. <b>Q11:</b> <b>Courier B</b> (range 5 vs 18, near-identical mean) [3m]. <b>Q12:</b> 0.88 &times; 0.90 = <b>0.792</b> [3m]."),
 }
 
 L2_COMPANION_PRACTICE_PAPERS = [
     {
         "sec_a": [
             [
-                {"q": "<b>Non-Calculator Column Multiply:</b> Calculate 742 &times; 29 without using a calculator. Show full method.", "marks": 3},
-                {"q": "<b>Fraction Division (Non-Calc):</b> Work out 3 1/3 &divide; 5/6, giving your answer as an integer.", "marks": 2},
+                {"q": "<b>Warehouse Stock Order:</b> Calculate 742 &times; 29 without using a calculator. Show full method.", "marks": 3},
+                {"q": "<b>Pipe Cut Calculation:</b> Work out 3 1/3 &divide; 5/6, giving your answer as a whole number.", "marks": 2},
             ],
             [
-                {"q": "<b>Circular Worktop Cutout (Non-Calc):</b> Cut a circular sink hole of radius 21 cm. Using &pi; = 22/7, calculate the circumference of the hole.", "marks": 3},
-                {"q": "<b>Pre-VAT Price Check (Non-Calc):</b> A generator costs &pound;360.00 inclusive of 20% VAT. Find the price before VAT.", "marks": 3},
+                {"q": "<b>Circular Worktop Cutout:</b> Cut a circular sink hole of radius 21 cm. Using &pi; = 22/7, calculate the distance around the edge of the hole.", "marks": 3},
+                {"q": "<b>Generator Cost:</b> A generator costs &pound;360.00 including 20% VAT. Find the price before VAT.", "marks": 3},
             ],
             [
-                {"q": "<b>Saline Dosing Remainder (Non-Calc):</b> A nurse holds 950 ml solution for 75 ml doses. How many full doses can be drawn and how many ml remain?", "marks": 2},
-                {"q": "<b>Bonus Split Comparison:</b> Split &pound;3,000 in the ratio 5 : 4 : 1. Find the difference between the largest and smallest shares.", "marks": 3},
+                {"q": "<b>Saline Dosing:</b> A nurse holds 950 ml of solution for 75 ml doses. How many full doses can be drawn and how many ml remain?", "marks": 2},
+                {"q": "<b>Bonus Share:</b> Split &pound;3,000 in the ratio 5 : 4 : 1. Find the difference between the largest and smallest shares.", "marks": 3},
             ],
         ],
         "sec_b": [
             [
-                {"q": "<b>Take-Home Salary Calculation:</b> A lab manager earns &pound;42,570 gross per year. First &pound;12,570 is free of tax/NI; income tax is 20% and NI is 8% above &pound;12,570. A 6% pension of gross salary is also deducted. Work out her monthly net pay.", "marks": 5, "weight": 1.3},
-                {"q": "<b>Compound Fleet Depreciation:</b> A minibus bought for &pound;38,000 depreciates by 14% compound interest each year. Find its book value after 3 years.", "marks": 4, "weight": 1.2},
+                {"q": "<b>Take-Home Salary:</b> A lab manager earns &pound;42,570 gross per year. First &pound;12,570 is free of tax/NI; income tax is 20% and NI is 8% above &pound;12,570. A 6% pension of gross salary is also taken off. Work out her monthly net pay.", "marks": 5, "weight": 1.3},
+                {"q": "<b>Minibus Value:</b> A minibus bought for &pound;38,000 loses 14% of its value each year. Find its value after 3 years.", "marks": 4, "weight": 1.2},
             ],
             [
-                {"q": "<b>Moving Average Speed:</b> A coach travels 196 miles between 07:30 and 11:45, including a 45-minute service stop. Work out its average moving speed in mph.", "marks": 4, "weight": 1.2},
-                {"q": "<b>Trapezium Deck Costing:</b> A courtyard terrace is a trapezium with parallel sides 11 m and 17 m and vertical depth 7.5 m. Paving costs &pound;34.00/m&sup2;. Find total paving cost.", "marks": 4, "weight": 1.2},
+                {"q": "<b>Coach Journey:</b> A coach travels 196 miles between 07:30 and 11:45, including a 45-minute service stop. Work out its average driving speed in mph.", "marks": 4, "weight": 1.2},
+                {"q": "<b>Courtyard Paving:</b> A courtyard terrace is a trapezium with parallel sides 11 m and 17 m and vertical depth 7.5 m. Paving costs &pound;34.00/m&sup2;. Find total paving cost.", "marks": 4, "weight": 1.2},
             ],
             [
-                {"q": "<b>Cylindrical Grain Hoppers:</b> A cylindrical steel hopper has radius 1.5 m and height 4.0 m. Calculate its capacity in litres (&pi; = 3.142).", "marks": 5, "weight": 1.3},
-                {"q": "<b>Clinic Call Waiting Mean:</b> Telephone wait times (mins): 0&lt;t&le;6 (16), 6&lt;t&le;12 (28), 12&lt;t&le;18 (20), 18&lt;t&le;24 (16). Estimate the mean call wait time.", "marks": 5, "weight": 1.3},
+                {"q": "<b>Cylindrical Grain Hopper:</b> A cylindrical steel hopper has radius 1.5 m and height 4.0 m. Calculate its capacity in litres (&pi; = 3.142; 1 m&sup3; = 1,000 L).", "marks": 5, "weight": 1.3},
+                {"q": "<b>Clinic Wait Times:</b> Telephone wait times (mins): 0&lt;t&le;6 (16), 6&lt;t&le;12 (28), 12&lt;t&le;18 (20), 18&lt;t&le;24 (16). Estimate the mean call wait time.", "marks": 5, "weight": 1.3},
             ],
             [
                 {"q": "<b>Lobby Carpet Around Pillar:</b> A reception lobby measures 14 m by 9 m with a circular column base of diameter 3 m in the centre. Carpet tiles cost &pound;28.00/m&sup2; plus 20% VAT. Calculate total cost (&pi; = 3.142).", "marks": 5, "weight": 1.3},
-                {"q": "<b>Park Scale Plan:</b> On a 1 : 20,000 map, a rectangular country park measures 16 cm by 11 cm. Find the real perimeter (km) and real area (km&sup2;).", "marks": 5, "weight": 1.3},
+                {"q": "<b>Country Park Map:</b> On a 1 : 20,000 map, a rectangular country park measures 16 cm by 11 cm. Find the real perimeter (km) and real area (km&sup2;).", "marks": 5, "weight": 1.3},
             ],
             [
-                {"q": "<b>Conditional Staff Audit:</b> 120 staff take first-aid training: 75 are day shift (60 pass) and 45 are night shift (30 pass). A certificate winner is selected at random. What is the probability they work night shift?", "marks": 5, "weight": 1.3},
-                {"q": "<b>Quality Control Comparison:</b> Batch 1 (mean width 50.0 mm, range 2.8 mm) vs Batch 2 (mean 49.9 mm, range 0.9 mm; target 50.0 mm). Compare both batches and advise.", "marks": 6, "weight": 1.3},
+                {"q": "<b>First-Aid Training:</b> 120 staff take first-aid training: 75 work the day shift (60 pass) and 45 work the night shift (30 pass). One person is picked at random from all 120. What is the probability they work night shift AND pass? Give your answer as a simplified fraction.", "marks": 5, "weight": 1.3},
+                {"q": "<b>Quality Control Check:</b> Batch 1 (mean width 50.0 mm, range 2.8 mm) vs Batch 2 (mean 49.9 mm, range 0.9 mm; target 50.0 mm). Compare both batches and advise.", "marks": 6, "weight": 1.3},
             ],
         ],
     },
     {
         "sec_a": [
             [
-                {"q": "<b>Non-Calculator Long Division:</b> Work out 864 &divide; 16 without using a calculator.", "marks": 3},
-                {"q": "<b>Crate Floor Grid:</b> Cartons measure 0.8 m by 0.6 m. How many fit in one layer on a 16 m by 12 m warehouse floor?", "marks": 3},
+                {"q": "<b>Timber Delivery:</b> Work out 864 &divide; 16 without using a calculator.", "marks": 3},
+                {"q": "<b>Warehouse Floor Layout:</b> Cartons measure 0.8 m by 0.6 m. How many fit in one layer on a 16 m by 12 m warehouse floor?", "marks": 3},
             ],
             [
-                {"q": "<b>Fraction Multiplication:</b> Work out 5/6 &times; 9/10 in simplest form.", "marks": 2},
-                {"q": "<b>Wage Rise Percentage:</b> An apprentice's hourly pay rises from &pound;10.00 to &pound;11.20. Calculate the percentage increase.", "marks": 3},
+                {"q": "<b>Fabric Offcut:</b> Work out 5/6 &times; 9/10 in simplest form.", "marks": 2},
+                {"q": "<b>Pay Rise Check:</b> An apprentice's hourly pay rises from &pound;10.00 to &pound;11.20. Calculate the percentage increase.", "marks": 3},
             ],
             [
-                {"q": "<b>Decimal Subtraction (Non-Calc):</b> Work out 421.5 &minus; 168.76 clearly using column subtraction.", "marks": 2},
-                {"q": "<b>Retail Markup Check:</b> Stock bought for &pound;320 sells for &pound;416. Calculate the percentage profit on cost.", "marks": 3},
+                {"q": "<b>Stock Weight Balance:</b> Work out 421.5 &minus; 168.76 clearly using column subtraction.", "marks": 2},
+                {"q": "<b>Shop Markup Check:</b> Stock bought for &pound;320 sells for &pound;416. Calculate the percentage profit on cost.", "marks": 3},
             ],
         ],
         "sec_b": [
             [
-                {"q": "<b>Hybrid Fleet Fuel Check:</b> Car X drives 455 miles on 50 litres of petrol; Car Y drives 520 miles on 60 litres. Convert litres to gallons (1 gal = 4.55 L) and state which car achieves higher mpg.", "marks": 5, "weight": 1.3},
+                {"q": "<b>Fleet Fuel Check:</b> Car X drives 455 miles on 50 litres of petrol; Car Y drives 520 miles on 60 litres. Convert litres to gallons (1 gal = 4.55 L) and state which car gets better mpg.", "marks": 5, "weight": 1.3},
                 {"q": "<b>Timber Payload Weight:</b> A van cargo bay has 18 m&sup3; of timber stacked at density 480 kg/m&sup3;. If maximum payload is 9 tonnes, is the van safe?", "marks": 5, "weight": 1.3},
             ],
             [
-                {"q": "<b>Courier Route Speed:</b> A lorry covers 216 miles between 05:50 and 10:50 including a 30-minute coffee stop. Calculate average driving speed.", "marks": 5, "weight": 1.3},
-                {"q": "<b>Trapezium Courtyard Resurfacing:</b> A courtyard apron is a trapezium with parallel edges 9.5 m and 14.5 m, and perpendicular width 6.0 m. Paving costs &pound;38.00/m&sup2;. Calculate the total paving cost.", "marks": 4, "weight": 1.2},
+                {"q": "<b>Courier Route:</b> A lorry covers 216 miles between 05:50 and 10:50 including a 30-minute break. Calculate average driving speed.", "marks": 5, "weight": 1.3},
+                {"q": "<b>Courtyard Apron:</b> A courtyard apron is a trapezium with parallel edges 9.5 m and 14.5 m, and perpendicular width 6.0 m. Paving costs &pound;38.00/m&sup2;. Calculate the total paving cost.", "marks": 4, "weight": 1.2},
             ],
             [
-                {"q": "<b>Grouped Journey Times:</b> Commutes (mins): 0&ndash;19 (8), 20&ndash;39 (18), 40&ndash;59 (14). Estimate the mean commute time using exact class midpoints (9.5, 29.5, 49.5).", "marks": 5, "weight": 1.3},
-                {"q": "<b>Racking Original Price:</b> Warehouse racking costs &pound;5,100 after a 15% discount. What was the full price before discount?", "marks": 5, "weight": 1.3},
+                {"q": "<b>Journey Times Survey:</b> Commutes (mins): 0&ndash;19 (8), 20&ndash;39 (18), 40&ndash;59 (14). Estimate the mean commute time using midpoints 9.5, 29.5, 49.5.", "marks": 5, "weight": 1.3},
+                {"q": "<b>Warehouse Racking:</b> Warehouse racking costs &pound;5,100 after a 15% discount. What was the full price before discount?", "marks": 5, "weight": 1.3},
             ],
             [
-                {"q": "<b>Import Customs Conversion:</b> Equipment imported from France costs &euro;18,400 plus 5% customs duty. Using &pound;1 = &euro;1.15, find the final sterling cost.", "marks": 5, "weight": 1.3},
-                {"q": "<b>Order Accuracy Rate:</b> A distribution centre dispatches 960 orders with 24 picking errors. Calculate the error-free accuracy percentage.", "marks": 4, "weight": 1.2},
+                {"q": "<b>Equipment Import:</b> Equipment imported from France costs &euro;18,400 plus 5% customs duty. Using &pound;1 = &euro;1.15, find the final pound cost.", "marks": 5, "weight": 1.3},
+                {"q": "<b>Order Accuracy Rate:</b> A warehouse sends out 960 orders with 24 packing errors. Calculate the error-free accuracy percentage.", "marks": 4, "weight": 1.2},
             ],
             [
-                {"q": "<b>Cold Room Cooling Rating:</b> A freezer chamber measures 10 m by 6 m by 3 m high. Cooling units need 50 W per m&sup3;. Find total cooling power in kW.", "marks": 5, "weight": 1.3},
-                {"q": "<b>Fleet Tyre Promotion:</b> Replacing all 4 tyres on 12 vans at &pound;110 per tyre under a '4 for the price of 3' offer. Calculate total bill.", "marks": 5, "weight": 1.3},
+                {"q": "<b>Cold Room Cooling:</b> A freezer chamber measures 10 m by 6 m by 3 m high. Cooling units need 50 W per m&sup3;. Find total cooling power in kW.", "marks": 5, "weight": 1.3},
+                {"q": "<b>Fleet Tyres Offer:</b> Replacing all 4 tyres on 12 vans at &pound;110 per tyre under a '4 for the price of 3' offer. Calculate total bill.", "marks": 5, "weight": 1.3},
             ],
         ],
     },
@@ -436,10 +436,10 @@ L2_COMPANION_PAPER_SOLUTIONS = {
         "<b>Q8:</b> 38,000 &times; (0.86)&sup3; = <b>&pound;24,170.13</b> [4m]. <b>Q9:</b> Driving time 3.5 hrs &rarr; 196 &divide; 3.5 = <b>56 mph</b> [4m]. "
         "<b>Q10:</b> Area 105 m&sup2; &times; 34 = <b>&pound;3,570.00</b> [4m]. <b>Q11:</b> 3.142 &times; 2.25 &times; 4 = 28.278 m&sup3; = <b>28,278 litres</b> [5m]. "
         "<b>Q12:</b> (48 + 252 + 300 + 336) &divide; 80 = 936 &divide; 80 = <b>11.7 minutes</b> [5m]. "
-        "<b>Q13:</b> Area = 126 &minus; 7.0695 = 118.93 m&sup2;; Gross = 118.9305 &times; 28 &times; 1.20 = <b>&pound;3,996.06</b> [5m]. "
+        "<b>Q13:</b> Area = 126 &minus; 7.0695 = 118.93 m&sup2;; Total = 118.9305 &times; 28 &times; 1.20 = <b>&pound;3,996.06</b> [5m]. "
         "<b>Q14:</b> Real 3.2 km by 2.2 km &rarr; P = <b>10.8 km</b>, Area = <b>7.04 km&sup2;</b> [5m]. "
-        "<b>Q15:</b> Passes = 90 &rarr; 30/90 = <b>1/3 (33.3%)</b> [5m]. "
-        "<b>Q16:</b> Batch 1 matches mean 50.0 mm but wider range; Batch 2 has 3&times; smaller range (0.9 vs 2.8 mm) so higher consistency [6m]."),
+        "<b>Q15:</b> 30/120 = <b>1/4 (25%)</b> [5m]. "
+        "<b>Q16:</b> Batch 1 matches mean 50.0 mm but wider range; Batch 2 has 3&times; smaller range (0.9 vs 2.8 mm) so more consistent [6m]."),
     2: ("Companion Practice Paper 2 (64 Marks)",
         "<b>Section A (16 Marks):</b><br>"
         "<b>Q1:</b> 864 &divide; 16 = <b>54</b> [3m]. <b>Q2:</b> (16&divide;0.8) &times; (12&divide;0.6) = 20 &times; 20 = <b>400 cartons</b> [3m]. "
@@ -465,21 +465,21 @@ L2_COMPANION_PAPER_SOLUTIONS = {
 COMPANION_L1_EXAM_TOOLKIT = r"""<div style='font-size:9.8pt; line-height:1.38;'>
 <p><b>Three-Step Problem Solver (Workbooks &amp; Case Studies):</b><br>
 &bull; <b>1. Underline Units &amp; Action Verbs:</b> Check whether the question asks for a <i>discount</i> or <i>final price</i>, <i>cm</i> or <i>m</i>, <i>total</i> or <i>difference</i>.<br>
-&bull; <b>2. Show Process Method Lines:</b> Always write the intermediate number before rounding so method marks are protected.<br>
-&bull; <b>3. Reverse &amp; Estimate Sense Check:</b> Verify addition/subtraction by working backwards (answer + subtracted amount = start) and confirm rounded scale fits.</p>
-<p><b>Most Frequent Level 1 Slip Alerts:</b><br>
+&bull; <b>2. Write Every Working Line:</b> Always write the middle step before rounding so you keep all method marks.<br>
+&bull; <b>3. Reverse &amp; Estimate Check:</b> Check subtraction with addition (answer + subtracted amount = start) and check that a rounded estimate looks sensible.</p>
+<p><b>Common Level 1 Mistakes to Avoid:</b><br>
 &bull; Writing &pound;4.5 instead of <b>&pound;4.50</b> (money always requires 2 decimal places).<br>
 &bull; Confusing <b>area</b> (length &times; width, m&sup2;) with <b>perimeter</b> (sum of all 4 edges, m).<br>
 &bull; Reading 1 hour 15 mins as 1.15 hours &mdash; always convert minutes separately (60 mins = 1 hour).</p>
 </div>"""
 
 COMPANION_L2_EXAM_TOOLKIT = r"""<div style='font-size:9.8pt; line-height:1.38;'>
-<p><b>High-Tariff Process Strategy (Band 4 Method Check):</b><br>
+<p><b>Three-Step Problem Strategy:</b><br>
 &bull; <b>Always Convert Units First:</b> Put mm/cm/m, g/kg/t, and hours/minutes into matching units before multiplying.<br>
-&bull; <b>Maintain Calculator Precision:</b> Keep unrounded intermediate values inside calculator memory; round only at the very final answer line (to 2 d.p. for money or the requested precision).<br>
-&bull; <b>State Explicit Final Decisions:</b> Whenever a question asks <i>'Is this enough?'</i> or <i>'Which van/supplier?'</i>, write a clear Yes/No sentence comparing both calculated figures.</p>
-<p><b>Most Frequent Level 2 Examiner Traps:</b><br>
+&bull; <b>Keep Full Numbers Until the End:</b> Keep unrounded numbers in your calculator; round only at the very final answer line (to 2 d.p. for money or as asked).<br>
+&bull; <b>Write a Clear Yes / No Answer:</b> Whenever a question asks <i>'Is this enough?'</i> or <i>'Which van/supplier?'</i>, write a clear Yes/No sentence comparing both calculated figures.</p>
+<p><b>Common Level 2 Mistakes to Avoid:</b><br>
 &bull; Reversing percentages by subtracting 20% from the final price instead of dividing by <b>1.20</b> or <b>0.80</b>.<br>
-&bull; Forgetting to halve the <b>diameter</b> to get the <b>radius</b> inside circle/cylinder area &amp; volume steps.<br>
+&bull; Forgetting to halve the <b>diameter</b> to get the <b>radius</b> inside circle and cylinder area &amp; volume steps.<br>
 &bull; Dividing by the number of table rows instead of the <b>total frequency</b> in grouped mean tables.</p>
 </div>"""

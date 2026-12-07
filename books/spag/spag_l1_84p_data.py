@@ -250,7 +250,7 @@ L1_DIAGNOSTIC_RUBRIC = [
         "score_range": "0 – 17 Marks",
         "band": "Red: Intensive Foundation Required",
         "description": "Significant gaps in core sentence structure, subject-verb concord, and basic punctuation.",
-        "recommended_units": "Work methodically through all 26 units from Unit 1 to Unit 26 using the Raymond Murphy two-page self-study spreads."
+        "recommended_units": "Work methodically through all 26 units from Unit 1 to Unit 26 using the two-page Learn and Practise spreads."
     }
 ]
 
@@ -349,7 +349,7 @@ VOCAB_MODULES = [
                 "rows": [
                     ["Hazard (/ˈhæzəd/)", "A potential source of harm or adverse health effect.", "Trailing electrical cables represent a severe trip hazard."],
                     ["Risk (/rɪsk/)", "The likelihood and severity of harm occurring.", "Conduct a risk assessment before operating the angle grinder."],
-                    ["Mandatory (/ˈmændətəri/)", "Compulsory by law or official statutory directive.", "Wearing high-visibility vests is mandatory on the loading dock."],
+                    ["Mandatory (/ˈmændətəri/)", "Compulsory by law or official workplace rule.", "Wearing high-visibility vests is mandatory on the loading dock."],
                     ["Evacuation (/ɪˌvækjuˈeɪʃn/)", "The urgent removal of personnel from a danger zone.", "Follow the marked green directional arrows during a site evacuation."],
                     ["Precaution (/prɪˈkɔːʃn/)", "A preventative measure taken in advance to prevent danger.", "Take the precaution of isolating the mains power before maintenance."],
                     ["Flammable (/ˈflæməbl/)", "Easily set on fire; combustible.", "Store flammable solvents inside the yellow fire-rated cabinet."],
@@ -368,7 +368,7 @@ VOCAB_MODULES = [
             }
         ],
         "drill": {
-            "prompt": "Complete the statutory safety instruction using words from the table:",
+            "prompt": "Complete the workplace safety instruction using words from the table:",
             "bad": "Workers must put on their gear because stuff can catch fire.",
             "model": "Wearing full PPE is mandatory in this workshop because all stored chemicals are highly flammable."
         }
@@ -800,7 +800,7 @@ EXAM_MOCKS = [
         "page_proof": 75,
         "page_writing": 76,
         "title": "Official Exam Mock 3: Workplace Policy & Staff Briefing Memo",
-        "subtitle": "Ofqual Functional Skills English Level 1 Writing Paper",
+        "subtitle": "Functional Skills English Level 1 Writing Paper",
         "format": "Internal Company Policy Briefing Memo",
         "proof_scenario": {
             "title": "TASK 3: PROOFREADING AN INTERNAL POLICY DIRECTIVE (6 MARKS)",

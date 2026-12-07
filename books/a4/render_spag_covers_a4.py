@@ -29,6 +29,7 @@ BOOKS_IMG_DIR = PROJECT_DIR / "assets" / "img" / "books"
 SCRATCH_DIR = PROJECT_DIR / "scratch" / "book_build_v2"
 CHROME_BIN = "/usr/lib/chromium/chromium"
 PHOTO_PATH = Path("/home/subi/Nextcloud/NVMe469GB/Work/Pearson Writing Guide/Cover Mockups/cover_writing_hands.jpg")
+PHOTO_E3_PATH = PROJECT_DIR / "assets" / "img" / "book_photos" / "reading_thematic" / "mc6_comparing_texts.jpg"
 
 SCRATCH_DIR.mkdir(parents=True, exist_ok=True)
 BOOKS_IMG_DIR.mkdir(parents=True, exist_ok=True)
@@ -44,8 +45,8 @@ SPAG_COVERS = [
         "title_2": "&amp; GRAMMAR GUIDE",
         "subtitle": "Clear rules and practice for spelling, punctuation and grammar at Level 2",
         "pills": ["Tricky Spellings", "Full Punctuation", "Proofreading Practice", "Full Answer Key"],
-        "footer_spec": "COVERS ALL UK LEVEL 2 EXAM TOPICS",
-        "footer_ed": "OFFICIAL STUDY GUIDE",
+        "footer_spec": "FUNCTIONAL SKILLS CURRICULUM &bull; LEVEL 2",
+        "footer_ed": "INDEPENDENT STUDY GUIDE",
         "bg_css": "radial-gradient(circle at 80% 20%, #581c87 0%, #3b0764 50%, #1e0338 100%)",
         "bg_flat": "#3b0764",
         "accent": "#fbbf24",
@@ -72,8 +73,8 @@ SPAG_COVERS = [
         "title_2": "&amp; GRAMMAR GUIDE",
         "subtitle": "Clear rules and practice for spelling, punctuation and grammar at Level 1",
         "pills": ["Spelling Rules", "Clear Sentences", "Everyday Punctuation", "Full Answer Key"],
-        "footer_spec": "COVERS ALL UK LEVEL 1 EXAM TOPICS",
-        "footer_ed": "OFFICIAL STUDY GUIDE",
+        "footer_spec": "FUNCTIONAL SKILLS CURRICULUM &bull; LEVEL 1",
+        "footer_ed": "INDEPENDENT STUDY GUIDE",
         "bg_css": "radial-gradient(circle at 80% 20%, #047857 0%, #064e3b 50%, #022c22 100%)",
         "bg_flat": "#064e3b",
         "accent": "#34d399",
@@ -100,8 +101,11 @@ SPAG_COVERS = [
         "title_2": "&amp; GRAMMAR GUIDE",
         "subtitle": "Clear, step-by-step spelling, punctuation and sentence skills for Entry 3",
         "pills": ["Spelling Patterns", "Sentence Punctuation", "Simple Grammar", "Full Answer Key"],
-        "footer_spec": "COVERS ALL UK ENTRY 3 EXAM TOPICS",
-        "footer_ed": "OFFICIAL STUDY GUIDE",
+        "footer_spec": "FUNCTIONAL SKILLS CURRICULUM &bull; ENTRY 3",
+        "footer_ed": "INDEPENDENT STUDY GUIDE",
+        "photo_path": PHOTO_E3_PATH,
+        "back_callout_title": "PAIR WITH OUR ENTRY 3 GUIDE",
+        "back_callout_text": "Use alongside the <b>Master Functional Skills English Entry 3 Core Guide</b> to practise forms, notes, and short emails.",
         "bg_css": "radial-gradient(circle at 80% 20%, #9a3412 0%, #7c2d12 50%, #431407 100%)",
         "bg_flat": "#7c2d12",
         "accent": "#fbbf24",
@@ -128,8 +132,8 @@ SPAG_COVERS = [
         "title_2": "&amp; GRAMMAR GUIDE",
         "subtitle": "Clear rules, punctuation tips and proofreading practice for Levels 1 &amp; 2",
         "pills": ["25 Core Units", "150+ Drills", "Proofreading Practice", "Full Answer Key"],
-        "footer_spec": "COVERS ALL UK LEVEL 1 &amp; 2 EXAM TOPICS",
-        "footer_ed": "OFFICIAL STUDY GUIDE",
+        "footer_spec": "FUNCTIONAL SKILLS CURRICULUM &bull; LEVELS 1 &amp; 2",
+        "footer_ed": "INDEPENDENT STUDY GUIDE",
         "bg_css": "radial-gradient(circle at 80% 20%, #6b21a8 0%, #3b0764 55%, #1e0338 100%)",
         "bg_flat": "#3b0764",
         "accent": "#fbbf24",
@@ -152,7 +156,7 @@ SPAG_COVERS = [
 
 
 def build_cover_html(cfg: dict) -> str:
-    photo_uri = PHOTO_PATH.resolve().as_uri()
+    photo_uri = Path(cfg.get("photo_path", PHOTO_PATH)).resolve().as_uri()
     pat_id = f"pat_{cfg['stem']}"
     pills_html = "".join(f'<div class="pill-badge">{p}</div>' for p in cfg["pills"])
     feat_html = "".join(
@@ -498,7 +502,7 @@ body {{
   <div class="back-top">
     <div class="back-header">
       <div class="back-badge">MASTER FUNCTIONAL SKILLS &bull; {cfg['level_badge']}</div>
-      <div class="back-badge">OFFICIAL STUDY GUIDE</div>
+      <div class="back-badge">MASTER FUNCTIONAL SKILLS EDITION</div>
     </div>
     <h3 class="back-headline">{cfg['back_headline']}</h3>
     <p class="back-desc">{cfg['back_desc']}</p>
@@ -509,9 +513,9 @@ body {{
     </div>
 
     <div class="companion-callout">
-      <div class="companion-callout-title">PAIR WITH OUR WRITING GUIDES</div>
+      <div class="companion-callout-title">{cfg.get('back_callout_title', 'PAIR WITH OUR WRITING GUIDES')}</div>
       <div class="companion-callout-text">
-        Use alongside the <b>Master Functional Skills Writing Core Guide</b> to practise letters, emails, articles, and reports.
+        {cfg.get('back_callout_text', 'Use alongside the <b>Master Functional Skills Writing Core Guide</b> to practise letters, emails, articles, and reports.')}
       </div>
     </div>
   </div>
@@ -520,40 +524,7 @@ body {{
     <div class="publisher-block">
       <strong>Published by Master Functional Skills</strong><br>
       masterfunctionalskills.co.uk<br>
-      Plain-English Dyslexia-Friendly Edition
-    </div>
-    <div class="barcode-wrapper">
-      <svg width="142" height="42" viewBox="0 0 142 42" xmlns="http://www.w3.org/2000/svg">
-        <rect width="142" height="42" fill="#ffffff" rx="3"/>
-        <rect x="8" y="3" width="2.5" height="27" fill="#1e293b"/>
-        <rect x="12" y="3" width="1.5" height="27" fill="#1e293b"/>
-        <rect x="16" y="3" width="3" height="27" fill="#1e293b"/>
-        <rect x="21" y="3" width="1" height="27" fill="#1e293b"/>
-        <rect x="24" y="3" width="4" height="27" fill="#1e293b"/>
-        <rect x="30" y="3" width="1.5" height="27" fill="#1e293b"/>
-        <rect x="34" y="3" width="2" height="27" fill="#1e293b"/>
-        <rect x="39" y="3" width="3" height="27" fill="#1e293b"/>
-        <rect x="44" y="3" width="1" height="27" fill="#1e293b"/>
-        <rect x="48" y="3" width="3.5" height="27" fill="#1e293b"/>
-        <rect x="54" y="3" width="1.5" height="27" fill="#1e293b"/>
-        <rect x="58" y="3" width="2" height="27" fill="#1e293b"/>
-        <rect x="63" y="3" width="3" height="27" fill="#1e293b"/>
-        <rect x="68" y="3" width="1.5" height="27" fill="#1e293b"/>
-        <rect x="72" y="3" width="4" height="27" fill="#1e293b"/>
-        <rect x="78" y="3" width="1.5" height="27" fill="#1e293b"/>
-        <rect x="82" y="3" width="2" height="27" fill="#1e293b"/>
-        <rect x="86" y="3" width="3" height="27" fill="#1e293b"/>
-        <rect x="92" y="3" width="1.5" height="27" fill="#1e293b"/>
-        <rect x="96" y="3" width="4" height="27" fill="#1e293b"/>
-        <rect x="102" y="3" width="2" height="27" fill="#1e293b"/>
-        <rect x="106" y="3" width="1" height="27" fill="#1e293b"/>
-        <rect x="110" y="3" width="3" height="27" fill="#1e293b"/>
-        <rect x="115" y="3" width="2" height="27" fill="#1e293b"/>
-        <rect x="120" y="3" width="3.5" height="27" fill="#1e293b"/>
-        <rect x="126" y="3" width="1.5" height="27" fill="#1e293b"/>
-        <rect x="130" y="3" width="2.5" height="27" fill="#1e293b"/>
-        <text x="71" y="37" font-family="'Open Sans', Arial, sans-serif" font-size="7" font-weight="600" fill="#334155" text-anchor="middle">{cfg['isbn']}</text>
-      </svg>
+      Plain-English Dyslexia-Friendly Edition &bull; United Kingdom
     </div>
   </div>
 </div>

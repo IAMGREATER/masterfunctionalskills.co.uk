@@ -45,7 +45,7 @@ def _learn_page(
     tutor_note: str = "",
 ) -> tuple[str, str]:
     tip_block = (
-        K.tutor_tip("Abdul", _p(tutor_note), kicker="TUTOR TIP")
+        K.tutor_tip("Subi", _p(tutor_note), kicker="TUTOR TIP")
         if tutor_note
         else ""
     )
@@ -53,7 +53,7 @@ def _learn_page(
         K.page_title(title, kicker=kicker, badge=t_num)
         + V.concept_banner(photo_rel, caption, concept_html)
         + V.method_blueprint(bp_title, bp_badge, bp_body, tone=bp_tone)
-        + K.tip_pair(g_rule, w_rule, golden_title="Golden Rule", watch_title="Watch Out!")
+        + K.tip_pair(g_rule, w_rule, golden_title="Key Rule", watch_title="Watch Out!")
         + tip_block
     )
     return ("Learn &bull; Method", body)
@@ -77,7 +77,7 @@ def _model_page(
         V.trap_pair(bad_title, _p(bad_html), good_title, _p(good_html)),
         tone="amber",
     )
-    tip_card = K.tutor_tip("Abdul", _p(tutor_note), kicker="EXAM CHECK")
+    tip_card = K.tutor_tip("Subi", _p(tutor_note), kicker="CHECK")
     body = (
         K.page_title(f"{title}: Worked Example", kicker=f"Topic {t_num} &bull; Step-by-Step Guide", badge="W")
         + model_html
@@ -144,7 +144,7 @@ def _ruler_svg(height_mm: float = 34) -> str:
         '<text x="142" y="35" text-anchor="middle" font-family="Lexend,sans-serif" font-size="11.5" font-weight="900" fill="#78350f">Ribbon = 4.5 cm (45 mm)</text>',
         '<line x1="30" y1="45" x2="30" y2="58" stroke="#dc2626" stroke-width="2" stroke-dasharray="3,2"/>',
         '<line x1="255" y1="45" x2="255" y2="58" stroke="#dc2626" stroke-width="2" stroke-dasharray="3,2"/>',
-        '<rect x="18" y="60" width="324" height="54" rx="4" fill="#f8fafc" stroke="#0f172a" stroke-width="2"/>',
+        '<rect x="18" y="60" width="346" height="54" rx="4" fill="#f8fafc" stroke="#0f172a" stroke-width="2"/>',
     ]
     for mm in range(61):
         x = 30 + mm * 5
@@ -163,69 +163,73 @@ def _ruler_svg(height_mm: float = 34) -> str:
             sw = "1.1"
             col = "#64748b"
         el.append(f'<line x1="{x}" y1="60" x2="{x}" y2="{60+h}" stroke="{col}" stroke-width="{sw}"/>')
-    el.append('<text x="330" y="98" font-family="Lexend,sans-serif" font-size="11" font-weight="800" fill="#0369a1">cm</text>')
+    el.append('<text x="346" y="98" font-family="Lexend,sans-serif" font-size="11" font-weight="800" fill="#0369a1">cm</text>')
     el.append('<text x="30" y="130" font-family="Lexend,sans-serif" font-size="10.5" font-weight="800" fill="#dc2626">Always start at 0!</text>')
-    svg = f'<svg viewBox="0 0 360 138" style="width:100%;height:{height_mm}mm;display:block;" xmlns="http://www.w3.org/2000/svg">{"".join(el)}</svg>'
+    svg = f'<svg viewBox="0 0 378 138" style="width:100%;height:{height_mm}mm;display:block;" xmlns="http://www.w3.org/2000/svg">{"".join(el)}</svg>'
     return V.svg_wrap(svg)
 
 
-def _scale_dial_svg(reading_g: int = 350, height_mm: float = 36) -> str:
-    """Circular kitchen weighing scale 0 to 1,000 g (1 kg) in 50 g steps."""
+def _scale_dial_svg(reading_g: int = 350, height_mm: float = 38) -> str:
+    """Circular kitchen weighing scale 0 to 1,000 g (1 kg) in crisp 50 g steps."""
     import math
-    cx, cy, r = 110.0, 96.0, 74.0
+    cx, cy, r = 110.0, 96.0, 76.0
     el = [
         f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="#f8fafc" stroke="#0284c7" stroke-width="3.2"/>',
-        f'<circle cx="{cx}" cy="{cy}" r="{r-8}" fill="none" stroke="#e2e8f0" stroke-width="1"/>',
+        f'<circle cx="{cx}" cy="{cy}" r="{r-13}" fill="none" stroke="#e2e8f0" stroke-width="1"/>',
     ]
     for g in range(0, 1000, 50):
         ang = math.radians((g / 1000.0) * 360.0 - 90.0)
-        is_major = (g % 100 == 0)
-        r1 = r - (12 if is_major else 6)
+        is_200 = (g % 200 == 0)
+        is_100 = (g % 100 == 0)
+        tick_len = 14 if is_200 else (11 if is_100 else 8)
+        r1 = r - tick_len
         x1, y1 = cx + r1 * math.cos(ang), cy + r1 * math.sin(ang)
         x2, y2 = cx + (r - 2) * math.cos(ang), cy + (r - 2) * math.sin(ang)
-        el.append(f'<line x1="{x1:.1f}" y1="{y1:.1f}" x2="{x2:.1f}" y2="{y2:.1f}" stroke="{"#0f172a" if is_major else "#64748b"}" stroke-width="{"2.2" if is_major else "1.2"}"/>')
-        if g % 200 == 0:
-            tx, ty = cx + (r - 24) * math.cos(ang), cy + (r - 24) * math.sin(ang) + 4
+        col = "#0f172a" if is_100 else "#dc2626"
+        sw = "2.5" if is_200 else ("2.0" if is_100 else "1.6")
+        el.append(f'<line x1="{x1:.1f}" y1="{y1:.1f}" x2="{x2:.1f}" y2="{y2:.1f}" stroke="{col}" stroke-width="{sw}"/>')
+        if is_200:
+            tx, ty = cx + (r - 25) * math.cos(ang), cy + (r - 25) * math.sin(ang) + 4
             lbl = "0 / 1 kg" if g == 0 else f"{g}"
-            fs = "9.5" if g == 0 else "10.5"
+            fs = "9" if g == 0 else "10.5"
             el.append(f'<text x="{tx:.1f}" y="{ty:.1f}" text-anchor="middle" font-family="Lexend,sans-serif" font-size="{fs}" font-weight="800" fill="#0f172a">{lbl}</text>')
     p_ang = math.radians((reading_g / 1000.0) * 360.0 - 90.0)
-    px, py = cx + 52 * math.cos(p_ang), cy + 52 * math.sin(p_ang)
-    el.append(f'<line x1="{cx}" y1="{cy}" x2="{px:.1f}" y2="{py:.1f}" stroke="#dc2626" stroke-width="4" stroke-linecap="round"/>')
+    px, py = cx + (r - 12) * math.cos(p_ang), cy + (r - 12) * math.sin(p_ang)
+    el.append(f'<line x1="{cx}" y1="{cy}" x2="{px:.1f}" y2="{py:.1f}" stroke="#dc2626" stroke-width="3.2" stroke-linecap="round"/>')
     el.append(f'<circle cx="{cx}" cy="{cy}" r="5" fill="#0f172a"/>')
-    el.append('<rect x="200" y="62" width="136" height="62" rx="8" fill="#ecfdf5" stroke="#16a34a" stroke-width="2"/>')
-    el.append('<text x="268" y="86" text-anchor="middle" font-family="Lexend,sans-serif" font-size="11" font-weight="800" fill="#15803d">Each small tick = 50 g</text>')
-    el.append(f'<text x="268" y="108" text-anchor="middle" font-family="Lexend,sans-serif" font-size="13.5" font-weight="900" fill="#0f172a">Reading: {reading_g} g</text>')
-    svg = f'<svg viewBox="0 0 350 186" style="width:100%;height:{height_mm}mm;display:block;" xmlns="http://www.w3.org/2000/svg">{"".join(el)}</svg>'
+    el.append('<rect x="200" y="62" width="142" height="62" rx="8" fill="#ecfdf5" stroke="#16a34a" stroke-width="2"/>')
+    el.append('<text x="271" y="86" text-anchor="middle" font-family="Lexend,sans-serif" font-size="11" font-weight="800" fill="#15803d">Each small tick = 50 g</text>')
+    el.append(f'<text x="271" y="108" text-anchor="middle" font-family="Lexend,sans-serif" font-size="13.5" font-weight="900" fill="#0f172a">Reading: {reading_g} g</text>')
+    svg = f'<svg viewBox="0 0 356 188" style="width:100%;height:{height_mm}mm;display:block;" xmlns="http://www.w3.org/2000/svg">{"".join(el)}</svg>'
     return V.svg_wrap(svg)
 
 
 def _jug_svg(fill_ml: int = 750, height_mm: float = 38) -> str:
-    """Measuring jug up to 1,000 ml (1 litre) with clear 100 ml ticks."""
+    """Measuring jug up to 1,000 ml (1 litre) with clean 250 ml standard scale labels."""
     el = [
-        '<path d="M 85 24 L 85 156 Q 85 166 95 166 L 195 166 Q 205 166 205 156 L 205 24" fill="#f8fafc" stroke="#0f172a" stroke-width="2.6"/>',
-        '<path d="M 205 46 Q 232 46 232 84 Q 232 122 205 122" fill="none" stroke="#0f172a" stroke-width="4"/>',
+        '<path d="M 74 24 L 74 156 Q 74 166 84 166 L 204 166 Q 214 166 214 156 L 214 24" fill="#f8fafc" stroke="#0f172a" stroke-width="2.6"/>',
+        '<path d="M 214 46 Q 240 46 240 84 Q 240 122 214 122" fill="none" stroke="#0f172a" stroke-width="4"/>',
     ]
     # Liquid height: 0 ml at y=162, 1000 ml at y=36 (span = 126)
     top_y = 162 - (fill_ml / 1000.0) * 126
-    el.append(f'<rect x="87" y="{top_y:.1f}" width="116" height="{164 - top_y:.1f}" fill="#bae6fd" opacity="0.85"/>')
-    el.append(f'<line x1="87" y1="{top_y:.1f}" x2="203" y2="{top_y:.1f}" stroke="#0284c7" stroke-width="3"/>')
-    for ml in range(100, 1001, 100):
+    el.append(f'<rect x="76" y="{top_y:.1f}" width="136" height="{164 - top_y:.1f}" fill="#bae6fd" opacity="0.85"/>')
+    el.append(f'<line x1="76" y1="{top_y:.1f}" x2="212" y2="{top_y:.1f}" stroke="#0284c7" stroke-width="3"/>')
+    for ml in range(50, 1001, 50):
         y = 162 - (ml / 1000.0) * 126
-        is_maj = (ml % 250 == 0 or ml == 500 or ml == 1000)
-        el.append(f'<line x1="86" y1="{y:.1f}" x2="{112 if ml%500==0 else 102}" y2="{y:.1f}" stroke="#0f172a" stroke-width="{"2.2" if is_maj else "1.4"}"/>')
-        if ml in (200, 500, 800, 1000):
-            lbl = "1 litre (1,000 ml)" if ml == 1000 else f"{ml} ml"
-            el.append(f'<text x="118" y="{y+3.5:.1f}" font-family="Lexend,sans-serif" font-size="10" font-weight="800" fill="#0f172a">{lbl}</text>')
-    el.append(f'<rect x="246" y="{top_y-14:.1f}" width="98" height="28" rx="6" fill="#0284c7"/>')
-    el.append(f'<text x="295" y="{top_y+4:.1f}" text-anchor="middle" font-family="Lexend,sans-serif" font-size="12" font-weight="900" fill="#ffffff">{fill_ml} ml</text>')
-    el.append(f'<line x1="205" y1="{top_y:.1f}" x2="246" y2="{top_y:.1f}" stroke="#0284c7" stroke-width="2" stroke-dasharray="4,3"/>')
+        is_maj = (ml % 250 == 0)
+        el.append(f'<line x1="76" y1="{y:.1f}" x2="{104 if is_maj else (94 if ml%100==0 else 86)}" y2="{y:.1f}" stroke="#0f172a" stroke-width="{"2.2" if is_maj else "1.2"}"/>')
+        if is_maj:
+            lbl = "1,000 ml (1 L)" if ml == 1000 else f"{ml} ml"
+            el.append(f'<text x="110" y="{y+3.5:.1f}" font-family="Lexend,sans-serif" font-size="10" font-weight="800" fill="#0f172a">{lbl}</text>')
+    el.append(f'<rect x="252" y="{top_y-14:.1f}" width="94" height="28" rx="6" fill="#0284c7"/>')
+    el.append(f'<text x="299" y="{top_y+4:.1f}" text-anchor="middle" font-family="Lexend,sans-serif" font-size="12" font-weight="900" fill="#ffffff">{fill_ml} ml</text>')
+    el.append(f'<line x1="214" y1="{top_y:.1f}" x2="252" y2="{top_y:.1f}" stroke="#0284c7" stroke-width="2" stroke-dasharray="4,3"/>')
     svg = f'<svg viewBox="0 0 356 176" style="width:100%;height:{height_mm}mm;display:block;" xmlns="http://www.w3.org/2000/svg">{"".join(el)}</svg>'
     return V.svg_wrap(svg)
 
 
 def _thermometer_svg(curr_c: int = 21, target_c: int = 18, height_mm: float = 34) -> str:
-    """Horizontal Celsius thermometer 0 C to 25 C."""
+    """Horizontal Celsius thermometer 0 C to 25 C with non-overlapping labels."""
     x0, scale = 55.0, 16.0  # 0..25 -> 400 px wide
     tx_curr = x0 + curr_c * scale
     tx_targ = x0 + target_c * scale
@@ -233,35 +237,48 @@ def _thermometer_svg(curr_c: int = 21, target_c: int = 18, height_mm: float = 34
         '<rect x="34" y="48" width="430" height="28" rx="14" fill="#e2e8f0" stroke="#475569" stroke-width="2"/>',
         '<circle cx="42" cy="62" r="18" fill="#dc2626" stroke="#7f1d1d" stroke-width="2.5"/>',
         f'<rect x="44" y="54" width="{tx_curr - 44:.1f}" height="16" rx="4" fill="#dc2626"/>',
-        f'<line x1="{tx_targ:.1f}" y1="22" x2="{tx_targ:.1f}" y2="82" stroke="#15803d" stroke-width="2.4" stroke-dasharray="4,3"/>',
-        f'<rect x="{tx_targ-52:.1f}" y="3" width="104" height="19" rx="4" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>',
-        f'<text x="{tx_targ:.1f}" y="16" text-anchor="middle" font-family="Lexend,sans-serif" font-size="10.5" font-weight="800" fill="#15803d">Target: {target_c}&deg;C</text>',
-        f'<line x1="{tx_curr:.1f}" y1="22" x2="{tx_curr:.1f}" y2="82" stroke="#b91c1c" stroke-width="2.4"/>',
-        f'<rect x="{tx_curr-48:.1f}" y="25" width="96" height="19" rx="4" fill="#fee2e2" stroke="#dc2626" stroke-width="1.5"/>',
-        f'<text x="{tx_curr:.1f}" y="38" text-anchor="middle" font-family="Lexend,sans-serif" font-size="10.5" font-weight="800" fill="#b91c1c">Now: {curr_c}&deg;C</text>',
+        f'<line x1="{tx_targ:.1f}" y1="20" x2="{tx_targ:.1f}" y2="82" stroke="#15803d" stroke-width="2.4" stroke-dasharray="4,3"/>',
+        f'<rect x="{max(8.0, tx_targ-106):.1f}" y="6" width="102" height="20" rx="4" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>',
+        f'<text x="{max(8.0, tx_targ-106)+51:.1f}" y="20" text-anchor="middle" font-family="Lexend,sans-serif" font-size="11" font-weight="800" fill="#15803d">Target: {target_c}&deg;C</text>',
+        f'<line x1="{tx_curr:.1f}" y1="20" x2="{tx_curr:.1f}" y2="82" stroke="#b91c1c" stroke-width="2.4"/>',
+        f'<rect x="{min(380.0, tx_curr+4):.1f}" y="6" width="96" height="20" rx="4" fill="#fee2e2" stroke="#dc2626" stroke-width="1.5"/>',
+        f'<text x="{min(380.0, tx_curr+4)+48:.1f}" y="20" text-anchor="middle" font-family="Lexend,sans-serif" font-size="11" font-weight="800" fill="#b91c1c">Now: {curr_c}&deg;C</text>',
     ]
     for deg in range(0, 26):
         x = x0 + deg * scale
         is_maj = (deg % 5 == 0)
         el.append(f'<line x1="{x:.1f}" y1="80" x2="{x:.1f}" y2="{94 if is_maj else 88}" stroke="#334155" stroke-width="{"2" if is_maj else "1.1"}"/>')
         if is_maj:
-            el.append(f'<text x="{x:.1f}" y="110" text-anchor="middle" font-family="Lexend,sans-serif" font-size="11" font-weight="800" fill="#0f172a">{deg}&deg;C</text>')
-    svg = f'<svg viewBox="0 0 480 122" style="width:100%;height:{height_mm}mm;display:block;" xmlns="http://www.w3.org/2000/svg">{"".join(el)}</svg>'
+            el.append(f'<text x="{x:.1f}" y="111" text-anchor="middle" font-family="Lexend,sans-serif" font-size="11.5" font-weight="800" fill="#0f172a">{deg}&deg;C</text>')
+    svg = f'<svg viewBox="0 0 490 122" style="width:100%;height:{height_mm}mm;display:block;" xmlns="http://www.w3.org/2000/svg">{"".join(el)}</svg>'
     return V.svg_wrap(svg)
 
 
-def _rect_perimeter_svg(w_lbl: str = "80 cm", h_lbl: str = "50 cm", height_mm: float = 34) -> str:
-    """Rectangle with all 4 outer sides labelled clearly for perimeter."""
-    svg = (
-        f'<svg viewBox="0 0 320 155" style="width:100%;height:{height_mm}mm;display:block;" xmlns="http://www.w3.org/2000/svg">'
-        f'<rect x="65" y="32" width="190" height="90" rx="4" fill="#e0f2fe" stroke="#0284c7" stroke-width="3.5"/>'
-        f'<text x="160" y="82" text-anchor="middle" font-family="Lexend,sans-serif" font-size="12.5" font-weight="800" fill="#0369a1">Add all 4 outside sides</text>'
-        f'<text x="160" y="22" text-anchor="middle" font-family="Lexend,sans-serif" font-size="12.5" font-weight="900" fill="#0f172a">{w_lbl}</text>'
-        f'<text x="160" y="142" text-anchor="middle" font-family="Lexend,sans-serif" font-size="12.5" font-weight="900" fill="#0f172a">{w_lbl}</text>'
-        f'<text x="54" y="82" text-anchor="end" font-family="Lexend,sans-serif" font-size="12.5" font-weight="900" fill="#dc2626">{h_lbl}</text>'
-        f'<text x="266" y="82" text-anchor="start" font-family="Lexend,sans-serif" font-size="12.5" font-weight="900" fill="#dc2626">{h_lbl}</text>'
-        f'</svg>'
-    )
+def _right_angle_symmetry_svg(height_mm: float = 34) -> str:
+    """Right angles (90 deg) and lines of symmetry on squares and rectangles."""
+    el = [
+        '<text x="72" y="16" text-anchor="middle" font-family="Lexend,sans-serif" font-size="11.5" font-weight="900" fill="#0369a1">Right Angle (90&deg;)</text>',
+        '<line x1="26" y1="88" x2="112" y2="88" stroke="#0284c7" stroke-width="3.2"/>',
+        '<line x1="26" y1="88" x2="26" y2="26" stroke="#0284c7" stroke-width="3.2"/>',
+        '<rect x="26" y="70" width="18" height="18" fill="#fef3c7" stroke="#dc2626" stroke-width="2.2"/>',
+        '<text x="76" y="110" text-anchor="middle" font-family="Lexend,sans-serif" font-size="10.2" font-weight="800" fill="#dc2626">Square corner = 90&deg;</text>',
+        '<line x1="145" y1="8" x2="145" y2="118" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="4,3"/>',
+        '<text x="325" y="16" text-anchor="middle" font-family="Lexend,sans-serif" font-size="11.5" font-weight="900" fill="#15803d">Lines of Symmetry (Mirror Lines)</text>',
+        '<rect x="172" y="28" width="56" height="56" fill="#e0f2fe" stroke="#0284c7" stroke-width="2.2"/>',
+        '<line x1="200" y1="20" x2="200" y2="92" stroke="#dc2626" stroke-width="1.8" stroke-dasharray="4,3"/>',
+        '<line x1="164" y1="56" x2="236" y2="56" stroke="#dc2626" stroke-width="1.8" stroke-dasharray="4,3"/>',
+        '<line x1="166" y1="22" x2="234" y2="90" stroke="#dc2626" stroke-width="1.6" stroke-dasharray="4,3"/>',
+        '<line x1="234" y1="22" x2="166" y2="90" stroke="#dc2626" stroke-width="1.6" stroke-dasharray="4,3"/>',
+        '<text x="200" y="110" text-anchor="middle" font-family="Lexend,sans-serif" font-size="10.2" font-weight="800" fill="#0369a1">Square: 4 lines</text>',
+        '<rect x="276" y="34" width="84" height="44" fill="#dcfce7" stroke="#16a34a" stroke-width="2.2"/>',
+        '<line x1="318" y1="24" x2="318" y2="88" stroke="#dc2626" stroke-width="1.8" stroke-dasharray="4,3"/>',
+        '<line x1="267" y1="56" x2="369" y2="56" stroke="#dc2626" stroke-width="1.8" stroke-dasharray="4,3"/>',
+        '<text x="318" y="110" text-anchor="middle" font-family="Lexend,sans-serif" font-size="10.2" font-weight="800" fill="#15803d">Rectangle: 2 lines</text>',
+        '<polygon points="434,26 402,84 466,84" fill="#fef3c7" stroke="#d97706" stroke-width="2.2"/>',
+        '<line x1="434" y1="18" x2="434" y2="90" stroke="#dc2626" stroke-width="1.8" stroke-dasharray="4,3"/>',
+        '<text x="434" y="110" text-anchor="middle" font-family="Lexend,sans-serif" font-size="10.2" font-weight="800" fill="#b45309">Triangle: 1 line</text>',
+    ]
+    svg = f'<svg viewBox="0 0 495 122" style="width:100%;height:{height_mm}mm;display:block;" xmlns="http://www.w3.org/2000/svg">{"".join(el)}</svg>'
     return V.svg_wrap(svg)
 
 
@@ -329,8 +346,8 @@ def _venn_svg(height_mm: float = 34) -> str:
         f'<rect x="12" y="8" width="316" height="138" rx="8" fill="#f8fafc" stroke="#64748b" stroke-width="2"/>'
         f'<circle cx="128" cy="78" r="52" fill="#bae6fd" fill-opacity="0.55" stroke="#0284c7" stroke-width="2.6"/>'
         f'<circle cx="204" cy="78" r="52" fill="#bbf7d0" fill-opacity="0.55" stroke="#16a34a" stroke-width="2.6"/>'
-        f'<text x="102" y="22" text-anchor="middle" font-family="Lexend,sans-serif" font-size="10.5" font-weight="800" fill="#0369a1">Tea Only</text>'
-        f'<text x="232" y="22" text-anchor="middle" font-family="Lexend,sans-serif" font-size="10.5" font-weight="800" fill="#15803d">Coffee Only</text>'
+        f'<text x="102" y="22" text-anchor="middle" font-family="Lexend,sans-serif" font-size="10.5" font-weight="800" fill="#0369a1">Tea</text>'
+        f'<text x="232" y="22" text-anchor="middle" font-family="Lexend,sans-serif" font-size="10.5" font-weight="800" fill="#15803d">Coffee</text>'
         f'<text x="102" y="82" text-anchor="middle" font-family="Lexend,sans-serif" font-size="14" font-weight="900" fill="#0f172a">9</text>'
         f'<text x="166" y="76" text-anchor="middle" font-family="Lexend,sans-serif" font-size="13" font-weight="900" fill="#7e22ce">4</text>'
         f'<text x="166" y="92" text-anchor="middle" font-family="Lexend,sans-serif" font-size="9.5" font-weight="800" fill="#7e22ce">Both</text>'
@@ -425,14 +442,14 @@ def _topic_2(title, kicker, photo_rel, g_rule, w_rule):
     ], cols=3)
     nl = V.number_line_svg(
         400, 520, [400, 420, 440, 460, 480, 500, 520],
-        [(419, "419 g", "#0284c7"), (475, "475 g", "#7e22ce"), (482, "482 g", "#d97706"), (503, "503 g", "#15803d")],
+        [(415, "415 g", "#0284c7"), (445, "445 g", "#7e22ce"), (480, "480 g", "#d97706"), (510, "510 g", "#15803d")],
         [], title="Ordering Parcel Weights Lightest to Heaviest", height_mm=30,
     )
     p1 = _learn_page(
         2, title, kicker, photo_rel,
-        "Topic 2 Everyday Context: Comparing Prices &amp; Weights",
+        "Topic 2 Everyday Context: Comparing Prices &amp; Number Sequences",
         _para("To compare numbers up to 1,000, check the <b>Hundreds</b> digit first. If Hundreds match, check <b>Tens</b>, then <b>Units</b>.")
-        + _para("The wide open end of <b>&gt;</b> or <b>&lt;</b> always faces the larger number."),
+        + _para("In <b>whole-number sequences up to 100 and 1,000</b> (like counting in 2s, 3s, 5s, or 10s), find the steady jump added or subtracted each step."),
         "Comparison Symbols &amp; Number Line", "&lt; &nbsp; = &nbsp; &gt;",
         f'<div style="display:flex;flex-direction:column;gap:2.2mm;">{sym_cards}{nl}</div>',
         g_rule, w_rule,
@@ -462,14 +479,20 @@ def _topic_2(title, kicker, photo_rel, g_rule, w_rule):
         tone="sky",
         layout="side",
     )
+    seq_box = _cheat_e3([
+        ("Counting in 2s", "<b>14, 16, 18, 20, 22</b> (+2)", "sky"),
+        ("Counting in 5s", "<b>35, 40, 45, 50, 55</b> (+5)", "emerald"),
+        ("Counting in 10s", "<b>23, 33, 43, 53, 63</b> (+10)", "purple"),
+    ], cols=3)
     p2 = _model_page(
         2, title, m1,
-        "Spot the Mistake: Order Direction &amp; Symbols",
+        "Spot the Mistake: Order Direction &amp; Sequences",
         "Mixing Up Lightest &amp; Heaviest",
         "Writing largest first when asked for lightest to heaviest, or thinking <b>419 &gt; 475</b>.",
         "Underline the Order Word",
         "Underline <b>lightest</b> or <b>smallest</b> before you start, and tick off each number as you use it.",
         "Always count how many numbers were in the list so you do not miss one out.",
+        extra_html=seq_box,
     )
     return [p1, p2]
 
@@ -492,7 +515,7 @@ def _topic_3(title, kicker, photo_rel, g_rule, w_rule):
         "Topic 3 Everyday Context: Adding Shop Sales &amp; Totals",
         _para("Column addition lines numbers up vertically by <b>Units</b>, <b>Tens</b>, and <b>Hundreds</b>.")
         + _para("Always add from <b>right to left</b>. If a column adds up to 10 or more, carry the 1 into the next column on the left."),
-        "3-Step Column Addition Blueprint", "Carry the 1",
+        "3-Step Column Addition Guide", "Carry the 1",
         f'<div style="display:flex;flex-direction:column;gap:2.2mm;">{flow}{demo_board}</div>',
         g_rule, w_rule,
     )
@@ -551,7 +574,7 @@ def _topic_4(title, kicker, photo_rel, g_rule, w_rule):
         "Topic 4 Everyday Context: Checking Remaining Stock",
         _para("Column subtraction always takes the <b>bottom number away from the top number</b>, starting at Units.")
         + _para("If the top digit is smaller than the bottom digit, borrow 1 from the column on its left to add 10."),
-        "Borrowing &amp; Checking Blueprint", "Top Minus Bottom",
+        "Borrowing &amp; Checking Guide", "Top Minus Bottom",
         f'<div style="display:flex;flex-direction:column;gap:2.2mm;">{flow}{demo}</div>',
         g_rule, w_rule,
     )
@@ -601,8 +624,8 @@ def _topic_5(title, kicker, photo_rel, g_rule, w_rule):
     nl = V.number_line_svg(
         0, 40, [0, 5, 10, 15, 20, 25, 30, 35, 40],
         [(40, "8 x 5 = 40", "#15803d")],
-        [(0, 10, "+5 +5", "#0284c7"), (10, 20, "+5 +5", "#0284c7"), (20, 30, "+5 +5", "#7e22ce"), (30, 40, "+5 +5", "#15803d")],
-        title="Skip Counting in 5s: 8 Packs of 5 Masks", height_mm=30,
+        [(i * 5, (i + 1) * 5, "+5", "#0284c7" if i < 4 else ("#7e22ce" if i < 6 else "#15803d")) for i in range(8)],
+        title="Skip Counting in 5s: 8 Packs of 5 Masks", height_mm=31,
     )
     p1 = _learn_page(
         5, title, kicker, photo_rel,
@@ -707,16 +730,23 @@ def _topic_7(title, kicker, photo_rel, g_rule, w_rule):
         ("Find Leftover", "29 &minus; 28 = 1", "amber"),
         ("Write Answer", "7 remainder 1", "emerald"),
     ])
-    bm = V.bar_model(
-        [("7", "sky"), ("7", "sky"), ("7", "sky"), ("7", "sky"), ("1 left", "amber")],
-        total_label="29 items shared between 4 people = 7 each + 1 left over",
+    bm = (
+        '<div class="mv-bar-wrap">'
+        '<div class="mv-bar-total">29 items shared between 4 people = 7 each + 1 left over</div>'
+        '<div class="mv-bar-model">'
+        '<div class="mv-bar-cell sky" style="flex:7">7</div>'
+        '<div class="mv-bar-cell sky" style="flex:7">7</div>'
+        '<div class="mv-bar-cell sky" style="flex:7">7</div>'
+        '<div class="mv-bar-cell sky" style="flex:7">7</div>'
+        '<div class="mv-bar-cell amber" style="flex:1.6">1 left</div>'
+        '</div></div>'
     )
     p1 = _learn_page(
         7, title, kicker, photo_rel,
         "Topic 7 Everyday Context: Sharing Stock &amp; Teams",
         _para("<b>Division</b> shares a total into equal groups. Use your times tables backwards to find how many fit into each group.")
         + _para("Any items left over that cannot make another full group are called the <b>remainder</b>."),
-        "Sharing with Remainders Blueprint", "Equal Groups + Leftover",
+        "Sharing with Remainders Guide", "Equal Groups + Leftover",
         f'<div style="display:flex;flex-direction:column;gap:2.2mm;">{flow}{bm}</div>',
         g_rule, w_rule,
     )
@@ -758,7 +788,7 @@ def _topic_8(title, kicker, photo_rel, g_rule, w_rule):
     frac_cards = _cheat_e3([
         ("1/2 (Half)", "Divide by <b>2</b><br>e.g. 1/2 of 20 = 10", "sky"),
         ("1/4 (Quarter)", "Divide by <b>4</b><br>(halve &amp; halve again)", "emerald"),
-        ("1/3 (Third)", "Divide by <b>3</b><br>e.g. 1/3 of 24 = 8", "purple"),
+        ("1/3 (Third) &bull; 1/5 (Fifth)", "Divide by <b>3</b> or <b>5</b><br>e.g. 1/5 of 35 = 7", "purple"),
         ("1/10 (Tenth)", "Divide by <b>10</b><br>e.g. 1/10 of 50 = 5", "amber"),
     ], cols=2)
     fsvg = _fraction_shapes_svg(height_mm=30)
@@ -766,8 +796,8 @@ def _topic_8(title, kicker, photo_rel, g_rule, w_rule):
         8, title, kicker, photo_rel,
         "Topic 8 Everyday Context: Fractions of Money &amp; Lengths",
         _para("A <b>fraction</b> shows equal parts of a whole. The bottom number (<b>denominator</b>) tells you how many equal parts to divide by.")
-        + _para("Some fractions are equal to each other, such as <b>2/4 = 1/2</b> and <b>5/10 = 1/2</b>."),
-        "Key Unit Fractions &amp; Equal Parts", "1/2, 1/4, 1/3, 1/10",
+        + _para("Some fractions are equal to each other, such as <b>2/4 = 1/2</b>, <b>2/10 = 1/5</b>, and <b>5/10 = 1/2</b>."),
+        "Key Unit Fractions &amp; Equal Parts", "1/2, 1/4, 1/3, 1/5, 1/10",
         f'<div style="display:flex;flex-direction:column;gap:2.2mm;">{frac_cards}{fsvg}</div>',
         g_rule, w_rule,
     )
@@ -796,7 +826,7 @@ def _topic_8(title, kicker, photo_rel, g_rule, w_rule):
         "Dividing by the Top Number",
         "Trying to divide by 1, or shading shapes split into unequal slices.",
         "Divide by the Bottom Number",
-        "Always divide by the bottom number (4 for quarters, 3 for thirds, 10 for tenths) and check all parts are equal.",
+        "Always divide by the bottom number (4 for quarters, 3 for thirds, 5 for fifths, 10 for tenths) and check all parts are equal.",
         "To find 3/4 of an amount, first find 1/4 (&divide; 4) and then multiply by 3.",
     )
     return [p1, p2]
@@ -818,10 +848,10 @@ def _topic_9(title, kicker, photo_rel, g_rule, w_rule):
     )
     p1 = _learn_page(
         9, title, kicker, photo_rel,
-        "Topic 9 Everyday Context: Money &amp; Decimal Steps (E3.8&ndash;E3.9)",
+        "Topic 9 Everyday Context: Money &amp; Decimal Steps",
         _para("The <b>decimal point</b> separates whole pounds (or whole units) from parts smaller than 1. Money always uses <b>two digits</b> after the point.")
-        + _para("In a <b>decimal sequence (E3.9)</b>, add or subtract the same steady step (such as 0.1, 0.2, 0.25, or 0.5) each time."),
-        "Money Place Value &amp; Decimal Sequence Line", "E3.8 &amp; E3.9",
+        + _para("In a <b>decimal sequence</b>, add or subtract the same steady step (such as 0.1, 0.2, 0.25, or 0.5) each time."),
+        "Money Place Value &amp; Decimal Sequence Line", "Money &amp; Steps",
         f'<div style="display:flex;flex-direction:column;gap:2.2mm;">{pv_tbl}{nl}</div>',
         g_rule, w_rule,
     )
@@ -832,7 +862,7 @@ def _topic_9(title, kicker, photo_rel, g_rule, w_rule):
         ("Following Term", "1.6 + 0.3 = 1.9", "emerald"),
     ])
     m1 = V.worked_model_box(
-        badge="Worked Model &bull; E3.9",
+        badge="Worked Model",
         title="Continuing a Decimal Number Sequence",
         question_html=_p("Find the next two numbers in the decimal sequence: <b>0.4, 0.7, 1.0, 1.3, ___, ___</b>."),
         visual_html=seq_flow,
@@ -866,15 +896,15 @@ def _topic_10(title, kicker, photo_rel, g_rule, w_rule):
         title="67 Is Only 3 Away from 70 (and 7 Away from 60)", height_mm=30,
     )
     rules = _cheat_e3([
-        ("Nearest 10", "Look at the <b>Units</b> digit.<br>0&ndash;4 down &bull; 5&ndash;9 up.", "sky"),
-        ("Nearest 100", "Look at the <b>Tens</b> digit.<br>0&ndash;49 down &bull; 50&ndash;99 up.", "purple"),
+        ("Nearest 10 &amp; 100", "Nearest 10: check Units.<br>Nearest 100: check Tens.", "sky"),
+        ("Money (&pound;1 &amp; 10p)", "<b>&pound;4.68 &rarr; &pound;5</b> (nearest &pound;1)<br><b>&pound;2.34 &rarr; &pound;2.30</b> (nearest 10p).", "purple"),
     ], cols=2)
     p1 = _learn_page(
         10, title, kicker, photo_rel,
-        "Topic 10 Everyday Context: Quick Price &amp; Stock Estimates",
-        _para("<b>Rounding</b> gives a simple nearby number ending in 0 or 00. It makes mental checks fast.")
+        "Topic 10 Everyday Context: Rounding Numbers &amp; Money",
+        _para("<b>Rounding</b> gives a simple nearby number (to the nearest 10, 100, &pound;1, or 10p) so mental checks are fast.")
         + _para("Check the digit right after the rounding column: <b>5 or more rounds UP</b>; <b>4 or less rounds DOWN</b>."),
-        "Rounding Rules &amp; Number Line", "Nearest 10 &amp; 100",
+        "Rounding Rules &amp; Money", "10, 100, &pound;1 &amp; 10p",
         f'<div style="display:flex;flex-direction:column;gap:2.2mm;">{nl}{rules}</div>',
         g_rule, w_rule,
     )
@@ -977,7 +1007,7 @@ def _topic_13(title, kicker, photo_rel, g_rule, w_rule):
     clocks_grid = f'<div style="display:grid;grid-template-columns:1fr 1fr;gap:2.6mm;">{c1}{c2}</div>'
     p1 = _learn_page(
         13, title, kicker, photo_rel,
-        "Topic 12 Everyday Context: Shift Times &amp; Bus Timetables",
+        "Topic 13 Everyday Context: Shift Times &amp; Bus Timetables",
         _para("On a clock face, the <b>short hand</b> points to the hour and the <b>long hand</b> counts minutes in 5s.")
         + _para("Morning times use <b>am</b>. Afternoon/evening times use <b>pm</b>. For <b>24-hour digital</b> time after 12:59 pm, add <b>12</b> to the hour."),
         "Analogue Clock Faces &amp; 12h / 24h Digital", "60 mins = 1 hour",
@@ -1021,7 +1051,7 @@ def _topic_14(title, kicker, photo_rel, g_rule, w_rule):
     rsvg = _ruler_svg(height_mm=31)
     p1 = _learn_page(
         14, title, kicker, photo_rel,
-        "Topic 13 Everyday Context: Measuring Timber &amp; Rooms",
+        "Topic 14 Everyday Context: Measuring Timber &amp; Rooms",
         _para("Metric lengths use <b>millimetres (mm)</b> for tiny items, <b>centimetres (cm)</b> for everyday objects, and <b>metres (m)</b> for rooms.")
         + _para("Always line up the object with the <b>0 mark</b> on the ruler &mdash; not the wooden or plastic edge."),
         "Metric Length Ruler &amp; Key Conversions", "mm &bull; cm &bull; m",
@@ -1074,7 +1104,7 @@ def _topic_15(title, kicker, photo_rel, g_rule, w_rule):
     ], cols=3)
     p1 = _learn_page(
         15, title, kicker, photo_rel,
-        "Topic 14 Everyday Context: Kitchen &amp; Parcel Scales",
+        "Topic 15 Everyday Context: Kitchen &amp; Parcel Scales",
         _para("Weighing scales measure mass in <b>grams (g)</b> for light food or letters, and <b>kilograms (kg)</b> for heavy parcels or people.")
         + _para("There are <b>1,000 grams</b> in <b>1 kilogram</b>. Always check how much each small tick mark on a dial stands for."),
         "Weighing Scale Dial &amp; Kilogram Benchmarks", "1,000 g = 1 kg",
@@ -1124,7 +1154,7 @@ def _topic_16(title, kicker, photo_rel, g_rule, w_rule):
     ], cols=3)
     p1 = _learn_page(
         16, title, kicker, photo_rel,
-        "Topic 15 Everyday Context: Measuring Liquids &amp; Drinks",
+        "Topic 16 Everyday Context: Measuring Liquids &amp; Drinks",
         _para("<b>Capacity</b> is how much liquid a container holds. Small amounts (like medicine spoons) use <b>millilitres (ml)</b>; bottles and buckets use <b>litres (l)</b>.")
         + _para("There are <b>1,000 millilitres</b> in <b>1 litre</b>. Read a measuring jug on a flat table at eye level."),
         "Measuring Jug &amp; Litre Benchmarks", "1,000 ml = 1 litre",
@@ -1179,7 +1209,7 @@ def _topic_17(title, kicker, photo_rel, g_rule, w_rule):
     )
     p1 = _learn_page(
         17, title, kicker, photo_rel,
-        "Topic 16 Everyday Context: Room &amp; Fridge Thermometers",
+        "Topic 17 Everyday Context: Room &amp; Fridge Thermometers",
         _para("Thermometers measure temperature in <b>degrees Celsius (&deg;C)</b>. Water freezes at <b>0&deg;C</b>, and a warm room is around <b>20&deg;C</b>.")
         + _para("Always check the scale markings before reading: each small tick might stand for <b>1&deg;C</b> or <b>2&deg;C</b>."),
         "Reading a Thermometer Scale (&deg;C)", "Degrees Celsius",
@@ -1205,7 +1235,7 @@ def _topic_17(title, kicker, photo_rel, g_rule, w_rule):
         17, title, m1,
         "Spot the Mistake: Counting Ticks as 1&deg;C",
         "Ignoring Scale Steps",
-        "Reading one tick above 20&deg;C as 21&deg;C when the scale only has 5 ticks up to 30&deg;C (which means 2&deg;C per tick!).",
+        "Reading one tick above 20&deg;C as 21&deg;C when the gap from 20&deg;C to 30&deg;C has 5 spaces (which means 2&deg;C per tick!).",
         "Check Every 5&deg;C or 10&deg;C Gap",
         "Count how many gaps sit between 10 and 20. Ten gaps = 1&deg;C each; five gaps = 2&deg;C each.",
         "Always write the unit <b>&deg;C</b> after every temperature answer.",
@@ -1214,55 +1244,44 @@ def _topic_17(title, kicker, photo_rel, g_rule, w_rule):
 
 
 def _topic_18(title, kicker, photo_rel, g_rule, w_rule):
-    rsvg = _rect_perimeter_svg("80 cm", "50 cm", height_mm=33)
+    rsvg = _right_angle_symmetry_svg(height_mm=34)
     flow = V.flow_boxes([
-        ("Top + Bottom", "80 + 80 = 160 cm", "sky"),
-        ("Left + Right", "50 + 50 = 100 cm", "purple"),
-        ("All 4 Sides", "160 + 100 = 260 cm", "emerald"),
+        ("Right Angle", "90&deg; square corner", "sky"),
+        ("Square", "4 lines of symmetry", "purple"),
+        ("Rectangle", "2 lines of symmetry", "emerald"),
     ])
     p1 = _learn_page(
         18, title, kicker, photo_rel,
-        "Topic 17 Everyday Context: Edging, Skirting &amp; Fencing",
-        _para("<b>Perimeter</b> is the total distance all the way around the <b>outside edges</b> of a flat shape.")
-        + _para("Imagine walking right around the border of a garden or notice board. Add <b>every side</b> together."),
-        "Walking Around the Outside Edges", "Add All Sides",
+        "Topic 18 Everyday Context: Square Corners &amp; Mirror Folds",
+        _para("A <b>right angle</b> is a square corner (90&deg;), like the corner of a book, door, or rectangular tile.")
+        + _para("A <b>line of symmetry</b> (mirror line) splits a 2D shape into two matching halves that fold neatly together."),
+        "Right Angles &amp; Lines of Symmetry", "Mirror Lines",
         f'<div style="display:flex;flex-direction:column;gap:2.2mm;">{rsvg}{flow}</div>',
         g_rule, w_rule,
     )
-    board = V.col_board(
-        headers=["H", "T", "U"],
-        rows=[
-            {"op": "", "cells": ["", "8", "0"]},
-            {"op": "+", "cells": ["", "5", "0"]},
-            {"op": "+", "cells": ["", "8", "0"]},
-            {"op": "+", "cells": ["", "5", "0"]},
-        ],
-        answer_row={"op": "", "cells": ["2", "6", "0"]},
-        note="Tick off all 4 sides as you add them",
-    )
     m1 = V.worked_model_box(
         badge="Worked Model",
-        title="Perimeter of a Rectangular Notice Board",
-        question_html=_p("A rectangular notice board is <b>80 cm</b> long and <b>50 cm</b> wide. Find its perimeter."),
-        visual_html=board,
+        title="Lines of Symmetry in Squares &amp; Rectangles",
+        question_html=_p("How many <b>lines of symmetry</b> does a <b>rectangle</b> have, and why do diagonal corners NOT count?"),
+        visual_html=_right_angle_symmetry_svg(height_mm=34),
         steps=[
-            _p("A rectangle has 4 sides: opposite sides are equal (<b>80 cm, 50 cm, 80 cm, 50 cm</b>)."),
-            _p("Add the two long sides: <b>80 + 80 = 160 cm</b>."),
-            _p("Add the two short sides: <b>50 + 50 = 100 cm</b>. Total = <b>260 cm</b>."),
+            _p("Fold straight down the middle (vertical) and straight across the middle (horizontal): both halves match cleanly (<b>2 lines</b>)."),
+            _p("Fold corner-to-corner on a rectangle: the corners stick out and do NOT overlap! Only a <b>square</b> has 4 lines of symmetry."),
+            _p("A square and a rectangle both have <b>4 right-angle corners</b>."),
         ],
-        answer_str="260 cm (or 2.6 m)",
-        check_str="(80 + 50) x 2 = 130 x 2 = 260 cm",
+        answer_str="Rectangle = 2 lines &nbsp;|&nbsp; Square = 4 lines",
+        check_str="Imagine folding a sheet of A4 paper corner-to-corner",
         tone="sky",
-        layout="side",
+        layout="stack",
     )
     p2 = _model_page(
         18, title, m1,
-        "Spot the Mistake: Only Adding Two Sides",
-        "Forgetting the Unlabelled Sides",
-        "Writing <b>80 + 50 = 130 cm</b> because only two sides were labelled on the picture.",
-        "Label All 4 Sides First",
-        "Write the missing measurements on the opposite sides before adding so you always add <b>all 4 edges</b>.",
-        "Tick off each side on the drawing as you write it into your sum.",
+        "Spot the Mistake: Counting Rectangle Diagonals",
+        "Thinking Rectangles Have 4 Lines",
+        "Counting the two diagonals of a non-square rectangle &mdash; a diagonal fold only matches on a <b>square</b>!",
+        "Use a Mirror Fold Check",
+        "Fold straight across and straight down on a rectangle (<b>2 lines</b>). Check a square (<b>4 lines</b>).",
+        "A small square drawn in a corner always marks a right angle (90&deg;).",
     )
     return [p1, p2]
 
@@ -1275,8 +1294,8 @@ def _topic_19(title, kicker, photo_rel, g_rule, w_rule):
     ], cols=2)
     p1 = _learn_page(
         19, title, kicker, photo_rel,
-        "Topic 18 Everyday Context: Packaging, Boxes &amp; Signs",
-        _para("<b>2D shapes</b> are flat shapes drawn on paper (you can measure their edges and corners).")
+        "Topic 19 Everyday Context: Packaging, Boxes &amp; Flat Shapes",
+        _para("<b>2D shapes</b> are flat shapes drawn on paper (you can see their sides and corners).")
         + _para("<b>3D shapes</b> are solid objects you can pick up and hold, with flat or curved <b>faces</b>, <b>edges</b>, and <b>corners</b>."),
         "2D Flat Shapes vs 3D Solid Shapes", "Shape Gallery",
         f'<div style="display:flex;flex-direction:column;gap:2.2mm;">{gal}{cards}</div>',
@@ -1314,66 +1333,7 @@ def _topic_19(title, kicker, photo_rel, g_rule, w_rule):
         "Ask: can I hold it in my hand? Solid box = <b>Cuboid</b> (or Cube); solid ball = <b>Sphere</b>; tin = <b>Cylinder</b>.",
         "A square is a special rectangle where all 4 sides are the exact same length.",
     )
-    sym_svg = (
-        '<svg viewBox="0 0 490 128" style="width:100%;height:36mm;display:block;" xmlns="http://www.w3.org/2000/svg">'
-        # Square (4)
-        '<rect x="18" y="22" width="56" height="56" fill="#e0f2fe" stroke="#0284c7" stroke-width="2.2"/>'
-        '<line x1="46" y1="14" x2="46" y2="86" stroke="#dc2626" stroke-width="1.8" stroke-dasharray="4,3"/>'
-        '<line x1="10" y1="50" x2="82" y2="50" stroke="#dc2626" stroke-width="1.8" stroke-dasharray="4,3"/>'
-        '<line x1="12" y1="16" x2="80" y2="84" stroke="#dc2626" stroke-width="1.6" stroke-dasharray="4,3"/>'
-        '<line x1="80" y1="16" x2="12" y2="84" stroke="#dc2626" stroke-width="1.6" stroke-dasharray="4,3"/>'
-        '<text x="46" y="102" text-anchor="middle" font-family="Lexend,sans-serif" font-size="9.5" font-weight="800" fill="#0f172a">Square: 4</text>'
-        # Rectangle (2)
-        '<rect x="104" y="30" width="76" height="40" fill="#dcfce7" stroke="#16a34a" stroke-width="2.2"/>'
-        '<line x1="142" y1="20" x2="142" y2="80" stroke="#dc2626" stroke-width="1.8" stroke-dasharray="4,3"/>'
-        '<line x1="96" y1="50" x2="188" y2="50" stroke="#dc2626" stroke-width="1.8" stroke-dasharray="4,3"/>'
-        '<text x="142" y="102" text-anchor="middle" font-family="Lexend,sans-serif" font-size="9.5" font-weight="800" fill="#0f172a">Rectangle: 2</text>'
-        # Equilateral Triangle (3)
-        '<polygon points="232,22 202,78 262,78" fill="#fef3c7" stroke="#d97706" stroke-width="2.2"/>'
-        '<line x1="232" y1="14" x2="232" y2="84" stroke="#dc2626" stroke-width="1.8" stroke-dasharray="4,3"/>'
-        '<line x1="204" y1="36" x2="252" y2="72" stroke="#dc2626" stroke-width="1.6" stroke-dasharray="4,3"/>'
-        '<line x1="260" y1="36" x2="212" y2="72" stroke="#dc2626" stroke-width="1.6" stroke-dasharray="4,3"/>'
-        '<text x="232" y="102" text-anchor="middle" font-family="Lexend,sans-serif" font-size="9.5" font-weight="800" fill="#0f172a">Equilateral: 3</text>'
-        # Isosceles (1)
-        '<polygon points="312,20 290,78 334,78" fill="#f3e8ff" stroke="#7e22ce" stroke-width="2.2"/>'
-        '<line x1="312" y1="14" x2="312" y2="84" stroke="#dc2626" stroke-width="1.8" stroke-dasharray="4,3"/>'
-        '<text x="312" y="102" text-anchor="middle" font-family="Lexend,sans-serif" font-size="9.5" font-weight="800" fill="#0f172a">Isosceles: 1</text>'
-        # Regular Hexagon (6)
-        '<polygon points="400,24 422,36 422,64 400,76 378,64 378,36" fill="#fee2e2" stroke="#dc2626" stroke-width="2.2"/>'
-        '<line x1="400" y1="18" x2="400" y2="82" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="3,2"/>'
-        '<line x1="370" y1="50" x2="430" y2="50" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="3,2"/>'
-        '<text x="400" y="102" text-anchor="middle" font-family="Lexend,sans-serif" font-size="9.5" font-weight="800" fill="#0f172a">Reg. Hexagon: 6</text>'
-        '<text x="245" y="120" text-anchor="middle" font-family="Lexend,sans-serif" font-size="9" font-weight="700" fill="#475569">Dashed red lines = mirror fold lines (Scalene triangle has 0 lines of symmetry)</text>'
-        '</svg>'
-    )
-    sym_model = V.worked_model_box(
-        badge="DfE E3.19",
-        title="Lines of Symmetry in 2D Shapes",
-        question_html=_p("How many <b>lines of symmetry</b> does a <b>rectangle</b> have, and why do the diagonal corners NOT count?"),
-        visual_html=V.svg_wrap(sym_svg, "A line of symmetry folds a shape into two matching halves."),
-        steps=[
-            _p("Fold vertically straight down the middle: both halves match cleanly (<b>1 line</b>)."),
-            _p("Fold horizontally straight across the middle: both halves match cleanly (<b>2 lines</b>)."),
-            _p("Fold diagonally corner-to-corner: the corners stick out and do NOT overlap! Total = <b>2 lines of symmetry</b>."),
-        ],
-        answer_str="2 lines of symmetry",
-        check_str="Regular shapes have as many lines of symmetry as sides",
-        tone="sky",
-        layout="stack",
-    )
-    sym_trap = V.trap_pair(
-        "Thinking Rectangles Have 4 Lines",
-        "Counting the two diagonals of a rectangle — a diagonal fold only matches on a <b>square</b>!",
-        "Use an Imaginary Mirror",
-        "Check if both sides fold flat onto each other. Rectangle = <b>2</b>; Square = <b>4</b>.",
-    )
-    p3_body = (
-        K.page_title(f"{title}: Lines of Symmetry", kicker="Topic 19 &bull; DfE E3.19 Mirror Lines", badge="E3.19")
-        + sym_model
-        + sym_trap
-    )
-    p3 = ("Lines of Symmetry", p3_body)
-    return [p1, p2, p3]
+    return [p1, p2]
 
 
 def _topic_20(title, kicker, photo_rel, g_rule, w_rule):
@@ -1385,7 +1345,7 @@ def _topic_20(title, kicker, photo_rel, g_rule, w_rule):
     ], cols=3)
     p1 = _learn_page(
         20, title, kicker, photo_rel,
-        "Topic 19 Everyday Context: Delivery Routes &amp; Directions",
+        "Topic 20 Everyday Context: Delivery Routes &amp; Directions",
         _para("Use clear position words (<b>left, right, forwards, between, opposite</b>) and the 8-point compass: <b>N, NE, E, SE, S, SW, W, NW</b>.")
         + _para("Going clockwise from the top: <b>N &rarr; E &rarr; S &rarr; W</b> (<i>Never Eat Shredded Wheat</i>)."),
         "8-Point Compass Rose &amp; Turns", "N &bull; E &bull; S &bull; W",
@@ -1426,7 +1386,7 @@ def _topic_21(title, kicker, photo_rel, g_rule, w_rule):
         label="Clinic",
         cols=5, rows=5,
         markers=[("B", 2, "Cafe", "#15803d"), ("E", 5, "Leisure", "#7e22ce")],
-        height_mm=37,
+        height_mm=44,
     )
     flow = V.flow_boxes([
         ("Step 1: Across", "Find Column C", "sky"),
@@ -1435,7 +1395,7 @@ def _topic_21(title, kicker, photo_rel, g_rule, w_rule):
     ])
     p1 = _learn_page(
         21, title, kicker, photo_rel,
-        "Topic 20 Everyday Context: Town &amp; Floor-Plan Maps",
+        "Topic 21 Everyday Context: Town &amp; Floor-Plan Maps",
         _para("A <b>grid reference</b> gives the exact square of a place on a map using a <b>letter</b> and a <b>number</b>.")
         + _para("Always go <b>along the corridor</b> (horizontal letter) first, then <b>up the stairs</b> (vertical number)."),
         "Along the Corridor, Up the Stairs", "Letter First &bull; Number Second",
@@ -1450,8 +1410,8 @@ def _topic_21(title, kicker, photo_rel, g_rule, w_rule):
             highlight_cell=("C", 4),
             label="Clinic",
             cols=5, rows=5,
-            markers=[("B", 2, "Cafe", "#15803d"), ("D", 1, "Bus Stop", "#d97706")],
-            height_mm=38,
+            markers=[("B", 2, "Cafe", "#15803d"), ("D", 1, "Shop", "#d97706")],
+            height_mm=43,
         ),
         steps=[
             _p("For the <b>Community Clinic</b>: move across to letter <b>C</b>, then up to number <b>4</b> &rarr; <b>C4</b>."),
@@ -1460,7 +1420,7 @@ def _topic_21(title, kicker, photo_rel, g_rule, w_rule):
         answer_str="Community Clinic = C4 &nbsp;|&nbsp; Cafe = B2",
         check_str="Letter first (A-E), number second (1-5)",
         tone="sky",
-        layout="side",
+        layout="stack",
     )
     p2 = _model_page(
         21, title, m1,
@@ -1487,7 +1447,7 @@ def _topic_22(title, kicker, photo_rel, g_rule, w_rule):
     )
     p1 = _learn_page(
         22, title, kicker, photo_rel,
-        "Topic 21 Everyday Context: Tallying Shop &amp; Cafe Orders",
+        "Topic 22 Everyday Context: Tallying Shop &amp; Cafe Orders",
         _para("A <b>tally chart</b> records counts quickly using straight lines grouped in <b>fives</b>: four upright lines and one diagonal gate across.")
         + _para("The number column at the end is called the <b>frequency</b> (how many altogether)."),
         "Tally Gates of 5 &amp; Frequency Table", "Count in Fives",
@@ -1534,10 +1494,10 @@ def _topic_23(title, kicker, photo_rel, g_rule, w_rule):
     ])
     p1 = _learn_page(
         23, title, kicker, photo_rel,
-        "Topic 22 Everyday Context: Reading Survey Bar Charts",
+        "Topic 23 Everyday Context: Reading &amp; Drawing Bar Charts",
         _para("A <b>bar chart</b> uses upright bars of different heights to compare amounts clearly.")
         + _para("Look at the number scale on the left side first: each grid line might step up in <b>1s, 2s, 5s, or 10s</b>."),
-        "Bar Chart Scale &amp; Comparison Blueprint", "Check the Scale",
+        "Bar Chart Scale &amp; Drawing Guide", "Read &amp; Draw",
         f'<div style="display:flex;flex-direction:column;gap:2.2mm;">{bchart}{flow}</div>',
         g_rule, w_rule,
     )
@@ -1564,6 +1524,11 @@ def _topic_23(title, kicker, photo_rel, g_rule, w_rule):
         tone="emerald",
         layout="stack",
     )
+    draw_guide = _cheat_e3([
+        ("1. Label Both Axes", "Categories on bottom; numbered scale on left from 0.", "sky"),
+        ("2. Equal Steps", "Keep spacing steady (e.g. 0, 5, 10, 15, 20).", "purple"),
+        ("3. Equal-Width Bars", "Leave clear equal gaps between each bar.", "emerald"),
+    ], cols=3)
     p2 = _model_page(
         23, title, m1,
         "Spot the Mistake: Counting Grid Lines as 1",
@@ -1571,7 +1536,8 @@ def _topic_23(title, kicker, photo_rel, g_rule, w_rule):
         "Counting 3 grid boxes up and saying <b>3</b> when each grid line actually jumps by <b>5</b> or <b>10</b>.",
         "Write the Value on Top of Each Bar",
         "Before answering any questions, read the scale and write each bar's number lightly at the top of the bar.",
-        "When drawing a bar chart, leave equal gaps between bars and give both axes clear labels.",
+        "When drawing a bar chart from a tally table, pick a neat scale first so all bars fit easily.",
+        extra_html=draw_guide,
     )
     return [p1, p2]
 
@@ -1589,7 +1555,7 @@ def _topic_24(title, kicker, photo_rel, g_rule, w_rule):
     both_vis = f'<div style="display:grid;grid-template-columns:1.05fr 0.95fr;gap:2.6mm;align-items:center;">{venn}{carroll}</div>'
     p1 = _learn_page(
         24, title, kicker, photo_rel,
-        "Topic 23 Everyday Context: Sorting Groups &amp; Surveys",
+        "Topic 24 Everyday Context: Sorting Groups &amp; Surveys",
         _para("<b>Venn diagrams</b> sort items into overlapping circles. The middle overlap holds items that have <b>BOTH</b> features.")
         + _para("<b>Carroll diagrams</b> sort items into a <b>2 &times; 2 grid</b> using 'Yes' and 'No' boxes."),
         "Venn Circles vs 2&times;2 Carroll Grid", "Sorting Data",
@@ -1599,7 +1565,7 @@ def _topic_24(title, kicker, photo_rel, g_rule, w_rule):
     m1 = V.worked_model_box(
         badge="Worked Model",
         title="Placing &amp; Checking Counts in a Carroll Diagram",
-        question_html=_p("In a team check of <b>20 workers</b>, <b>12</b> wear glasses (7 in the morning, 5 in the afternoon) and <b>8</b> do not. How many do not wear glasses in the afternoon if 5 work the morning?"),
+        question_html=_p("In a team check of <b>20 workers</b>, <b>8</b> do not wear glasses (<b>5</b> work the morning shift and the rest work the afternoon shift). How many afternoon workers do NOT wear glasses?"),
         visual_html=carroll,
         steps=[
             _p("Find the column labelled <b>Does NOT Wear Glasses</b> (total = <b>8 workers</b>)."),
@@ -1632,10 +1598,10 @@ def _topic_12(title, kicker, photo_rel, g_rule, w_rule):
     ], cols=3)
     p1 = _learn_page(
         12, title, kicker, photo_rel,
-        "Topic 24 Everyday Context: Checking Answers &amp; Estimating",
-        _para("In Entry 3 exams, you are often asked to <b>check your answer</b> or <b>estimate</b> a total (DfE E3.1&ndash;E3.5).")
+        "Topic 12 Everyday Context: Checking Answers &amp; Estimating",
+        _para("In Entry 3 exams, you are often asked to <b>check your answer</b> or <b>estimate</b> a total.")
         + _para("Use the <b>opposite (reverse) sum</b> to check exact answers, or <b>round to the nearest 10 or 100</b> to see if an answer looks right."),
-        "Reverse Checking &amp; Rounding to Estimate", "E3.1&ndash;E3.5",
+        "Reverse Checking &amp; Rounding to Estimate", "Check &amp; Estimate",
         f'<div style="display:flex;flex-direction:column;gap:2.2mm;">{csvg}{cards}</div>',
         g_rule, w_rule,
     )

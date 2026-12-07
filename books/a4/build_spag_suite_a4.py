@@ -16,7 +16,7 @@ Upgrades applied:
 - Zero repeats of photos within any book, proper head-safe object-position framing
 - Granular per-unit, per-workout, and per-mock Reference Section blocks so
   2-column CSS grid pages have 0 column/page overflows
-- 100% confidentiality compliance (Tutor Abdul, 0 forbidden organisation names)
+- 100% confidentiality compliance (Tutor Subi, 0 forbidden organisation names)
 =============================================================================
 """
 
@@ -252,11 +252,11 @@ def build_spag_l2():
 
     # p7-58: 26 Units (52 pages)
     characters = [
-        ("Priya", "tutor woman female", "#7c3aed"),
-        ("Abdul", "abdul tutor man", "#0c4a6e"),
+        ("Subi", "subi tutor man", "#0c4a6e"),
         ("Marcus", "marcus apprentice", "#0d9488"),
         ("Sarah", "sarah care nurse", "#be123c"),
         ("Sam", "sam learner thinking", "#475569"),
+        ("Nadia", "nadia office coordinator", "#7c3aed"),
     ]
 
     p_curr = 7
@@ -283,11 +283,11 @@ def build_spag_l2():
         left_body = (
             K.page_title(u["title"], kicker=f"Unit {u_num} &bull; {u['strand']}", badge=u_num)
             + K.tutor_tip(
-                "Abdul &bull; Lead Tutor",
+                "Subi &bull; Lead Tutor",
                 f"<b style='color:var(--accent)'>A &nbsp;The Concept in Practice:</b> {anchor_title}",
                 kicker=f"UNIT {u_num} CONTEXT"
             )
-            + f"""<div class="box rule" style="flex:1 0 auto;padding:2mm 3.5mm;font-size:{font_sz};line-height:{lh};">
+            + f"""<div class="box rule" style="padding:2mm 3.5mm;font-size:{font_sz};line-height:{lh};">
                 <div class="bt" style="margin-bottom:1mm;"><span class="ico">&#9733;</span>B &nbsp;{rule_title}</div>
                 <div style="font-size:{font_sz};">{rule_text}</div>
               </div>"""
@@ -295,6 +295,10 @@ def build_spag_l2():
                 f"<div style='font-size:10pt;line-height:1.22;'>{bad_text}</div>",
                 f"<div style='font-size:10pt;line-height:1.22;'>{good_text}</div><div style='font-size:9pt;color:var(--muted);margin-top:1mm;'><b>Rule:</b> {why_text}</div>",
                 stacked=False, bad_label="&#10007; Common Error", good_label="&#10003; Model Solution"
+            )
+            + K.fill_lines(
+                f"Spot &amp; Fix Quick Check: Write one corrected or original example using the Unit {u_num} rule.",
+                min_mm=(10 if len(rule_text) > 950 else 16), gap_mm=7.5
             )
         )
         pages.append(K.page(left_body, header=(BOOK, f"Unit {u_num} &bull; Learn"), footer=BOOK, page_no=p_curr))
@@ -512,19 +516,37 @@ def build_spag_l2():
     ))
 
     # 7. Index
-    index_l2 = [
-        ("A", [("Active and passive voice", "37"), ("Apostrophes for possession", "27"), ("Apostrophes for omission", "25")]),
-        ("C", [("Colons in lists & explanations", "19"), ("Comma splices", "9"), ("Comparatives & superlatives", "56"), ("Complex sentences", "43")]),
-        ("D", [("Dashes and brackets", "21"), ("Dependent clauses", "43")]),
-        ("F", [("FANBOYS conjunctions", "11"), ("Fragments", "7")]),
-        ("H", [("Homophones & confusables", "51, 53"), ("Hyphens", "23")]),
-        ("I", [("I before e spelling rule", "56")]),
-        ("M", [("Modal verbs and diplomacy", "35"), ("Morphology (prefixes/suffixes)", "55, 56")]),
-        ("P", [("Parallel structure in lists", "47"), ("Parenthetical commas", "15")]),
-        ("R", [("Register transformation", "49"), ("Relative clauses", "45")]),
-        ("S", [("Semicolons", "17"), ("Subject-verb agreement", "39, 41")]),
-        ("T", [("Tenses (past simple vs perfect)", "31, 33")])
+    # 6. Dynamic Sorted Subject & Mechanics Index
+    _p = lambda u: str(unit_start_pages.get(u, ""))
+    index_l2_raw = [
+        ("Active and passive voice", _p(16)),
+        ("Apostrophes for omission", _p(10)),
+        ("Apostrophes for possession", _p(11)),
+        ("Colons in lists & explanations", _p(7)),
+        ("Comma splices", _p(2)),
+        ("Comparatives & superlatives", str(vocab_start_pages.get(6, ""))),
+        ("Complex sentences", _p(19)),
+        ("Dashes and brackets", _p(8)),
+        ("Dependent clauses", _p(19)),
+        ("FANBOYS conjunctions", _p(3)),
+        ("Fragments", _p(1)),
+        ("Homophones & confusables", f"{_p(23)}, {_p(24)}"),
+        ("I before e spelling rule", str(vocab_start_pages.get(6, ""))),
+        ("Modal verbs and diplomacy", _p(15)),
+        ("Morphology (prefixes/suffixes)", f"{vocab_start_pages.get(5, '')}, {vocab_start_pages.get(6, '')}"),
+        ("Parallel structure in lists", _p(21)),
+        ("Parenthetical commas", _p(5)),
+        ("Register transformation", _p(22)),
+        ("Relative clauses", _p(20)),
+        ("Semicolons", _p(6)),
+        ("Subject-verb agreement", f"{_p(17)}, {_p(18)}"),
+        ("Tenses (past simple vs perfect)", f"{_p(13)}, {_p(14)}"),
     ]
+    from collections import defaultdict
+    _by_l2 = defaultdict(list)
+    for _t, _pg in sorted(index_l2_raw, key=lambda x: x[0].lower()):
+        _by_l2[_t[0].upper()].append((_t, _pg))
+    index_l2 = sorted(_by_l2.items())
     ix_html = ""
     for letter, entries in index_l2:
         items = "".join(f"<div class='ix'><span>{escape_html(t)}</span><span>p.{escape_html(p)}</span></div>" for t, p in entries)
@@ -541,7 +563,7 @@ def build_spag_l2():
     # Candidate Self-Audit Matrix
     audit_page_no = p_curr
     p_audit_body = (
-        K.page_title("Candidate SPaG My Confidence Check &amp; Skill Audit", kicker="Final Independent Evaluation", badge="AUDIT")
+        K.page_title("Candidate SPaG Self-Assessment &amp; Skill Check", kicker="Final Independent Evaluation", badge="AUDIT")
         + K.box_html(
             "<p>Grade your SPaG accuracy against formal Pearson Edexcel Level 2 standards (Band 3 SPaG = 13–15 / 15 marks):</p>"
             + K.bullets([
@@ -602,7 +624,7 @@ def build_spag_l2():
         ]),
         ("REF", "Solutions, Glossary, Index &amp; Audit", [
             ("SOL", "Diagnostic, Unit 1–26 &amp; Workout Keys", str(ref_start_page)),
-            ("AUDIT", "Candidate SPaG My Confidence Check", str(audit_page_no)),
+            ("AUDIT", "Candidate SPaG Self-Assessment", str(audit_page_no)),
         ]),
     ]
     pages[1] = spag_toc_page(
@@ -727,8 +749,8 @@ def build_spag_l1():
 
     # p7-58: 26 Units (52 pages)
     characters = [
-        ("Abdul", "abdul tutor man", "#0c4a6e"),
-        ("Priya", "priya tutor woman", "#7c3aed"),
+        ("Subi", "subi tutor man", "#0c4a6e"),
+        ("Nadia", "nadia office coordinator", "#7c3aed"),
         ("Marcus", "marcus apprentice", "#0d9488"),
         ("Sarah", "sarah care nurse", "#be123c"),
         ("Sam", "sam learner thinking", "#475569"),
@@ -761,11 +783,11 @@ def build_spag_l1():
         left_body = (
             K.page_title(u["title"], kicker=f"Unit {u_num} &bull; Core Foundations", badge=u_num)
             + K.tutor_tip(
-                "Abdul &bull; Lead Tutor",
+                "Subi &bull; Lead Tutor",
                 f"<b style='color:var(--accent)'>A &nbsp;The Concept in Everyday Use:</b> {anchor_title}",
                 kicker=f"UNIT {u_num} CONTEXT"
             )
-            + f"""<div class="box rule" style="flex:1 1 auto;padding:{pad_v} 3.5mm;font-size:{font_sz};line-height:{lh};">
+            + f"""<div class="box rule" style="padding:{pad_v} 3.5mm;font-size:{font_sz};line-height:{lh};">
                 <div class="bt" style="margin-bottom:1mm;"><span class="ico">&#9733;</span>B &nbsp;{rule_title}</div>
                 <div style="font-size:{font_sz};">{rule_text}</div>
               </div>"""
@@ -773,6 +795,10 @@ def build_spag_l1():
                 f"<div style='font-size:{cmp_sz};line-height:1.2;'>{bad_text}</div>",
                 f"<div style='font-size:{cmp_sz};line-height:1.2;'>{good_text}</div><div style='font-size:9pt;color:var(--muted);margin-top:1mm;'><b>Why:</b> {why_text}</div>",
                 stacked=False, bad_label="&#10007; Common Mistake", good_label="&#10003; Correct Sentence"
+            )
+            + K.fill_lines(
+                f"Spot &amp; Fix Quick Check: Write one corrected or original example using the Unit {u_num} rule.",
+                min_mm=(10 if is_long else 16), gap_mm=7.5
             )
         )
         pages.append(K.page(left_body, header=(BOOK, f"Unit {u_num} &bull; Learn"), footer=BOOK, page_no=p_curr))
@@ -812,63 +838,64 @@ def build_spag_l1():
         pages.append(K.page(right_body, header=(BOOK, f"Unit {u_num} &bull; Practise"), footer=BOOK, page_no=p_curr))
         p_curr += 1
 
-    # p59-60: Unit 27 Mini-Unit: Inverted Commas & Direct Speech (2 pages)
+    # p59-60: Unit 27 Mini-Unit: Level 1 Proofreading & Sentence Check Workshop (DfE Level 1)
     unit27_page_no = p_curr
     unit27_learn = (
-        K.page_title("Inverted Commas &amp; Direct Speech", kicker="Unit 27 &bull; Punctuation &amp; Dialogue", badge=27)
+        K.page_title("Proofreading &amp; Sentence Check Workshop", kicker="Unit 27 &bull; Level 1 Exam Consolidation", badge=27)
         + K.tutor_tip(
-            "Abdul &bull; Lead Tutor",
-            "<b style='color:var(--accent)'>A &nbsp;Dialogue &amp; Quotations at Work:</b> Accurate speech punctuation keeps witness statements, staff quotes, and leaflets crystal clear.",
+            "Subi &bull; Lead Tutor",
+            "<b style='color:var(--accent)'>A &nbsp;Checking Before You Send:</b> Every Level 1 email, letter, and report loses easy marks when small sentence boundaries, apostrophes, and homophones slip past.",
             kicker="UNIT 27 CONTEXT"
         )
         + K.rule_box(
-            "B &nbsp;The Four Golden Rules of Direct Speech",
+            "B &nbsp;The Four-Pass Level 1 Proofreading Check",
             "<div style='font-size:10pt;line-height:1.38;'>"
-            "<p style='margin:0 0 1.5mm 0;'><b>1. Hug Only the Spoken Words:</b> Place inverted commas (<code>&ldquo;...&rdquo;</code>) strictly around the exact words someone speaks aloud, never around the reporting phrase (<i>Sarah said</i>).</p>"
-            "<p style='margin:0 0 1.5mm 0;'><b>2. Keep End Punctuation Inside:</b> The comma, question mark, exclamation mark, or full stop closing the spoken words always sits <b>inside</b> the closing speech marks: <i>&ldquo;Is this parcel urgent<b>?&rdquo;</b> asked Priya.</i></p>"
-            "<p style='margin:0 0 1.5mm 0;'><b>3. Reporting Clause Position:</b> If the speaker comes first, place a comma before the opening speech mark and capitalise the speech: <i>Priya replied<b>, &ldquo;Y</b>es, dispatch it now.&rdquo;</i></p>"
-            "<p style='margin:0;'><b>4. New Speaker, New Line:</b> Whenever a different person begins speaking, start a fresh paragraph line so readers can follow who is talking.</p>"
+            "<p style='margin:0 0 1.5mm 0;'><b>1. Sentence Boundaries:</b> Check every capital letter, full stop, question mark, and list comma. Fix run-on sentences cleanly.</p>"
+            "<p style='margin:0 0 1.5mm 0;'><b>2. Apostrophes:</b> Use them only for missing letters (<i>don&rsquo;t, we&rsquo;ll</i>) or belonging (<i>customer&rsquo;s parcel</i>) &mdash; never for ordinary plurals.</p>"
+            "<p style='margin:0 0 1.5mm 0;'><b>3. Verbs &amp; Tenses:</b> Match singular/plural subjects carefully (<i>the team was</i>, <i>both vans were</i>) and keep past tense steady.</p>"
+            "<p style='margin:0;'><b>4. Homophones &amp; Spelling:</b> Pause on common traps (<i>their / there / they&rsquo;re</i>, <i>your / you&rsquo;re</i>, <i>definitely</i>, <i>necessary</i>).</p>"
             "</div>"
         )
         + K.compare(
-            "<div style='font-size:9.5pt;line-height:1.28;'>&ldquo;Please sign the delivery sheet&rdquo;, Marcus said. &ldquo;Thank you&rdquo;, Priya replied.</div>",
-            "<div style='font-size:9.5pt;line-height:1.28;'>&ldquo;Please sign the delivery sheet,&rdquo; Marcus said.<br>&ldquo;Thank you,&rdquo; Priya replied.</div><div style='font-size:9pt;color:var(--muted);margin-top:1mm;'><b>Why:</b> Comma sits inside speech marks, and a new speaker starts on a new line.</div>",
-            stacked=False, bad_label="&#10007; Common Mistake", good_label="&#10003; Correct Direct Speech"
+            "<div style='font-size:9.5pt;line-height:1.28;'>All technician&rsquo;s must park there vans by Gate B before 8am, please sign in at reception?</div>",
+            "<div style='font-size:9.5pt;line-height:1.28;'>All technicians must park their vans by Gate B before 8am. Please sign in at reception.</div><div style='font-size:9pt;color:var(--muted);margin-top:1mm;'><b>Why:</b> Removed stray plural apostrophe, fixed homophone (<i>their</i>), split comma splice, and swapped <i>?</i> for <i>.</i>.</div>",
+            stacked=False, bad_label="&#10007; Common Mistake", good_label="&#10003; Proofread Sentence"
         )
+        + K.fill_lines("Spot &amp; Fix Quick Check: Write two things you always check last before submitting Level 1 work.", min_mm=16, gap_mm=7.5)
     )
     pages.append(K.page(unit27_learn, header=(BOOK, "Unit 27 &bull; Learn"), footer=BOOK, page_no=p_curr))
     p_curr += 1
 
     unit27_ex_a = [
-        {"q": "Which sentence punctuates direct speech accurately?", "options": [
-            '&ldquo;Check the fridge temperature,&rdquo; the chef instructed.',
-            '&ldquo;Check the fridge temperature&rdquo;, the chef instructed.',
-            'The chef instructed &ldquo;Check the fridge temperature&rdquo;.',
-            'The chef instructed, &ldquo;check the fridge temperature.&rdquo;'
+        {"q": "Which sentence has zero spelling, apostrophe, or boundary mistakes?", "options": [
+            'Please leave your two boxes over there beside the reception desk.',
+            'Please leave you&rsquo;re two box&rsquo;s over their beside the reception desk.',
+            'Please leave your two boxes over there, please put them beside the desk.',
+            'Please leave your two box&rsquo;s over there beside the reception desk.'
         ]},
-        {"q": "Which sentence uses inverted commas correctly with a reporting clause?", "options": [
-            'Abdul asked &ldquo;Did you lock the store?&rdquo;',
-            'Abdul asked, &ldquo;Did you lock the store?&rdquo;',
-            'Abdul asked, &ldquo;did you lock the store?&rdquo;',
-            '&ldquo;Did you lock the store&rdquo;? asked Abdul.'
+        {"q": "Which sentence uses subject-verb agreement and punctuation accurately?", "options": [
+            'We was late arriving at Leeds depot because traffic were heavy.',
+            'We were late arriving at Leeds Depot because traffic was heavy.',
+            'We were late arriving at Leeds depot, traffic was heavy.',
+            'we were late arriving at Leeds Depot because traffic was heavy.'
         ]},
     ]
     unit27_ex_b = [
-        ("<b>[Add Inverted Commas]:</b> <i>The manager said please attend the safety briefing at nine.</i>", 2),
-        ("<b>[Fix Punctuation Position]:</b> <i>&ldquo;Where is the visitor sign-in book&rdquo;? asked Tariq.</i>", 2),
-        ("<b>[New Speaker, New Line]:</b> <i>Nadia asked is the bus on time Sam replied it arrives in five minutes.</i>", 3),
+        ("<b>[Fix Apostrophe &amp; Homophone]:</b> <i>The two lorry driver&rsquo;s left there keys on the hook.</i>", 2),
+        ("<b>[Fix Comma Splice &amp; Tense]:</b> <i>Last friday we was checking the stock, three boxes was missing.</i>", 2),
+        ("<b>[Fix List Commas &amp; Spelling]:</b> <i>It is nessecary to wear boots gloves helmets and hi-vis jackets.</i>", 3),
     ]
     unit27_prac = (
-        K.section("A", "Tick the correctly punctuated speech sentence")
+        K.section("A", "Tick the error-free Level 1 sentence")
         + K.exercise_list(unit27_ex_a)
-        + K.section("B", "Rewrite each direct speech sentence accurately")
+        + K.section("B", "Proofread and rewrite each sentence accurately")
         + K.exercise_list(unit27_ex_b, start=3)
-        + K.fill_lines("<span style='color:var(--accent)'>C &nbsp;Applied Dialogue Practice:</span> Write a two-line workplace conversation between two colleagues using inverted commas correctly.", min_mm=22, gap_mm=8.0)
+        + K.fill_lines("<span style='color:var(--accent)'>C &nbsp;Applied Workplace Proofreading:</span> Write a short three-sentence staff note reminding colleagues about fire exits, break times, and visitor badges.", min_mm=22, gap_mm=8.0)
     )
     pages.append(K.page(unit27_prac, header=(BOOK, "Unit 27 &bull; Practise"), footer=BOOK, page_no=p_curr))
     p_curr += 1
 
-    # p59-70: 6 Vocab in Use Modules (12 pages: 2 pages each)
+    # p61-72: 6 Vocab in Use Modules (12 pages: 2 pages each)
     vocab_start_pages = {}
     vocab_mods = d_l1.VOCAB_MODULES
     for v_idx, vm in enumerate(vocab_mods):
@@ -894,9 +921,21 @@ def build_spag_l1():
         p_curr += 1
 
         drill_data = vm.get("drill", {})
+        if v_idx == 0:
+            q2_prompt = f"Write a workplace sentence demonstrating correct usage of <b>{table_rows[0][1]}</b>."
+        elif v_idx == 1:
+            q2_prompt = "Write a workplace sentence using the key safety term <b>hazard</b> (or <b>risk</b>)."
+        elif v_idx == 2:
+            q2_prompt = f"Write a workplace sentence using the common phrase <b>{table_rows[0][0]}</b>."
+        elif v_idx == 3:
+            q2_prompt = "Write a polite customer-care reply using positive phrasing from Module 4."
+        elif v_idx == 4:
+            q2_prompt = "Write a workplace sentence using two words that follow the <b>CVC Consonant Doubling</b> rule (for example, <i>slipped</i>, <i>planned</i>, or <i>running</i>)."
+        else:
+            q2_prompt = "Write a workplace sentence using two words from the <b>Office Administration</b> word bank (for example, <i>business</i> and <i>necessary</i>)."
         drill_items = [
             (f"<b>Vocabulary Drill:</b> {drill_data.get('prompt', 'Transform into professional English:')}<br><i>'{drill_data.get('bad', '')}'</i>", 3),
-            (f"Write a workplace sentence demonstrating correct usage of <b>{table_rows[0][1]}</b>.", 3),
+            (q2_prompt, 3),
             (f"Write a message to a colleague using at least two formal words from Module {v_idx+1}.", 3),
         ]
         v_body_2 = (
@@ -1000,7 +1039,7 @@ def build_spag_l1():
                     qa_rows.append(f"<div class='qa'><span class='q-num'>Q{c_start+i+1}</span><span class='q-ans'>{_esc1(item)}</span></div>")
             ref_blocks.append(K.ref_block(f"Diagnostic Solutions (Questions {c_start+1}–{c_start+len(c_slice)})", "".join(qa_rows)))
 
-    # 2. Units 1 to 26 Worked Solutions (each unit is its own ref_block)
+    # 2. Units 1 to 27 Worked Solutions (each unit is its own ref_block)
     for k in sorted(d_l1.ANSWER_KEYS_6P.keys()):
         data = d_l1.ANSWER_KEYS_6P[k]
         if 'units' in data:
@@ -1009,6 +1048,11 @@ def build_spag_l1():
                 ex_b = _esc1(uinfo.get('ex_b', ''))
                 u_html = f"<div style='margin-bottom:1.2mm;'><b>Section A (Tick Q1–2):</b> {ex_a}</div><div><b>Section B (Rewrite Q3–4):</b> {ex_b}</div>"
                 ref_blocks.append(K.ref_block(f"Unit {unum} Worked Solutions", u_html))
+    ref_blocks.append(K.ref_block(
+        "Unit 27 Worked Solutions",
+        "<div style='margin-bottom:1.2mm;'><b>Section A (Tick Q1–2):</b> 1: A (your / boxes / there), 2: B (We were / Depot / was)</div>"
+        "<div><b>Section B (Rewrite Q3–5):</b> 3. The two lorry drivers left their keys on the hook. 4. Last Friday we were checking the stock, and three boxes were missing. 5. It is necessary to wear boots, gloves, helmets, and hi-vis jackets.</div>"
+    ))
 
     # 3. Vocab Modules (split into Modules 1-3 and Modules 4-6)
     p81 = d_l1.ANSWER_KEYS_6P.get('page_81', {})
@@ -1063,20 +1107,34 @@ def build_spag_l1():
         "".join(f"<dl><dt>{escape_html(t)}</dt><dd>{escape_html(d)}</dd></dl>" for t, d in glossary_l1[5:])
     ))
 
-    # 7. Index
-    index_l1 = [
-        ("A", [("Apostrophes for contractions", "21"), ("Apostrophes for possession", "23, 29")]),
-        ("C", [("Capital letters (MINTS)", "7, 11"), ("Commas in lists", "17"), ("Comparatives & superlatives", "58"), ("Conjunctions", "13, 15")]),
-        ("D", [("Direct speech & dialogue", f"{unit27_page_no}")]),
-        ("E", [("Ending sentences (. ! ?)", "7, 9"), ("Exclamation marks", "9")]),
-        ("F", [("Future intentions (will/going to)", "39")]),
-        ("H", [("Homophones (there/their/to/two)", "49, 51, 53")]),
-        ("I", [("I before e spelling rule", "58"), ("Inverted commas", f"{unit27_page_no}")]),
-        ("P", [("Past tense regular & irregular", "35, 37"), ("Plural nouns", "25, 27"), ("Prefixes", "55")]),
-        ("Q", [("Question marks", "9")]),
-        ("S", [("Subject-verb agreement", "41, 43"), ("Suffixes (-ful, -less, -ly)", "57, 58")]),
-        ("T", [("Tenses (present simple/continuous)", "31, 33")])
+    # 7. Dynamic Sorted Index
+    _p1 = lambda u: str(unit_start_pages.get(u, ""))
+    index_l1_raw = [
+        ("Apostrophes for contractions", _p1(8)),
+        ("Apostrophes for possession", f"{_p1(9)}, {_p1(12)}"),
+        ("Capital letters (MINTS)", f"{_p1(1)}, {_p1(3)}"),
+        ("Commas in lists", _p1(6)),
+        ("Comparatives & superlatives", str(vocab_start_pages.get(5, ""))),
+        ("Conjunctions", f"{_p1(4)}, {_p1(5)}"),
+        ("Ending sentences (. ! ?)", f"{_p1(1)}, {_p1(2)}"),
+        ("Exclamation marks", _p1(2)),
+        ("Future intentions (will/going to)", _p1(17)),
+        ("Homophones (there/their/to/two)", f"{_p1(22)}, {_p1(23)}, {_p1(24)}"),
+        ("I before e spelling rule", str(vocab_start_pages.get(5, ""))),
+        ("Past tense regular & irregular", f"{_p1(15)}, {_p1(16)}"),
+        ("Plural nouns", f"{_p1(10)}, {_p1(11)}"),
+        ("Prefixes", _p1(25)),
+        ("Proofreading & sentence check", str(unit27_page_no)),
+        ("Question marks", _p1(2)),
+        ("Subject-verb agreement", f"{_p1(18)}, {_p1(19)}"),
+        ("Suffixes (-ful, -less, -ly)", _p1(26)),
+        ("Tenses (present simple/continuous)", f"{_p1(13)}, {_p1(14)}"),
     ]
+    from collections import defaultdict as _dd1
+    _by_l1 = _dd1(list)
+    for _t, _pg in sorted(index_l1_raw, key=lambda x: x[0].lower()):
+        _by_l1[_t[0].upper()].append((_t, _pg))
+    index_l1 = sorted(_by_l1.items())
     ix_html = ""
     for letter, entries in index_l1:
         items = "".join(f"<div class='ix'><span>{escape_html(t)}</span><span>p.{escape_html(p)}</span></div>" for t, p in entries)
@@ -1093,13 +1151,13 @@ def build_spag_l1():
     # Candidate Self-Audit Matrix
     audit_page_no = p_curr
     p_audit_body = (
-        K.page_title("Candidate SPaG My Confidence Check &amp; Progress Chart", kicker="Level 1 SPaG Standards", badge="AUDIT")
+        K.page_title("Candidate SPaG Self-Assessment &amp; Progress Chart", kicker="Level 1 SPaG Standards", badge="AUDIT")
         + K.box_html(
             "<p>Check off your skills against Pearson Edexcel Level 1 standards:</p>"
             + K.bullets([
                 "Write clearly in full sentences with capital letters and full stops.",
                 "Use commas accurately in lists and conjunctions to join ideas.",
-                "Spell everyday workplace words correctly using Annexe D rules."
+                "Spell everyday workplace words correctly using standard phonics and spelling patterns."
             ]),
             title="Pearson Edexcel Level 1 SPaG Marking Guide"
         )
@@ -1143,7 +1201,7 @@ def build_spag_l1():
         ("U19–U27", "Grammar &amp; Punctuation Units (Part 2)", [
             (f"U{u['unit']}", u["title"], str(unit_start_pages[u["unit"]]))
             for u in all_units[18:]
-        ] + [("U27", "Inverted Commas &amp; Direct Speech", str(unit27_page_no))]),
+        ] + [("U27", "Proofreading &amp; Sentence Check Workshop", str(unit27_page_no))]),
         ("VOCAB", "Visual Vocabulary in Use Modules (V1–V6)", [
             (f"V{i+1}", clean_mod_title(vocab_mods[i]["title"]), str(vocab_start_pages[i+1]))
             for i in range(len(vocab_mods))
@@ -1154,7 +1212,7 @@ def build_spag_l1():
         ]),
         ("REF", "Solutions, Glossary, Index &amp; Audit", [
             ("SOL", "Diagnostic, Unit 1–27 &amp; Workout Keys", str(ref_start_page)),
-            ("AUDIT", "Candidate SPaG My Confidence Check", str(audit_page_no)),
+            ("AUDIT", "Candidate SPaG Self-Assessment", str(audit_page_no)),
         ]),
     ]
     pages[1] = spag_toc_page(
@@ -1285,10 +1343,10 @@ def build_spag_e3():
 
     # p7-54: 24 Units (48 pages)
     characters = [
-        ("Abdul", "abdul tutor man", "#0c4a6e"),
+        ("Subi", "subi tutor man", "#0c4a6e"),
         ("Sarah", "sarah care nurse", "#be123c"),
         ("Marcus", "marcus apprentice", "#0d9488"),
-        ("Priya", "priya tutor woman", "#7c3aed"),
+        ("Nadia", "nadia learner", "#7c3aed"),
         ("Sam", "sam learner thinking", "#475569"),
     ]
 
@@ -1319,11 +1377,11 @@ def build_spag_e3():
         left_body = (
             K.page_title(u["title"], kicker=f"Unit {u_num} &bull; Entry 3 Basics", badge=u_num)
             + K.tutor_tip(
-                "Abdul &bull; Lead Tutor",
+                "Subi &bull; Lead Tutor",
                 f"<b style='color:var(--accent)'>A &nbsp;Look &amp; Learn:</b> {anchor_title}",
                 kicker=f"UNIT {u_num} CONTEXT"
             )
-            + f"""<div class="box rule" style="flex:1 1 auto;padding:{pad_v} 3.5mm;font-size:{font_sz};line-height:{lh};">
+            + f"""<div class="box rule" style="padding:{pad_v} 3.5mm;font-size:{font_sz};line-height:{lh};">
                 <div class="bt" style="margin-bottom:1mm;"><span class="ico">&#9733;</span>B &nbsp;{formula_title}</div>
                 <div>{formula_html}</div>
               </div>"""
@@ -1331,6 +1389,10 @@ def build_spag_e3():
                 f"<div style='font-size:{cmp_sz};line-height:1.2;'>{pitfall_text}</div>",
                 f"<div style='font-size:{cmp_sz};line-height:1.2;'>{model_text}</div><div style='font-size:9pt;color:var(--muted);margin-top:1mm;'><b>Tip:</b> {why_text}</div>",
                 stacked=False, bad_label="&#10007; Not Quite Right", good_label="&#10003; Good Sentence"
+            )
+            + K.fill_lines(
+                f"Spot &amp; Fix Quick Check: Write one corrected or original sentence using the Unit {u_num} rule.",
+                min_mm=(10 if is_long else 16), gap_mm=7.5
             )
         )
         pages.append(K.page(left_body, header=(BOOK, f"Unit {u_num} &bull; Learn"), footer=BOOK, page_no=p_curr))
@@ -1365,13 +1427,14 @@ def build_spag_e3():
     wb_start_pages = {}
     word_banks = [
         ("High-Frequency Days, Months & Seasons", [("Monday", "First day of work week"), ("Friday", "End of the working week"), ("September", "Autumn college term starts"), ("Winter", "Cold season requiring warm clothing"), ("August", "Summer holiday month"), ("Wednesday", "Middle of the week")]),
-        ("Everyday Workplace Signs & Safety Words", [("Danger", "Keep clear of hazard"), ("Caution", "Wet floor warning"), ("Exit", "Emergency fire escape"), ("Notice", "Staff information board"), ("Private", "Staff only access"), ("Entrance", "Main public doorway")]),
-        ("Spelling Pattern: Double Consonants", [("Letter", "Written message in envelope"), ("Dinner", "Evening meal"), ("Hammer", "Tool for driving nails"), ("Traffic", "Vehicles on the road"), ("Lesson", "Classroom study session"), ("Happen", "Take place or occur")]),
-        ("Spelling Pattern: Silent Letters", [("Knife", "Kitchen cutting utensil"), ("Wrist", "Joint above hand"), ("Doubt", "Uncertain feeling"), ("Thumb", "Short digit on hand"), ("Sign", "Public notice board"), ("Comb", "Hair grooming tool")]),
-        ("Common Irregular Plurals", [("Child / Children", "Young people at school"), ("Man / Men", "Adult male workers"), ("Woman / Women", "Adult female colleagues"), ("Foot / Feet", "Measurement of length"), ("Tooth / Teeth", "Dentist appointment"), ("Person / People", "Community members")]),
-        ("Homophones: Words That Sound Alike", [("Hear / Here", "Listen / This place"), ("See / Sea", "Look / Ocean water"), ("One / Won", "Number 1 / First place"), ("Buy / By", "Purchase / Near to"), ("Right / Write", "Correct / Put pen to paper"), ("Sun / Son", "Bright star / Male child")])
+        ("Everyday Workplace Signs & Safety Words", [("danger", "Keep clear of hazard"), ("caution", "Wet floor warning"), ("exit", "Emergency fire escape"), ("notice", "Staff information board"), ("private", "Staff only access"), ("entrance", "Main public doorway")]),
+        ("Spelling Pattern: Double Consonants", [("letter", "Written message in envelope"), ("dinner", "Evening meal"), ("hammer", "Tool for driving nails"), ("traffic", "Vehicles on the road"), ("lesson", "Classroom study session"), ("happen", "Take place or occur")]),
+        ("Spelling Pattern: Silent Letters", [("knife", "Kitchen cutting utensil"), ("wrist", "Joint above hand"), ("doubt", "Uncertain feeling"), ("thumb", "Short digit on hand"), ("sign", "Public notice board"), ("comb", "Hair grooming tool")]),
+        ("Common Irregular Plurals", [("child / children", "Young people at school"), ("man / men", "Adult male workers"), ("woman / women", "Adult female colleagues"), ("foot / feet", "Measurement of length"), ("tooth / teeth", "Dentist appointment"), ("person / people", "Community members")]),
+        ("Homophones: Words That Sound Alike", [("hear / here", "Listen / This place"), ("see / sea", "Look / Ocean water"), ("one / won", "Number 1 / First place"), ("buy / by", "Purchase / Near to"), ("right / write", "Correct / Put pen to paper"), ("sun / son", "Bright star / Male child")])
     ]
 
+    wb_alpha_keys = []
     for wb_idx, (wb_title, words) in enumerate(word_banks):
         wb_start_pages[wb_idx + 1] = p_curr
         tiles = []
@@ -1390,15 +1453,27 @@ def build_spag_e3():
         pages.append(K.page(wb_body_1, header=(BOOK, f"Word Bank {wb_idx+1}"), footer=BOOK, page_no=p_curr))
         p_curr += 1
 
+        alpha_pool = [w[0].split(" / ")[0].strip() for w in words[:4]]
+        alpha_sorted = ", ".join(sorted(alpha_pool, key=lambda s: s.lower()))
+        wb_alpha_keys.append((wb_idx + 1, alpha_sorted))
+        lscwc_rows = [
+            [f"<b>{escape_html(w[0])}</b>", "", "", "", ""]
+            for w in words[:4]
+        ]
         wb_body_2 = (
-            K.page_title(f"Word Bank {wb_idx+1} &bull; Practice &amp; Handwriting",
+            K.page_title(f"Word Bank {wb_idx+1} &bull; Practice, Spelling &amp; ABC Order",
                          kicker="Spelling Practice &bull; Look, Say, Cover, Write, Check")
+            + K.table(
+                ["Target Word", "Look &amp; Say", "Cover &amp; Write 1", "Cover &amp; Write 2", "Check"],
+                lscwc_rows,
+                ["24%", "19%", "23%", "23%", "11%"]
+            )
             + K.exercise_list([
-                (f"Copy the word <b>{words[0][0]}</b> twice neatly on the lines below:", 2),
-                (f"Write a short sentence using the word <b>{words[1][0]}</b>:", 2),
-                (f"Write a short sentence using the word <b>{words[2][0]}</b>:", 2)
+                (f"Copy the word <b>{escape_html(words[0][0])}</b> twice neatly on the lines below:", 1),
+                (f"Put these four words in alphabetical order: <b>{escape_html(', '.join(alpha_pool))}</b>", 1),
+                (f"Write a short sentence using <b>{escape_html(words[1][0])}</b> and another using <b>{escape_html(words[2][0])}</b>:", 2)
             ])
-            + K.fill_notes(f"My Spelling Practice Box for Word Bank {wb_idx+1}", min_mm=26)
+            + K.fill_notes(f"My Spelling Practice Box for Word Bank {wb_idx+1}", min_mm=20)
         )
         pages.append(K.page(wb_body_2, header=(BOOK, f"Word Bank {wb_idx+1} &bull; Practice"), footer=BOOK, page_no=p_curr))
         p_curr += 1
@@ -1504,7 +1579,12 @@ def build_spag_e3():
         ("Silent Letters", "Silent 'k' in knife, knee, knock; silent 'w' in write, wrong, wrist; silent 'g' in sign, high.")
     ]
     ph_html = "".join(f"<dl><dt>{escape_html(t)}</dt><dd>{escape_html(d)}</dd></dl>" for t, d in phonics_rules)
-    ref_blocks.append(K.ref_block("Annexe D Phonics &amp; Spelling Rules", ph_html))
+    ref_blocks.append(K.ref_block("Entry 3 Phonics &amp; Spelling Rules", ph_html))
+    wb_alpha_html = "".join(
+        f"<div style='margin-bottom:0.8mm;'><b>Word Bank {idx} ABC Order:</b> {escape_html(ans)}</div>"
+        for idx, ans in wb_alpha_keys
+    )
+    ref_blocks.append(K.ref_block("Word Bank Alphabetical Order Keys", wb_alpha_html))
 
     # 5b. Accessible Entry 3 SPaG Glossary (split cleanly into 2 balanced blocks)
     glossary_e3 = [
@@ -1532,21 +1612,34 @@ def build_spag_e3():
         "".join(f"<dl><dt>{escape_html(t)}</dt><dd>{escape_html(d)}</dd></dl>" for t, d in glossary_e3[7:])
     ))
 
-    # 6. Index
-    index_e3 = [
-        ("A", [("Annexe D spelling word banks", "55")]),
-        ("C", [("Capital letters ('I', names, places)", "7, 9, 11"), ("Commas in lists", "29")]),
-        ("D", [("Double consonants", "59")]),
-        ("E", [("Exclamation marks", "17")]),
-        ("F", [("Form-filling & personal details", "53, 79"), ("Full stops", "13")]),
-        ("G", [("Glossary of SPaG words", f"{ref_start_page + 5}")]),
-        ("H", [("Homophones (to/two/too, hear/here)", "51, 65")]),
-        ("J", [("Joining sentences (and, but, because, so)", "21, 23, 25, 27")]),
-        ("P", [("Past tense regular & irregular", "35, 37, 39, 41"), ("Plurals (-s, -es, -ies)", "47, 49, 63"), ("Present tense routines", "31, 33")]),
-        ("Q", [("Question marks", "15")]),
-        ("S", [("Silent letters (k, w, g)", "61"), ("Simple sentences (SVO)", "19"), ("Subject-verb agreement", "43, 45")]),
-        ("W", [("Workplace form-filling mocks", "79")])
+    # 6. Dynamic Sorted Entry 3 Index
+    _pe3 = lambda u: str(unit_start_pages.get(u, ""))
+    index_e3_raw = [
+        ("Capital letters ('I', names, places)", f"{_pe3(1)}, {_pe3(2)}, {_pe3(3)}"),
+        ("Commas in lists", _pe3(12)),
+        ("Double consonants", str(wb_start_pages.get(3, ""))),
+        ("Entry 3 spelling word banks", f"{wb_start_pages.get(1, '')}–{wb_start_pages.get(6, '')}"),
+        ("Exclamation marks", _pe3(6)),
+        ("Form-filling & personal details", f"{_pe3(24)}, {mocks_start_page}"),
+        ("Full stops", _pe3(4)),
+        ("Glossary of SPaG words", f"{ref_start_page + 4}"),
+        ("Homophones (to/two/too, hear/here)", f"{_pe3(23)}, {wb_start_pages.get(6, '')}"),
+        ("Irregular plurals", f"{_pe3(22)}, {wb_start_pages.get(5, '')}"),
+        ("Joining sentences (and, but, because, so)", f"{_pe3(8)}, {_pe3(9)}, {_pe3(10)}, {_pe3(11)}"),
+        ("Past tense regular & irregular", f"{_pe3(15)}, {_pe3(16)}, {_pe3(17)}, {_pe3(18)}"),
+        ("Plurals (-s, -es, -ies)", f"{_pe3(21)}, {_pe3(22)}"),
+        ("Present tense routines", f"{_pe3(13)}, {_pe3(14)}"),
+        ("Question marks", _pe3(5)),
+        ("Silent letters (k, w, b, g)", str(wb_start_pages.get(4, ""))),
+        ("Simple sentences", _pe3(7)),
+        ("Subject-verb agreement", f"{_pe3(19)}, {_pe3(20)}"),
+        ("Workplace form-filling mocks", str(mocks_start_page)),
     ]
+    from collections import defaultdict as _dde3
+    _by_e3 = _dde3(list)
+    for _t, _pg in sorted(index_e3_raw, key=lambda x: x[0].lower()):
+        _by_e3[_t[0].upper()].append((_t, _pg))
+    index_e3 = sorted(_by_e3.items())
     ix_html = ""
     for letter, entries in index_e3:
         items = "".join(f"<div class='ix'><span>{escape_html(t)}</span><span>p.{escape_html(p)}</span></div>" for t, p in entries)
@@ -1569,7 +1662,7 @@ def build_spag_e3():
             + K.bullets([
                 "Every sentence begins with a capital letter and ends with a full stop.",
                 "Questions always end with a question mark.",
-                "Can spell everyday Annexe D words correctly using phonics rules."
+                "Can spell everyday Entry 3 words correctly using phonics and word-bank rules."
             ]),
             title="Entry 3 SPaG Success Targets"
         )

@@ -7,7 +7,7 @@ COMPANION_L1_TASKS = [{'format_idx': 1,
   'format_name': 'Article',
   'question_num': 1,
   'marks': 21,
-  'word_count': '150–250 words',
+  'word_count': '200–250 words',
   'topic': 'Starting a New Hobby or Evening Class in Your Local Town',
   'audience': 'Local community residents and adult learners (Friendly, positive, and inspiring). Specialist words: community, beginner, '
               'enroll, workshop, skills, confidence, socialise',
@@ -26,7 +26,7 @@ COMPANION_L1_TASKS = [{'format_idx': 1,
   'format_name': 'Article',
   'question_num': 2,
   'marks': 21,
-  'word_count': '150–250 words',
+  'word_count': '200–250 words',
   'topic': 'Protecting Local Wildlife & Creating Nature-Friendly Spaces',
   'audience': 'Town residents, families, and school students (Enthusiastic and community-minded). Specialist words: environment, wildlife, '
               'habitat, hedgehog, birdfeeders, pesticide, volunteer',
@@ -44,7 +44,7 @@ COMPANION_L1_TASKS = [{'format_idx': 1,
   'format_name': 'Email (Workplace)',
   'question_num': 1,
   'marks': 15,
-  'word_count': '100–180 words',
+  'word_count': '150–200 words',
   'topic': 'Requesting a College Field Trip / Exhibition Visit',
   'audience': 'Your college course tutor, Mr David Harrison (Polite, professional, and persuasive). Specialist words: exhibition, '
               'transport, timetable, benefit, practical, permission, curriculum',
@@ -62,7 +62,7 @@ COMPANION_L1_TASKS = [{'format_idx': 1,
   'format_name': 'Email (Workplace)',
   'question_num': 2,
   'marks': 15,
-  'word_count': '100–180 words',
+  'word_count': '150–200 words',
   'topic': 'Workplace Energy Saving & Recycling Scheme',
   'audience': 'Retail Store Manager, Ms Karen Patel (Helpful, polite, and constructive). Specialist words: recycling, electricity, '
               'packaging, environment, reduce, staff, suggestion',
@@ -78,7 +78,7 @@ COMPANION_L1_TASKS = [{'format_idx': 1,
   'format_name': 'Formal Letter',
   'question_num': 1,
   'marks': 21,
-  'word_count': '150–250 words',
+  'word_count': '200–250 words',
   'topic': 'Dangerous Potholes & Traffic outside Local Health Clinic',
   'audience': 'Head of Highways & Transport at Local Council, Mrs Fiona Campbell (Formal, firm, and polite). Specialist words: highways, '
               'potholes, pedestrians, road safety, urgent, resurfacing, hazard',
@@ -96,7 +96,7 @@ COMPANION_L1_TASKS = [{'format_idx': 1,
   'format_name': 'Formal Letter',
   'question_num': 2,
   'marks': 21,
-  'word_count': '150–250 words',
+  'word_count': '200–250 words',
   'topic': 'Job Application for Part-Time Customer Service Assistant',
   'audience': 'Store Manager, Mr James Cooper (Formal, polite, and enthusiastic). Specialist words: application, candidate, experience, '
               'communication, reliable, punctual, interview',
@@ -116,7 +116,7 @@ COMPANION_L1_TASKS = [{'format_idx': 1,
   'format_name': 'Report',
   'question_num': 1,
   'marks': 15,
-  'word_count': '140–200 words',
+  'word_count': '150–200 words',
   'topic': 'Improving Community Centre Computer & Study Facilities',
   'audience': 'Community Centre Manager, Mr Tariq Ali (Factual, objective, and clear). Specialist words: facilities, internet, broadband, '
               'workstation, printing, maintenance, recommendation',
@@ -133,7 +133,7 @@ COMPANION_L1_TASKS = [{'format_idx': 1,
   'format_name': 'Report',
   'question_num': 2,
   'marks': 15,
-  'word_count': '140–200 words',
+  'word_count': '150–200 words',
   'topic': 'Staff Break Room Hygiene & Kitchen Facilities',
   'audience': 'Office Supervisor, Mrs Rachel Davies (Factual, professional, and constructive). Specialist words: staffroom, hygiene, '
               'refrigerator, microwave, appliances, rota, cleanliness',
@@ -150,7 +150,7 @@ COMPANION_L1_TASKS = [{'format_idx': 1,
   'format_name': 'Eye-witness Account',
   'question_num': 1,
   'marks': 15,
-  'word_count': '120–180 words',
+  'word_count': '150–200 words',
   'topic': 'Customer Slip & Fall on Spilled Liquid in Supermarket',
   'audience': 'Store Duty Manager & Health and Safety Officer (Factual, precise, and neutral). Specialist words: incident, hazard, '
               'spillage, first aid, paramedic, warning sign, logbook',
@@ -168,7 +168,7 @@ COMPANION_L1_TASKS = [{'format_idx': 1,
   'format_name': 'Eye-witness Account',
   'question_num': 2,
   'marks': 15,
-  'word_count': '120–180 words',
+  'word_count': '150–200 words',
   'topic': 'Damaged Power Cable on Workshop Power Tool (Near Miss)',
   'audience': 'Workshop Safety Supervisor, Mr Mark Bennett (Exact, urgent, and objective). Specialist words: near miss, frayed, '
               'electrical, isolation, equipment, inspection, safety hazard',
@@ -187,7 +187,7 @@ COMPANION_L1_TASKS = [{'format_idx': 1,
   'format_name': 'Advice Leaflet',
   'question_num': 1,
   'marks': 21,
-  'word_count': '150–250 words',
+  'word_count': '200–250 words',
   'topic': 'Making a Great Impression in Your First Job',
   'audience': 'Young people and vocational trainees starting a new job (Encouraging, practical, and supportive). Specialist words: '
               'punctuality, professional, dress code, colleagues, initiative, questions, reliability',
@@ -205,7 +205,7 @@ COMPANION_L1_TASKS = [{'format_idx': 1,
   'format_name': 'Advice Leaflet',
   'question_num': 2,
   'marks': 21,
-  'word_count': '150–250 words',
+  'word_count': '200–250 words',
   'topic': 'Staying Warm and Saving Energy at Home in Winter',
   'audience': 'Local residents, families, and elderly community members (Helpful, clear, and reassuring). Specialist words: energy, '
               'insulation, draughts, thermostat, radiator, efficiency, warm spaces',
@@ -222,7 +222,7 @@ COMPANION_L1_TASKS = [{'format_idx': 1,
   'format_name': 'Review',
   'question_num': 1,
   'marks': 15,
-  'word_count': '110–170 words',
+  'word_count': '150–200 words',
   'topic': 'Review of a Local Bus Service (Route 42)',
   'audience': 'Local commuters and transport review website readers (Honest, fair, and informative). Specialist words: commute, '
               'punctuality, fare, timetable, cleanliness, driver, frequency',
@@ -240,7 +240,7 @@ COMPANION_L1_TASKS = [{'format_idx': 1,
   'format_name': 'Review',
   'question_num': 2,
   'marks': 15,
-  'word_count': '110–170 words',
+  'word_count': '150–200 words',
   'topic': 'Review of a Newly Opened Cinema / Entertainment Venue',
   'audience': 'Local moviegoers and leisure website readers (Descriptive, engaging, and evaluative). Specialist words: cinema, screen, '
               'audio, recliners, concessions, tickets, atmosphere',
@@ -258,7 +258,7 @@ COMPANION_L1_TASKS = [{'format_idx': 1,
   'format_name': 'Online Feedback Form',
   'question_num': 1,
   'marks': 15,
-  'word_count': '100–160 words',
+  'word_count': '150–200 words',
   'topic': 'Severely Delayed Train Journey with Broken Air Conditioning',
   'audience': 'Rail Company Customer Relations (Polite, firm, and factual). Specialist words: booking reference, delay, compensation, '
               'disruption, ventilation, announcement, refund',
@@ -277,7 +277,7 @@ COMPANION_L1_TASKS = [{'format_idx': 1,
   'format_name': 'Online Feedback Form',
   'question_num': 2,
   'marks': 15,
-  'word_count': '100–160 words',
+  'word_count': '150–200 words',
   'topic': 'Damaged Flat-Pack Furniture Delivery with Missing Screws',
   'audience': 'Online Retail Customer Support Team (Clear, courteous, and assertive). Specialist words: order number, assembly, hardware, '
               'damaged, packaging, replacement, refund',
@@ -294,7 +294,7 @@ COMPANION_L1_TASKS = [{'format_idx': 1,
   'format_name': 'Online Forum / Blog',
   'question_num': 1,
   'marks': 15,
-  'word_count': '110–170 words',
+  'word_count': '150–200 words',
   'topic': 'Cooking from Scratch on a Budget vs. Ready Meals',
   'audience': 'Budget cooking community forum members (Lively, friendly, and relatable). Specialist words: budget, ingredients, batch '
               'cooking, nutrition, affordable, recipe, leftovers',
@@ -311,7 +311,7 @@ COMPANION_L1_TASKS = [{'format_idx': 1,
   'format_name': 'Online Forum / Blog',
   'question_num': 2,
   'marks': 15,
-  'word_count': '110–170 words',
+  'word_count': '150–200 words',
   'topic': 'Should Public Parks Have Designated Dog-Free Zones?',
   'audience': 'Local town forum members and parents/dog owners (Balanced, thoughtful, and constructive). Specialist words: lead, park, '
               'safety, children, owners, recreation, consideration',
@@ -328,7 +328,7 @@ COMPANION_L1_TASKS = [{'format_idx': 1,
   'format_name': 'Newsletter',
   'question_num': 1,
   'marks': 15,
-  'word_count': '130–190 words',
+  'word_count': '150–200 words',
   'topic': 'Oakwood Animal Rescue Centre: Winter Blanket Appeal, Adoption Open Day & Dog Walking Volunteers',
   'audience': 'Local supporters, pet lovers, and community newsletter readers',
   'specialist_words': ['newsletter', 'rescue', 'donations', 'blankets', 'adoption', 'volunteers', 'community'],
@@ -347,7 +347,7 @@ COMPANION_L1_TASKS = [{'format_idx': 1,
   'format_name': 'Newsletter',
   'question_num': 2,
   'marks': 15,
-  'word_count': '130–190 words',
+  'word_count': '150–200 words',
   'topic': 'Community Allotment: Autumn Harvest Fair & Winter Prep',
   'audience': 'Allotment holders, volunteers, and local neighbours (Warm, friendly, and community- focused). Specialist words: harvest, '
               'allotment, organic, produce, workshop, compost, volunteers',
@@ -363,7 +363,7 @@ COMPANION_L1_TASKS = [{'format_idx': 1,
   'format_name': 'Diary / Learning Log',
   'question_num': 1,
   'marks': 15,
-  'word_count': '110–170 words',
+  'word_count': '150–200 words',
   'topic': 'First Busy Saturday Shift in a Retail Customer Service Role',
   'audience': 'Course assessor / personal portfolio (Reflective, honest, and professional). Specialist words: customer service, '
               'transactions, till, queue, patience, supervisor, target',
@@ -380,7 +380,7 @@ COMPANION_L1_TASKS = [{'format_idx': 1,
   'format_name': 'Diary / Learning Log',
   'question_num': 2,
   'marks': 15,
-  'word_count': '110–170 words',
+  'word_count': '150–200 words',
   'topic': 'Catering & Kitchen Practical Skills Session',
   'audience': 'Hospitality Course Tutor (Reflective, thoughtful, and constructive). Specialist words: preparation, hygiene, sanitation, '
               'technique, presentation, feedback, improvement',
@@ -398,7 +398,7 @@ COMPANION_L2_TASKS = [{'format_idx': 1,
   'format_name': 'Article',
   'question_num': 1,
   'marks': 21,
-  'word_count': '250–350 words',
+  'word_count': '250–300 words',
   'topic': 'The Impact of Artificial Intelligence on Future Employment & Careers',
   'audience': 'General readership of a national career and business magazine (Modern Careers Magazine).',
   'specialist_words': ['automation', 'generative AI', 'workforce', 'adaptability', 'ethical', 'productivity', 'reskilling'],
@@ -427,7 +427,7 @@ COMPANION_L2_TASKS = [{'format_idx': 1,
   'format_name': 'Article',
   'question_num': 2,
   'marks': 21,
-  'word_count': '250–350 words',
+  'word_count': '250–300 words',
   'topic': 'Saving the British High Street: Independent Shops vs. Online Giants',
   'audience': 'Town residents, local business owners, and local authority planners (County Gazette).',
   'specialist_words': ['e-commerce',
@@ -534,7 +534,7 @@ COMPANION_L2_TASKS = [{'format_idx': 1,
   'format_name': 'Formal Letter',
   'question_num': 1,
   'marks': 21,
-  'word_count': '250–350 words',
+  'word_count': '250–300 words',
   'topic': 'Planning Objection to Commercial Distribution Hub on Greenbelt',
   'audience': 'Chief Planning Officer, Ms Diana Sterling, District Council (Formal, authoritative, and analytical).',
   'specialist_words': ['greenbelt',
@@ -575,7 +575,7 @@ COMPANION_L2_TASKS = [{'format_idx': 1,
   'format_name': 'Formal Letter',
   'question_num': 2,
   'marks': 21,
-  'word_count': '250–350 words',
+  'word_count': '250–300 words',
   'topic': 'Formal Letter of Resignation with Constructive Feedback',
   'audience': 'Senior Vice President of Operations, Mr Jonathan Croft (Diplomatic, professional, and dignified).',
   'specialist_words': ['resignation', 'contractual notice', 'transition', 'handover', 'constructive feedback', 'retention', 'succession'],
@@ -606,7 +606,7 @@ COMPANION_L2_TASKS = [{'format_idx': 1,
   'format_name': 'Report',
   'question_num': 1,
   'marks': 21,
-  'word_count': '250–350 words',
+  'word_count': '250–300 words',
   'topic': 'Review of Student Mental Health & Pastoral Provision',
   'audience': 'College Board of Governors & Principal, Dr Alistair Finch (Formal, data-informed, and strategic).',
   'specialist_words': ['wellbeing',
@@ -644,7 +644,7 @@ COMPANION_L2_TASKS = [{'format_idx': 1,
   'format_name': 'Report',
   'question_num': 2,
   'marks': 21,
-  'word_count': '250–350 words',
+  'word_count': '250–300 words',
   'topic': 'Feasibility of Transitioning to a Paperless Digital Enterprise',
   'audience': 'Managing Director & Executive Board, Ms Sarah Jenkins (Rigorous, commercial, and objective).',
   'specialist_words': ['digitization',
@@ -743,7 +743,7 @@ COMPANION_L2_TASKS = [{'format_idx': 1,
   'format_name': 'Advice Leaflet',
   'question_num': 1,
   'marks': 21,
-  'word_count': '250–350 words',
+  'word_count': '250–300 words',
   'topic': 'Understanding Employment Contracts, Statutory Rights & Wellbeing',
   'audience': 'Young adults, apprentices, and college leavers entering the workforce (Authoritative, empowering, and accessible).',
   'specialist_words': ['statutory', 'national minimum wage', 'probation', 'entitlement', 'dispute resolution', 'union', 'wellbeing'],
@@ -775,7 +775,7 @@ COMPANION_L2_TASKS = [{'format_idx': 1,
   'format_name': 'Advice Leaflet',
   'question_num': 2,
   'marks': 21,
-  'word_count': '250–350 words',
+  'word_count': '250–300 words',
   'topic': 'Digital Wellbeing & Screen Detox for Modern Families',
   'audience': 'Working professionals, parents, and secondary school students (Persuasive, practical, and inspiring).',
   'specialist_words': ['digital wellbeing', 'screentime', 'sleep hygiene', 'boundaries', 'notification fatigue', 'cognitive', 'offline'],
@@ -1099,7 +1099,7 @@ COMPANION_L2_TASKS = [{'format_idx': 1,
 FORMATS_L1 = [{'idx': 1,
   'title': 'Article (Community, Magazine & Web)',
   'marks': 21,
-  'word_count': '150–250 words',
+  'word_count': '200–250 words',
   'features': "Catchy headline, writer's byline (By [Name]), clear opening paragraph, 2 short subheadings, linking words, positive call to "
               'action.',
   'topic': 'Ways to improve a local community park, fixing problems like litter, and suggesting new facilities.',
@@ -1148,19 +1148,21 @@ FORMATS_L1 = [{'idx': 1,
               "and link your sentences with 'Firstly', 'However', and 'In addition'.",
   'model_answer': 'TITLE: Making Greenwood Park Better for Everyone\n'
                   'META: By Sam Taylor | Local Resident\n'
-                  'Greenwood Park is a wonderful green space at the heart of our community. Every week, local families, dog walkers, and '
-                  'children visit the park to exercise and enjoy the fresh air. However, have you noticed how run-down some areas have '
-                  'become recently?\n'
+                  'Greenwood Park is a wonderful green space at the heart of our town. Every week, local families, dog walkers, and '
+                  'children visit the park to exercise, meet friends, and enjoy the fresh air together. However, have you noticed how '
+                  'run-down some parts of our favourite park have become over recent months?\n'
                   'SUB: Current Problems in the Park\n'
                   'Firstly, there is far too much litter on the grass because there are not enough rubbish bins near the main gates. '
-                  'Secondly, several wooden benches are broken, and the concrete footpaths are cracked and muddy. In addition, poor '
-                  'evening lighting makes the park feel unsafe during winter afternoons.\n'
+                  'During sunny weekends, empty bottles and crisp packets overflow onto the grass beside the swings. Secondly, several '
+                  'wooden benches are broken, and the concrete footpaths near the duck pond are cracked and muddy. In addition, poor '
+                  'evening lighting makes the park feel dark and unsafe for commuters walking home during winter afternoons.\n'
                   'SUB: Ideas for Improvement\n'
-                  'To solve these issues, the council should carry out regular maintenance and install extra recycling bins around the '
-                  'play area. Furthermore, building a free outdoor gym with simple fitness equipment would encourage adults and teenagers '
-                  'to stay active. Organising weekend football games or family picnic days would also bring neighbours together.\n'
-                  'In conclusion, Greenwood Park is vital to our town. By upgrading the facilities now, we can make our park cleaner, '
-                  'safer, and more welcoming for everyone!',
+                  'To solve these issues, the council should arrange regular weekly maintenance and install extra recycling bins around '
+                  'the children\'s play area. Furthermore, building a free outdoor gym with simple exercise equipment would encourage '
+                  'adults and teenagers to stay active throughout the year. Organising weekend charity football games or family picnic '
+                  'days would also bring neighbours together and make the space lively.\n'
+                  'In conclusion, Greenwood Park is vital to our local community. By repairing benches and upgrading the facilities '
+                  'now, we can make our park cleaner, safer, and far more welcoming for everyone!',
   'vocab_definitions': {'community': 'All the people living in a particular local area or town.',
                         'facilities': 'Buildings, rooms, or services provided for people to use.',
                         'equipment': 'The items or apparatus needed for an activity or sport.',
@@ -1174,7 +1176,7 @@ FORMATS_L1 = [{'idx': 1,
                         'maintenance': 'Regular repair and upkeep work to keep a place in good condition.',
                         'welcoming': 'Friendly, pleasant, and inviting for visitors.'},
   'examiner_commentary': '<b>Why This Achieves Full Marks (Band 4 Composition &amp; Band 3 SPaG):</b><br>&bull; <b>Composition &amp; '
-                         "Format (12/12):</b> Clear headline, writer's byline, engaging rhetorical question, two thematic subheadings, and "
+                         "Format (12/12):</b> Clear headline, writer's byline, engaging opening question, two thematic subheadings, and "
                          'full development of all three bullet points.<br>&bull; <b>Tone &amp; Register:</b> Lively, positive community '
                          'tone that speaks directly to local readers.<br>&bull; <b>SPaG &amp; Vocabulary (9/9):</b> Complete sentences '
                          'demarcated with capital letters, full stops, and a question mark; effective connectives (<i>However, Firstly, '
@@ -1184,7 +1186,7 @@ FORMATS_L1 = [{'idx': 1,
  {'idx': 2,
   'title': 'Email (Workplace, Formal & Informal)',
   'marks': 15,
-  'word_count': '100–180 words',
+  'word_count': '150–200 words',
   'features': 'To: and Subject: header lines, polite greeting (Dear [Name],), clear opening sentence, structured paragraphs, polite '
               'sign-off (Kind regards,).',
   'topic': 'Suggesting stalls, timings, and publicity ideas for a Charity Book and Cake Sale at a community library.',
@@ -1212,7 +1214,7 @@ FORMATS_L1 = [{'idx': 1,
                        'volunteers',
                        'posters',
                        'community',
-                       'saturday',
+                       'Saturday',
                        'families',
                        'customers',
                        'raffle',
@@ -1249,7 +1251,7 @@ FORMATS_L1 = [{'idx': 1,
                         'volunteers': 'People who offer their time and help without being paid.',
                         'posters': 'Large printed notices displayed in public places to advertise an event.',
                         'community': 'Residents living in the same town or local neighbourhood.',
-                        'saturday': 'The weekend day (always spell with a capital S in your exam!).',
+                        'Saturday': 'The weekend day (always spell with a capital S in your exam!).',
                         'families': 'Parents and children attending an activity together.',
                         'customers': 'Visitors who buy goods or services from a shop or stall.',
                         'raffle': 'A competition in which people buy numbered tickets to win prizes.',
@@ -1264,7 +1266,7 @@ FORMATS_L1 = [{'idx': 1,
  {'idx': 3,
   'title': 'Formal & Informal Letter',
   'marks': 21,
-  'word_count': '150–250 words',
+  'word_count': '200–250 words',
   'features': 'Sender address & date (top right), recipient name & address (left, formal only), Dear [Name], Re: subject line, clear '
               'paragraphs, matching sign-off.',
   'topic': 'Letter of complaint to a letting agency about broken shower heating and an insecure back door lock.',
@@ -1312,19 +1314,21 @@ FORMATS_L1 = [{'idx': 1,
               'state what you want the agency to do and give a reasonable deadline.'],
   'strategy': "Place your address and date in the top right and Mr Jenkins' address on the left. Use 'Dear Mr Jenkins,' and finish with "
               "'Yours sincerely,'.",
-  'model_answer': 'META_RIGHT: Flat 3B, Riverside Court, Station Road, Westford, WF1 4AB | 3rd September 2026\n'
+  'model_answer': 'META_RIGHT: Flat 3B, Riverside Court, Station Road, Westford, WF1 4AB\n'
+                  'META_RIGHT: 3rd September 2026\n'
                   'META: Mr Paul Jenkins, Property Manager, Cityline Lettings, 45 High Street, Westford, WF2 8TR\n'
                   'SALUTATION: Dear Mr Jenkins,\n'
                   'SUB: Re: Formal Complaint – Urgent Maintenance Issues at Flat 3B, Riverside Court\n'
-                  'I am writing to make a formal complaint regarding unresolved maintenance problems at my rented property, Flat 3B '
+                  'I am writing to make a formal complaint regarding two unresolved maintenance problems at my rented property, Flat 3B '
                   'Riverside Court. I moved into the flat three weeks ago under a twelve-month tenancy agreement.\n'
-                  'Firstly, the electric shower heating fails after two minutes and turns freezing cold. This makes getting ready for work '
-                  'very difficult every morning. Secondly, the lock on the back door is loose and jammed. This is an urgent security issue '
-                  'because my family cannot lock the door properly at night, which puts our personal safety at risk.\n'
-                  'Although I have telephoned your office twice to report these faults, no contractor has visited our home. Therefore, I '
-                  'request that a qualified engineer visits my flat to complete the necessary repair work before Friday 11th September. '
-                  'Please treat this deadline as a priority.\n'
-                  'Please contact me at your earliest convenience to confirm the appointment time.\n'
+                  'Firstly, the electric shower heating unit fails after just two minutes and turns freezing cold. This makes getting '
+                  'ready for work and daily washing very difficult every morning. Secondly, the lock on the back door is loose and '
+                  'jammed. This is an urgent security issue because my family cannot lock the door properly at night, which puts our '
+                  'personal safety and belongings at real risk.\n'
+                  'Although I have telephoned your office twice to report both faults, no contractor has visited our home to inspect '
+                  'them. Therefore, I request that a qualified engineer visits my flat to complete the necessary repair work before '
+                  'Friday 11th September. Please treat this deadline as an urgent priority for our household.\n'
+                  'Please contact me by telephone or email at your earliest convenience to confirm the appointment time.\n'
                   'SALUTATION: Yours sincerely,\n'
                   'META: Jordan Miller',
   'vocab_definitions': {'tenancy': 'The legal agreement allowing a person to rent a house or flat.',
@@ -1350,7 +1354,7 @@ FORMATS_L1 = [{'idx': 1,
  {'idx': 4,
   'title': 'Report (Workplace, College & Community)',
   'marks': 15,
-  'word_count': '140–200 words',
+  'word_count': '150–200 words',
   'features': 'Report Title, To/From/Date header block, Purpose subheading, Findings/Problems subheading, bulleted Recommendations.',
   'topic': 'Investigating student travel, parking shortages, and bus delay issues at a college.',
   'audience': 'College Principal, Workplace Manager, or Community Committee.',
@@ -1429,8 +1433,8 @@ FORMATS_L1 = [{'idx': 1,
  {'idx': 5,
   'title': 'Eye-witness Account',
   'marks': 15,
-  'word_count': '120–180 words',
-  'features': 'Incident Header (Date/Time, Location, Person Involved, Reported By), What Happened (chronological), Action & First Aid, '
+  'word_count': '150–200 words',
+  'features': 'Incident Header (Date/Time, Location, Person Involved, Reported By), What Happened (in time order), Action & First Aid, '
               'Preventative Recommendations.',
   'topic': 'Stockroom lifting injury, heavy unlabelled boxes, and manual handling training.',
   'audience': 'Store Manager, Health & Safety Officer, or Shift Supervisor.',
@@ -1478,17 +1482,16 @@ FORMATS_L1 = [{'idx': 1,
                   'META: Date & Time: Wednesday 2nd September 2026 at 10:30 am | Location: Stockroom Loading Bay, Trend Fashion\n'
                   'META: Person Involved: Tom Harris (Sales Assistant) | Reported By: Chris Kelly (Shift Supervisor)\n'
                   'SUB: 1. Description of the Incident\n'
-                  'At 10:30 am on Wednesday morning, Tom Harris was unloading delivery boxes from a wooden pallet in the rear stockroom. '
-                  'He lifted a large cardboard box containing winter coats. Because the carton was overfilled and extremely heavy, Tom '
-                  'felt a sudden sharp pain in his lower back and dropped the box onto the floor.\n'
+                  'At 10:30 am on Wednesday, Tom Harris was unloading boxes from a wooden pallet in the stockroom. He lifted an '
+                  'overfilled cardboard carton of winter coats. Because it was too heavy, Tom felt sharp lower back pain and dropped '
+                  'the box onto the floor.\n'
                   'SUB: 2. Immediate Action Taken & First Aid\n'
-                  'I immediately helped Tom sit down on a chair and called Rita Gomez, our qualified first aid officer. Rita placed an ice '
-                  "pack on Tom's lower back and recorded the incident in the workplace accident book. Tom was sent home to rest and "
-                  'advised to visit his GP for a check-up.\n'
+                  'I immediately helped Tom sit down and called Rita Gomez, our first aid officer. Rita applied an ice pack to his '
+                  'lower back and recorded the event in the accident book. Tom went home to rest and was advised to see his GP.\n'
                   'SUB: 3. Safety Cause & Recommendations\n'
-                  'The delivery box had no heavy-weight warning sticker, creating a serious lifting hazard. In addition, Tom had not yet '
-                  'completed his manual handling course. To prevent another injury, all staff must complete lifting training before '
-                  'working in the stockroom, and two people must lift heavy boxes together.',
+                  'The carton carried no heavy-weight warning label, creating a hazard. Also, Tom had not yet taken manual handling '
+                  'training. All staff must finish lifting training before stockroom duties, and heavy deliveries require a two-person '
+                  'lift.',
   'vocab_definitions': {'incident': 'An unplanned workplace event, accident, or near-miss.',
                         'injury': "Physical harm or damage done to a person's body.",
                         'stockroom': 'A storage room behind a shop where goods and deliveries are kept.',
@@ -1502,7 +1505,7 @@ FORMATS_L1 = [{'idx': 1,
                         'supervisor': 'A team leader or manager who oversees staff on a shift.',
                         'prevent': 'To stop something dangerous or unwanted from happening.'},
   'examiner_commentary': '<b>Why This Achieves Full Marks (Band 3 Composition &amp; Band 3 SPaG):</b><br>&bull; <b>Composition &amp; '
-                         'Format (9/9):</b> Complete safety log metadata header, clear chronological narrative, first aid record, and '
+                         'Format (9/9):</b> Complete safety log metadata header, clear step-by-step account in time order, first aid record, and '
                          'actionable preventative steps.<br>&bull; <b>Tone &amp; Register:</b> Calm, factual, and professional safety tone '
                          'throughout.<br>&bull; <b>SPaG &amp; Vocabulary (6/6):</b> Consistent past tense for the event, present modal '
                          'verbs (<i>must</i>) for recommendations, and accurate spelling of all 12 safety terms.',
@@ -1510,7 +1513,7 @@ FORMATS_L1 = [{'idx': 1,
  {'idx': 6,
   'title': 'Advice & Information Leaflet',
   'marks': 21,
-  'word_count': '150–250 words',
+  'word_count': '200–250 words',
   'features': 'Bold main title, supportive strapline, short introduction, clear section subheadings, bullet points starting with '
               'imperative verbs, contact/help box.',
   'topic': 'Revision tips, managing stress, healthy habits, and study schedules for students.',
@@ -1587,7 +1590,7 @@ FORMATS_L1 = [{'idx': 1,
                         'library': 'A quiet room or building containing books and study spaces.',
                         'organised': 'Planned and arranged neatly and efficiently.'},
   'examiner_commentary': '<b>Why This Achieves Full Marks (Band 4 Composition &amp; Band 3 SPaG):</b><br>&bull; <b>Composition &amp; '
-                         'Format (12/12):</b> Eye-catching title, supportive strapline, rhetorical question opener, parallel imperative '
+                         'Format (12/12):</b> Eye-catching title, supportive strapline, engaging question opener, parallel imperative '
                          'bullets, and a specific helpdesk contact section.<br>&bull; <b>Tone &amp; Register:</b> Warm, encouraging, and '
                          "practical tone using direct address ('you').<br>&bull; <b>SPaG &amp; Vocabulary (9/9):</b> Accurate colons "
                          "inside bullet points, complex sentences with 'When' and 'If', and correct spelling of all 12 study terms.",
@@ -1595,7 +1598,7 @@ FORMATS_L1 = [{'idx': 1,
  {'idx': 7,
   'title': 'Review (Café, Service, Product & Venue)',
   'marks': 15,
-  'word_count': '110–170 words',
+  'word_count': '150–200 words',
   'features': 'Engaging review title, Star Rating (e.g. 4/5 Stars) & reviewer byline, what was tested/visited, positives, negatives, final '
               'recommendation.',
   'topic': 'Reviewing a new local café/bakery (The Corner Bakery) after lunch with a friend.',
@@ -1674,7 +1677,7 @@ FORMATS_L1 = [{'idx': 1,
  {'idx': 8,
   'title': 'Online Feedback Form',
   'marks': 15,
-  'word_count': '100–160 words',
+  'word_count': '150–200 words',
   'features': 'Customer Name, Order/Booking Reference, Date, Service Rating, structured feedback paragraphs, clear resolution request '
               '(refund/replacement).',
   'topic': 'Online order of walking boots arriving late, damaged packaging, and wrong size/colour sent.',
@@ -1753,7 +1756,7 @@ FORMATS_L1 = [{'idx': 1,
  {'idx': 9,
   'title': 'Online Forum / Blog Post',
   'marks': 15,
-  'word_count': '110–170 words',
+  'word_count': '150–200 words',
   'features': 'Forum Thread / Blog Title, Username & Date header, friendly greeting to posters, clear personal view with reasons, closing '
               'question to readers.',
   'topic': 'Sharing advice on PetCare Community Forum about adopting a rescue dog vs buying a puppy.',
@@ -1831,7 +1834,7 @@ FORMATS_L1 = [{'idx': 1,
  {'idx': 10,
   'title': 'Newsletter (Club, Community & Staff)',
   'marks': 15,
-  'word_count': '130–190 words',
+  'word_count': '150–200 words',
   'features': 'Newsletter Masthead & Issue Date, 2–3 short section subheadings, celebratory news, upcoming event details (day, time, '
               'cost), call for volunteers.',
   'topic': 'Youth club football victory, new weekly gaming night, and call for tuck shop volunteers.',
@@ -1909,8 +1912,8 @@ FORMATS_L1 = [{'idx': 1,
  {'idx': 11,
   'title': 'Diary / Reflective Learning Log',
   'marks': 15,
-  'word_count': '110–170 words',
-  'features': "Log Header (Date, Learner Name, Session/Shift), chronological reflection in first person ('I'), feelings & challenges, what "
+  'word_count': '150–200 words',
+  'features': "Log Header (Date, Learner Name, Session/Shift), time-ordered reflection in first person ('I'), feelings & challenges, what "
               'was learned, next target.',
   'topic': 'Reflecting on the first practical day in a college workshop, health and safety rules, and building confidence.',
   'audience': 'Your course tutor, workplace assessor, or personal training portfolio.',
@@ -1987,7 +1990,7 @@ FORMATS_L1 = [{'idx': 1,
 FORMATS_L2 = [{'idx': 1,
   'title': 'Article (Magazine, Newspaper & Web)',
   'marks': 21,
-  'word_count': '250–350 words',
+  'word_count': '250–300 words',
   'features': 'Catchy headline, byline (By [Name]), engaging opening hook, 2–3 thematic subheadings, balanced body paragraphs with '
               'rhetorical devices, decisive concluding call to action.',
   'topic': 'The benefits and drawbacks of flexible/hybrid working for employees, local shops, and transport.',
@@ -2019,28 +2022,29 @@ FORMATS_L2 = [{'idx': 1,
   'model_answer': 'TITLE: Flexible Working: Is It Helping or Hurting Our Community?\n'
                   'META: By Alex Morgan | Community Features Correspondent\n'
                   '\n'
-                  'Over the last few years, the way we work has changed completely. Many people in Greendale now work from home or do '
-                  'hybrid working hours instead of travelling to an office every day. But is this new routine good for our town, or is it '
-                  'creating unexpected challenges?\n'
+                  'Over the last few years, working patterns across the UK have changed dramatically. Many people in Greendale now work '
+                  'from home or adopt hybrid working schedules instead of commuting to an office every day. However, is this cultural '
+                  'shift genuinely strengthening our town, or is it creating unforeseen pressures for local life?\n'
                   '\n'
                   'SUB: The Benefits for Workers\n'
-                  "Firstly, flexible working has significantly improved people's work-life balance. Without a stressful daily commute, "
-                  'workers spend more time with family, exercise, and cook healthy meals. Many residents report that their mental '
-                  'wellbeing is much better. In addition, people say their productivity has increased because they have fewer noisy '
-                  'distractions at home.\n'
+                  "Firstly, flexible working has significantly improved employees' work-life balance. Without an exhausting daily commute, "
+                  'workers spend more quality time with family, exercise outdoors, and prepare healthier meals. Many residents report '
+                  'lower stress and stronger mental wellbeing. Furthermore, employers note that staff productivity has risen because '
+                  'home offices offer fewer noisy distractions than open-plan workplaces.\n'
                   '\n'
                   'SUB: Challenges for Local Shops and Transport\n'
-                  'On the other hand, there are clear drawbacks. Some workers experience isolation at home without colleagues. '
-                  'Furthermore, local businesses and town-centre cafes are losing money because fewer commuters buy lunch or coffee. Buses '
-                  'and trains are also less full, which could lead to reduced transport infrastructure in the future.\n'
+                  'On the other hand, clear drawbacks remain. Some remote staff experience social isolation at home without regular '
+                  'contact with colleagues. Meanwhile, independent businesses and town-centre cafes are losing vital trade because '
+                  'fewer office commuters buy lunches or coffee. Bus and train passenger numbers have also fallen, threatening vital '
+                  'transport infrastructure and route frequencies in the future.\n'
                   '\n'
                   'SUB: What Support Is Needed?\n'
-                  'To make this system sustainable for everyone, our council and employers must take action. The council should open '
-                  'shared workspace facilities in the library with fast internet and meeting rooms. Meanwhile, employers must provide safe '
-                  'ergonomic equipment and check on staff regularly.\n'
+                  'To make this system sustainable for everyone, both our local council and regional employers must act decisively. The '
+                  'council should open shared community workspace hubs inside the library with fast broadband and bookable meeting '
+                  'rooms. Simultaneously, employers must supply safe ergonomic desks and maintain regular team check-ins.\n'
                   '\n'
-                  'In conclusion, flexible working is here to stay. If we work together to support both remote workers and local '
-                  'businesses, our whole community will benefit.',
+                  'In conclusion, flexible working is clearly here to stay. If we invest wisely to support both remote staff and high-street '
+                  'traders, our whole community will thrive.',
   'vocab_definitions': {'flexible working': 'working arrangements that allow employees to work from home or adjust their hours',
                         'work-life balance': 'having a healthy division of time between career responsibilities and personal life',
                         'commute': 'the regular daily journey between home and a place of work',
@@ -2217,29 +2221,32 @@ FORMATS_L2 = [{'idx': 1,
               'State clearly what compensation or remedial action you expect.'],
   'strategy': 'Read all bullet points before you begin. Spend 5 minutes planning your paragraphs and vocabulary. Turn over for the model '
               'answer.',
-  'model_answer': 'META_RIGHT: 12 Meadow Close, Glasgow, G12 8QQ | 3rd September 2026\n'
+  'model_answer': 'META_RIGHT: 12 Meadow Close, Glasgow, G12 8QQ\n'
+                  'META_RIGHT: 3rd September 2026\n'
                   'META: Mr Marcus Vance, General Manager, Highland View Hotel, Fort William, PH33 6TQ\n'
                   'META: Re: Formal Complaint Regarding Stay (Booking Ref: #HV-4092)\n'
                   '\n'
                   'SALUTATION: Dear Mr Vance,\n'
                   '\n'
                   'I am writing to express my strong dissatisfaction with the substandard service my family received at your hotel during '
-                  "our chronological stay from 28th to 30th August 2026. We pre-booked this weekend to celebrate my mother's 70th "
-                  'birthday, but the experience was ruined by repeated operational failures.\n'
+                  "our recent weekend stay from 28th to 30th August 2026. We pre-booked two suites specifically to celebrate my mother's "
+                  '70th birthday, yet the occasion was ruined by repeated operational failures.\n'
                   '\n'
-                  'Firstly, upon our arrival at 3:30 pm, our family room was not ready. We were forced to wait in the lobby until 5:30 pm '
-                  'without any explanation. When we finally entered the room, the heating was broken and the bedroom was freezing; despite '
-                  'speaking to reception twice, no staff member brought extra blankets.\n'
+                  'Firstly, upon arriving at 3:30 pm, our family rooms were still unprepared. We were forced to wait in the reception lobby '
+                  'until 5:30 pm without any apology or refreshment. When we eventually entered the suite, the central heating had failed '
+                  'and the bedroom was freezing; despite speaking to reception twice, no staff member provided portable heaters or extra '
+                  'blankets.\n'
                   '\n'
-                  'Secondly, the service during our evening meal was unacceptable. Although we had a pre-booked table for 7:00 pm, we '
-                  'waited over 75 minutes for our food because the restaurant was severely understaffed. When I raised these issues at '
-                  'checkout, the duty manager was dismissive and refused to apologise.\n'
+                  'Secondly, the service during Saturday evening dinner was wholly unacceptable. Although we held a confirmed reservation '
+                  'for 7:00 pm, we waited over 75 minutes for main courses because the kitchen and dining room were severely '
+                  'understaffed. When I raised these failures politely at checkout, the duty manager remained dismissive and refused to '
+                  'acknowledge our complaints.\n'
                   '\n'
-                  'This poor service caused serious inconvenience and spoiled a milestone family celebration. As fair compensation and '
-                  'remedial action, I request a 50% reimbursement of our booking fee (£240) alongside a written assurance that your '
-                  'heating and staffing procedures have been reviewed.\n'
+                  'These lapses caused substantial inconvenience and spoiled a milestone family celebration. As fair compensation and '
+                  'remedial action, I request a 50% reimbursement of our booking fee (£240) alongside written confirmation that your '
+                  'heating maintenance and weekend staffing procedures have been reviewed.\n'
                   '\n'
-                  'I look forward to your response within 14 days to achieve a satisfactory resolution.\n'
+                  'I look forward to your written response within 14 days so that we may reach a satisfactory resolution.\n'
                   '\n'
                   'SALUTATION: Yours sincerely,\n'
                   'SALUTATION: Jordan Bell',
@@ -2291,7 +2298,7 @@ FORMATS_L2 = [{'idx': 1,
  {'idx': 4,
   'title': 'Report (Business, Research & Investigation)',
   'marks': 21,
-  'word_count': '250–320 words',
+  'word_count': '250–300 words',
   'features': 'Formal Report Title, metadata block (To, From, Date, Purpose), section subheadings (Introduction, Findings, '
               'Recommendations), statistical evidence, numbered action points.',
   'topic': 'Investigating healthy food uptake in the staff and student canteen and proposing improvements.',
@@ -2326,25 +2333,25 @@ FORMATS_L2 = [{'idx': 1,
                   'META: Date: 3rd September 2026 | Purpose: To examine canteen food habits and recommend improvements\n'
                   '\n'
                   'SUB: 1. Introduction and Methodology\n'
-                  'Recently, catering staff reported that uptake of fresh meals has dropped while purchases of high-sugar snacks have '
-                  'risen. To investigate the barriers preventing healthy eating, our committee conducted a structured survey of 200 staff '
-                  'and students.\n'
+                  'Recently, catering supervisors reported that daily uptake of fresh meals has fallen while purchases of high-sugar '
+                  'snacks and pastry items have risen steadily. To investigate the key barriers preventing healthier choices at lunchtime, '
+                  'our committee conducted a structured survey across 200 staff members and full-time students.\n'
                   '\n'
                   'SUB: 2. Survey Findings and Barriers\n'
-                  "Analysis of the respondents' feedback highlighted three primary obstacles to choosing nutritious meals:\n"
-                  '• Excessive Cost: A large proportion of respondents (68%) stated that healthy options are too expensive; a fresh salad '
-                  'costs £5.50, whereas chips and pasties cost only £2.50.\n'
-                  '• Limited Availability: Over half of respondents (54%) noted that vegetarian and salad options sell out by 1:00 pm, '
-                  'leaving late diners with only fried fast food.\n'
-                  '• Point-of-Sale Prompts: Nearly three-quarters (72%) confirmed they would purchase fresh fruit pots and smoothies if '
-                  'prices were subsidised.\n'
+                  "Detailed analysis of the respondents' feedback highlighted three primary obstacles restricting nutritious eating:\n"
+                  '• Excessive Cost: A clear majority of respondents (68%) stated that healthy options remain unaffordable; a fresh chicken '
+                  'or bean salad currently costs £5.50, whereas chips and pasties cost only £2.50.\n'
+                  '• Limited Availability: Over half of respondents (54%) noted that vegetarian dishes and fresh salad bowls routinely sell '
+                  'out before 1:00 pm, leaving later lunch groups with only fried fast food.\n'
+                  '• Point-of-Sale Prompts: Nearly three-quarters (72%) confirmed they would regularly purchase fresh fruit pots and '
+                  'smoothies if combo prices were subsidised.\n'
                   '\n'
                   'SUB: 3. Actionable Recommendations\n'
-                  'To improve the daily nutrient intake of staff and students, the following feasible recommendations should be '
+                  'To boost daily nutrient intake across campus without reducing kitchen revenue, the following feasible measures should be '
                   'implemented:\n'
-                  "• 1. Introduce a subsidised 'Healthy Meal Deal' (salad wrap, whole fruit, and water capped at £3.50).\n"
-                  '• 2. Increase daily kitchen preparation of vegetarian meals so availability lasts until 2:30 pm.\n'
-                  '• 3. Replace checkout confectionery displays with fruit baskets and free filtered water stations.',
+                  "• 1. Launch a subsidised 'Healthy Meal Deal' (fresh wrap, whole fruit, and filtered water capped at £3.50).\n"
+                  '• 2. Expand daily kitchen batch preparation of vegetarian and salad options so stock lasts until 2:30 pm.\n'
+                  '• 3. Replace checkout confectionery racks with seasonal fruit baskets and refillable water stations.',
   'vocab_definitions': {'survey': 'a structured investigation gathering data and opinions from a sample group',
                         'proportion': 'a comparative part, share, or percentage of a whole group',
                         'nutritious': 'containing essential vitamins and healthy nutrients that nourish the body',
@@ -2390,7 +2397,7 @@ FORMATS_L2 = [{'idx': 1,
  {'idx': 5,
   'title': 'Eye-witness Account',
   'marks': 15,
-  'word_count': '200–260 words',
+  'word_count': '200–250 words',
   'features': 'Administrative metadata grid (Date, Time, Location, Injured Person, Reporter), Description of Incident, Immediate Action '
               'Taken, Root Cause Analysis, Preventative Measures.',
   'topic': 'Warehouse slip on spilled detergent, injury treatment, and safety protocol updates.',
@@ -2586,7 +2593,7 @@ FORMATS_L2 = [{'idx': 1,
  {'idx': 7,
   'title': 'Review (Product, Venue, Service & Event)',
   'marks': 15,
-  'word_count': '200–260 words',
+  'word_count': '200–250 words',
   'features': 'Evaluative title, star rating & reviewer byline, context intro, strengths section, weaknesses/improvements section, '
               'value-for-money verdict & recommendation.',
   'topic': 'Evaluating a newly opened community gym and fitness centre.',
@@ -2683,7 +2690,7 @@ FORMATS_L2 = [{'idx': 1,
  {'idx': 8,
   'title': 'Online Feedback Form',
   'marks': 15,
-  'word_count': '180–230 words',
+  'word_count': '200–250 words',
   'features': 'Form field header (Customer Name, Order Ref, Product/Service, Date), clear section labels (Reason for Feedback, Details of '
               'Issues, Impact, Action Required).',
   'topic': 'Reporting damaged furniture delivery and missing parts with request for resolution.',
@@ -2777,7 +2784,7 @@ FORMATS_L2 = [{'idx': 1,
  {'idx': 9,
   'title': 'Online Forum / Blog Post',
   'marks': 15,
-  'word_count': '220–280 words',
+  'word_count': '200–250 words',
   'features': "Thread title & username header (Thread:, Post by:), community greeting ('Hi CareerSeeker24 and everyone,'), balanced "
               'comparison, real-world example, closing question for comments.',
   'topic': 'Debating the value of university degrees versus apprenticeships and job training.',
@@ -2875,7 +2882,7 @@ FORMATS_L2 = [{'idx': 1,
  {'idx': 10,
   'title': 'Newsletter (Community & Staff)',
   'marks': 15,
-  'word_count': '230–280 words',
+  'word_count': '200–250 words',
   'features': 'Newsletter masthead title, Issue number & Date banner, welcoming intro, celebratory news section, upcoming events section '
               'with dates/times, volunteer/donation call to action.',
   'topic': 'Celebrating community garden harvest, announcing sensory garden project, and asking for volunteers.',
@@ -3067,7 +3074,7 @@ WORKBOOK_L1_TASKS = [{'format_idx': 1,
   'format_name': 'Article',
   'question_num': 1,
   'marks': 21,
-  'word_count': '150–250 words',
+  'word_count': '200–250 words',
   'topic': 'Protecting Local Wildlife & Creating Nature-Friendly Gardens in Our Town',
   'audience': 'Local residents reading the Oakwood Community Magazine',
   'specialist_words': ['wildlife',
@@ -3092,7 +3099,7 @@ WORKBOOK_L1_TASKS = [{'format_idx': 1,
   'format_name': 'Article',
   'question_num': 2,
   'marks': 21,
-  'word_count': '150–250 words',
+  'word_count': '200–250 words',
   'topic': 'Why Volunteering in Your Neighbourhood Is Great for Confidence and New Skills',
   'audience': 'Adult learners and local residents reading a town website',
   'specialist_words': ['volunteering',
@@ -3116,7 +3123,7 @@ WORKBOOK_L1_TASKS = [{'format_idx': 1,
   'format_name': 'Email (Workplace)',
   'question_num': 1,
   'marks': 15,
-  'word_count': '100–180 words',
+  'word_count': '150–200 words',
   'topic': 'Suggesting Simple Energy-Saving Steps in the Office',
   'audience': 'Your Office Manager, Mrs Sarah Jenkins',
   'specialist_words': ['electricity',
@@ -3138,10 +3145,10 @@ WORKBOOK_L1_TASKS = [{'format_idx': 1,
               'Offer to help put up reminder signs this Friday and sign off politely.'],
   'strategy': "Include To/Subject headers, polite workplace tone, clear paragraphs, and 'Kind regards,'."},
  {'format_idx': 2,
-  'format_name': 'Email (Workplace)',
+  'format_name': 'Email (Informal / Friendly)',
   'question_num': 2,
   'marks': 15,
-  'word_count': '100–180 words',
+  'word_count': '150–200 words',
   'topic': 'Organising a Sunday Charity Walk & Picnic with Friends',
   'audience': 'Your walking group friends',
   'specialist_words': ['sponsored',
@@ -3165,7 +3172,7 @@ WORKBOOK_L1_TASKS = [{'format_idx': 1,
   'format_name': 'Formal Letter',
   'question_num': 1,
   'marks': 21,
-  'word_count': '150–250 words',
+  'word_count': '200–250 words',
   'topic': 'Complaining to the Bus Company About Late Morning Buses on Route 18',
   'audience': 'Customer Relations Manager, CityLink Buses, 12 Station Road, Bristol BS1 3AA',
   'specialist_words': ['timetable',
@@ -3190,7 +3197,7 @@ WORKBOOK_L1_TASKS = [{'format_idx': 1,
   'format_name': 'Formal Letter',
   'question_num': 2,
   'marks': 21,
-  'word_count': '150–250 words',
+  'word_count': '200–250 words',
   'topic': 'Inviting a Relative to a Special Family Birthday Meal',
   'audience': 'Your Aunt Clara, who lives in another town',
   'specialist_words': ['celebration',
@@ -3199,7 +3206,7 @@ WORKBOOK_L1_TASKS = [{'format_idx': 1,
                        'transport',
                        'spare room',
                        'menu',
-                       'saturday',
+                       'Saturday',
                        'family',
                        'memories',
                        'invitation'],
@@ -3214,7 +3221,7 @@ WORKBOOK_L1_TASKS = [{'format_idx': 1,
   'format_name': 'Report',
   'question_num': 1,
   'marks': 15,
-  'word_count': '140–200 words',
+  'word_count': '150–200 words',
   'topic': 'Report on Staff Break Room Hygiene & Kitchen Appliances',
   'audience': 'Workplace Facilities Manager, Mr David Ross',
   'specialist_words': ['hygiene',
@@ -3238,7 +3245,7 @@ WORKBOOK_L1_TASKS = [{'format_idx': 1,
   'format_name': 'Report',
   'question_num': 2,
   'marks': 15,
-  'word_count': '140–200 words',
+  'word_count': '150–200 words',
   'topic': 'Report on Weekend Visitor Facilities at Lakeside Nature Reserve',
   'audience': 'Parks & Countryside Officer at the Local Council',
   'specialist_words': ['footpaths',
@@ -3263,7 +3270,7 @@ WORKBOOK_L1_TASKS = [{'format_idx': 1,
   'format_name': 'Eye-witness Account',
   'question_num': 1,
   'marks': 15,
-  'word_count': '120–180 words',
+  'word_count': '150–200 words',
   'topic': 'Damaged Power Cable on Workshop Sander (Near-Miss Safety Report)',
   'audience': 'Workshop Health & Safety Supervisor',
   'specialist_words': ['damaged',
@@ -3286,7 +3293,7 @@ WORKBOOK_L1_TASKS = [{'format_idx': 1,
   'format_name': 'Eye-witness Account',
   'question_num': 2,
   'marks': 15,
-  'word_count': '120–180 words',
+  'word_count': '150–200 words',
   'topic': 'Minor Cut & First Aid Treatment in the Staff Kitchenette',
   'audience': 'Store Health & Safety Officer',
   'specialist_words': ['first aid',
@@ -3305,12 +3312,12 @@ WORKBOOK_L1_TASKS = [{'format_idx': 1,
               'Describe how the accident happened and the first aid given (cleaning the cut with antiseptic wipe and applying a waterproof '
               'plaster).',
               'Explain how the broken glass was safely wrapped and disposed of, and recommend checking all staff glassware weekly.'],
-  'strategy': 'Write clearly in chronological order using calm, factual sentences.'},
+  'strategy': 'Write clearly in clear time order using calm, factual sentences.'},
  {'format_idx': 6,
   'format_name': 'Advice Leaflet',
   'question_num': 1,
   'marks': 21,
-  'word_count': '150–250 words',
+  'word_count': '200–250 words',
   'topic': 'Staying Warm and Cutting Heating Bills at Home This Winter',
   'audience': 'Local residents visiting the Community Advice Centre',
   'specialist_words': ['thermostat',
@@ -3335,7 +3342,7 @@ WORKBOOK_L1_TASKS = [{'format_idx': 1,
   'format_name': 'Advice Leaflet',
   'question_num': 2,
   'marks': 21,
-  'word_count': '150–250 words',
+  'word_count': '200–250 words',
   'topic': 'Top Tips for Safe Cycling on Busy Town Roads',
   'audience': 'New adult and teenage cyclists in your town',
   'specialist_words': ['helmet', 'reflective', 'lights', 'brakes', 'tyres', 'signals', 'cycle lane', 'junctions', 'visible', 'confident'],
@@ -3352,7 +3359,7 @@ WORKBOOK_L1_TASKS = [{'format_idx': 1,
   'format_name': 'Review',
   'question_num': 1,
   'marks': 15,
-  'word_count': '110–170 words',
+  'word_count': '150–200 words',
   'topic': 'Review of the Newly Refurbished Starlight Cinema on Market Street',
   'audience': 'Local residents reading the town entertainment website',
   'specialist_words': ['comfortable', 'reclining', 'screen', 'sound', 'tickets', 'popcorn', 'queues', 'friendly', 'value', 'recommend'],
@@ -3367,7 +3374,7 @@ WORKBOOK_L1_TASKS = [{'format_idx': 1,
   'format_name': 'Review',
   'question_num': 2,
   'marks': 15,
-  'word_count': '110–170 words',
+  'word_count': '150–200 words',
   'topic': "Review of a 'StormGuard' Waterproof Winter Walking Jacket",
   'audience': 'Shoppers on an outdoor clothing website',
   'specialist_words': ['waterproof', 'lightweight', 'hood', 'pockets', 'zip', 'windproof', 'warm', 'sizing', 'durable', 'bargain'],
@@ -3382,7 +3389,7 @@ WORKBOOK_L1_TASKS = [{'format_idx': 1,
   'format_name': 'Online Feedback Form',
   'question_num': 1,
   'marks': 15,
-  'word_count': '100–160 words',
+  'word_count': '150–200 words',
   'topic': 'Late Grocery Home Delivery with Missing Frozen Items',
   'audience': 'Customer Care Team at FreshMart Supermarket',
   'specialist_words': ['delivery',
@@ -3406,7 +3413,7 @@ WORKBOOK_L1_TASKS = [{'format_idx': 1,
   'format_name': 'Online Feedback Form',
   'question_num': 2,
   'marks': 15,
-  'word_count': '100–160 words',
+  'word_count': '150–200 words',
   'topic': 'Patient Feedback on a Dental Check-Up & Helpful Receptionist',
   'audience': 'Practice Manager at Parkside Dental Clinic',
   'specialist_words': ['appointment',
@@ -3430,7 +3437,7 @@ WORKBOOK_L1_TASKS = [{'format_idx': 1,
   'format_name': 'Online Forum / Blog Post',
   'question_num': 1,
   'marks': 15,
-  'word_count': '110–170 words',
+  'word_count': '150–200 words',
   'topic': 'Should Public Parks Have Separate Fenced Areas for Dogs?',
   'audience': "Local residents on the 'Greenwood Town Talk' online forum",
   'specialist_words': ['owners', 'fenced', 'children', 'picnic', 'leads', 'exercise', 'safe', 'fouling', 'bins', 'respectful'],
@@ -3445,7 +3452,7 @@ WORKBOOK_L1_TASKS = [{'format_idx': 1,
   'format_name': 'Online Forum / Blog Post',
   'question_num': 2,
   'marks': 15,
-  'word_count': '110–170 words',
+  'word_count': '150–200 words',
   'topic': 'Blog Post: My First Month Commuting to Work by Bike Instead of Car',
   'audience': 'Readers of a local health and everyday lifestyle blog',
   'specialist_words': ['commute', 'traffic', 'petrol', 'energetic', 'canal path', 'pannier bag', 'waterproof', 'fitness', 'money', 'habit'],
@@ -3460,7 +3467,7 @@ WORKBOOK_L1_TASKS = [{'format_idx': 1,
   'format_name': 'Newsletter',
   'question_num': 1,
   'marks': 15,
-  'word_count': '130–190 words',
+  'word_count': '150–200 words',
   'topic': 'Riverside Sports & Social Club Monthly Member Newsletter',
   'audience': 'Club members and local families',
   'specialist_words': ['tournament',
@@ -3485,7 +3492,7 @@ WORKBOOK_L1_TASKS = [{'format_idx': 1,
   'format_name': 'Newsletter',
   'question_num': 2,
   'marks': 15,
-  'word_count': '130–190 words',
+  'word_count': '150–200 words',
   'topic': 'Oakwood Primary Parent & Carer Book Fair Newsletter',
   'audience': 'Parents, carers, and school staff',
   'specialist_words': ['reading',
@@ -3510,7 +3517,7 @@ WORKBOOK_L1_TASKS = [{'format_idx': 1,
   'format_name': 'Diary / Learning Log',
   'question_num': 1,
   'marks': 15,
-  'word_count': '110–170 words',
+  'word_count': '150–200 words',
   'topic': 'Learning Log: Practical Food Hygiene & Baking Session in the Catering Kitchen',
   'audience': 'Your hospitality course tutor',
   'specialist_words': ['apron',
@@ -3535,7 +3542,7 @@ WORKBOOK_L1_TASKS = [{'format_idx': 1,
   'format_name': 'Diary / Learning Log',
   'question_num': 2,
   'marks': 15,
-  'word_count': '110–170 words',
+  'word_count': '150–200 words',
   'topic': 'Learning Log: Assisting Visitors at the Community Library Help Desk',
   'audience': 'Your volunteer coordinator',
   'specialist_words': ['scanner',
@@ -3554,13 +3561,13 @@ WORKBOOK_L1_TASKS = [{'format_idx': 1,
               'Describe the tasks you completed on the help desk and how you spoke politely to visitors.',
               "Explain a problem you solved with your supervisor's help (clearing a paper jam in the public printer).",
               "State your personal learning goal for next Saturday's shift."],
-  'strategy': 'Use chronological paragraphs, honest first-person reflection, and accurate spelling.'}]
+  'strategy': 'Organise your paragraphs in clear time order, honest first-person reflection, and accurate spelling.'}]
 
 WORKBOOK_L2_TASKS = [{'format_idx': 1,
   'format_name': 'Article',
   'question_num': 1,
   'marks': 21,
-  'word_count': '250–350 words',
+  'word_count': '250–300 words',
   'topic': 'The Rise of Cashless High Streets: Convenience or Financial Exclusion?',
   'audience': 'Readers of a regional current affairs magazine (The Metro Observer)',
   'specialist_words': ['contactless',
@@ -3586,7 +3593,7 @@ WORKBOOK_L2_TASKS = [{'format_idx': 1,
   'format_name': 'Article',
   'question_num': 2,
   'marks': 21,
-  'word_count': '250–350 words',
+  'word_count': '250–300 words',
   'topic': 'Why Every Secondary School and College Should Teach Practical Financial Literacy',
   'audience': 'Parents, educators, and adult learners reading an education journal',
   'specialist_words': ['curriculum',
@@ -3663,7 +3670,7 @@ WORKBOOK_L2_TASKS = [{'format_idx': 1,
   'format_name': 'Formal Letter',
   'question_num': 1,
   'marks': 21,
-  'word_count': '250–350 words',
+  'word_count': '250–300 words',
   'topic': 'Disputing an Inaccurate Commercial Smart Meter Energy Bill',
   'audience': 'Billing Disputes Manager at Sovereign Business Energy Ltd, Manchester M1 4BT',
   'specialist_words': ['discrepancy',
@@ -3689,7 +3696,7 @@ WORKBOOK_L2_TASKS = [{'format_idx': 1,
   'format_name': 'Formal Letter',
   'question_num': 2,
   'marks': 21,
-  'word_count': '250–350 words',
+  'word_count': '250–300 words',
   'topic': 'Job Application for Regional Logistics & Fleet Coordinator',
   'audience': 'HR Recruitment Director, Mrs Clare Henderson, TransNational Freight Ltd, Leeds LS1 5DL',
   'specialist_words': ['route optimisation',
@@ -3715,7 +3722,7 @@ WORKBOOK_L2_TASKS = [{'format_idx': 1,
   'format_name': 'Report',
   'question_num': 1,
   'marks': 21,
-  'word_count': '250–350 words',
+  'word_count': '250–300 words',
   'topic': 'Feasibility Report on Transitioning the Delivery Fleet to Electric Vans',
   'audience': 'Board of Directors at MetroFresh Commercial Catering',
   'specialist_words': ['decarbonisation',
@@ -3741,7 +3748,7 @@ WORKBOOK_L2_TASKS = [{'format_idx': 1,
   'format_name': 'Report',
   'question_num': 2,
   'marks': 21,
-  'word_count': '250–350 words',
+  'word_count': '250–300 words',
   'topic': 'Evaluation Report on New Staff Induction & First-Year Retention',
   'audience': 'Senior Management Team at Horizon Contact Services',
   'specialist_words': ['onboarding',
@@ -3815,7 +3822,7 @@ WORKBOOK_L2_TASKS = [{'format_idx': 1,
   'format_name': 'Advice Leaflet',
   'question_num': 1,
   'marks': 21,
-  'word_count': '250–350 words',
+  'word_count': '250–300 words',
   'topic': 'Protecting Personal Data & Avoiding Phishing Scams When Working Remotely',
   'audience': 'Company employees working from home or travelling',
   'specialist_words': ['multi-factor',
@@ -3839,7 +3846,7 @@ WORKBOOK_L2_TASKS = [{'format_idx': 1,
   'format_name': 'Advice Leaflet',
   'question_num': 2,
   'marks': 21,
-  'word_count': '250–350 words',
+  'word_count': '250–300 words',
   'topic': 'Preparing for Competency-Based Job Interviews: A Practical Candidate Guide',
   'audience': 'Jobseekers and career changers attending a regional employment hub',
   'specialist_words': ['competency',

@@ -383,8 +383,8 @@ h3 {{ font-family:'Lexend',sans-serif; font-weight:700; font-size:12pt; margin:0
                border-top:1.5px dashed var(--soft); font-weight:700; font-size:10pt; color:var(--primary); }}
 .wbox .wans span.blank {{ display:inline-block; width:45mm; border-bottom:2px solid var(--ink); height:7mm; }}
 .qstack {{ display:flex; flex-direction:column; gap:4mm; }}
-.qstack > .qitem {{ flex:1 1 0; display:flex; flex-direction:column; gap:2mm; min-height:0; }}
-.qstack > .qitem > .wbox {{ flex:1 1 0; }}
+.qstack > .qitem {{ flex:1 1 auto; display:flex; flex-direction:column; gap:2mm; min-height:fit-content; }}
+.qstack > .qitem > .wbox {{ flex:1 1 auto; min-height:15mm; }}
 .qitem .qtext {{ display:flex; gap:3mm; font-size:10.5pt; }}
 .qitem .qn {{ flex:0 0 auto; width:7mm; height:7mm; border-radius:2.2mm; background:var(--primary); color:#fff;
               font-weight:800; display:flex; align-items:center; justify-content:center; font-size:10pt; }}
@@ -395,10 +395,8 @@ h3 {{ font-family:'Lexend',sans-serif; font-weight:700; font-size:12pt; margin:0
            display:flex; flex-direction:column; overflow:hidden; }}
 .flines .fl-head, .flines .fl {{ flex:0 0 auto; background:#fff; padding:2.5mm 5mm 1mm 5mm;
                                 font-weight:700; color:var(--primary); font-size:11.5pt; /* hf-ok */ }}
-.flines .fl-lines {{ flex:1 1 auto; margin:2.5mm 5mm 3mm 5mm; background-color:#ffffff;
-                     background-image:repeating-linear-gradient(to bottom, #ffffff 0,
-                     #ffffff calc(var(--gap, 11mm) - 1.6px), #9fb0c4 calc(var(--gap, 11mm) - 1.6px),
-                     #9fb0c4 var(--gap, 11mm)); }}
+.flines .fl-lines {{ flex:1 1 0; min-height:0; overflow:hidden; margin:2.5mm 5mm 3mm 5mm; background-color:#ffffff; }}
+.flines .fl-lines .rl {{ height:var(--gap, 9.5mm); border-bottom:0.75pt solid #9fb0c4; box-sizing:border-box; }}
 .flines .fl-head + .fl-lines, .flines .fl + .fl-lines {{ margin-top:0; }}
 
 .fgrid {{ border:2px solid var(--soft); border-radius:6px; background-color:#fff;
@@ -417,8 +415,8 @@ h3 {{ font-family:'Lexend',sans-serif; font-weight:700; font-size:12pt; margin:0
 .fnotes {{ border:2px dashed var(--soft); border-radius:8px; background:#fff; display:flex; flex-direction:column; }}
 .fnotes .nt {{ flex:0 0 auto; font-family:'Lexend',sans-serif; font-weight:800; font-size:10.5pt; color:var(--primary);
                padding:2.5mm 5mm 0 5mm; }}
-.fnotes .nl {{ flex:1 1 auto; margin:2.5mm 5mm 3mm 5mm; background-color:#ffffff; background-image:repeating-linear-gradient(to bottom,
-              #ffffff 0, #ffffff calc(10mm - 1.4px), #b6c3d3 calc(10mm - 1.4px), #b6c3d3 10mm); }}
+.fnotes .nl {{ flex:1 1 0; min-height:0; overflow:hidden; margin:2.5mm 5mm 3mm 5mm; background-color:#ffffff; }}
+.fnotes .nl .rl {{ height:9mm; border-bottom:0.7pt solid #b6c3d3; box-sizing:border-box; }}
 .fnotes .nt + .nl {{ margin-top:0; }}
 
 /* layout */
@@ -476,8 +474,32 @@ table.t tr:nth-child(even) td {{ background:var(--light); }}
 .ref-body .ix-letter {{ font-family:'RefNarrow',sans-serif; font-weight:700; font-size:11pt; /* ref-ok */ margin:1.4mm 0 .3mm 0; break-after:avoid; }}
 .ref-notes {{ border-top:1px solid #000; display:flex; flex-direction:column; min-height:18mm; }}
 .ref-notes .nt {{ font-family:'RefNarrow',sans-serif; font-weight:700; font-size:10pt; /* ref-ok */ color:#000; padding-top:1mm; }}
-.ref-notes .nl {{ flex:1 1 auto; background-color:#ffffff; background-image:repeating-linear-gradient(to bottom, #ffffff 0,
-                  #ffffff calc(8mm - 1px), #9ca3af calc(8mm - 1px), #9ca3af 8mm); }}
+.ref-notes .nl {{ flex:1 1 0; min-height:0; overflow:hidden; background-color:#ffffff; }}
+.ref-notes .nl .rl {{ height:8mm; border-bottom:0.65pt solid #9ca3af; box-sizing:border-box; }}
+
+/* ---------- house-style reference back matter (Lexend cohesive styling) ---------- */
+.page.ref.house {{ background:var(--cream); }}
+.page.ref.house .run-head {{ font-family:'Montserrat',sans-serif; font-size:8.8pt; /* hf-ok */ gap:5mm; color:var(--primary); border-bottom:2px solid var(--primary); letter-spacing:.3px; }}
+.page.ref.house .run-head .rh-right {{ background:var(--primary); color:#fff; border-radius:20px; padding:.6mm 3.5mm; font-size:8.6pt; /* hf-ok */ white-space:nowrap; flex-shrink:0; }}
+.page.ref.house .run-foot {{ font-family:'Lexend','Open Sans',Arial,sans-serif; color:var(--muted); border-top:1.5px solid var(--soft); }}
+.page.ref.house .run-foot .pg {{ font-family:'Montserrat',sans-serif; font-weight:800; color:#fff; background:var(--primary); }}
+.page.ref.house .ref-title {{ font-family:'Lexend',sans-serif; font-weight:800; font-size:15.5pt; /* ref-ok */ color:var(--primary); text-transform:none; letter-spacing:-.2px; border-bottom:2.5px solid var(--primary); padding-bottom:1.5mm; }}
+.page.ref.house .ref-title small {{ font-family:'Lexend',sans-serif; font-size:9pt; /* ref-ok */ color:var(--muted); margin-top:.4mm; }}
+.page.ref.house .ref-body {{ font-family:'Lexend','Open Sans',Arial,sans-serif; font-size:8.6pt; /* ref-ok */ line-height:1.35; color:var(--ink); column-rule:1px solid var(--soft); }}
+.page.ref.house .ref-body * {{ color:inherit !important; }}
+.page.ref.house .ref-body b, .page.ref.house .ref-body strong {{ color:#0f172a !important; }}
+.page.ref.house .ref-blk {{ margin:0 0 2mm 0; }}
+.page.ref.house .ref-body h3 {{ font-family:'Lexend',sans-serif; font-weight:800; font-size:9.3pt; /* ref-ok */ color:var(--primary) !important; background:var(--light); border-left:3px solid var(--primary); border-bottom:none; padding:1mm 2mm; border-radius:3px; margin:0 0 1mm 0; text-transform:none; }}
+.page.ref.house .ref-body h4 {{ font-family:'Lexend',sans-serif; font-weight:700; font-size:8.9pt; /* ref-ok */ color:var(--primary) !important; margin:1mm 0 .4mm 0; }}
+.page.ref.house .ref-body .qa {{ margin:0 0 1mm 0; padding-left:6.5mm; text-indent:-6.5mm; }}
+.page.ref.house .ref-body .qa b.qn {{ width:6.5mm; color:var(--primary) !important; }}
+.page.ref.house .ref-body .mk {{ color:var(--primary) !important; font-weight:700; }}
+.page.ref.house .ref-body .wk {{ color:var(--muted) !important; padding-left:6.5mm; font-style:normal; }}
+.page.ref.house .ref-body td, .page.ref.house .ref-body th {{ border:1px solid var(--soft); padding:.8mm 1.2mm; }}
+.page.ref.house .ref-body th {{ background:var(--light); color:var(--primary) !important; font-weight:700; }}
+.page.ref.house .ref-body .ix-letter {{ font-family:'Lexend',sans-serif; font-weight:800; font-size:10pt; /* ref-ok */ color:var(--primary) !important; border-bottom:1px solid var(--soft); padding-bottom:.2mm; }}
+.page.ref.house .ref-notes {{ border-top:2px solid var(--primary); }}
+.page.ref.house .ref-notes .nt {{ font-family:'Lexend',sans-serif; font-weight:700; font-size:9.5pt; /* ref-ok */ color:var(--primary); }}
 
 /* ---------- standard textbook table of contents & tutor tip ---------- */
 .std-toc-head {{ border-top:3.5px solid var(--primary); border-bottom:1px solid #cbd5e1; padding:2.2mm 0 2.6mm 0; margin-bottom:2.8mm; }}
@@ -753,7 +775,7 @@ def standard_toc_page(book_title: str, level_kicker: str, subtitle: str, section
         grid_cls = f"std-toc-grid cols1{compact_cls}"
         grid_inner = f'<div>{_render_toc_sections(all_secs)}</div>'
 
-    right_foot = footer_note or "Lead Tutor: Abdul &bull; 2026/2027 Reformed Standards"
+    right_foot = footer_note or "Lead Tutor: Subi &bull; 2026/2027 Reformed Standards"
     foot_html = (
         f'<div class="std-toc-foot">'
         f'<span><b>Master Functional Skills</b> &bull; {footer_book}</span>'
@@ -879,13 +901,15 @@ def practice_stack(questions, start: int = 1, grid: bool = True, fill: bool = Tr
     return f'<div class="qstack{" fill" if fill else ""}">{"".join(items)}</div>'
 
 
-def fill_lines(label: str = "", gap_mm: float = 11, min_mm: float = 30) -> str:
+def fill_lines(label: str = "", gap_mm: float = 9.5, min_mm: float = 30) -> str:
     """Ruled writing lines that stretch to the footer."""
     head = ""
     if label:
         ico = "" if label.startswith(("<span", "&#")) else "&#9998; "
         head = f'<div class="fl-head">{ico}{label}</div>'
-    return f'<div class="flines fill" style="min-height:{min_mm}mm">{head}<div class="fl-lines" style="--gap:{gap_mm}mm;"></div></div>'
+    n_lines = max(32, int(270 / max(float(gap_mm), 4.0)) + 2)
+    rules = '<div class="rl"></div>' * n_lines
+    return f'<div class="flines fill" style="min-height:{min_mm}mm">{head}<div class="fl-lines" style="--gap:{gap_mm}mm;">{rules}</div></div>'
 
 
 def fill_grid(label: str = "", min_mm: float = 30) -> str:
@@ -898,8 +922,9 @@ def fill_grid(label: str = "", min_mm: float = 30) -> str:
 
 
 def fill_notes(title: str = "My Notes", min_mm: float = 30) -> str:
-    """Dashed 'Notes' panel with faint lines that stretches to the footer."""
-    return f'<div class="fnotes fill" style="min-height:{min_mm}mm"><div class="nt">&#9998; {title}</div><div class="nl"></div></div>'
+    """Dashed 'Notes' panel with crisp ruled lines that stretches to the footer."""
+    rules = '<div class="rl"></div>' * 32
+    return f'<div class="fnotes fill" style="min-height:{min_mm}mm"><div class="nt">&#9998; {title}</div><div class="nl">{rules}</div></div>'
 
 
 # ---------------------------------------------------------------------------
@@ -916,15 +941,17 @@ def ref_block(heading: str, inner_html: str) -> str:
     return f'<div class="ref-blk"><h3>{heading}</h3>{inner_html}</div>' if heading else f'<div class="ref-blk">{inner_html}</div>'
 
 
-def _measure_blocks(blocks, col_width_mm: float, theme="maths") -> list[float]:
+def _measure_blocks(blocks, col_width_mm: float, theme="maths", house_style: bool = False) -> list[float]:
     """Return rendered height (mm) of each block at the given column width."""
     items = "".join(f'<div class="mb" data-i="{i}">{b}</div>' for i, b in enumerate(blocks))
     js = """<script>window.addEventListener('load',function(){var o=[];
 document.querySelectorAll('.mb').forEach(function(e){var b=e.firstElementChild||e;
 var cs=getComputedStyle(b);o.push((e.getBoundingClientRect().height+parseFloat(cs.marginBottom||0))/3.7795);});
 var d=document.createElement('pre');d.id='mout';d.textContent=JSON.stringify(o);document.body.appendChild(d);});</script>"""
+    wrap_open = '<div class="page ref house" style="width:auto;height:auto;padding:0;overflow:visible;">' if house_style else ''
+    wrap_close = '</div>' if house_style else ''
     html_s = (f'<!DOCTYPE html><html><head><meta charset="utf-8">{get_css(theme)}</head><body>'
-              f'<div class="ref-body" style="column-count:1;width:{col_width_mm}mm;flex:none;">{items}</div>{js}</body></html>')
+              f'{wrap_open}<div class="ref-body" style="column-count:1;width:{col_width_mm}mm;flex:none;">{items}</div>{wrap_close}{js}</body></html>')
     tmp = Path(tempfile.mkdtemp(prefix="refm_")) / "m.html"
     tmp.write_text(html_s, encoding="utf-8")
     r = _chromium(["--virtual-time-budget=5000", "--dump-dom", tmp.as_uri()])
@@ -936,15 +963,16 @@ var d=document.createElement('pre');d.id='mout';d.textContent=JSON.stringify(o);
 
 
 def ref_pages(title: str, blocks, book: str, start_page: int, header_right: str = "",
-              cols: int = 2, subtitle: str = "", theme="maths", notes_title: str = "Notes") -> list[str]:
-    """Paginate reference blocks (from ref_block) into black, condensed, ruled-column pages.
+              cols: int = 2, subtitle: str = "", theme="maths", notes_title: str = "Notes",
+              house_style: bool = True) -> list[str]:
+    """Paginate reference blocks (from ref_block) into condensed, ruled-column pages.
     Each block stays whole.  The last page balances its columns and ends with a ruled Notes area."""
     blocks = list(blocks)
     if not blocks:
         return []
     usable_w = 182.0
     col_w = (usable_w - 6.0 * (cols - 1)) / cols
-    heights = _measure_blocks(blocks, col_w, theme)
+    heights = _measure_blocks(blocks, col_w, theme, house_style=house_style)
     title_mm = 19.0 if (subtitle or len(title) > 35) else 12.5
     cap = (253.0 - title_mm - 2.0) * 0.94           # per column, safety margin for 2-line titles
     pages_cols: list[list[list[int]]] = []
@@ -963,12 +991,14 @@ def ref_pages(title: str, blocks, book: str, start_page: int, header_right: str 
         used += hgt
     pages_cols.append(cur)
 
+    col_rule = "1px solid var(--soft)" if house_style else "0.5px solid #000"
+
     def _grid_cols_html(pcols_list):
         col_divs = []
         for ci in range(cols):
             c_idx = pcols_list[ci] if ci < len(pcols_list) else []
             c_html = "".join(blocks[i] for i in c_idx)
-            bdr = "border-right:0.5px solid #000;padding-right:3mm;" if ci < cols - 1 else ""
+            bdr = f"border-right:{col_rule};padding-right:3mm;" if ci < cols - 1 else ""
             pad_l = "padding-left:3mm;" if ci > 0 else ""
             col_divs.append(f'<div style="min-width:0;{bdr}{pad_l}">{c_html}</div>')
         return (f'<div class="ref-body" style="column-count:1;display:grid;'
@@ -977,6 +1007,7 @@ def ref_pages(title: str, blocks, book: str, start_page: int, header_right: str 
 
     out = []
     sub = f"<small>{subtitle}</small>" if subtitle else ""
+    ref_cls = "ref house" if house_style else "ref"
     for pi, pcols in enumerate(pages_cols):
         last = pi == len(pages_cols) - 1
         cont = "" if pi == 0 else " (continued)"
@@ -988,19 +1019,20 @@ def ref_pages(title: str, blocks, book: str, start_page: int, header_right: str 
             tot = sum(heights[i] for i in idx)
             need = max(tot / cols * 1.10 + 4, max(heights[i] for i in idx) + 3)
             full_h = cap / 0.94
+            ref_rules = '<div class="rl"></div>' * 34
             if need + 22 <= full_h and len(pcols) == 1:
                 inner = "".join(blocks[i] for i in idx)
                 body = (head + f'<div class="ref-body" style="--cols:{cols};flex:0 0 auto;column-fill:balance;'
                         f'height:{need:.1f}mm">{inner}</div>'
-                        f'<div class="ref-notes fill"><div class="nt">{notes_title}</div><div class="nl"></div></div>')
+                        f'<div class="ref-notes fill"><div class="nt">{notes_title}</div><div class="nl">{ref_rules}</div></div>')
             elif max(sum(heights[i] for i in c) for c in pcols) + 32 <= full_h:
                 body = (head + _grid_cols_html(pcols).replace('class="ref-body"', 'class="ref-body" style="flex:0 0 auto;"', 1)
                         .replace('style="flex:0 0 auto;" style="', 'style="flex:0 0 auto;')
-                        + f'<div class="ref-notes fill"><div class="nt">{notes_title}</div><div class="nl"></div></div>')
+                        + f'<div class="ref-notes fill"><div class="nt">{notes_title}</div><div class="nl">{ref_rules}</div></div>')
             else:
                 body = head + _grid_cols_html(pcols)
         out.append(page(body, header=(book, header_right or title), footer=book,
-                        page_no=start_page + pi, extra_class="ref"))
+                        page_no=start_page + pi, extra_class=ref_cls))
     return out
 
 

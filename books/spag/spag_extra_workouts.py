@@ -51,15 +51,15 @@ E3_WORKOUTS_12 = [
         "instruction": "Correct the missing capitals for names, months, and sentence endings.",
         "sentences": [
             "english classes at leeds college start in september",
-            "my tutor abdul checked my homework folder after lunch",
+            "my tutor subi checked my homework folder after lunch",
             "did you bring your photo card to reception today",
         ],
         "prompts": [
             "Rewrite sentence 1 with capitals for 'English', 'Leeds College', and 'September':",
-            "Rewrite sentence 2 with capitals for 'My' and 'Abdul':",
+            "Rewrite sentence 2 with capitals for 'My' and 'Subi':",
             "Rewrite sentence 3 as a clear question with a capital and '?':",
         ],
-        "key": "1. English classes at Leeds College start in September. 2. My tutor Abdul checked my homework folder after lunch. 3. Did you bring your photo card to reception today?",
+        "key": "1. English classes at Leeds College start in September. 2. My tutor Subi checked my homework folder after lunch. 3. Did you bring your photo card to reception today?",
     },
     {
         "num": 4,
@@ -82,18 +82,18 @@ E3_WORKOUTS_12 = [
         "num": 5,
         "title": "Cafe Breakfast Orders",
         "context": "High Street Catering Counter",
-        "instruction": "Fix apostrophes for missing letters (contractions) and polite requests.",
+        "instruction": "Fix capital letters, commas in lists, and question marks.",
         "sentences": [
-            "we do not serve hot toast after eleven oclock on sundays",
-            "im making two pot teas a black coffee and an orange juice",
+            "we do not serve hot toast after eleven am on sundays",
+            "i ordered two pot teas a black coffee and an orange juice",
             "would you like brown sauce with your egg roll",
         ],
         "prompts": [
-            "Rewrite sentence 1 with a capital, apostrophe in 'o'clock', and capital 'Sundays':",
-            "Rewrite sentence 2 fixing 'I'm' and adding the comma in the list:",
+            "Rewrite sentence 1 with capital letters for 'We' and 'Sundays':",
+            "Rewrite sentence 2 fixing 'I' and adding the comma in the list:",
             "Rewrite sentence 3 as a complete question:",
         ],
-        "key": "1. We do not serve hot toast after eleven o'clock on Sundays. 2. I'm making two pot teas, a black coffee and an orange juice. 3. Would you like brown sauce with your egg roll?",
+        "key": "1. We do not serve hot toast after eleven am on Sundays. 2. I ordered two pot teas, a black coffee and an orange juice. 3. Would you like brown sauce with your egg roll?",
     },
     {
         "num": 6,
@@ -150,18 +150,18 @@ E3_WORKOUTS_12 = [
         "num": 9,
         "title": "Warehouse Safety Signage",
         "context": "Loading Bay Health & Safety",
-        "instruction": "Correct urgent warnings (!), silent letters, and compound sentences.",
+        "instruction": "Correct urgent warnings (!), list commas, and past tense spelling.",
         "sentences": [
-            "danger wet floor near door six dont slip near the forklift",
+            "danger wet floor near door six so please walk slowly",
             "every worker must wear hard hats safety boots and gloves",
             "tom hurt his wrist when he tryed to lift the heavy crate",
         ],
         "prompts": [
-            "Rewrite sentence 1 with an exclamation mark after 'Danger!' and apostrophe in 'don't':",
+            "Rewrite sentence 1 with an exclamation mark after 'Danger!' and capital 'Door Six':",
             "Rewrite sentence 2 with capital letter and list commas:",
             "Rewrite sentence 3 fixing the spelling 'tried' and capital 'Tom':",
         ],
-        "key": "1. Danger! Wet floor near Door Six, so don't slip near the forklift! 2. Every worker must wear hard hats, safety boots and gloves. 3. Tom hurt his wrist when he tried to lift the heavy crate.",
+        "key": "1. Danger! Wet floor near Door Six, so please walk slowly! 2. Every worker must wear hard hats, safety boots and gloves. 3. Tom hurt his wrist when he tried to lift the heavy crate.",
     },
     {
         "num": 10,
@@ -184,18 +184,18 @@ E3_WORKOUTS_12 = [
         "num": 11,
         "title": "Telephone Message Pad",
         "context": "Front Office Reception Note",
-        "instruction": "Check past tense verbs, contractions, and polite closing notes.",
+        "instruction": "Check past tense verbs, subject-verb agreement, and capital letters.",
         "sentences": [
-            "mr clarke phoned at two oclock while you was out",
-            "he said he cant attend thursdays plumbing inspection",
+            "mr clarke phoned on tuesday while you was out",
+            "he said he cannot attend the meeting in leeds on friday",
             "please ring him back on 01632 960412 before four thirty",
         ],
         "prompts": [
-            "Rewrite sentence 1 fixing 'Mr Clarke', 'o'clock', and 'were out':",
-            "Rewrite sentence 2 adding apostrophes in 'can't' and 'Thursday's':",
+            "Rewrite sentence 1 fixing 'Mr Clarke', 'Tuesday', and 'were out':",
+            "Rewrite sentence 2 fixing capitals for 'He', 'Leeds', and 'Friday':",
             "Rewrite sentence 3 with a capital letter and full stop:",
         ],
-        "key": "1. Mr Clarke phoned at two o'clock while you were out. 2. He said he can't attend Thursday's plumbing inspection. 3. Please ring him back on 01632 960412 before four thirty.",
+        "key": "1. Mr Clarke phoned on Tuesday while you were out. 2. He said he cannot attend the meeting in Leeds on Friday. 3. Please ring him back on 01632 960412 before four thirty.",
     },
     {
         "num": 12,
@@ -270,7 +270,7 @@ L1_WORKOUTS_7_TO_12 = [
     {
         "workout_num": 11,
         "title": "Proofreading Workout 11: Prefixes, Suffixes & Everyday Spelling",
-        "coverage": "Units 25 to 26 + Annexe D Synthesis: Un-/Dis-/Mis- & Double Letters",
+        "coverage": "Units 25 to 26 Synthesis: Un-/Dis-/Mis- & Double Letters",
         "doc_title": "APPRENTICE INDUCTION GUIDE: DIGITAL SIGN-IN",
         "doc_text": (
             "It is absolutly necesary for new apprentices to complete their induction checklist before entering the workshop. "

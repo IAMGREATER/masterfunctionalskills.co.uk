@@ -295,7 +295,7 @@ were fully secured. The motion sensor in corridor 3 was activated by a cat
 </div>
 <ul style="margin:4px 0 0 16px; padding:0; font-size:7.9pt;">
   <li><strong>The '5W + 1H' Starters:</strong> <em><strong>W</strong>ho, <strong>W</strong>hat, <strong>W</strong>here, <strong>W</strong>hen, <strong>W</strong>hy, <strong>H</strong>ow</em>.</li>
-  <li><strong>Modal &amp; Auxiliary Starters:</strong> <em><strong>C</strong>an, <strong>C</strong>ould, <strong>W</strong>ould, <strong>D</strong>o, <strong>D</strong>oes, <strong>I</strong>s, <strong>A</strong>re</em>.</li>
+  <li><strong>Question Starters:</strong> <em><strong>C</strong>an, <strong>C</strong>ould, <strong>W</strong>ould, <strong>D</strong>o, <strong>D</strong>oes, <strong>I</strong>s, <strong>A</strong>re</em>.</li>
   <li><strong>Golden Grammar Rule:</strong> Never put a question mark on a plain statement of fact (e.g. <em>"I wonder if it will rain today."</em> &mdash; this is a statement, not a question).</li>
 </ul>
 """,

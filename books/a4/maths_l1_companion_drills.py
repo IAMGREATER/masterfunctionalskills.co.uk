@@ -141,12 +141,20 @@ def _svg_pictogram(
             el.append(f'<rect x="{ix}" y="{y+2}" width="{sz}" height="{sz}" rx="3" fill="#0284c7" stroke="#0f172a" stroke-width="1.2"/>')
         if frac > 0.05:
             ix = x0 + full_n * (sz + 6)
-            if abs(frac - 0.5) < 0.05:
-                el.append(f'<rect x="{ix}" y="{y+2}" width="{sz/2}" height="{sz}" rx="2" fill="#0284c7" stroke="#0f172a" stroke-width="1.2"/>')
-            elif abs(frac - 0.25) < 0.05:
-                el.append(f'<rect x="{ix}" y="{y+2}" width="{sz/2}" height="{sz/2}" rx="2" fill="#0284c7" stroke="#0f172a" stroke-width="1.2"/>')
+            # Uniform 2x2 grid square showing clear quarters (1/4, 2/4=1/2, 3/4)
+            el.append(f'<rect x="{ix}" y="{y+2}" width="{sz}" height="{sz}" rx="3" fill="#ffffff" stroke="#0f172a" stroke-width="1.2"/>')
+            q_list = []
+            if abs(frac - 0.25) < 0.05:
+                q_list = [(0, 0)]
+            elif abs(frac - 0.5) < 0.05:
+                q_list = [(0, 0), (0, 1)]
             elif abs(frac - 0.75) < 0.05:
-                el.append(f'<path d="M {ix} {y+2} H {ix+sz} V {y+2+sz/2} H {ix+sz/2} V {y+2+sz} H {ix} Z" fill="#0284c7" stroke="#0f172a" stroke-width="1.2"/>')
+                q_list = [(0, 0), (0, 1), (1, 0)]
+            hs = sz / 2.0
+            for qi, qj in q_list:
+                el.append(f'<rect x="{ix + qi*hs:.1f}" y="{y + 2 + qj*hs:.1f}" width="{hs:.1f}" height="{hs:.1f}" fill="#0284c7" stroke="#0f172a" stroke-width="0.9"/>')
+            el.append(f'<line x1="{ix+hs:.1f}" y1="{y+2}" x2="{ix+hs:.1f}" y2="{y+2+sz}" stroke="#94a3b8" stroke-width="0.8"/>')
+            el.append(f'<line x1="{ix}" y1="{y+2+hs:.1f}" x2="{ix+sz}" y2="{y+2+hs:.1f}" stroke="#94a3b8" stroke-width="0.8"/>')
     ky = oy + len(rows) * row_h + 4
     el.append(f'<rect x="108" y="{ky}" width="15" height="15" rx="2.5" fill="#0284c7" stroke="#0f172a" stroke-width="1.2"/>')
     el.append(f'<text x="130" y="{ky+12}" font-family="Lexend,sans-serif" font-size="10" font-weight="800" fill="#0369a1">{key_label}</text>')
@@ -198,27 +206,24 @@ def _svg_line_graph(
     return V.svg_wrap(svg)
 
 
-def _svg_gift_box_net(height_mm: float = 30.0) -> str:
-    """Clean labelled net of a square-ended cuboid (2 squares 6x6 + 4 rectangles 12x6)."""
-    W, H = 360.0, 145.0
+def _svg_gift_box_net(height_mm: float = 34.0) -> str:
+    """Clean accurately proportioned net of a 12cm x 6cm x 6cm cuboid (2 squares 6x6 + 4 rectangles 12x6)."""
+    W, H = 360.0, 156.0
     el = [
-        # Central strip of 4 rectangles (each 48 wide x 40 high)
-        '<rect x="70" y="52" width="48" height="40" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>',
-        '<rect x="118" y="52" width="48" height="40" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>',
-        '<rect x="166" y="52" width="48" height="40" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>',
-        '<rect x="214" y="52" width="48" height="40" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>',
-        # Top & bottom square flaps on 2nd panel (48 x 40 -> scaled visually as 6x6 squares)
-        '<rect x="118" y="12" width="48" height="40" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>',
-        '<rect x="118" y="92" width="48" height="40" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>',
-        # Labels
-        '<text x="142" y="36" text-anchor="middle" font-family="Lexend,sans-serif" font-size="10.5" font-weight="800" fill="#15803d">6 cm &times; 6 cm</text>',
-        '<text x="142" y="116" text-anchor="middle" font-family="Lexend,sans-serif" font-size="10.5" font-weight="800" fill="#15803d">6 cm &times; 6 cm</text>',
-        '<text x="94" y="76" text-anchor="middle" font-family="Lexend,sans-serif" font-size="9.5" font-weight="800" fill="#0369a1">12&times;6</text>',
-        '<text x="142" y="76" text-anchor="middle" font-family="Lexend,sans-serif" font-size="9.5" font-weight="800" fill="#0369a1">12&times;6</text>',
-        '<text x="190" y="76" text-anchor="middle" font-family="Lexend,sans-serif" font-size="9.5" font-weight="800" fill="#0369a1">12&times;6</text>',
-        '<text x="238" y="76" text-anchor="middle" font-family="Lexend,sans-serif" font-size="9.5" font-weight="800" fill="#0369a1">12&times;6</text>',
-        '<text x="308" y="68" text-anchor="middle" font-family="Lexend,sans-serif" font-size="10" font-weight="800" fill="#475569">4 rectangles</text>',
-        '<text x="308" y="84" text-anchor="middle" font-family="Lexend,sans-serif" font-size="10" font-weight="800" fill="#475569">(12 cm &times; 6 cm)</text>',
+        '<rect x="78" y="44" width="34" height="68" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>',
+        '<rect x="112" y="44" width="34" height="68" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>',
+        '<rect x="146" y="44" width="34" height="68" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>',
+        '<rect x="180" y="44" width="34" height="68" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>',
+        '<rect x="112" y="10" width="34" height="34" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>',
+        '<rect x="112" y="112" width="34" height="34" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>',
+        '<text x="129" y="30" text-anchor="middle" font-family="Lexend,sans-serif" font-size="9.5" font-weight="800" fill="#15803d">6&times;6</text>',
+        '<text x="129" y="132" text-anchor="middle" font-family="Lexend,sans-serif" font-size="9.5" font-weight="800" fill="#15803d">6&times;6</text>',
+        '<text x="95" y="81" text-anchor="middle" font-family="Lexend,sans-serif" font-size="9.5" font-weight="800" fill="#0369a1">12&times;6</text>',
+        '<text x="129" y="81" text-anchor="middle" font-family="Lexend,sans-serif" font-size="9.5" font-weight="800" fill="#0369a1">12&times;6</text>',
+        '<text x="163" y="81" text-anchor="middle" font-family="Lexend,sans-serif" font-size="9.5" font-weight="800" fill="#0369a1">12&times;6</text>',
+        '<text x="197" y="81" text-anchor="middle" font-family="Lexend,sans-serif" font-size="9.5" font-weight="800" fill="#0369a1">12&times;6</text>',
+        '<text x="285" y="70" text-anchor="middle" font-family="Lexend,sans-serif" font-size="11" font-weight="800" fill="#475569">4 rectangles (12 &times; 6 cm)</text>',
+        '<text x="285" y="88" text-anchor="middle" font-family="Lexend,sans-serif" font-size="11" font-weight="800" fill="#15803d">+ 2 end squares (6 &times; 6 cm)</text>',
     ]
     svg = f'<svg viewBox="0 0 {W:.0f} {H:.0f}" style="width:100%;height:{height_mm}mm;display:block;" xmlns="http://www.w3.org/2000/svg">{"".join(el)}</svg>'
     return V.svg_wrap(svg)
@@ -243,6 +248,57 @@ def _svg_display_stand_views(height_mm: float = 22.0) -> str:
         '<text x="269" y="78" text-anchor="middle" font-family="Lexend,sans-serif" font-size="8.5" font-weight="800" fill="#15803d">Plan = 3 squares</text>',
     ]
     svg = f'<svg viewBox="0 0 340 105" style="width:100%;height:{height_mm}mm;display:block;" xmlns="http://www.w3.org/2000/svg">{"".join(el)}</svg>'
+    return V.svg_wrap(svg)
+
+
+def _svg_protractor_angles(height_mm: float = 28.0) -> str:
+    """Protractor scale reading an angle of 55 deg alongside a 180 deg straight-line angle."""
+    import math
+    el = [
+        '<rect x="8" y="8" width="384" height="114" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>',
+        '<path d="M 38 98 A 66 66 0 0 1 170 98 Z" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>',
+        '<circle cx="104" cy="98" r="3.5" fill="#0f172a"/>',
+        '<line x1="104" y1="98" x2="170" y2="98" stroke="#0f172a" stroke-width="2.2"/>',
+        # 55 deg ray from right base: x = 104 + 66*cos(55), y = 98 - 66*sin(55)
+        f'<line x1="104" y1="98" x2="{104 + 64*math.cos(math.radians(55)):.1f}" y2="{98 - 64*math.sin(math.radians(55)):.1f}" stroke="#dc2626" stroke-width="2.6"/>',
+        '<text x="172" y="102" font-family="Lexend,sans-serif" font-size="10.5" font-weight="800" fill="#0f172a">0&deg;</text>',
+        '<text x="104" y="25" text-anchor="middle" font-family="Lexend,sans-serif" font-size="10.5" font-weight="800" fill="#0369a1">90&deg;</text>',
+        '<text x="34" y="102" text-anchor="end" font-family="Lexend,sans-serif" font-size="10.5" font-weight="800" fill="#0f172a">180&deg;</text>',
+        '<text x="150" y="42" font-family="Lexend,sans-serif" font-size="11.5" font-weight="900" fill="#dc2626">55&deg;</text>',
+        # Straight line angle on right
+        '<line x1="215" y1="92" x2="375" y2="92" stroke="#0f172a" stroke-width="2.5"/>',
+        '<line x1="295" y1="92" x2="335" y2="34" stroke="#16a34a" stroke-width="2.6"/>',
+        '<text x="262" y="60" text-anchor="middle" font-family="Lexend,sans-serif" font-size="12" font-weight="900" fill="#0284c7">x = ?</text>',
+        '<text x="342" y="78" text-anchor="middle" font-family="Lexend,sans-serif" font-size="12" font-weight="900" fill="#16a34a">54&deg;</text>',
+        '<text x="295" y="110" text-anchor="middle" font-family="Lexend,sans-serif" font-size="10.5" font-weight="800" fill="#334155">Straight line = 180&deg;</text>',
+    ]
+    svg = f'<svg viewBox="0 0 400 130" style="width:100%;height:{height_mm}mm;display:block;" xmlns="http://www.w3.org/2000/svg">{"".join(el)}</svg>'
+    return V.svg_wrap(svg)
+
+
+def _svg_symmetry_scale(height_mm: float = 28.0) -> str:
+    """Line symmetry shapes (Left) alongside an unnumbered 0-200g dial scale (Right)."""
+    el = [
+        '<rect x="8" y="8" width="384" height="110" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>',
+        # Rectangle with 2 dashed symmetry lines
+        '<rect x="44" y="26" width="84" height="50" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>',
+        '<line x1="86" y1="18" x2="86" y2="84" stroke="#dc2626" stroke-width="1.8" stroke-dasharray="4,2"/>',
+        '<line x1="36" y1="51" x2="136" y2="51" stroke="#dc2626" stroke-width="1.8" stroke-dasharray="4,2"/>',
+        '<text x="86" y="106" text-anchor="middle" font-family="Lexend,sans-serif" font-size="9.4" font-weight="800" fill="#15803d">Rectangle: 2 lines of symmetry</text>',
+        # Scale bar 0 to 200 in 5 gaps per 100
+        '<line x1="184" y1="74" x2="364" y2="74" stroke="#0f172a" stroke-width="2.4"/>',
+    ]
+    for i in range(11):
+        x = 184 + i * 18
+        maj = (i % 5 == 0)
+        el.append(f'<line x1="{x}" y1="{54 if maj else 62}" x2="{x}" y2="74" stroke="#0f172a" stroke-width="{2.2 if maj else 1.3}"/>')
+        if maj:
+            el.append(f'<text x="{x}" y="92" text-anchor="middle" font-family="Lexend,sans-serif" font-size="11" font-weight="800" fill="#0f172a">{i*20} g</text>')
+    # Arrow at i=7 (140 g)
+    ax = 184 + 7 * 18
+    el.append(f'<polygon points="{ax},56 {ax-5},44 {ax+5},44" fill="#dc2626"/>')
+    el.append(f'<text x="{ax}" y="38" text-anchor="middle" font-family="Lexend,sans-serif" font-size="11" font-weight="900" fill="#dc2626">Pointer?</text>')
+    svg = f'<svg viewBox="0 0 400 126" style="width:100%;height:{height_mm}mm;display:block;" xmlns="http://www.w3.org/2000/svg">{"".join(el)}</svg>'
     return V.svg_wrap(svg)
 
 
@@ -428,11 +484,11 @@ _WS_SPECS: list[dict] = [
         "title": "Order of Operations (BIDMAS) &amp; Rules",
         "tone": "sky",
         "badge": "NUMBER",
-        "strip_title": "BIDMAS Priority &amp; Word Formulae",
+        "strip_title": "BIDMAS Priority &amp; Word Formulas",
         "pills": [
             ("Priority Order", "<b>B</b>rackets &rarr; <b>I</b>ndices (e.g. 4&sup2;) &rarr; <b>D/M</b> &rarr; <b>A/S</b>.", "sky"),
             ("Left to Right", "D &amp; M have equal rank (left to right). A &amp; S have equal rank (left to right).", "purple"),
-            ("Word Formulae", "Swap words for numbers, then evaluate using BIDMAS.", "emerald"),
+            ("Word Formulas", "Swap words for numbers, then work out using BIDMAS.", "emerald"),
         ],
         "drills": [
             ("1", "Work out: <b>8 + 5 &times; 4</b>"),
@@ -453,7 +509,7 @@ _WS_SPECS: list[dict] = [
         "exam_qs": [
             {"q": "A van hire company calculates hire charges using the rule: <b>Cost = &pound;40 + (&pound;28 &times; days) + (&pound;0.50 &times; extra miles)</b>. Calculate the total cost of hiring a van for <b>5 days</b> and driving <b>60 extra miles</b>.", "marks": 3},
             {"q": "A plumber charges a <b>&pound;35</b> call-out fee plus <b>&pound;42 per hour</b>. He works for <b>3 hours</b> and gives a loyalty discount of <b>&pound;15</b>. Write a single calculation and find the final bill.", "marks": 3},
-            {"q": "Two learners evaluate <b>36 &minus; 12 &divide; 4 + 2</b>. Priya gets <b>8</b> and Leo gets <b>35</b>. Show step-by-step BIDMAS working to prove who is correct and explain the error made by the other learner.", "marks": 3},
+            {"q": "Two learners work out <b>36 &minus; 12 &divide; 4 + 2</b>. Priya gets <b>8</b> and Leo gets <b>35</b>. Show step-by-step BIDMAS working to prove who is correct and explain the mistake made by the other learner.", "marks": 3},
             {"q": "A window cleaner uses the formula: <b>Charge = &pound;12 + (number of windows &times; &pound;2.50)</b>. A customer pays <b>&pound;47.00</b>. How many windows were cleaned?", "marks": 2},
         ],
         "exam_ans": [
@@ -589,12 +645,12 @@ _WS_SPECS: list[dict] = [
     # 9
     {
         "ws_num": 9,
-        "title": "Benchmark Percentages &amp; Discounts",
+        "title": "Key Percentages &amp; Discounts",
         "tone": "purple",
         "badge": "FRACTIONS &amp; %",
         "strip_title": "Percentage Building Blocks",
         "pills": [
-            ("Benchmarks", "<b>50%</b> = &divide;2 &bull; <b>25%</b> = &divide;4 &bull; <b>10%</b> = &divide;10 &bull; <b>1%</b> = &divide;100.", "purple"),
+            ("Key Values", "<b>50%</b> = &divide;2 &bull; <b>25%</b> = &divide;4 &bull; <b>10%</b> = &divide;10 &bull; <b>1%</b> = &divide;100.", "purple"),
             ("Build Others", "<b>5%</b> = half of 10% &bull; <b>20%</b> = 2 &times; 10% &bull; <b>15%</b> = 10% + 5%.", "sky"),
             ("Discounts &amp; VAT", "Discount = <b>subtract</b> from original; VAT / pay rise = <b>add</b> to original.", "amber"),
         ],
@@ -714,7 +770,7 @@ _WS_SPECS: list[dict] = [
         "ws_num": 12,
         "title": "Metric Length Conversions",
         "tone": "emerald",
-        "badge": "MEASURE &amp; SHAPE",
+        "badge": "MEASURES &amp; SHAPES",
         "strip_title": "Metric Length Conversion Chain",
         "pills": [
             ("Key Facts", "<b>1 km = 1,000 m</b> &bull; <b>1 m = 100 cm</b> &bull; <b>1 cm = 10 mm</b>.", "emerald"),
@@ -755,7 +811,7 @@ _WS_SPECS: list[dict] = [
         "ws_num": 13,
         "title": "Metric Weight &amp; Capacity",
         "tone": "emerald",
-        "badge": "MEASURE &amp; SHAPE",
+        "badge": "MEASURES &amp; SHAPES",
         "strip_title": "Grams, Kilograms, Millilitres &amp; Litres",
         "pills": [
             ("Weight (Mass)", "<b>1 tonne = 1,000 kg</b> &bull; <b>1 kg = 1,000 g</b>.", "emerald"),
@@ -794,14 +850,14 @@ _WS_SPECS: list[dict] = [
     # 14
     {
         "ws_num": 14,
-        "title": "Time &amp; Metric Mixed-Unit Conversions",
+        "title": "Time &amp; Metric Unit Conversions",
         "tone": "emerald",
-        "badge": "MEASURE &amp; SHAPE",
-        "strip_title": "Time Units &amp; Given Conversions",
+        "badge": "MEASURES &amp; SHAPES",
+        "strip_title": "Time Units &amp; Metric Conversions",
         "pills": [
             ("Time Facts", "<b>1 hr = 60 mins</b> &bull; <b>1 min = 60 secs</b> &bull; <b>1 week = 7 days</b>.", "emerald"),
             ("Decimal Hours", "<b>0.5 hr = 30 mins</b> (NOT 50!) &bull; <b>0.25 hr = 15 mins</b>.", "amber"),
-            ("Given Factors", "Always use the conversion rate stated in the question (e.g. 1 mile &approx; 1.6 km).", "sky"),
+            ("Metric Rules", "<b>1 km = 1,000 m</b> &bull; <b>1 kg = 1,000 g</b> &bull; <b>1 L = 1,000 ml</b>.", "sky"),
         ],
         "drills": [
             ("1", "Convert <b>2 hours 40 minutes</b> into minutes."),
@@ -810,26 +866,26 @@ _WS_SPECS: list[dict] = [
             ("4", "Convert <b>2.25 hours</b> into hours and minutes."),
             ("5", "Convert <b>4 minutes 20 seconds</b> into seconds."),
             ("6", "Convert <b>310 seconds</b> into minutes and seconds."),
-            ("7", "Using <b>1 mile &approx; 1.6 km</b>, convert <b>15 miles</b> to <b>km</b>."),
-            ("8", "Using <b>1 kg &approx; 2.2 lb</b>, convert <b>10 kg</b> to <b>lb</b>."),
-            ("9", "Using <b>1 inch &approx; 2.5 cm</b>, convert <b>12 inches</b> to <b>cm</b>."),
+            ("7", "Convert <b>3.4 km</b> into <b>metres</b>."),
+            ("8", "Convert <b>2,750 g</b> into <b>kilograms</b>."),
+            ("9", "Convert <b>0.85 litres</b> into <b>millilitres</b>."),
             ("10", "Calculate <b>3.5 m + 120 cm + 500 mm</b> (in metres)."),
         ],
         "drill_ans": [
             "160 minutes", "3 hours 15 minutes", "90 minutes", "2 hours 15 minutes", "260 seconds",
-            "5 minutes 10 seconds", "24 km", "22 lb", "30 cm", "5.2 m",
+            "5 minutes 10 seconds", "3,400 m", "2.75 kg", "850 ml", "5.2 m",
         ],
         "exam_qs": [
             {"q": "A courier posts four gift hampers. Each hamper weighs <b>1.35 kg</b> and the outer crate weighs <b>600 g</b>. Postage costs <b>&pound;8.50</b> up to <b>5 kg</b>, or <b>&pound;12.00</b> over <b>5 kg</b> (up to 8 kg). Which postage rate applies?", "marks": 3},
             {"q": "A driving instructor works <b>3 hours 45 minutes</b> in the morning and <b>2.5 hours</b> in the afternoon. What is his total working time in hours and minutes, and how much does he earn at <b>&pound;28.00 per hour</b>?", "marks": 3},
-            {"q": "A cyclist plans a <b>25-mile</b> route. Using <b>1 mile &approx; 1.6 km</b>, convert the distance into kilometres. If he cycles at <b>16 km per hour</b>, how long will the ride take in hours and minutes?", "marks": 3},
-            {"q": "A gardener builds a raised flowerbed <b>1.8 m</b> long. Using <b>1 inch &approx; 2.5 cm</b>, what is this length in inches?", "marks": 2},
+            {"q": "A packer fills <b>3 trays</b> holding <b>450 g</b> each, inside a box weighing <b>250 g</b>. Find the total weight in <b>kg</b>. If packing starts at <b>09:40</b> and finishes at <b>10:15</b>, how many minutes did it take?", "marks": 3},
+            {"q": "A gardener buys <b>3 planks of wood</b> each measuring <b>1.8 m</b> long, plus a <b>75 cm</b> offcut. What is the total length of wood in <b>metres</b>?", "marks": 2},
         ],
         "exam_ans": [
             "&pound;12.00 (Total = 4 &times; 1.35 + 0.6 = 6.0 kg &gt; 5 kg)",
             "6 hours 15 minutes; &pound;175.00",
-            "40 km; 2 hours 30 minutes",
-            "72 inches",
+            "1.6 kg; 35 minutes",
+            "6.15 m",
         ],
     },
     # 15
@@ -837,7 +893,7 @@ _WS_SPECS: list[dict] = [
         "ws_num": 15,
         "title": "24-Hour Time &amp; Journey Duration",
         "tone": "emerald",
-        "badge": "MEASURE &amp; SHAPE",
+        "badge": "MEASURES &amp; SHAPES",
         "strip_title": "24-Hour Clocks &amp; Timetables",
         "pills": [
             ("24-Hour Format", "Always use <b>4 digits</b> (e.g. 08:15). Add <b>12</b> to pm hours (1 pm&ndash;11 pm).", "emerald"),
@@ -873,7 +929,7 @@ _WS_SPECS: list[dict] = [
             },
             {
                 "q": "A baker starts mixing dough at the time shown on the clock (<b>morning</b>) and finishes baking <b>3 hours 35 minutes</b> later. At what time (in 24-hour format) does she finish?"
-                     + V.clock_svg(5, 40, "Start Time (am)", height_mm=27),
+                     + V.clock_svg(5, 40, "Start Time (am)", height_mm=32),
                 "marks": 3,
                 "weight": 1.25,
             },
@@ -894,7 +950,7 @@ _WS_SPECS: list[dict] = [
         "ws_num": 16,
         "title": "Perimeter &amp; Skirting Boards",
         "tone": "emerald",
-        "badge": "MEASURE &amp; SHAPE",
+        "badge": "MEASURES &amp; SHAPES",
         "strip_title": "Perimeter &amp; Real-World Edging",
         "pills": [
             ("Perimeter", "Total distance around the <b>outside edge</b>: add all side lengths.", "emerald"),
@@ -920,7 +976,7 @@ _WS_SPECS: list[dict] = [
         "exam_qs": [
             {
                 "q": "A gardener fits wooden edging around the L-shaped patio shown below.<br>"
-                     + V.l_shape_svg("10 m", "7 m", "4 m", "3 m", "? m", "? m", split_mode=False, height_mm=29)
+                     + V.l_shape_svg("10 m", "7 m", "4 m", "3 m", "? m", "? m", split_mode=False, height_mm=34)
                      + "Find the two missing side lengths, calculate the total perimeter, and find the cost at <b>&pound;6.50 per metre</b>.",
                 "marks": 3,
                 "weight": 1.4,
@@ -947,7 +1003,7 @@ _WS_SPECS: list[dict] = [
         "ws_num": 17,
         "title": "Area of Rectangles &amp; Carpet Cost",
         "tone": "emerald",
-        "badge": "MEASURE &amp; SHAPE",
+        "badge": "MEASURES &amp; SHAPES",
         "strip_title": "Area of Rectangles &amp; Flooring Costs",
         "pills": [
             ("Area Formula", "<b>Area = length &times; width</b> (answer in square units: cm&sup2;, m&sup2;).", "emerald"),
@@ -988,7 +1044,7 @@ _WS_SPECS: list[dict] = [
         "ws_num": 18,
         "title": "Composite L-Shape Area",
         "tone": "emerald",
-        "badge": "MEASURE &amp; SHAPE",
+        "badge": "MEASURES &amp; SHAPES",
         "strip_title": "Splitting &amp; Subtracting L-Shapes",
         "pills": [
             ("Split &amp; Add", "Cut the L-shape into <b>two rectangles</b> (A and B), find each area, then add.", "emerald"),
@@ -1014,7 +1070,7 @@ _WS_SPECS: list[dict] = [
         "exam_qs": [
             {
                 "q": "A homeowner lays laminate flooring in the L-shaped hallway shown below.<br>"
-                     + V.l_shape_svg("9 m", "7 m", "4 m", "3 m", "? m", "? m", split_mode=True, height_mm=29)
+                     + V.l_shape_svg("9 m", "7 m", "4 m", "3 m", "? m", "? m", split_mode=True, height_mm=34)
                      + "Find the missing side lengths, calculate the total floor area, and work out the flooring cost at <b>&pound;18.00 per m&sup2;</b>.",
                 "marks": 4,
                 "weight": 1.4,
@@ -1041,7 +1097,7 @@ _WS_SPECS: list[dict] = [
         "ws_num": 19,
         "title": "Volume of Cuboids &amp; Aquariums",
         "tone": "emerald",
-        "badge": "MEASURE &amp; SHAPE",
+        "badge": "MEASURES &amp; SHAPES",
         "strip_title": "Volume of Cubes &amp; Cuboids",
         "pills": [
             ("Volume Formula", "<b>Volume = length &times; width &times; height</b> (units: cm&sup3;, m&sup3;).", "emerald"),
@@ -1092,14 +1148,14 @@ _WS_SPECS: list[dict] = [
     # 20
     {
         "ws_num": 20,
-        "title": "Angles &amp; Triangles",
+        "title": "Angles, Right Angles &amp; Protractor Scales",
         "tone": "emerald",
-        "badge": "MEASURE &amp; SHAPE",
-        "strip_title": "Angle Facts &amp; Triangle Rules",
+        "badge": "MEASURES &amp; SHAPES",
+        "strip_title": "Angle Types, Straight Lines &amp; Turns",
         "pills": [
             ("Angle Types", "Acute (&lt;90&deg;) &bull; Right (=90&deg;) &bull; Obtuse (90&deg;&ndash;180&deg;) &bull; Reflex (&gt;180&deg;).", "emerald"),
             ("Lines &amp; Points", "Angles on a straight line = <b>180&deg;</b> &bull; Around a point = <b>360&deg;</b>.", "sky"),
-            ("Triangles", "Angles in any triangle = <b>180&deg;</b> (Isosceles has <b>2 equal</b> angles).", "purple"),
+            ("Protractor", "Place the centre crosshair on the corner and count up from the <b>0&deg;</b> baseline.", "purple"),
         ],
         "drills": [
             ("1", "Classify an angle of <b>42&deg;</b>."),
@@ -1107,26 +1163,32 @@ _WS_SPECS: list[dict] = [
             ("3", "Classify an angle of <b>240&deg;</b>."),
             ("4", "Two angles on a straight line are <b>118&deg;</b> and <b>x</b>. Find <b>x</b>."),
             ("5", "Three angles around a point are <b>140&deg;, 95&deg;,</b> and <b>y</b>. Find <b>y</b>."),
-            ("6", "A triangle has angles <b>55&deg;</b> and <b>75&deg;</b>. Find the third angle."),
-            ("7", "A right-angled triangle has one angle of <b>34&deg;</b>. Find the other acute angle."),
-            ("8", "An isosceles triangle has top angle <b>40&deg;</b>. Find each equal base angle."),
-            ("9", "An isosceles triangle has equal base angles of <b>52&deg;</b>. Find the top angle."),
+            ("6", "Two angles on a straight line are <b>47&deg;</b> and <b>a</b>. Find <b>a</b>."),
+            ("7", "A right angle (<b>90&deg;</b>) is split into <b>38&deg;</b> and <b>b</b>. Find <b>b</b>."),
+            ("8", "How many degrees are in <b>1/4</b> of a full turn (a right angle)?"),
+            ("9", "How many degrees clockwise from <b>North</b> to <b>South-East</b>?"),
             ("10", "How many degrees are in <b>3/4</b> of a full turn?"),
         ],
         "drill_ans": [
             "Acute", "Obtuse", "Reflex", "62&deg;", "125&deg;",
-            "50&deg;", "56&deg;", "70&deg;", "76&deg;", "270&deg;",
+            "133&deg;", "52&deg;", "90&deg;", "135&deg;", "270&deg;",
         ],
         "exam_qs": [
-            {"q": "A roof truss forms an isosceles triangle where each of the two equal base angles at the bottom is <b>38&deg;</b>. Calculate the top angle at the peak of the roof and classify what type of angle it is.", "marks": 3},
-            {"q": "Four pathways meet at a park roundabout (a full point). Three of the angles between pathways are <b>85&deg;</b>, <b>112&deg;</b>, and <b>68&deg;</b>. Calculate the fourth angle.", "marks": 3},
-            {"q": "A straight access ramp meets horizontal ground at <b>18&deg;</b>, and a vertical support post meets the ground at <b>90&deg;</b>. Find the third angle inside the right-angled triangle, and the obtuse angle on the straight line beside the 18&deg; angle.", "marks": 3},
+            {
+                "q": "The diagram shows a protractor reading one angle on the left, and two angles on a straight line on the right.<br>"
+                     + _svg_protractor_angles(height_mm=29)
+                     + "a) Classify the <b>55&deg;</b> angle measured on the protractor. &emsp; b) Calculate the missing angle <b>x</b> on the straight line and name its angle type.",
+                "marks": 3,
+                "weight": 1.35,
+            },
+            {"q": "Four pathways meet at a park roundabout (a full turn of 360&deg;). Three of the angles between pathways are <b>85&deg;</b>, <b>112&deg;</b>, and <b>68&deg;</b>. Calculate the fourth angle.", "marks": 3},
+            {"q": "A wheelchair ramp rises from level ground at an angle of <b>18&deg;</b>. What is the obtuse angle on the straight line next to <b>18&deg;</b>? Is <b>18&deg;</b> an acute or obtuse angle?", "marks": 3},
             {"q": "A clock minute hand moves clockwise from the <b>12</b> to the <b>5</b>. Through how many degrees does the minute hand turn?", "marks": 2},
         ],
         "exam_ans": [
-            "104&deg; (Obtuse angle)",
+            "a) Acute (&lt; 90&deg;); b) x = 126&deg; (Obtuse angle)",
             "95&deg; (360 &minus; 265)",
-            "Third angle = 72&deg;; Straight-line obtuse angle = 162&deg;",
+            "162&deg; (180 &minus; 18); 18&deg; is acute",
             "150&deg; (5 &times; 30&deg;)",
         ],
     },
@@ -1135,7 +1197,7 @@ _WS_SPECS: list[dict] = [
         "ws_num": 21,
         "title": "3D Shapes &amp; Packaging Nets",
         "tone": "emerald",
-        "badge": "MEASURE &amp; SHAPE",
+        "badge": "MEASURES &amp; SHAPES",
         "strip_title": "3D Solids, Faces &amp; Nets",
         "pills": [
             ("F, E, V", "<b>Faces</b> = flat surfaces &bull; <b>Edges</b> = lines &bull; <b>Vertices</b> = corners.", "emerald"),
@@ -1169,7 +1231,7 @@ _WS_SPECS: list[dict] = [
         "exam_qs": [
             {
                 "q": "A packaging designer draws the net of a cardboard gift box made from <b>2 squares (6 cm &times; 6 cm)</b> and <b>4 rectangles (12 cm &times; 6 cm)</b>.<br>"
-                     + _svg_gift_box_net(height_mm=28)
+                     + _svg_gift_box_net(height_mm=33)
                      + "Name the 3D solid formed when folded, and calculate the <b>total surface area</b> of cardboard needed for one box.",
                 "marks": 3,
                 "weight": 1.35,
@@ -1196,7 +1258,7 @@ _WS_SPECS: list[dict] = [
         "ws_num": 22,
         "title": "Scale Plans &amp; Real Dimensions",
         "tone": "emerald",
-        "badge": "MEASURE &amp; SHAPE",
+        "badge": "MEASURES &amp; SHAPES",
         "strip_title": "Map &amp; Floor-Plan Scale Conversions",
         "pills": [
             ("Plan &rarr; Real", "Multiply plan cm by the scale number, then divide by 100 for <b>metres</b>.", "emerald"),
@@ -1222,13 +1284,13 @@ _WS_SPECS: list[dict] = [
         "exam_qs": [
             {"q": "An architect's floor plan uses a scale of <b>1 : 50</b>. On the plan, a rectangular office measures <b>14 cm</b> long by <b>9 cm</b> wide. Calculate the real dimensions in metres and the real floor area in m&sup2;.", "marks": 3},
             {"q": "A homeowner wants to place a <b>2.4 m</b> sofa and a <b>0.9 m</b> armchair along one wall. On a <b>1 : 40</b> scale plan, the wall measures <b>9 cm</b> long. Will both fit along the wall, and how much space is left in centimetres?", "marks": 3},
-            {"q": "A walking map has a scale of <b>1 cm = 2.5 km</b>. Two villages are <b>6.4 cm</b> apart on the map. A hiker walks at <b>4 km per hour</b>. How many hours does the walk take?", "marks": 3},
+            {"q": "A walking map has a scale of <b>1 cm = 2.5 km</b>. Two villages are <b>6.4 cm</b> apart on the map. Find the real distance between them, and work out the total distance for a round-trip walk there and back in <b>metres</b>.", "marks": 3},
             {"q": "A rectangular tennis court measures <b>24 m</b> by <b>11 m</b>. What dimensions (in cm) should be drawn on a sports club plan using a scale of <b>1 : 200</b>?", "marks": 2},
         ],
         "exam_ans": [
             "7 m by 4.5 m; Real area = 31.5 m&sup2;",
             "Real wall = 3.6 m (360 cm); Furniture = 3.3 m; Yes, 30 cm left",
-            "16 km; 4 hours",
+            "16 km one way; 32 km = 32,000 m round trip",
             "12 cm by 5.5 cm",
         ],
     },
@@ -1237,7 +1299,7 @@ _WS_SPECS: list[dict] = [
         "ws_num": 23,
         "title": "Compass Directions &amp; Routes",
         "tone": "emerald",
-        "badge": "MEASURE &amp; SHAPE",
+        "badge": "MEASURES &amp; SHAPES",
         "strip_title": "8-Point Compass, Turns &amp; Grid References",
         "pills": [
             ("8 Points", "N, NE, E, SE, S, SW, W, NW (<b>45&deg;</b> each step; <b>90&deg;</b> = quarter turn).", "emerald"),
@@ -1275,7 +1337,7 @@ _WS_SPECS: list[dict] = [
                 "weight": 1.25,
             },
             {
-                "q": "A coastal ferry sails from Port A to Island B, which lies <b>North-East</b> of Port A. On the return trip from Island B to Port A, which compass direction does it sail? If the <b>12 km</b> trip runs at <b>24 km/h</b>, how many minutes does it take?",
+                "q": "A coastal ferry sails from Port A to Island B, which lies <b>North-East</b> of Port A. On the return trip from Island B to Port A, which compass direction does it sail? If the crossing leaves at <b>10:15</b> and takes <b>35 minutes</b>, at what time does it arrive?",
                 "marks": 3,
                 "weight": 1.0,
             },
@@ -1283,7 +1345,7 @@ _WS_SPECS: list[dict] = [
         "exam_ans": [
             "Cafe is at D4; Route: 200 m East to D2, then 200 m North to D4 (400 m total)",
             "South-West (N &rarr; E &rarr; NE &rarr; SW)",
-            "South-West; 30 minutes",
+            "South-West; arrives 10:50",
         ],
     },
     # 24
@@ -1291,7 +1353,7 @@ _WS_SPECS: list[dict] = [
         "ws_num": 24,
         "title": "Direct Proportion &amp; Value Comparisons",
         "tone": "emerald",
-        "badge": "MEASURE &amp; SHAPE",
+        "badge": "MEASURES &amp; SHAPES",
         "strip_title": "Unitary Method &amp; Best-Value Checks",
         "pills": [
             ("Unitary Method", "Divide to find <b>1 item / 1 unit</b> first, then multiply by what you need.", "emerald"),
@@ -1308,12 +1370,12 @@ _WS_SPECS: list[dict] = [
             ("7", "Better value: <b>4 tins for &pound;3.60</b> or <b>6 tins for &pound;5.10</b>?"),
             ("8", "Better value: <b>500 g rice for &pound;1.30</b> or <b>1 kg for &pound;2.40</b>?"),
             ("9", "Better value: <b>1.5 L juice for &pound;2.10</b> or <b>2 L for &pound;2.70</b>?"),
-            ("10", "<b>3</b> painters take <b>8 hours</b> to paint a fence. How long for <b>6</b> painters?"),
+            ("10", "<b>3</b> packs of floor tiles cost <b>&pound;12.60</b>. How much do <b>5</b> packs cost?"),
         ],
         "drill_ans": [
             "&pound;12.00", "&pound;7.70", "&pound;11.90", "450 g", "300 g",
             "300 flyers", "6 tins (&pound;0.85 vs &pound;0.90)", "1 kg (&pound;2.40 vs &pound;2.60/kg)",
-            "2 L (&pound;1.35/L vs &pound;1.40/L)", "4 hours",
+            "2 L (&pound;1.35/L vs &pound;1.40/L)", "&pound;21.00",
         ],
         "exam_qs": [
             {"q": "A biscuit recipe for <b>12</b> biscuits uses <b>180 g</b> flour, <b>120 g</b> butter, and <b>90 g</b> sugar. A baker wants to make <b>30</b> biscuits. Calculate how much of each ingredient is needed.", "marks": 3},
@@ -1391,11 +1453,11 @@ _WS_SPECS: list[dict] = [
             ("7", "Using Q5, what percentage chose <b>Yellow</b>?"),
             ("8", "Four teams sold <b>32, 48, 56, 24</b> tickets. Range (highest &minus; lowest)?"),
             ("9", "If <b>1 cm</b> bar height = <b>15 books</b>, how tall is a bar for <b>60 books</b>?"),
-            ("10", "Bar for May is <b>72</b>; June is <b>90</b>. Percentage increase May to June?"),
+            ("10", "Bar for May is <b>72</b>; June is <b>90</b>. Find the total for both months."),
         ],
         "drill_ans": [
             "15", "25", "81", "19", "160",
-            "3/8", "12.5%", "32", "4 cm", "25%",
+            "3/8", "12.5%", "32", "4 cm", "162",
         ],
         "exam_qs": [
             {
@@ -1459,7 +1521,7 @@ _WS_SPECS: list[dict] = [
                 "weight": 1.45,
             },
             {
-                "q": "A college compares enrolments in Term 1 vs Term 2: Plumbing (Term 1: <b>40</b>, Term 2: <b>50</b>), Electrical (Term 1: <b>35</b>, Term 2: <b>33</b>), Carpentry (Term 1: <b>25</b>, Term 2: <b>37</b>). Which course had the biggest increase, and what was the overall percentage increase across all three courses?",
+                "q": "A college compares enrolments in Term 1 vs Term 2: Plumbing (Term 1: <b>40</b>, Term 2: <b>50</b>), Electrical (Term 1: <b>35</b>, Term 2: <b>33</b>), Carpentry (Term 1: <b>25</b>, Term 2: <b>37</b>). Which course had the biggest increase, and what was the total Term 2 enrolment across all three courses?",
                 "marks": 3,
                 "weight": 1.0,
             },
@@ -1471,7 +1533,7 @@ _WS_SPECS: list[dict] = [
         ],
         "exam_ans": [
             "a) North sold 15 more (120 vs 105); b) March (gap of 15 bikes)",
-            "Carpentry (+12); Overall increase = 20% (100 &rarr; 120)",
+            "Carpentry (+12); Total Term 2 = 120 learners",
             "&pound;112.00 (40 more coffees &times; &pound;2.80)",
         ],
     },
@@ -1547,14 +1609,14 @@ _WS_SPECS: list[dict] = [
             ("4", "Using Q3, by how much do sales rise each day?"),
             ("5", "Tank water: 08:00 <b>500 L</b>, 10:00 <b>380 L</b>, 12:00 <b>260 L</b>. Litres used per hour?"),
             ("6", "Temperature falls from <b>21&deg;C</b> at 14:00 to <b>9&deg;C</b> at 20:00. Drop per hour?"),
-            ("7", "Value rises from <b>25</b> to <b>45</b> between 10:00 and 11:00. Percentage increase?"),
+            ("7", "Value rises from <b>25</b> to <b>45</b> between 10:00 and 11:00. Total rise?"),
             ("8", "Plant height: Wk 1 <b>8 cm</b>, Wk 2 <b>14 cm</b>, Wk 3 <b>17 cm</b>, Wk 4 <b>26 cm</b>. Steepest week?"),
             ("9", "Distance: 10 min <b>2 km</b>, 20 min <b>4 km</b>, 30 min <b>4 km</b>, 40 min <b>6 km</b>. 20&ndash;30 min?"),
             ("10", "Visitors at 13:00 = <b>120</b>, drops by <b>35%</b> by 16:00. Count at 16:00?"),
         ],
         "drill_ans": [
             "6&deg;C", "18", "Steady upward (increasing) trend", "15 per day", "60 L/hour",
-            "2&deg;C/hour", "80%", "Week 3 to Week 4 (+9 cm)", "Stopped / rested (0 km)", "78 visitors",
+            "2&deg;C/hour", "+20", "Week 3 to Week 4 (+9 cm)", "Stopped / rested (0 km)", "78 visitors",
         ],
         "exam_qs": [
             {
@@ -1710,7 +1772,7 @@ _WS_SPECS: list[dict] = [
             {"q": "A darts player has scores across 4 games with a range of <b>28</b> and a lowest score of <b>45</b>. If her mean score across the 4 games was <b>58</b>, find her highest score and the total of all 4 games.", "marks": 2},
         ],
         "exam_ans": [
-            "Route A: Mean = 6 min, Range = 4 min; Route B: Mean = 7 min, Range = 13 min. Route A is faster on average and more consistent (smaller range).",
+            "Route A: Mean = 6 min, Range = 4 min; Route B: Mean = 7 min, Range = 13 min. Route A is late by fewer minutes on average and more consistent (smaller range).",
             "Yes: Mean = 800 g (pass) and Range = 24 g &le; 25 g (pass)",
             "Range = 9&deg;C (5 &minus; (&minus;4)); Mean = 1&deg;C (7 &divide; 7)",
             "Highest score = 73; Total = 232",
@@ -1772,45 +1834,59 @@ _WS_SPECS: list[dict] = [
     # 34
     {
         "ws_num": 34,
-        "title": "Sample Spaces &amp; Combinations",
-        "tone": "amber",
-        "badge": "DATA &amp; CHANCE",
-        "strip_title": "Listing Outcomes &amp; Counting Combinations",
+        "title": "Line Symmetry, 2D Shapes &amp; Reading Scales",
+        "tone": "emerald",
+        "badge": "MEASURES &amp; SHAPES",
+        "strip_title": "Mirror Lines, 2D Shapes &amp; Unnumbered Scale Ticks",
         "pills": [
-            ("List Systematically", "Pair the 1st option with every 2nd option, then move to the next.", "amber"),
-            ("Multiply Choices", "<b>Total combinations = Options A &times; Options B</b> (&times; Options C).", "sky"),
-            ("Find Chance", "Count matching pairs in your sample space list, then divide by total.", "emerald"),
+            ("Line Symmetry", "A mirror line splits a shape into <b>2 matching halves</b> (Square = 4, Rectangle = 2).", "emerald"),
+            ("2D Shapes", "Square/Rectangle have <b>90&deg; right angles</b>; Regular hexagon has <b>6 equal sides</b>.", "sky"),
+            ("Scale Ticks", "<b>1 tick = Labelled Jump &divide; Number of equal spaces</b>.", "amber"),
         ],
         "drills": [
-            ("1", "Flip a coin (<b>H, T</b>) and spin <b>1, 2, 3</b>. Total possible outcomes?"),
-            ("2", "Roll a 6-sided dice and flip a coin. Total possible outcomes?"),
-            ("3", "A menu has <b>3</b> starters and <b>4</b> mains. How many 2-course meals?"),
-            ("4", "<b>2</b> breads, <b>3</b> fillings, <b>2</b> drinks. Total meal deal combinations?"),
-            ("5", "List all outcomes for flipping <b>two coins</b>. How many outcomes?"),
-            ("6", "Using Q5, what is <b>P(exactly one Head)</b>?"),
-            ("7", "Spin two 4-sided spinners (<b>1&ndash;4</b> each). Total number of pairs?"),
-            ("8", "Using Q7, how many pairs have a sum of <b>5</b>?"),
-            ("9", "Using Q7 &amp; Q8, what is <b>P(sum is 5)</b>?"),
-            ("10", "2-letter codes from <b>{A, B, C}</b> with <b>no repeats</b>. How many codes?"),
+            ("1", "How many lines of symmetry does a <b>square</b> have?"),
+            ("2", "How many lines of symmetry does a <b>non-square rectangle</b> have?"),
+            ("3", "How many lines of symmetry does an <b>equilateral triangle</b> have?"),
+            ("4", "How many equal sides does a <b>regular pentagon</b> have?"),
+            ("5", "How many lines of symmetry does a <b>parallelogram</b> have?"),
+            ("6", "Scale from <b>0 to 100 g</b> has <b>5 equal spaces</b>. Value of 1 tick?"),
+            ("7", "Using Q6, what weight is <b>3 ticks</b> past 100 g?"),
+            ("8", "Thermometer goes from <b>10&deg;C to 20&deg;C</b> in <b>5 spaces</b>. Value of 1 tick?"),
+            ("9", "Using Q8, what temperature is <b>2 ticks below 20&deg;C</b>?"),
+            ("10", "Jug goes from <b>0 ml to 500 ml</b> in <b>10 spaces</b>. Value of <b>7 ticks</b>?"),
         ],
         "drill_ans": [
-            "6", "12", "12", "12", "4 (HH, HT, TH, TT)",
-            "1/2 (2/4)", "16", "4 ((1,4), (2,3), (3,2), (4,1))", "1/4", "6 (AB, AC, BA, BC, CA, CB)",
+            "4", "2", "3", "5", "0",
+            "20 g", "160 g", "2&deg;C", "16&deg;C", "350 ml",
         ],
         "exam_qs": [
-            {"q": "A caf&eacute; lunch deal includes <b>1 sandwich</b> (Cheese, Tuna, or Falafel) and <b>1 drink</b> (Water, Tea, or Juice). List all possible combinations systematically, and find the probability that a randomly chosen deal includes <b>Tea</b>.", "marks": 3},
-            {"q": "Two fair spinners are spun together: Spinner A has numbers <b>1, 2, 3</b> and Spinner B has numbers <b>2, 4, 6</b>. Complete a sample space list or table of their <b>sums (A + B)</b>. What is the probability of getting a sum greater than <b>6</b>?", "marks": 3},
-            {"q": "A bike lock has 2 dials: Dial 1 can be set to <b>1, 2, 3, or 4</b>, and Dial 2 can be set to <b>A, B, or C</b>. How many different codes are possible? What is the probability of guessing a code with an <b>even digit</b> and the letter <b>B</b> on the first try?", "marks": 3},
-            {"q": "A bakery offers cupcakes in <b>2</b> sponge flavours (Vanilla, Chocolate), <b>3</b> icings (Lemon, Strawberry, Caramel), and <b>2</b> toppings (Sprinkles, Nuts). How many different cupcakes can be ordered?", "marks": 2},
+            {
+                "q": "Look at the symmetrical rectangle and the unnumbered weighing scale diagram.<br>"
+                     + _svg_symmetry_scale(height_mm=29)
+                     + "a) How many lines of symmetry would a <b>square</b> patio tile have compared to this rectangle? &emsp; b) Read the exact weight shown by the red pointer on the scale (in grams).",
+                "marks": 3,
+                "weight": 1.35,
+            },
+            {"q": "A baker weighs flour on a dial with <b>4 equal spaces</b> between <b>1.0 kg</b> and <b>2.0 kg</b>. The needle stops <b>3 ticks past 1.0 kg</b>. Write the weight of the flour in <b>kilograms</b> and in <b>grams</b>.", "marks": 3},
+            {"q": "A rectangular garden flowerbed measures <b>6 cm long by 4 cm wide</b> on a square grid where each 1 cm square equals <b>1 m</b>. Draw a sketch plan description: state its perimeter, its area, and how many lines of symmetry the flowerbed has.", "marks": 3},
+            {"q": "A kitchen fridge dial goes from <b>0&deg;C to 10&deg;C</b> in <b>5 equal spaces</b>. What temperature is shown by <b>2 ticks past 0&deg;C</b>?", "marks": 2},
         ],
         "exam_ans": [
-            "9 combinations: (C,W),(C,T),(C,J),(T,W),(T,T),(T,J),(F,W),(F,T),(F,J); P(Tea) = 3/9 = 1/3",
-            "9 sums (3,5,7 / 4,6,8 / 5,7,9); Sums &gt; 6 are 7, 8, 7, 9 &rarr; P = 4/9",
-            "12 codes; Matching: 2B, 4B &rarr; P = 2/12 = 1/6",
-            "12 combinations (2 &times; 3 &times; 2)",
+            "a) Square has 4 lines vs 2 for rectangle; b) 140 g",
+            "1.75 kg (1,750 g)",
+            "Perimeter = 20 m; Area = 24 m&sup2;; 2 lines of symmetry",
+            "4&deg;C (2 &times; 2&deg;C)",
         ],
     },
 ]
+
+_L1_CORE_REF = {
+    1: "T1–2", 2: "T3", 3: "T4–5", 4: "T16", 5: "T13–14", 6: "T15", 7: "T6", 8: "T7",
+    9: "T8", 10: "T15", 11: "T9", 12: "T20", 13: "T21–22", 14: "T18, T20–22",
+    15: "T18–19", 16: "T23", 17: "T24", 18: "T27", 19: "T27", 20: "T25, T29",
+    21: "T28", 22: "T29", 23: "T26", 24: "T10", 25: "T30", 26: "T31", 27: "T31",
+    28: "T32", 29: "T37", 30: "T37", 31: "T33", 32: "T34", 33: "T36", 34: "T16, T25",
+}
 
 
 # ---------------------------------------------------------------------------
@@ -1845,11 +1921,13 @@ def build_l1_companion_worksheet_html(
     disp_title = title.strip() if title and title.strip() else spec["title"]
     u_num = unit_num if unit_num else spec["ws_num"]
     lead_txt = context_note.strip() if context_note and context_note.strip() else None
+    core_ref = _L1_CORE_REF.get(u_num, "")
+    ref_tag = f" &bull; Core Guide {core_ref}" if core_ref else ""
 
     p1_html = (
         K.page_title(
             disp_title,
-            kicker=f"Worksheet {u_num} of 34 &bull; Level 1 Extension Practice",
+            kicker=f"Worksheet {u_num} of 34 &bull; Level 1 Workbook Practice{ref_tag}",
             badge=u_num,
             lead=lead_txt,
         )
@@ -1859,7 +1937,7 @@ def build_l1_companion_worksheet_html(
             badge=spec["badge"],
         )
         + V.fluency_drill_grid(
-            "Part A: Repetitive Fluency Drills",
+            "Part A: Quick Practice Drills",
             "10 Drills &bull; Show Working",
             spec["drills"],
             cols=2,
@@ -1870,8 +1948,8 @@ def build_l1_companion_worksheet_html(
 
     p2_html = (
         K.page_title(
-            f"{disp_title} &bull; Exam Practice",
-            kicker=f"Worksheet {u_num} &bull; Part B: Multi-Step Level 1 Questions",
+            f"{disp_title} &bull; Exam&#8209;Style Practice",
+            kicker=f"Worksheet {u_num} &bull; Part B: Multi-Step Level 1 Questions{ref_tag}",
             badge=u_num,
         )
         + K.practice_stack(

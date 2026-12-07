@@ -39,7 +39,7 @@ def _p1(
         K.page_title(title, kicker=kicker, badge=t_num)
         + V.concept_banner(photo_rel, caption, concept_html)
         + V.method_blueprint(bp_title, bp_badge, bp_body, tone=bp_tone)
-        + K.tip_pair(g_rule, w_rule, golden_title="Examiner Golden Rule", watch_title="Watch Out!")
+        + K.tip_pair(g_rule, w_rule, golden_title="Key Tip", watch_title="Watch Out!")
         + extra_tip
     )
     return ("Learn &bull; Method", body)
@@ -74,25 +74,25 @@ def coords_quad_svg(
     height_mm: float = 48,
 ) -> str:
     """4-quadrant coordinate grid from -5 to +5 on both axes."""
-    W, H = 260, 220
-    cx, cy, step = 130.0, 110.0, 18.0
+    W, H = 304, 224
+    cx, cy, step = 152.0, 112.0, 18.0
 
     def _p(x, y):
         return cx + x * step, cy - y * step
 
-    el = [f'<rect x="20" y="10" width="220" height="200" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>']
+    el = [f'<rect x="10" y="10" width="284" height="204" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>']
     for v in range(-5, 6):
         gx, _ = _p(v, 0)
         _, gy = _p(0, v)
         sw = "1.8" if v == 0 else "0.9"
         col = "#0f172a" if v == 0 else "#e2e8f0"
-        el.append(f'<line x1="{gx:.1f}" y1="20" x2="{gx:.1f}" y2="200" stroke="{col}" stroke-width="{sw}"/>')
-        el.append(f'<line x1="40" y1="{gy:.1f}" x2="220" y2="{gy:.1f}" stroke="{col}" stroke-width="{sw}"/>')
+        el.append(f'<line x1="{gx:.1f}" y1="22" x2="{gx:.1f}" y2="202" stroke="{col}" stroke-width="{sw}"/>')
+        el.append(f'<line x1="62" y1="{gy:.1f}" x2="242" y2="{gy:.1f}" stroke="{col}" stroke-width="{sw}"/>')
         if v != 0:
-            el.append(f'<text x="{gx:.1f}" y="{cy+11:.1f}" text-anchor="middle" font-family="Lexend,sans-serif" font-size="8.5" font-weight="700" fill="#475569">{v}</text>')
-            el.append(f'<text x="{cx-6:.1f}" y="{gy+3:.1f}" text-anchor="end" font-family="Lexend,sans-serif" font-size="8.5" font-weight="700" fill="#475569">{v}</text>')
-    el.append(f'<text x="{cx-6:.1f}" y="{cy+11:.1f}" text-anchor="end" font-family="Lexend,sans-serif" font-size="8.5" font-weight="800" fill="#0f172a">0</text>')
-    el.append(f'<text x="226" y="{cy+4:.1f}" font-family="Lexend,sans-serif" font-size="10" font-weight="900" fill="#0284c7">x</text>')
+            el.append(f'<text x="{gx:.1f}" y="{cy+12:.1f}" text-anchor="middle" font-family="Lexend,sans-serif" font-size="8.5" font-weight="700" fill="#475569" paint-order="stroke" stroke="#ffffff" stroke-width="3">{v}</text>')
+            el.append(f'<text x="{cx-6:.1f}" y="{gy+3:.1f}" text-anchor="end" font-family="Lexend,sans-serif" font-size="8.5" font-weight="700" fill="#475569" paint-order="stroke" stroke="#ffffff" stroke-width="3">{v}</text>')
+    el.append(f'<text x="{cx-6:.1f}" y="{cy+12:.1f}" text-anchor="end" font-family="Lexend,sans-serif" font-size="8.5" font-weight="800" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3">0</text>')
+    el.append(f'<text x="248" y="{cy+4:.1f}" font-family="Lexend,sans-serif" font-size="10" font-weight="900" fill="#0284c7">x</text>')
     el.append(f'<text x="{cx+5:.1f}" y="22" font-family="Lexend,sans-serif" font-size="10" font-weight="900" fill="#0284c7">y</text>')
 
     if poly:
@@ -107,13 +107,13 @@ def coords_quad_svg(
         mx, my, mlbl = midpoint
         px, py = _p(mx, my)
         el.append(f'<circle cx="{px:.1f}" cy="{py:.1f}" r="5" fill="#16a34a" stroke="#fff" stroke-width="1.5"/>')
-        el.append(f'<text x="{px+7:.1f}" y="{py-5:.1f}" font-family="Lexend,sans-serif" font-size="9" font-weight="800" fill="#15803d">{mlbl}</text>')
+        el.append(f'<text x="{px-9:.1f}" y="{py-8:.1f}" text-anchor="end" font-family="Lexend,sans-serif" font-size="9" font-weight="800" fill="#15803d" paint-order="stroke" stroke="#ffffff" stroke-width="3.5">{mlbl}</text>')
     for x, y, lbl, col in points:
         px, py = _p(x, y)
         el.append(f'<circle cx="{px:.1f}" cy="{py:.1f}" r="4.5" fill="{col}" stroke="#fff" stroke-width="1.3"/>')
         dx = -7 if x < 0 else 7
         anch = "end" if x < 0 else "start"
-        el.append(f'<text x="{px+dx:.1f}" y="{py-5:.1f}" text-anchor="{anch}" font-family="Lexend,sans-serif" font-size="8.8" font-weight="800" fill="{col}">{lbl}</text>')
+        el.append(f'<text x="{px+dx:.1f}" y="{py-6:.1f}" text-anchor="{anch}" font-family="Lexend,sans-serif" font-size="8.6" font-weight="800" fill="{col}" paint-order="stroke" stroke="#ffffff" stroke-width="3.5">{lbl}</text>')
 
     svg = f'<svg viewBox="0 0 {W} {H}" style="width:100%;height:{height_mm}mm;display:block;" xmlns="http://www.w3.org/2000/svg">{"".join(el)}</svg>'
     return V.svg_wrap(svg)
@@ -124,7 +124,7 @@ def _ortho_views_svg(height_mm: float = 46) -> str:
     el = [
         # Left panel: 3D Stepped Block
         '<rect x="6" y="6" width="150" height="148" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>',
-        '<text x="81" y="22" text-anchor="middle" font-family="Lexend,sans-serif" font-size="10" font-weight="800" fill="#0f172a">3D Solid (3 &times; 2 &times; 2)</text>',
+        '<text x="81" y="22" text-anchor="middle" font-family="Lexend,sans-serif" font-size="10" font-weight="800" fill="#0f172a">3D Stack (2 &times; 1 &times; 2)</text>',
         # Lower base (front)
         '<polygon points="28,96 100,96 100,122 28,122" fill="#bae6fd" stroke="#0284c7" stroke-width="2"/>',
         # Upper left stack
@@ -197,38 +197,35 @@ def _nets_svg(height_mm: float = 42) -> str:
 
 
 def _angles_parallel_svg(height_mm: float = 42) -> str:
-    """Visual reference for Straight Line (180), Triangle (180), F/Z/C Parallel Angles."""
+    """Visual reference for Straight Line (180), Point (360), Triangle (180), Quadrilateral (360)."""
     el = [
-        # Panel 1: Straight line + Triangle
+        # Panel 1: Straight line + Point
         '<rect x="6" y="6" width="150" height="134" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>',
         '<text x="81" y="22" text-anchor="middle" font-family="Lexend,sans-serif" font-size="9.5" font-weight="800" fill="#0369a1">Line = 180&deg; | Point = 360&deg;</text>',
         '<line x1="20" y1="62" x2="142" y2="62" stroke="#0f172a" stroke-width="2.2"/>',
         '<line x1="81" y1="62" x2="112" y2="30" stroke="#0284c7" stroke-width="2.2"/>',
         '<text x="58" y="54" font-family="Lexend,sans-serif" font-size="9.5" font-weight="800" fill="#0369a1">130&deg;</text>',
         '<text x="98" y="54" font-family="Lexend,sans-serif" font-size="9.5" font-weight="800" fill="#dc2626">50&deg;</text>',
-        '<polygon points="34,126 128,126 92,80" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>',
-        '<text x="82" y="118" text-anchor="middle" font-family="Lexend,sans-serif" font-size="9" font-weight="800" fill="#15803d">Triangle = 180&deg;</text>',
+        '<line x1="81" y1="80" x2="81" y2="128" stroke="#0f172a" stroke-width="2"/>',
+        '<line x1="50" y1="104" x2="116" y2="104" stroke="#0f172a" stroke-width="2"/>',
+        '<text x="81" y="136" text-anchor="middle" font-family="Lexend,sans-serif" font-size="8.5" font-weight="800" fill="#15803d">Full turn = 360&deg;</text>',
 
-        # Panel 2: F & Z Angles on Parallel Lines
+        # Panel 2: Triangle = 180
         '<rect x="166" y="6" width="160" height="134" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>',
-        '<text x="246" y="22" text-anchor="middle" font-family="Lexend,sans-serif" font-size="9.5" font-weight="800" fill="#7e22ce">Parallel: F &amp; Z = Equal</text>',
-        '<line x1="180" y1="54" x2="312" y2="54" stroke="#0f172a" stroke-width="2.2"/>',
-        '<line x1="180" y1="104" x2="312" y2="104" stroke="#0f172a" stroke-width="2.2"/>',
-        '<line x1="212" y1="126" x2="278" y2="32" stroke="#7e22ce" stroke-width="2.4"/>',
-        '<text x="268" y="48" font-family="Lexend,sans-serif" font-size="9.5" font-weight="800" fill="#dc2626">a = 65&deg;</text>',
-        '<text x="234" y="98" font-family="Lexend,sans-serif" font-size="9.5" font-weight="800" fill="#dc2626">a = 65&deg;</text>',
-        '<text x="218" y="68" font-family="Lexend,sans-serif" font-size="9.5" font-weight="800" fill="#0284c7">b = 65&deg;</text>',
-        '<text x="246" y="134" text-anchor="middle" font-family="Lexend,sans-serif" font-size="8.2" font-weight="700" fill="#475569">F = Corresponding | Z = Alternate</text>',
+        '<text x="246" y="22" text-anchor="middle" font-family="Lexend,sans-serif" font-size="9.5" font-weight="800" fill="#7e22ce">Triangles = 180&deg;</text>',
+        '<polygon points="184,112 308,112 246,28" fill="#f3e8ff" stroke="#7e22ce" stroke-width="2.2"/>',
+        '<text x="246" y="57" text-anchor="middle" font-family="Lexend,sans-serif" font-size="8.8" font-weight="800" fill="#7e22ce">70&deg;</text>',
+        '<text x="212" y="106" text-anchor="start" font-family="Lexend,sans-serif" font-size="8.8" font-weight="800" fill="#0284c7">55&deg;</text>',
+        '<text x="280" y="106" text-anchor="end" font-family="Lexend,sans-serif" font-size="8.8" font-weight="800" fill="#dc2626">55&deg;</text>',
+        '<text x="246" y="130" text-anchor="middle" font-family="Lexend,sans-serif" font-size="8.3" font-weight="700" fill="#475569">Isosceles: 2 equal sides &amp; angles</text>',
 
-        # Panel 3: C Co-interior + Polygons
+        # Panel 3: Quadrilaterals = 360 + Coordinates
         '<rect x="336" y="6" width="150" height="134" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>',
-        '<text x="411" y="22" text-anchor="middle" font-family="Lexend,sans-serif" font-size="9.5" font-weight="800" fill="#b45309">C-Angle = 180&deg; | Polygon</text>',
-        '<line x1="350" y1="48" x2="466" y2="48" stroke="#0f172a" stroke-width="2.2"/>',
-        '<line x1="350" y1="88" x2="466" y2="88" stroke="#0f172a" stroke-width="2.2"/>',
-        '<line x1="382" y1="100" x2="404" y2="36" stroke="#d97706" stroke-width="2.4"/>',
-        '<text x="406" y="62" font-family="Lexend,sans-serif" font-size="9.2" font-weight="800" fill="#b45309">x + y = 180&deg;</text>',
-        '<text x="411" y="114" text-anchor="middle" font-family="Lexend,sans-serif" font-size="8.8" font-weight="800" fill="#0f172a">Quadrilateral = 360&deg;</text>',
-        '<text x="411" y="129" text-anchor="middle" font-family="Lexend,sans-serif" font-size="8.5" font-weight="700" fill="#475569">Exterior angle = 360&deg; &divide; n</text>',
+        '<text x="411" y="22" text-anchor="middle" font-family="Lexend,sans-serif" font-size="9.5" font-weight="800" fill="#b45309">4-Sided Shapes = 360&deg;</text>',
+        '<polygon points="362,42 456,42 468,94 350,94" fill="#fef3c7" stroke="#d97706" stroke-width="2.2"/>',
+        '<text x="411" y="72" text-anchor="middle" font-family="Lexend,sans-serif" font-size="9" font-weight="800" fill="#b45309">a + b + c + d = 360&deg;</text>',
+        '<text x="411" y="114" text-anchor="middle" font-family="Lexend,sans-serif" font-size="8.6" font-weight="800" fill="#0f172a">Right angle = 90&deg;</text>',
+        '<text x="411" y="129" text-anchor="middle" font-family="Lexend,sans-serif" font-size="8.4" font-weight="700" fill="#475569">Rectangle corners = 4 &times; 90&deg;</text>',
     ]
     svg = f'<svg viewBox="0 0 492 146" style="width:100%;height:{height_mm}mm;display:block;" xmlns="http://www.w3.org/2000/svg">{"".join(el)}</svg>'
     return V.svg_wrap(svg)
@@ -254,20 +251,20 @@ def _topic_12(title: str, kicker: str, photo_rel: str, g_rule: str, w_rule: str)
     )
     p1 = _p1(
         12, title, kicker, photo_rel,
-        caption="Topic 12 Applied Context: Call-Out Charges &amp; Workplace Formulae",
+        caption="Topic 12 Applied Context: Call-Out Charges &amp; Workplace Formulas",
         concept_html=(
-            "<p>In Functional Skills Level 2, <b>formulae</b> are written either in <b>words</b> (such as "
+            "<p>In Functional Skills Level 2, <b>formulas</b> are written either in <b>words</b> (such as "
             "<i>Total Cost = £45 + £32 &times; hours</i>) or using <b>letters</b> (such as <i>C = 25h + 40</i>).</p>"
-            "<p>To evaluate a formula, <b>substitute</b> each letter with its given number, put invisible "
-            "multiplication signs back in, and strictly follow <b>BIDMAS</b>.</p>"
+            "<p>To work out a formula, <b>put each number in place of its letter</b>, put hidden "
+            "multiplication signs back in, and follow <b>BIDMAS</b>.</p>"
         ),
-        bp_title="3-Step Substitution Blueprint &amp; Formula Shorthand",
-        bp_badge="DfE L2.3",
+        bp_title="3-Step Substitution Guide &amp; Formula Shorthand",
+        bp_badge="L2 Formulas",
         bp_tone="sky",
         bp_body=bp,
         g_rule=g_rule,
         w_rule=w_rule,
-        extra_tip=K.tutor_tip("Abdul", "Wrap negative or squared numbers in brackets when substituting, e.g. if t = 4 in 5t², write 5 × (4²) = 5 × 16 = 80, NOT (5 × 4)² = 400!"),
+        extra_tip=K.tutor_tip("Subi", "Wrap negative or squared numbers in brackets when substituting, e.g. if t = 4 in 5t², write 5 × (4²) = 5 × 16 = 80, NOT (5 × 4)² = 400!"),
     )
 
     m1 = V.worked_model_box(
@@ -293,10 +290,10 @@ def _topic_12(title: str, kicker: str, photo_rel: str, g_rule: str, w_rule: str)
     trap29 = V.trap_pair(
         "Adding Before Multiplying",
         "Calculating <b>(45 + 32) &times; 2.5 = &pound;192.50</b> multiplies the call-out fee by the hours!",
-        "BIDMAS Inside Formulae",
+        "BIDMAS Inside Formulas",
         "Always multiply <b>32 &times; hours</b> first, then add the fixed call-out fee once at the end.",
     )
-    p2 = _model_page(12, title, "Worked Model 1", "Word Formulae", m1, extra_html=trap29)
+    p2 = _model_page(12, title, "Worked Model 1", "Word Formulas", m1, extra_html=trap29)
 
     m2 = V.worked_model_box(
         badge="Section B &bull; 4 Marks",
@@ -310,9 +307,9 @@ def _topic_12(title: str, kicker: str, photo_rel: str, g_rule: str, w_rule: str)
             ],
         ),
         steps=[
-            "For D: evaluate the index first: <b>v&sup2; = 30 &times; 30 = 900</b>.",
+            "For D: work out the index first: <b>v&sup2; = 30 &times; 30 = 900</b>.",
             "Multiply both terms: <b>0.5 &times; 30 = 15</b> and <b>0.02 &times; 900 = 18</b>; add: <b>15 + 18 = 33 m</b>.",
-            "For P: evaluate inside brackets first: <b>12.5 + 7.5 = 20</b>, then multiply by 2: <b>2 &times; 20 = 40 m</b>.",
+            "For P: work out inside brackets first: <b>12.5 + 7.5 = 20</b>, then multiply by 2: <b>2 &times; 20 = 40 m</b>.",
         ],
         answer_str="D = 33 m &nbsp;|&nbsp; P = 40 m",
         check_str="30² = 900; 2(12.5)+2(7.5)=25+15=40",
@@ -322,7 +319,7 @@ def _topic_12(title: str, kicker: str, photo_rel: str, g_rule: str, w_rule: str)
     p3 = _model_page(
         12, title, "Worked Model 2", "Symbolic Substitution",
         m2,
-        tutor_html=K.tutor_tip("Abdul", "When substituting into a fraction formula like M = (a + b) / 2, work out the ENTIRE top numerator before dividing by 2."),
+        tutor_html=K.tutor_tip("Subi", "When substituting into a fraction formula like M = (a + b) / 2, work out the ENTIRE top numerator before dividing by 2."),
     )
     return [p1, p2, p3]
 
@@ -355,7 +352,7 @@ def _topic_23(title: str, kicker: str, photo_rel: str, g_rule: str, w_rule: str)
             "<p>Coordinates are always written in brackets as <b>(x, y)</b>, where x is horizontal position and y is vertical height.</p>"
         ),
         bp_title="Four-Quadrant Grid &amp; Coordinate Rules",
-        bp_badge="DfE L2.19",
+        bp_badge="4 Quadrants",
         bp_tone="sky",
         bp_body=bp,
         g_rule=g_rule,
@@ -385,7 +382,7 @@ def _topic_23(title: str, kicker: str, photo_rel: str, g_rule: str, w_rule: str)
     p2 = _model_page(
         23, title, "Worked Model 1", "Plotting Polygons",
         m1,
-        tutor_html=K.tutor_tip("Abdul", "Watch points sitting ON an axis: (0, 4) sits on the y-axis (0 across, 4 up), whereas (4, 0) sits on the x-axis (4 across, 0 up)!"),
+        tutor_html=K.tutor_tip("Subi", "Watch points sitting ON an axis: (0, 4) sits on the y-axis (0 across, 4 up), whereas (4, 0) sits on the x-axis (4 across, 0 up)!"),
     )
 
     mid_svg = coords_quad_svg(
@@ -425,8 +422,8 @@ def _topic_24(title: str, kicker: str, photo_rel: str, g_rule: str, w_rule: str)
             "<b>Plan</b> (looking straight down from above), the <b>Front Elevation</b>, and the <b>Side Elevation</b>.</p>"
             "<p>A <b>3D net</b> is a flat 2D cardboard pattern that folds up along its edges to build a 3D solid.</p>"
         ),
-        bp_title="Orthographic Views (Plan, Front, Side) &amp; 3D Nets",
-        bp_badge="DfE L2.21",
+        bp_title="Plans &amp; Elevations (Top, Front, Side) &amp; 3D Nets",
+        bp_badge="Plans &amp; Nets",
         bp_tone="sky",
         bp_body=_ortho_views_svg(height_mm=45),
         g_rule=g_rule,
@@ -436,7 +433,7 @@ def _topic_24(title: str, kicker: str, photo_rel: str, g_rule: str, w_rule: str)
     m1 = V.worked_model_box(
         badge="Section B &bull; 3 Marks",
         title="Worked Model 1: Interpreting Plans &amp; Elevations of a Warehouse Stack",
-        question_html="A warehouse stacks <b>1 m &times; 1 m &times; 1 m</b> crates as shown in the 3D sketch above (2 crates wide, 1 crate deep, 2 crates high on the left, 1 high on the right). Describe the dimensions of its <b>Plan</b>, <b>Front Elevation</b>, and <b>Side Elevation</b>.",
+        question_html="A warehouse stacks <b>1 m &times; 1 m &times; 1 m</b> crates as shown in the 3D sketch below (2 crates wide, 1 crate deep, 2 crates high on the left, 1 high on the right). Describe the dimensions of its <b>Plan</b>, <b>Front Elevation</b>, and <b>Side Elevation</b>.",
         visual_html=_ortho_views_svg(height_mm=43),
         steps=[
             "<b>Plan (Bird&rsquo;s-Eye View):</b> Looking straight down shows a <b>2 m &times; 1 m</b> rectangle split into two 1 m squares.",
@@ -451,7 +448,7 @@ def _topic_24(title: str, kicker: str, photo_rel: str, g_rule: str, w_rule: str)
     p2 = _model_page(
         24, title, "Worked Model 1", "Plans &amp; Elevations",
         m1,
-        tutor_html=K.tutor_tip("Abdul", "On squared exam paper, ALWAYS check the scale (e.g. '1 square = 1 m' or '1 square = 20 cm') before counting grid squares!"),
+        tutor_html=K.tutor_tip("Subi", "On squared exam paper, ALWAYS check the scale (e.g. '1 square = 1 m' or '1 square = 20 cm') before counting grid squares!"),
     )
 
     m2 = V.worked_model_box(
@@ -474,20 +471,19 @@ def _topic_24(title: str, kicker: str, photo_rel: str, g_rule: str, w_rule: str)
 
 
 # =============================================================================
-# Topic 25: Angles in 2D Shapes & Parallel Lines
+# Topic 25: Angles in 2D & 3D Shapes
 # =============================================================================
 def _topic_25(title: str, kicker: str, photo_rel: str, g_rule: str, w_rule: str) -> list[tuple[str, str]]:
     p1 = _p1(
         25, title, kicker, photo_rel,
-        caption="Topic 25 Applied Context: Roof Trusses, Fencing &amp; Parallel Beams",
+        caption="Topic 25 Applied Context: Roof Frames, Paving &amp; 3D Shapes",
         concept_html=(
-            "<p>Angle calculations in Level 2 exams test core 2D geometric rules: angles on a <b>straight line (180&deg;)</b>, "
-            "angles <b>around a point (360&deg;)</b>, inside <b>triangles (180&deg;)</b> and <b>quadrilaterals (360&deg;)</b>.</p>"
-            "<p>When a straight line crosses <b>parallel lines</b>, spot the <b>F</b> (corresponding), <b>Z</b> (alternate), "
-            "and <b>C</b> (co-interior) angle patterns.</p>"
+            "<p>Level 2 angle questions use core 2D shape rules: angles on a <b>straight line (180&deg;)</b>, "
+            "angles <b>around a point (360&deg;)</b>, inside <b>triangles (180&deg;)</b>, and inside <b>4-sided shapes (360&deg;)</b>.</p>"
+            "<p>You can also use <b>right angles (90&deg;)</b> and equal base angles on isosceles triangles and 3D faces to find missing angles.</p>"
         ),
-        bp_title="2D Shapes &amp; Parallel Line Angle Rules",
-        bp_badge="DfE L2.22",
+        bp_title="Angles in Lines, Triangles &amp; 4-Sided Shapes",
+        bp_badge="L2 Shapes",
         bp_tone="sky",
         bp_body=_angles_parallel_svg(height_mm=43),
         g_rule=g_rule,
@@ -497,16 +493,16 @@ def _topic_25(title: str, kicker: str, photo_rel: str, g_rule: str, w_rule: str)
     m1 = V.worked_model_box(
         badge="Section B &bull; 3 Marks",
         title="Worked Model 1: Roof Truss Triangle &amp; Straight-Line Angles",
-        question_html="An isosceles roof truss has two equal base angles. One exterior straight-line angle at the base measures <b>128&deg;</b>. Calculate the top apex angle <b>x</b> of the triangle and state your geometric reasons.",
+        question_html="An isosceles roof truss has two equal base angles. One outside straight-line angle at the base measures <b>128&deg;</b>. Calculate the top apex angle <b>x</b> of the triangle and give your reasons.",
         visual_html=V.flow_boxes([
             ("Straight Line", "180 &minus; 128 = 52&deg;", "sky"),
             ("Isosceles Base", "Both base angles = 52&deg;", "purple"),
             ("Triangle Sum", "180 &minus; (52 + 52) = 76&deg;", "emerald"),
         ]),
         steps=[
-            "Angles on a straight line add to 180&deg;: interior base angle = <b>180&deg; &minus; 128&deg; = 52&deg;</b>.",
+            "Angles on a straight line add up to 180&deg;: inside base angle = <b>180&deg; &minus; 128&deg; = 52&deg;</b>.",
             "Because the roof triangle is isosceles, the second base angle is also <b>52&deg;</b>.",
-            "Angles in a triangle total 180&deg;: top angle <b>x = 180&deg; &minus; (52&deg; + 52&deg;) = 76&deg;</b>.",
+            "Angles in a triangle add up to 180&deg;: top angle <b>x = 180&deg; &minus; (52&deg; + 52&deg;) = 76&deg;</b>.",
         ],
         answer_str="x = 76&deg;",
         check_str="52 + 52 + 76 = 180°",
@@ -516,34 +512,33 @@ def _topic_25(title: str, kicker: str, photo_rel: str, g_rule: str, w_rule: str)
     trap32 = V.trap_pair(
         "Guessing Angles Without Reasons",
         "Writing <b>76&deg;</b> with no reason or assuming an isosceles triangle has all 3 angles equal (60&deg;).",
-        "State Each Rule Clearly",
-        "Write short reasons: <i>'Straight line = 180&deg;'</i>, <i>'Isosceles base angles equal'</i>, <i>'Triangle = 180&deg;'</i>.",
+        "Write Each Short Reason",
+        "State your rule clearly: <i>'Straight line = 180&deg;'</i>, <i>'Isosceles base angles equal'</i>, <i>'Triangle = 180&deg;'</i>.",
     )
     p2 = _model_page(25, title, "Worked Model 1", "Triangles &amp; Lines", m1, extra_html=trap32)
 
     m2 = V.worked_model_box(
         badge="Section B &bull; 4 Marks",
-        title="Worked Model 2: Parallel Support Beams &amp; Regular Polygons",
-        question_html="(a) Two parallel steel beams are crossed by a diagonal brace making an angle of <b>65&deg;</b>. Find the co-interior (<b>C-angle</b>) partner <b>y</b>.<br>(b) A gazebo roof is a <b>regular octagon (8 sides)</b>. Calculate each exterior and interior angle.",
+        title="Worked Model 2: Four-Sided Paving &amp; Angles Around a Point",
+        question_html="(a) A garden patio is a four-sided trapezium with angles <b>90&deg;</b>, <b>90&deg;</b>, and <b>115&deg;</b>. Find the fourth corner angle <b>y</b>.<br>(b) Three tiles meet around a central point with angles <b>110&deg;</b>, <b>135&deg;</b>, and <b>z</b>. Find angle <b>z</b>.",
         visual_html=V.visual_table(
-            ["Shape Part", "Rule Applied", "Calculation", "Angle"],
+            ["Shape / Layout", "Rule Used", "Calculation", "Missing Angle"],
             [
-                ["(a) Parallel C-angle", "Co-interior angles sum to 180&deg;", "180&deg; &minus; 65&deg;", ("y = 115&deg;", "hl-sky")],
-                ["(b) Octagon exterior", "Exterior angles sum to 360&deg;", "360&deg; &divide; 8", ("45&deg;", "hl-purple")],
-                ["(b) Octagon interior", "Straight line (180&deg; &minus; exterior)", "180&deg; &minus; 45&deg;", ("135&deg;", "hl-emerald")],
+                ["(a) 4-sided patio", "Angles in a 4-sided shape = 360&deg;", "360&deg; &minus; (90 + 90 + 115)", ("y = 65&deg;", "hl-sky")],
+                ["(b) Tiles at a point", "Angles around a point = 360&deg;", "360&deg; &minus; (110 + 135)", ("z = 115&deg;", "hl-emerald")],
             ],
         ),
         steps=[
-            "Co-interior (C-shaped) angles between parallel lines sum to 180&deg;: <b>y = 180&deg; &minus; 65&deg; = 115&deg;</b>.",
-            "Exterior angle of any regular n-sided polygon = <b>360&deg; &divide; n</b> &rarr; <b>360&deg; &divide; 8 = 45&deg;</b>.",
-            "Interior + exterior sit on a straight line (180&deg;): <b>180&deg; &minus; 45&deg; = 135&deg;</b>.",
+            "Add the three known corners of the 4-sided patio: <b>90&deg; + 90&deg; + 115&deg; = 295&deg;</b>.",
+            "Subtract from 360&deg;: <b>y = 360&deg; &minus; 295&deg; = 65&deg;</b>.",
+            "Around a point, all angles add to 360&deg;: <b>z = 360&deg; &minus; (110&deg; + 135&deg;) = 360&deg; &minus; 245&deg; = 115&deg;</b>.",
         ],
-        answer_str="y = 115&deg; &nbsp;|&nbsp; Exterior = 45&deg;, Interior = 135&deg;",
-        check_str="8 × 135° = 1,080°; (8-2)×180° = 1,080°",
+        answer_str="y = 65&deg; &nbsp;|&nbsp; z = 115&deg;",
+        check_str="90+90+115+65 = 360°; 110+135+115 = 360°",
         tone="emerald",
         layout="stack",
     )
-    p3 = _model_page(25, title, "Worked Model 2", "Parallel Lines &amp; Polygons", m2)
+    p3 = _model_page(25, title, "Worked Model 2", "Quadrilaterals &amp; Points", m2)
     return [p1, p2, p3]
 
 
@@ -573,7 +568,7 @@ def build_fdp_conversion_drill_page() -> tuple[str, str]:
         ],
     )
     bp = V.method_blueprint(
-        "FDP Benchmark Equivalence Table (Level 2 Core)",
+        "Fraction, Decimal &amp; Percentage Quick Table",
         "Topics 3 &amp; 4 Bridge",
         tbl
         + '<div style="margin-top:2mm;">'

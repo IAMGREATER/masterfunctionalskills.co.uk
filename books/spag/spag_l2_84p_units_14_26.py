@@ -1,7 +1,7 @@
 """
 spag_l2_84p_units_14_26.py
 Comprehensive Educational Content for Level 2 SPaG Mastery Units 14 to 26
-Raymond Murphy 'English Grammar in Use' 2-Page Spread Architecture
+Two-Page Spread Architecture
 Strictly 100% Dyslexia-Friendly, Authentic UK Workplace Contexts, Zero Placeholders.
 """
 
@@ -9,10 +9,10 @@ UNITS_14_TO_26 = [
     {
         "unit": 14,
         "title": "Past Continuous in Incident & Accident Reporting ('was walking')",
-        "format": "RIDDOR Statutory Accident & Incident Investigation",
+        "format": "RIDDOR Official Accident & Incident Investigation",
         "strand": "Grammar & Verb Tenses",
-        "anchor_title": "Logistics Depot Statutory Incident Investigation Log",
-        "anchor_text": "In statutory RIDDOR (Reporting of Injuries, Diseases and Dangerous Occurrences Regulations) accident investigations, precision regarding timelines and ongoing actions is mandatory. Using the Past Continuous alongside the Past Simple distinguishes background conditions from immediate causal triggers.",
+        "anchor_title": "Logistics Depot Official Incident Investigation Log",
+        "anchor_text": "In official RIDDOR (Reporting of Injuries, Diseases and Dangerous Occurrences Regulations) accident investigations, precision regarding timelines and ongoing actions is mandatory. Using the Past Continuous alongside the Past Simple distinguishes background conditions from immediate causal triggers.",
         "rule_title": "Past Continuous vs Past Simple in Incident Narratives",
         "rule_text": """The Past Continuous describes an action in progress in the past, often forming the backdrop against which a sudden incident occurs:
 <div class="formula-strip">
@@ -57,7 +57,7 @@ UNITS_14_TO_26 = [
             ("Complete with appropriate past continuous form", "At 15:45, both maintenance contractors (repair) ______ the conveyor belt.", "At 15:45, both maintenance contractors were repairing the conveyor belt.")
         ],
         "proofreading_title": "Forensic Workplace Proofreading: Official HSE Incident Report",
-        "proofreading_scenario": "A health and safety representative drafted this statutory incident narrative. Locate and correct 5 verb tense, aspect, and consistency errors.",
+        "proofreading_scenario": "A health and safety representative drafted this official incident narrative. Locate and correct 5 verb tense, aspect, and consistency errors.",
         "proofreading_text": """<h4 style="margin:0 0 2px 0; color:#1e3a8a;">Health &amp; Safety Executive &bull; RIDDOR Incident Record</h4>
 <p style="margin:0 0 4px 0; font-size:7.5pt; color:#64748b;"><strong>Incident Date:</strong> 11 October 2026 &bull; <strong>Location:</strong> Distribution Hub 2</p>
 <p style="margin:0 0 5px 0;">At 14:25 on Tuesday, operative Marcus Vance was restacking heavy wooden pallets on Aisle 9. While he was lifting a damaged pallet, the support timber fractures, causing three pallets to fall across the pedestrian walkway.</p>
@@ -70,7 +70,7 @@ UNITS_14_TO_26 = [
             "Incorrect past continuous for sudden sequential action in paragraph 2 ('and was running to assist' -> 'and ran to assist')",
             "Ensure consistent chronological sequencing throughout the narrative"
         ],
-        "writing_prompt": "Write <strong>three formal sentences</strong> for a statutory incident investigation: (1) set the ongoing scene using the Past Continuous ('was inspecting / were cleaning'), (2) report the sudden interrupting event using the Past Simple, and (3) report the emergency follow-up actions."
+        "writing_prompt": "Write <strong>three formal sentences</strong> for a official incident investigation: (1) set the ongoing scene using the Past Continuous ('was inspecting / were cleaning'), (2) report the sudden interrupting event using the Past Simple, and (3) report the emergency follow-up actions."
     },
     {
         "unit": 15,
@@ -78,7 +78,7 @@ UNITS_14_TO_26 = [
         "format": "Human Resources Performance Negotiation & Policy Directives",
         "strand": "Grammar & Modality",
         "anchor_title": "HR Disciplinary Grievance & Performance Protocol",
-        "anchor_text": "In management communication, performance reviews, and client negotiations, modal verbs control tone and diplomacy. Selecting the wrong modal verb can make a formal request sound aggressively confrontational or reduce a mandatory statutory duty to an optional suggestion.",
+        "anchor_text": "In management communication, performance reviews, and client negotiations, modal verbs control tone and diplomacy. Selecting the wrong modal verb can make a formal request sound aggressively confrontational or reduce a mandatory official duty to an optional suggestion.",
         "rule_title": "Modal Verb Hierarchy: Obligation, Possibility & Diplomacy",
         "rule_text": """Modal auxiliary verbs alter the certainty, obligation, permission, or diplomacy of a main verb.
 <div class="formula-strip">
@@ -88,7 +88,7 @@ UNITS_14_TO_26 = [
 </div>
 <strong>The Modality Hierarchy:</strong>
 <ul style="margin:2px 0 0 14px; padding:0; line-height:1.4;">
-  <li><strong>Statutory / Absolute Obligation (Must / Shall):</strong> Non-negotiable legal or safety requirements: <em>'All personnel <strong>must wear</strong> personal protective equipment.'</em></li>
+  <li><strong>Official / Absolute Obligation (Must / Shall):</strong> Non-negotiable legal or safety requirements: <em>'All personnel <strong>must wear</strong> personal protective equipment.'</em></li>
   <li><strong>Professional Recommendation (Should / Ought to):</strong> Best practice and expected standards: <em>'Managers <strong>should review</strong> staff appraisals every six months.'</em></li>
   <li><strong>Diplomatic Workplace Requests (Could / Would):</strong> Polite, constructive professional tone: <em>'<strong>Could you please provide</strong> the updated quarterly figures by Friday?'</em> (Avoid aggressive imperatives like <em>'Give me the figures'</em>).</li>
   <li><strong>Tentative Possibility (Might / May):</strong> Expressing potential outcomes diplomatically: <em>'Introducing flexible shift patterns <strong>might reduce</strong> absenteeism.'</em></li>
@@ -98,10 +98,10 @@ UNITS_14_TO_26 = [
         "worked_why": "Replaced the harsh imperative and confrontational modal 'must' with the diplomatic modal 'Could you please', establishing professional courtesy.",
         "golden_rule": "THE TONE THERMOMETER: In workplace correspondence, reserve 'must' for non-negotiable legal and safety rules. Use 'could' and 'would' for colleagues and clients to build constructive collaboration.",
         "exercise_a": [
-            ("Identify the sentence expressing a statutory, mandatory obligation:",
+            ("Identify the sentence expressing a official, mandatory obligation:",
              ["A) Staff might consider attending the annual fire safety briefing.",
               "B) Staff should attend the annual fire safety briefing if possible.",
-              "C) All employees must complete the statutory fire safety certification annually."],
+              "C) All employees must complete the official fire safety certification annually."],
              "C"),
             ("Which sentence demonstrates the most diplomatic tone for a performance review?",
              ["A) You must completely rewrite this substandard report immediately.",
@@ -120,7 +120,7 @@ UNITS_14_TO_26 = [
         "exercise_b": [
             ("Transform aggressive command into diplomatic request", "Send me the project timeline today.", "Could you please send me the project timeline by the end of the day?"),
             ("Correct the modal syntax error", "The maintenance supervisor should to inspect the boiler weekly.", "The maintenance supervisor should inspect the boiler weekly."),
-            ("Express statutory legal requirement using 'must'", "It would be nice if lorry drivers took forty-five-minute breaks.", "Lorry drivers must take statutory forty-five-minute rest breaks after four and a half hours of driving.")
+            ("Express official legal requirement using 'must'", "It would be nice if lorry drivers took forty-five-minute breaks.", "Lorry drivers must take official forty-five-minute rest breaks after four and a half hours of driving.")
         ],
         "proofreading_title": "Forensic Workplace Proofreading: Management Mediation Memorandum",
         "proofreading_scenario": "A newly appointed department head drafted this mediation email to an aggrieved employee. Identify and correct 5 modal verb, syntax, and diplomatic register errors.",
@@ -258,7 +258,7 @@ Even though <em>everyone</em> and <em>everybody</em> refer to multiple people co
         "proofreading_scenario": "An HR assistant drafted this policy circular regarding holiday booking procedures. Locate and correct 5 subject-verb agreement errors involving indefinite pronouns.",
         "proofreading_text": """<h4 style="margin:0 0 2px 0; color:#1e3a8a;">Harrington Retail Group &bull; Staff Handbook Revision</h4>
 <p style="margin:0 0 4px 0; font-size:7.5pt; color:#64748b;"><strong>Policy Strand:</strong> Annual Leave Booking &bull; <strong>Effective:</strong> 1 January 2027</p>
-<p style="margin:0 0 5px 0;">Every member of the permanent and temporary workforce are entitled to statutory paid leave. Everyone who join the company receive a personalised holiday portal login during induction.</p>
+<p style="margin:0 0 5px 0;">Every member of the permanent and temporary workforce are entitled to official paid leave. Everyone who join the company receive a personalised holiday portal login during induction.</p>
 <p style="margin:0 0 5px 0;">Each of the departmental line managers have discretionary authority to approve up to two consecutive weeks. If somebody wish to take extended compassionate leave, a formal written request must be submitted to HR.</p>
 <p style="margin:0;">Neither of the holiday entitlement schemes carry over unused days into the subsequent financial year without executive authorisation.</p>""",
         "proofreading_errors": [
@@ -319,7 +319,7 @@ In UK professional English, when a collective body acts as a single unified enti
         "exercise_b": [
             ("Adjust verb to match closest subject", "Neither the apprentice nor the technicians was able to locate the fault.", "Neither the apprentice nor the technicians were able to locate the fault."),
             ("Adjust verb to match closest subject", "Either the team leaders or the shift supervisor are responsible for locking up.", "Either the team leaders or the shift supervisor is responsible for locking up."),
-            ("Treat collective noun as singular", "The investigation committee have concluded its statutory inquiry.", "The investigation committee has concluded its statutory inquiry.")
+            ("Treat collective noun as singular", "The investigation committee have concluded its official inquiry.", "The investigation committee has concluded its official inquiry.")
         ],
         "proofreading_title": "Forensic Workplace Proofreading: Joint Consultative Committee Minutes",
         "proofreading_scenario": "A committee clerk prepared these draft minutes of the quarterly management-union consultative meeting. Identify and correct 5 agreement errors.",
@@ -453,9 +453,9 @@ In UK professional English, when a collective body acts as a single unified enti
         ],
         "proofreading_title": "Forensic Workplace Proofreading: GDPR Compliance Advisory",
         "proofreading_scenario": "An information governance officer drafted this data protection policy update. Identify and correct 5 relative pronoun and restrictive clause comma errors.",
-        "proofreading_text": """<h4 style="margin:0 0 2px 0; color:#1e3a8a;">Information Governance Directorate &bull; GDPR Statutory Briefing</h4>
+        "proofreading_text": """<h4 style="margin:0 0 2px 0; color:#1e3a8a;">Information Governance Directorate &bull; GDPR Official Briefing</h4>
 <p style="margin:0 0 4px 0; font-size:7.5pt; color:#64748b;"><strong>Policy Ref:</strong> DPA-2026-V3 &bull; <strong>Scope:</strong> Personal Identifiable Information (PII)</p>
-<p style="margin:0 0 5px 0;">All personnel, which process patient records, must complete annual information governance training. Personal data, that is no longer required for statutory clinical purposes, must be securely shredded.</p>
+<p style="margin:0 0 5px 0;">All personnel, which process patient records, must complete annual information governance training. Personal data, that is no longer required for official clinical purposes, must be securely shredded.</p>
 <p style="margin:0 0 5px 0;">The data protection officer which was appointed last month has initiated an audit of our external cloud storage providers. Cloud Server 4 which stores historical patient archives has been upgraded with end-to-end encryption protocols.</p>
 <p style="margin:0;">Third-party contractors whom access secure network folders must sign binding non-disclosure agreements.</p>""",
         "proofreading_errors": [
@@ -498,7 +498,7 @@ In UK professional English, when a collective body acts as a single unified enti
               "B) • Inspect fire extinguishers. • Check emergency exit routes. • Replace damaged safety signs.",
               "C) • Inspect fire extinguishers. • Emergency exit checks. • To replace damaged signage."],
              "B"),
-            ("Which lead-in sentence satisfies the statutory colon anchor rule?",
+            ("Which lead-in sentence satisfies the official colon anchor rule?",
              ["A) The daily maintenance routine consists of:",
               "B) Daily maintenance procedures include:",
               "C) Maintenance operatives must complete three daily tasks:"],
@@ -521,7 +521,7 @@ In UK professional English, when a collective body acts as a single unified enti
         "proofreading_scenario": "A health facility manager drafted this waste management protocol for nursing staff. Locate and correct 5 structural parallelism, colon, and punctuation errors.",
         "proofreading_text": """<h4 style="margin:0 0 2px 0; color:#1e3a8a;">Regional Healthcare Facilities Management &bull; Standard Operating Procedure</h4>
 <p style="margin:0 0 4px 0; font-size:7.5pt; color:#64748b;"><strong>Document:</strong> SOP-WST-09 &bull; <strong>Strand:</strong> Hazardous Sharps &amp; Infectious Waste</p>
-<p style="margin:0 0 5px 0;">All nursing personnel must follow statutory clinical waste disposal protocols:</p>
+<p style="margin:0 0 5px 0;">All nursing personnel must follow official clinical waste disposal protocols:</p>
 <p style="margin:0 0 3px 0;">&bull; Discard used needles immediately into puncture-proof yellow sharps bins.</p>
 <p style="margin:0 0 3px 0;">&bull; Do not overfill containers beyond the indicated fill line.</p>
 <p style="margin:0 0 3px 0;">&bull; Sealing sharps containers when they reach three-quarters capacity.</p>
@@ -719,7 +719,7 @@ In UK professional English, when a collective body acts as a single unified enti
         "proofreading_scenario": "A procurement executive drafted this tender cancellation briefing for bidders. Identify and correct 5 confusable word errors.",
         "proofreading_text": """<h4 style="margin:0 0 2px 0; color:#1e3a8a;">Metropolitan Transport Authority &bull; Procurement Directorate</h4>
 <p style="margin:0 0 4px 0; font-size:7.5pt; color:#64748b;"><strong>Tender Ref:</strong> MTA-FLEET-2026 &bull; <strong>Subject:</strong> Hybrid Bus Acquisition</p>
-<p style="margin:0 0 5px 0;">The authority cannot except any tender submissions received after the statutory 12:00 deadline. Bidders who fail to comply with ethical procurement principals will be disqualified from all public tenders.</p>
+<p style="margin:0 0 5px 0;">The authority cannot except any tender submissions received after the official 12:00 deadline. Bidders who fail to comply with ethical procurement principals will be disqualified from all public tenders.</p>
 <p style="margin:0 0 5px 0;">The principle commercial risk identified in the preliminary audit involves currency fluctuations. If manufacturing partners loose control of component supply chains, project completion dates will be compromised.</p>
 <p style="margin:0;">All fleet vehicles must remain stationery during hydrogen refueling procedures.</p>""",
         "proofreading_errors": [
@@ -796,7 +796,7 @@ In UK professional English, when a collective body acts as a single unified enti
         "format": "Multi-Agency Partnership & Healthcare Service Protocol",
         "strand": "Vocabulary & Idiomatic Accuracy",
         "anchor_title": "Multi-Agency Healthcare Partnership Service Level Agreement",
-        "anchor_text": "In multi-agency protocols, healthcare compacts, and statutory contracts, prepositional collocations define duties and statutory compliance. Using an incorrect preposition (e.g. 'comply to' instead of 'comply with') weakens institutional precision and is marked down in Level 2 writing.",
+        "anchor_text": "In multi-agency protocols, healthcare compacts, and official contracts, prepositional collocations define duties and official compliance. Using an incorrect preposition (e.g. 'comply to' instead of 'comply with') weakens institutional precision and is marked down in Level 2 writing.",
         "rule_title": "Collocations: Fixed Prepositions with Verbs & Adjectives",
         "rule_text": """Collocations are words that naturally belong together. In professional English, many verbs, adjectives, and nouns require <strong>fixed prepositions</strong>:
 <div class="formula-strip">
@@ -818,9 +818,9 @@ In UK professional English, when a collective body acts as a single unified enti
         "golden_rule": "THE FIXED PAIR RULE: Never guess prepositions. Learn them as unbreakable units: adhere TO, comply WITH, eligible FOR, capable OF, specialise IN.",
         "exercise_a": [
             ("Identify the sentence with correct prepositional collocations:",
-             ["A) The clinic complies with statutory regulations and adheres to national standards.",
-              "B) The clinic complies to statutory regulations and adheres with national standards.",
-              "C) The clinic complies at statutory regulations and adheres in national standards."],
+             ["A) The clinic complies with official regulations and adheres to national standards.",
+              "B) The clinic complies to official regulations and adheres with national standards.",
+              "C) The clinic complies at official regulations and adheres in national standards."],
              "A"),
             ("Which preposition correctly pairs with 'eligible'?",
              ["A) The apprentice is eligible to the higher hourly wage.",
@@ -845,7 +845,7 @@ In UK professional English, when a collective body acts as a single unified enti
         "proofreading_scenario": "A commissioning manager drafted this multi-agency service agreement between an Regional Healthcare and a local authority. Identify and correct 5 prepositional collocation errors.",
         "proofreading_text": """<h4 style="margin:0 0 2px 0; color:#1e3a8a;">Integrated Care Partnership &bull; Multi-Agency Service Compact</h4>
 <p style="margin:0 0 4px 0; font-size:7.5pt; color:#64748b;"><strong>Partners:</strong> Regional Care Board &amp; Borough Social Services</p>
-<p style="margin:0 0 5px 0;">All participating health agencies agree to comply to the joint safeguarding information-sharing protocol. Lead clinicians must adhere with statutory child protection guidance at all times.</p>
+<p style="margin:0 0 5px 0;">All participating health agencies agree to comply to the joint safeguarding information-sharing protocol. Lead clinicians must adhere with official child protection guidance at all times.</p>
 <p style="margin:0 0 5px 0;">Social workers will collaborate to mental health professionals to ensure seamless community care packages. Service users who are capable to independent living will be transitioned into supported accommodation.</p>
 <p style="margin:0;">Prior of discharge, a comprehensive multi-disciplinary risk assessment must be signed by all parties.</p>""",
         "proofreading_errors": [

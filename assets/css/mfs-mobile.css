@@ -6594,10 +6594,11 @@ a[href^="mailto:"] { overflow-wrap: anywhere !important; word-break: break-word 
   .hero-quick-actions a { min-height: 42px !important; display: inline-flex !important; align-items: center !important; }
 }
 
-/* MFS DECLUTTER PASS: Hide duplicate top bars & redundant mobile-toc-bar (replaced by Floating Contents Pill) */
+/* MFS DECLUTTER PASS: Hide duplicate top bars, hero photo cards & redundant mobile-toc-bar */
 .mfs-top-bar,
 .mfs-promo-banner,
-.mobile-toc-bar {
+.mobile-toc-bar,
+.revision-hero-visual-card {
   display: none !important;
 }
 

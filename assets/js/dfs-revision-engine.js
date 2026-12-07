@@ -17,6 +17,13 @@
     if (savedDyslexia) {
       document.body.classList.add('dyslexia-mode');
     }
+    const savedFocus = localStorage.getItem('mfs_focus_mode') === 'true';
+    if (savedFocus) {
+      document.documentElement.setAttribute('data-focus', 'true');
+      document.body.classList.add('focus-mode');
+    }
+    injectFocusMenuButton();
+    applyFocusMode(savedFocus, false);
 
     // Close menu when clicking outside
     document.addEventListener('click', function (e) {
@@ -96,6 +103,45 @@
     const btn = document.getElementById('dyslexiaToggle');
     if (btn) btn.classList.toggle('active', isDyslexia);
   };
+
+  function applyFocusMode(enabled, save) {
+    if (save !== false) {
+      try { localStorage.setItem('mfs_focus_mode', enabled ? 'true' : 'false'); } catch (e) {}
+    }
+    if (enabled) {
+      document.documentElement.setAttribute('data-focus', 'true');
+      if (document.body) document.body.classList.add('focus-mode');
+    } else {
+      document.documentElement.removeAttribute('data-focus');
+      if (document.body) document.body.classList.remove('focus-mode');
+    }
+    var btn = document.getElementById('focusModeToggle');
+    if (btn) btn.classList.toggle('active', !!enabled);
+    var lbl = document.getElementById('focusModeLabel');
+    if (lbl) lbl.textContent = enabled ? 'On' : 'Off';
+    var mobBtn = document.getElementById('mfsDrawerFocusToggle');
+    if (mobBtn) mobBtn.classList.toggle('active', !!enabled);
+  }
+
+  window.toggleFocusMode = function (ev) {
+    if (ev && ev.stopPropagation) ev.stopPropagation();
+    var isOn = document.documentElement.getAttribute('data-focus') === 'true' || document.body.classList.contains('focus-mode');
+    applyFocusMode(!isOn, true);
+  };
+
+  function injectFocusMenuButton() {
+    var menu = document.getElementById('tintMenu');
+    if (!menu || document.getElementById('focusModeToggle')) return;
+    var btn = document.createElement('button');
+    btn.type = 'button';
+    btn.id = 'focusModeToggle';
+    btn.className = 'tint-access-row';
+    btn.setAttribute('onclick', 'toggleFocusMode(event)');
+    btn.innerHTML = '<span class="tint-access-row-left"><i class="fa-solid fa-bullseye" style="color:var(--accent);"></i> Focus Mode</span><span id="focusModeLabel" style="font-size:0.75rem; color:var(--text-muted);">Off</span>';
+    var anchor = document.getElementById('themeToggle');
+    if (anchor && anchor.parentNode === menu) menu.insertBefore(btn, anchor);
+    else menu.appendChild(btn);
+  }
 
   if (typeof window.openGlobalSearch !== 'function') {
     window.openGlobalSearch = function (ev) {

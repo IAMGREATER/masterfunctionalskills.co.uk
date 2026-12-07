@@ -6449,4 +6449,153 @@ html[data-dyslexia="true"] .mfs-l1-tutor-tip {
   display: none !important;
 }
 
+/* ==========================================================================
+   SEN & NEURODIVERGENT REVISION PAGE ENHANCEMENTS (2026)
+   - Calm compact hero (no right-side photo wall or cluttered meta stack)
+   - Comfortable reading column (~920px centered)
+   - Sentence-case tags/pills (easier dyslexic word-shape recognition)
+   - Collapsible #specification & one-at-a-time worked model cards
+   ========================================================================== */
+.revision-hero-card {
+  padding: 26px 0 30px !important;
+}
+.revision-hero-grid {
+  grid-template-columns: 1fr !important;
+  max-width: 920px;
+  margin: 0 auto;
+  gap: 0 !important;
+}
+.revision-hero-visual-card,
+.revision-hero-pill-row .badge-pill-outline,
+.revision-hero-meta-bar > .hero-meta-item,
+.mfs-topic-footer {
+  display: none !important;
+}
+.revision-hero-title {
+  font-size: clamp(1.65rem, 3vw, 2.2rem) !important;
+  margin-bottom: 10px !important;
+}
+.revision-hero-desc {
+  max-width: 68ch !important;
+  margin-bottom: 14px !important;
+  font-size: 1.02rem !important;
+}
+.revision-hero-meta-bar {
+  border-top: none !important;
+  padding-top: 4px !important;
+  gap: 10px !important;
+}
+.hero-quick-actions {
+  margin-left: 0 !important;
+}
+
+.revision-content {
+  width: 100%;
+  max-width: 920px;
+  margin: 0 auto;
+}
+
+.badge-pill-accent,
+.badge-pill-gold,
+.badge-pill-outline,
+.sidebar-toc-title {
+  text-transform: none !important;
+  letter-spacing: 0.01em !important;
+}
+
+.mfs-sen-collapse-btn {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  width: 100%;
+  padding: 14px 18px;
+  background: var(--bg-card, #ffffff);
+  border: 1.5px solid var(--border, #cbd5e1);
+  border-radius: 12px;
+  color: var(--navy-dark, #0f172a);
+  font-family: inherit;
+  font-size: 1rem;
+  font-weight: 700;
+  text-align: left;
+  cursor: pointer;
+  transition: border-color 0.16s ease, background 0.16s ease;
+}
+.mfs-sen-collapse-btn:hover {
+  border-color: var(--accent, #2563eb);
+  background: var(--accent-light, #eff6ff);
+}
+.mfs-sen-collapse-btn-left {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+.mfs-sen-collapse-btn-left i {
+  color: var(--accent, #2563eb);
+}
+.mfs-sen-collapse-btn[aria-expanded="true"] .mfs-sen-chev {
+  transform: rotate(180deg);
+}
+.mfs-sen-chev {
+  color: #64748b;
+  font-size: 0.85rem;
+  transition: transform 0.2s ease;
+  flex-shrink: 0;
+}
+.mfs-sen-collapse-body {
+  margin-top: 10px;
+}
+.mfs-sen-collapse-body.is-collapsed {
+  display: none !important;
+}
+
+.mfs-model-acc-card {
+  position: relative;
+}
+.mfs-model-acc-btn {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 18px;
+  background: var(--bg-card-alt, #f8fafc);
+  border: 1px solid var(--border, #cbd5e1);
+  border-radius: 12px;
+  color: var(--navy-dark, #0f172a);
+  font-family: inherit;
+  font-size: 0.98rem;
+  font-weight: 700;
+  text-align: left;
+  cursor: pointer;
+  transition: border-color 0.16s ease, background 0.16s ease;
+}
+.mfs-model-acc-card:not(.is-collapsed) .mfs-model-acc-btn {
+  margin-bottom: 12px;
+  border-bottom-color: var(--border, #cbd5e1);
+}
+.mfs-model-acc-btn:hover {
+  border-color: var(--accent, #2563eb);
+  background: var(--accent-light, #eff6ff);
+}
+.mfs-model-acc-hint {
+  font-size: 0.80rem;
+  font-weight: 600;
+  color: #64748b;
+  margin-left: auto;
+  white-space: nowrap;
+}
+.mfs-model-acc-btn[aria-expanded="true"] .mfs-sen-chev {
+  transform: rotate(180deg);
+}
+.mfs-model-acc-card.is-collapsed {
+  padding: 0 !important;
+  border: none !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+.mfs-model-acc-card.is-collapsed > :not(.mfs-model-acc-btn) {
+  display: none !important;
+}
+
 

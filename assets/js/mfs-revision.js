@@ -194,6 +194,33 @@ function toggleDyslexiaMode(ev) {
 }
 window.toggleDyslexiaMode = toggleDyslexiaMode;
 
+function applyFocusMode(enabled, save) {
+  if (save !== false) {
+    try { localStorage.setItem('mfs_focus_mode', enabled ? 'true' : 'false'); } catch (e) {}
+  }
+  if (enabled) {
+    document.documentElement.setAttribute('data-focus', 'true');
+    if (document.body) document.body.classList.add('focus-mode');
+  } else {
+    document.documentElement.removeAttribute('data-focus');
+    if (document.body) document.body.classList.remove('focus-mode');
+  }
+  var btn = document.getElementById('focusModeToggle');
+  if (btn) btn.classList.toggle('active', !!enabled);
+  var lbl = document.getElementById('focusModeLabel');
+  if (lbl) lbl.textContent = enabled ? 'On' : 'Off';
+  var mobBtn = document.getElementById('mfsDrawerFocusToggle');
+  if (mobBtn) mobBtn.classList.toggle('active', !!enabled);
+}
+
+function toggleFocusMode(ev) {
+  if (ev && ev.stopPropagation) ev.stopPropagation();
+  var isCurrentlyOn = document.documentElement.getAttribute('data-focus') === 'true' ||
+                      (document.body && document.body.classList.contains('focus-mode'));
+  applyFocusMode(!isCurrentlyOn, true);
+}
+window.toggleFocusMode = toggleFocusMode;
+
 if (typeof window.openGlobalSearch !== 'function') {
   window.openGlobalSearch = function(ev) {
     if (ev && ev.stopPropagation) ev.stopPropagation();
@@ -375,10 +402,101 @@ function initScratchpads() {
   if (savedDyslexia) {
     document.documentElement.setAttribute('data-dyslexia', 'true');
   }
+  const savedFocus = localStorage.getItem('mfs_focus_mode') === 'true';
+  if (savedFocus) {
+    document.documentElement.setAttribute('data-focus', 'true');
+  }
 })();
+
+function injectFocusMenuButton() {
+  var menu = document.getElementById('tintMenu');
+  if (!menu || document.getElementById('focusModeToggle')) return;
+  var btn = document.createElement('button');
+  btn.type = 'button';
+  btn.id = 'focusModeToggle';
+  btn.className = 'tint-access-row';
+  btn.setAttribute('onclick', 'toggleFocusMode(event)');
+  btn.innerHTML = '<span class="tint-access-row-left"><i class="fa-solid fa-bullseye" style="color:var(--accent);"></i> Focus Mode</span><span id="focusModeLabel" style="font-size:0.75rem; color:var(--text-muted);">Off</span>';
+  var anchor = document.getElementById('themeToggle');
+  if (anchor && anchor.parentNode === menu) {
+    menu.insertBefore(btn, anchor);
+  } else {
+    menu.appendChild(btn);
+  }
+}
+
+function initSenSpecAccordion() {
+  var spec = document.getElementById('specification');
+  if (!spec || spec.getAttribute('data-sen-acc') === '1') return;
+  var headRow = spec.querySelector('.section-header-row, h2');
+  var siblings = [];
+  Array.prototype.slice.call(spec.children).forEach(function(ch) {
+    if (ch !== headRow) siblings.push(ch);
+  });
+  if (siblings.length === 0) return;
+
+  spec.setAttribute('data-sen-acc', '1');
+  var startOpen = (window.location.hash === '#specification');
+  var btn = document.createElement('button');
+  btn.type = 'button';
+  btn.className = 'mfs-sen-collapse-btn';
+  btn.setAttribute('aria-expanded', startOpen ? 'true' : 'false');
+  btn.innerHTML = '<span class="mfs-sen-collapse-btn-left"><i class="fa-solid fa-clipboard-check"></i><span>What this topic covers (Exam checklist)</span></span><i class="fa-solid fa-chevron-down mfs-sen-chev"></i>';
+
+  var bodyWrap = document.createElement('div');
+  bodyWrap.className = 'mfs-sen-collapse-body' + (startOpen ? '' : ' is-collapsed');
+  siblings.forEach(function(s) { bodyWrap.appendChild(s); });
+
+  if (headRow) headRow.style.display = 'none';
+  btn.addEventListener('click', function() {
+    var col = bodyWrap.classList.toggle('is-collapsed');
+    btn.setAttribute('aria-expanded', col ? 'false' : 'true');
+  });
+  window.addEventListener('hashchange', function() {
+    if (window.location.hash === '#specification') {
+      bodyWrap.classList.remove('is-collapsed');
+      btn.setAttribute('aria-expanded', 'true');
+    }
+  });
+  spec.appendChild(btn);
+  spec.appendChild(bodyWrap);
+}
+
+function initOneAtATimeModels() {
+  ['#core-examples', '#worked-models', '#worked-exam-models'].forEach(function(sel) {
+    var sec = document.querySelector(sel);
+    if (!sec) return;
+    var cards = sec.querySelectorAll('.model-example-card, .mfs-topic-card');
+    if (cards.length < 2) return;
+    cards.forEach(function(card, idx) {
+      if (idx === 0 || card.getAttribute('data-sen-model') === '1') return;
+      card.setAttribute('data-sen-model', '1');
+      card.classList.add('mfs-model-acc-card');
+      var titleEl = card.querySelector('h3, h4, .mfs-topic-title, .model-card-title');
+      var label = titleEl ? titleEl.textContent.replace(/\s+/g, ' ').trim() : ('Worked Example ' + (idx + 1));
+      var openOnHash = (card.id && window.location.hash === '#' + card.id);
+      if (!openOnHash) card.classList.add('is-collapsed');
+
+      var btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'mfs-model-acc-btn';
+      btn.setAttribute('aria-expanded', openOnHash ? 'true' : 'false');
+      btn.innerHTML = '<span><i class="fa-solid fa-layer-group" style="color:var(--accent); margin-right:8px;"></i>' + label + '</span><span class="mfs-model-acc-hint">' + (openOnHash ? 'Hide' : 'Show example') + '</span><i class="fa-solid fa-chevron-down mfs-sen-chev"></i>';
+
+      btn.addEventListener('click', function() {
+        var col = card.classList.toggle('is-collapsed');
+        btn.setAttribute('aria-expanded', col ? 'false' : 'true');
+        var hint = btn.querySelector('.mfs-model-acc-hint');
+        if (hint) hint.textContent = col ? 'Show example' : 'Hide';
+      });
+      card.insertBefore(btn, card.firstChild);
+    });
+  });
+}
 
 // ScrollSpy & Preferences Init
 window.addEventListener('DOMContentLoaded', () => {
+  injectFocusMenuButton();
   const savedTint = localStorage.getItem('mfs_tint') || localStorage.getItem('mfs_user_tint') || 'cream';
   setSiteTint(savedTint);
 
@@ -389,6 +507,9 @@ window.addEventListener('DOMContentLoaded', () => {
     const dBtn = document.getElementById('dyslexiaToggle');
     if (dBtn) dBtn.classList.add('active');
   }
+  applyFocusMode(localStorage.getItem('mfs_focus_mode') === 'true', false);
+  initSenSpecAccordion();
+  initOneAtATimeModels();
 
   const docTheme = document.documentElement.getAttribute('data-theme');
   let effectiveTheme = docTheme || 'sapphire';

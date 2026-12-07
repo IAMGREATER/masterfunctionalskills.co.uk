@@ -73,6 +73,9 @@
         <button type="button" class="mfs-drawer-dyslexia-toggle-btn" id="mfsDrawerDyslexiaToggle">
           <i class="fa-solid fa-universal-access"></i> High-Readability Mode
         </button>
+        <button type="button" class="mfs-drawer-dyslexia-toggle-btn" id="mfsDrawerFocusToggle" style="margin-top:6px;">
+          <i class="fa-solid fa-bullseye"></i> Focus Mode
+        </button>
       </div>
 
       <!-- Navigation Links -->
@@ -345,7 +348,7 @@
       });
     });
 
-    // Dyslexia mode toggle inside drawer
+    // Dyslexia & Focus mode toggles inside drawer
     var dysToggle = document.getElementById('mfsDrawerDyslexiaToggle');
     if (dysToggle) {
       dysToggle.addEventListener('click', function() {
@@ -353,6 +356,21 @@
           window.toggleDyslexiaMode();
         } else {
           document.body.classList.toggle('dyslexia-mode');
+        }
+        syncTintUI();
+      });
+    }
+    var focusToggle = document.getElementById('mfsDrawerFocusToggle');
+    if (focusToggle) {
+      focusToggle.addEventListener('click', function() {
+        if (window.toggleFocusMode) {
+          window.toggleFocusMode();
+        } else {
+          var nextFocus = !document.body.classList.contains('focus-mode');
+          document.body.classList.toggle('focus-mode', nextFocus);
+          if (nextFocus) document.documentElement.setAttribute('data-focus', 'true');
+          else document.documentElement.removeAttribute('data-focus');
+          try { localStorage.setItem('mfs_focus_mode', nextFocus ? 'true' : 'false'); } catch (e) {}
         }
         syncTintUI();
       });
@@ -387,6 +405,10 @@
         } else {
           dysToggle.classList.remove('active');
         }
+      }
+      var isFocus = document.documentElement.getAttribute('data-focus') === 'true' || document.body.classList.contains('focus-mode') || localStorage.getItem('mfs_focus_mode') === 'true';
+      if (focusToggle) {
+        focusToggle.classList.toggle('active', isFocus);
       }
     }
 

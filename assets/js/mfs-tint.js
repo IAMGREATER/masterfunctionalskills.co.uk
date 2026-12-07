@@ -179,6 +179,170 @@
   };
 
   // ==========================================================================
+  // FOCUS MODE (Reduced Clutter & Calm Reading Line Spacing)
+  // ==========================================================================
+  function applyFocusMode(enabled, save) {
+    if (save !== false) {
+      try { localStorage.setItem('mfs_focus_mode', enabled ? 'true' : 'false'); } catch (e) {}
+    }
+    if (enabled) {
+      document.documentElement.setAttribute('data-focus', 'true');
+      if (document.body) document.body.classList.add('focus-mode');
+    } else {
+      document.documentElement.removeAttribute('data-focus');
+      if (document.body) document.body.classList.remove('focus-mode');
+    }
+    var btn = document.getElementById('focusModeToggle');
+    if (btn) btn.classList.toggle('active', !!enabled);
+    var lbl = document.getElementById('focusModeLabel');
+    if (lbl) lbl.textContent = enabled ? 'On' : 'Off';
+    var mobBtn = document.getElementById('mfsDrawerFocusToggle');
+    if (mobBtn) mobBtn.classList.toggle('active', !!enabled);
+  }
+
+  window.toggleFocusMode = function(ev) {
+    if (ev && ev.stopPropagation) ev.stopPropagation();
+    var isCurrentlyOn = document.documentElement.getAttribute('data-focus') === 'true' ||
+                        (document.body && document.body.classList.contains('focus-mode'));
+    applyFocusMode(!isCurrentlyOn, true);
+  };
+
+  function injectFocusMenuButton() {
+    var menu = document.getElementById('tintMenu');
+    if (!menu || document.getElementById('focusModeToggle')) return;
+    var btn = document.createElement('button');
+    btn.type = 'button';
+    btn.id = 'focusModeToggle';
+    btn.className = 'tint-access-row';
+    btn.setAttribute('onclick', 'toggleFocusMode(event)');
+    btn.innerHTML = '<span class="tint-access-row-left"><i class="fa-solid fa-bullseye" style="color:var(--accent);"></i> Focus Mode</span><span id="focusModeLabel" style="font-size:0.75rem; color:var(--text-muted);">Off</span>';
+    var anchor = document.getElementById('themeToggle');
+    if (anchor && anchor.parentNode === menu) {
+      menu.insertBefore(btn, anchor);
+    } else {
+      menu.appendChild(btn);
+    }
+  }
+
+  function initHubUnitAccordions() {
+    var rows = Array.prototype.slice.call(document.querySelectorAll('.topic-row'));
+    if (rows.length <= 10) return;
+    var parent = rows[0].parentNode;
+    if (!parent || parent.querySelector('.mfs-hub-unit')) return;
+    for (var i = 0; i < rows.length; i++) {
+      if (rows[i].parentNode !== parent) return;
+    }
+
+    var meta = {
+      numbers:  { title: 'Using Numbers', icon: 'fa-arrow-down-1-9' },
+      measures: { title: 'Measures, Shape & Space', icon: 'fa-ruler-combined' },
+      data:     { title: 'Handling Data', icon: 'fa-chart-column' },
+      reading:  { title: 'Reading Skills', icon: 'fa-book-open' },
+      writing:  { title: 'Writing Skills', icon: 'fa-pen-nib' },
+      spag:     { title: 'Spelling, Punctuation & Grammar', icon: 'fa-spell-check' },
+      slc:      { title: 'Speaking & Listening', icon: 'fa-comments' },
+      general:  { title: 'Core Topics', icon: 'fa-layer-group' }
+    };
+
+    var groups = {};
+    var order = [];
+    rows.forEach(function(row) {
+      var tag = row.querySelector('[data-cat]');
+      var cat = tag ? (tag.getAttribute('data-cat') || '').toLowerCase().trim() : '';
+      if (!cat) {
+        var txt = (tag ? tag.className : row.textContent).toLowerCase();
+        if (txt.indexOf('num') !== -1) cat = 'numbers';
+        else if (txt.indexOf('meas') !== -1) cat = 'measures';
+        else if (txt.indexOf('data') !== -1) cat = 'data';
+        else if (txt.indexOf('read') !== -1) cat = 'reading';
+        else if (txt.indexOf('writ') !== -1) cat = 'writing';
+        else if (txt.indexOf('spag') !== -1) cat = 'spag';
+        else if (txt.indexOf('slc') !== -1 || txt.indexOf('speak') !== -1) cat = 'slc';
+        else cat = 'general';
+      }
+      if (!groups[cat]) {
+        groups[cat] = [];
+        order.push(cat);
+      }
+      groups[cat].push(row);
+    });
+    if (order.length < 2) return;
+
+    var marker = document.createElement('div');
+    marker.style.display = 'none';
+    parent.insertBefore(marker, rows[0]);
+    var unitEls = [];
+    order.forEach(function(cat, idx) {
+      var info = meta[cat] || { title: cat.charAt(0).toUpperCase() + cat.slice(1), icon: 'fa-layer-group' };
+      var unit = document.createElement('div');
+      unit.className = 'mfs-hub-unit' + (idx > 0 ? ' is-collapsed' : '');
+      unit.setAttribute('data-unit-cat', cat);
+      unit.setAttribute('data-default-collapsed', idx > 0 ? '1' : '0');
+
+      var head = document.createElement('button');
+      head.type = 'button';
+      head.className = 'mfs-hub-unit-head';
+      head.setAttribute('aria-expanded', idx === 0 ? 'true' : 'false');
+      head.innerHTML =
+        '<span class="mfs-hub-unit-left"><i class="fa-solid ' + info.icon + '"></i><span>' + info.title + '</span></span>' +
+        '<span class="mfs-hub-unit-right"><span class="mfs-hub-unit-count">' + groups[cat].length + ' topics</span><i class="fa-solid fa-chevron-down mfs-hub-unit-chev"></i></span>';
+
+      var body = document.createElement('div');
+      body.className = 'mfs-hub-unit-body';
+      groups[cat].forEach(function(r) { body.appendChild(r); });
+
+      head.addEventListener('click', function() {
+        var nowCollapsed = unit.classList.toggle('is-collapsed');
+        head.setAttribute('aria-expanded', nowCollapsed ? 'false' : 'true');
+      });
+
+      unit.appendChild(head);
+      unit.appendChild(body);
+      parent.insertBefore(unit, marker);
+      unitEls.push(unit);
+    });
+    if (marker.parentNode) marker.parentNode.removeChild(marker);
+
+    function syncUnitsWithFilters() {
+      var qInput = document.getElementById('topicSearchInput');
+      var hasQuery = qInput && (qInput.value || '').trim().length > 0;
+      var activePill = document.querySelector('#mfsHubFilterBar .mfs-filter-pill.active');
+      var activeCat = activePill ? (activePill.getAttribute('data-filter') || 'all') : 'all';
+      var isFiltered = hasQuery || (activeCat !== 'all');
+
+      unitEls.forEach(function(unit) {
+        var uRows = unit.querySelectorAll('.topic-row');
+        var visibleCount = 0;
+        uRows.forEach(function(r) {
+          if (r.style.display !== 'none') visibleCount++;
+        });
+        if (visibleCount === 0) {
+          unit.style.display = 'none';
+        } else {
+          unit.style.display = '';
+          if (isFiltered) {
+            unit.classList.remove('is-collapsed');
+            unit.querySelector('.mfs-hub-unit-head').setAttribute('aria-expanded', 'true');
+          } else {
+            var defCol = unit.getAttribute('data-default-collapsed') === '1';
+            unit.classList.toggle('is-collapsed', defCol);
+            unit.querySelector('.mfs-hub-unit-head').setAttribute('aria-expanded', defCol ? 'false' : 'true');
+          }
+        }
+      });
+    }
+
+    var searchInput = document.getElementById('topicSearchInput');
+    if (searchInput) {
+      searchInput.addEventListener('input', function() { setTimeout(syncUnitsWithFilters, 0); });
+    }
+    var filterBar = document.getElementById('mfsHubFilterBar');
+    if (filterBar) {
+      filterBar.addEventListener('click', function() { setTimeout(syncUnitsWithFilters, 0); });
+    }
+  }
+
+  // ==========================================================================
   // THEME ENGINE (Subject Suites & Palette Modes)
   // ==========================================================================
   function getSavedTheme() {
@@ -275,6 +439,10 @@
   if (initialDyslexia) {
     document.documentElement.setAttribute('data-dyslexia', 'true');
   }
+  var initialFocus = localStorage.getItem('mfs_focus_mode') === 'true';
+  if (initialFocus) {
+    document.documentElement.setAttribute('data-focus', 'true');
+  }
 
   // Auto-load Global Instant Search engine (Ctrl+K)
   if (!document.getElementById('mfsSearchScript')) {
@@ -368,11 +536,16 @@
 
   function initDOM() {
     ensureFloatingWidget();
+    injectFocusMenuButton();
     applyTint(initialTint, false);
     applyTheme(initialTheme, false);
     if (initialDyslexia) {
       applyDyslexiaMode(true, false);
     }
+    if (initialFocus) {
+      applyFocusMode(true, false);
+    }
+    initHubUnitAccordions();
     initTouchDropdowns();
     // Inject compact Global Search icon button ONLY on legacy pages missing #mfsNavSearchBtn
     var navActions = document.querySelector('.mfs-nav-actions');

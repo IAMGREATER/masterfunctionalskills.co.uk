@@ -4263,3 +4263,139 @@ body.dyslexia-mode .moat-badge {
   font-size: 0.72rem;
   font-weight: 800;
 }
+
+/* ==========================================================================
+   SEN & NEURODIVERGENT UX: SENTENCE CASE, REDUCED MOTION, FOCUS MODE & HUBS
+   ========================================================================== */
+.topic-category-tag,
+.hero-badge,
+.mfs-revision-col-title,
+.tint-picker-title {
+  text-transform: none !important;
+  letter-spacing: 0.01em !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Focus Mode (toggled from Reading Tint / Specs menu or mobile drawer) */
+html[data-focus="true"] body,
+body.focus-mode {
+  line-height: 1.85 !important;
+  letter-spacing: 0.012em !important;
+}
+html[data-focus="true"] .hero-image-card,
+html[data-focus="true"] .real-photo-card,
+html[data-focus="true"] .moat-strip,
+html[data-focus="true"] .hero-badge,
+html[data-focus="true"] .topic-category-tag,
+body.focus-mode .hero-image-card,
+body.focus-mode .real-photo-card,
+body.focus-mode .moat-strip,
+body.focus-mode .hero-badge,
+body.focus-mode .topic-category-tag {
+  display: none !important;
+}
+html[data-focus="true"] .skill-card-container,
+html[data-focus="true"] .rf-section,
+html[data-focus="true"] .mfs-topic-card,
+html[data-focus="true"] .model-example-card,
+html[data-focus="true"] .practice-q-card,
+html[data-focus="true"] .topic-row,
+html[data-focus="true"] .feature-action-card,
+body.focus-mode .skill-card-container,
+body.focus-mode .rf-section,
+body.focus-mode .mfs-topic-card,
+body.focus-mode .model-example-card,
+body.focus-mode .practice-q-card,
+body.focus-mode .topic-row,
+body.focus-mode .feature-action-card {
+  box-shadow: none !important;
+}
+html[data-focus="true"] *,
+html[data-focus="true"] *::before,
+html[data-focus="true"] *::after,
+body.focus-mode *,
+body.focus-mode *::before,
+body.focus-mode *::after {
+  animation: none !important;
+  transition: none !important;
+}
+
+/* Collapsible Unit Accordions on Subject Hubs */
+.mfs-hub-unit {
+  background: var(--bg-card, #ffffff);
+  border: 1px solid var(--border, #e2e8f0);
+  border-radius: 14px;
+  margin-bottom: 14px;
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+}
+.mfs-hub-unit-head {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 15px 20px;
+  background: var(--bg-card-alt, #f8fafc);
+  border: 0;
+  border-bottom: 1px solid var(--border, #e2e8f0);
+  color: var(--navy-dark, #0f172a);
+  font-family: var(--font-heading);
+  font-size: 1.05rem;
+  font-weight: 800;
+  cursor: pointer;
+  text-align: left;
+}
+.mfs-hub-unit.is-collapsed .mfs-hub-unit-head {
+  border-bottom-color: transparent;
+}
+.mfs-hub-unit-head:hover {
+  background: var(--accent-light, #eff6ff);
+}
+.mfs-hub-unit-left {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+.mfs-hub-unit-left i {
+  color: var(--accent, #2563eb);
+}
+.mfs-hub-unit-right {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+.mfs-hub-unit-count {
+  font-size: 0.80rem;
+  font-weight: 700;
+  color: var(--text-secondary, #475569);
+  background: var(--bg-card, #ffffff);
+  border: 1px solid var(--border, #cbd5e1);
+  border-radius: 999px;
+  padding: 3px 10px;
+}
+.mfs-hub-unit-chev {
+  color: var(--text-muted, #64748b);
+  font-size: 0.85rem;
+  transition: transform 0.2s ease;
+}
+.mfs-hub-unit:not(.is-collapsed) .mfs-hub-unit-chev {
+  transform: rotate(180deg);
+}
+.mfs-hub-unit-body {
+  padding: 10px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.mfs-hub-unit.is-collapsed .mfs-hub-unit-body {
+  display: none;
+}

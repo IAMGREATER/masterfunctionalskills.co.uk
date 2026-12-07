@@ -234,21 +234,29 @@
     }
 
     var meta = {
-      numbers:  { title: 'Using Numbers', icon: 'fa-arrow-down-1-9' },
-      measures: { title: 'Measures, Shape & Space', icon: 'fa-ruler-combined' },
-      data:     { title: 'Handling Data', icon: 'fa-chart-column' },
-      reading:  { title: 'Reading Skills', icon: 'fa-book-open' },
-      writing:  { title: 'Writing Skills', icon: 'fa-pen-nib' },
-      spag:     { title: 'Spelling, Punctuation & Grammar', icon: 'fa-spell-check' },
-      slc:      { title: 'Speaking & Listening', icon: 'fa-comments' },
-      general:  { title: 'Core Topics', icon: 'fa-layer-group' }
+      numbers:       { title: 'Using Numbers', icon: 'fa-arrow-down-1-9' },
+      measures:      { title: 'Measures, Shape & Space', icon: 'fa-ruler-combined' },
+      data:          { title: 'Handling Data', icon: 'fa-chart-column' },
+      reading:       { title: 'Reading Skills', icon: 'fa-book-open' },
+      writing:       { title: 'Writing Skills', icon: 'fa-pen-nib' },
+      spag:          { title: 'Spelling, Punctuation & Grammar', icon: 'fa-spell-check' },
+      slc:           { title: 'Speaking & Listening', icon: 'fa-comments' },
+      devices:       { title: 'Using Devices & Handling Information', icon: 'fa-laptop' },
+      creating:      { title: 'Creating & Editing', icon: 'fa-file-pen' },
+      communicating: { title: 'Communicating', icon: 'fa-envelope-open-text' },
+      transacting:   { title: 'Transacting', icon: 'fa-credit-card' },
+      safety:        { title: 'Being Safe & Responsible Online', icon: 'fa-shield-halved' },
+      general:       { title: 'Core Topics', icon: 'fa-layer-group' }
     };
 
     var groups = {};
     var order = [];
     rows.forEach(function(row) {
       var tag = row.querySelector('[data-cat]');
-      var cat = tag ? (tag.getAttribute('data-cat') || '').toLowerCase().trim() : '';
+      var cat = (row.getAttribute('data-cat') || row.getAttribute('data-category') || '').toLowerCase().replace(/^cat-/, '').trim();
+      if (!cat && tag) {
+        cat = (tag.getAttribute('data-cat') || '').toLowerCase().trim();
+      }
       if (!cat) {
         var txt = (tag ? tag.className : row.textContent).toLowerCase();
         if (txt.indexOf('num') !== -1) cat = 'numbers';
@@ -258,6 +266,11 @@
         else if (txt.indexOf('writ') !== -1) cat = 'writing';
         else if (txt.indexOf('spag') !== -1) cat = 'spag';
         else if (txt.indexOf('slc') !== -1 || txt.indexOf('speak') !== -1) cat = 'slc';
+        else if (txt.indexOf('device') !== -1) cat = 'devices';
+        else if (txt.indexOf('creat') !== -1) cat = 'creating';
+        else if (txt.indexOf('comm') !== -1) cat = 'communicating';
+        else if (txt.indexOf('transact') !== -1) cat = 'transacting';
+        else if (txt.indexOf('safe') !== -1) cat = 'safety';
         else cat = 'general';
       }
       if (!groups[cat]) {
@@ -304,9 +317,9 @@
     if (marker.parentNode) marker.parentNode.removeChild(marker);
 
     function syncUnitsWithFilters() {
-      var qInput = document.getElementById('topicSearchInput');
+      var qInput = document.getElementById('topicSearchInput') || document.getElementById('topicSearch');
       var hasQuery = qInput && (qInput.value || '').trim().length > 0;
-      var activePill = document.querySelector('#mfsHubFilterBar .mfs-filter-pill.active');
+      var activePill = document.querySelector('#mfsHubFilterBar .mfs-filter-pill.active, .category-filter-bar .btn-cat-filter.active, .category-filter-bar .filter-btn.active');
       var activeCat = activePill ? (activePill.getAttribute('data-filter') || 'all') : 'all';
       var isFiltered = hasQuery || (activeCat !== 'all');
 
@@ -332,14 +345,13 @@
       });
     }
 
-    var searchInput = document.getElementById('topicSearchInput');
+    var searchInput = document.getElementById('topicSearchInput') || document.getElementById('topicSearch');
     if (searchInput) {
       searchInput.addEventListener('input', function() { setTimeout(syncUnitsWithFilters, 0); });
     }
-    var filterBar = document.getElementById('mfsHubFilterBar');
-    if (filterBar) {
-      filterBar.addEventListener('click', function() { setTimeout(syncUnitsWithFilters, 0); });
-    }
+    document.querySelectorAll('#mfsHubFilterBar, .category-filter-bar').forEach(function(bar) {
+      bar.addEventListener('click', function() { setTimeout(syncUnitsWithFilters, 0); });
+    });
   }
 
   // ==========================================================================

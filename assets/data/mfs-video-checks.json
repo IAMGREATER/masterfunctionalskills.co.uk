@@ -136,7 +136,13 @@
     "71FYfx40UFA": "nocn-maths-l1-sample-1",
     "Bj_DNDvvL1s": "nocn-maths-l2-sample-1",
     "katw4IrcmdQ": "nocn-english-l1-reading-sample-1",
-    "e-CPgZ_kCFY": "nocn-english-l2-reading-sample-1"
+    "e-CPgZ_kCFY": "nocn-english-l2-reading-sample-1",
+    "-Hzo9Cnc5os": "tquk-maths-l1-sample-1-section-a",
+    "dWgFf2RdhFw": "tquk-maths-l1-sample-1-section-b",
+    "qK9Um-Pcybc": "tquk-maths-l2-sample-1-section-a",
+    "5vrpomfPkU4": "tquk-maths-l2-sample-1-section-b",
+    "NILjTOkhC5g": "tquk-english-l1-reading-sample-1",
+    "XO_7ye63-fM": "tquk-english-l2-reading-sample-1"
   },
   "videos": {
     "aqa-english-l2-writing": {
@@ -18444,6 +18450,812 @@
           ],
           "correct": 0,
           "why": "Check the statement — if it can be proven it is a fact, if it is a view it is opinion."
+        }
+      ]
+    },
+    "tquk-maths-l1-sample-1-section-a": {
+      "id": "tquk-maths-l1-sample-1-section-a",
+      "ytId": "-Hzo9Cnc5os",
+      "mode": "mock",
+      "title": "TQUK Maths Level 1 Sample 1 • Section A: Non-Calculator",
+      "tutor": "Sonya",
+      "subject": "maths",
+      "chapters": [
+        {
+          "start": 0,
+          "label": "Intro"
+        },
+        {
+          "start": 31,
+          "label": "Question 1"
+        },
+        {
+          "start": 71,
+          "label": "Question 2"
+        },
+        {
+          "start": 130,
+          "label": "Question 3"
+        },
+        {
+          "start": 174,
+          "label": "Question 4"
+        },
+        {
+          "start": 220,
+          "label": "Question 5"
+        },
+        {
+          "start": 276,
+          "label": "Question 6"
+        },
+        {
+          "start": 329,
+          "label": "Question 7"
+        },
+        {
+          "start": 377,
+          "label": "Question 8"
+        },
+        {
+          "start": 432,
+          "label": "Question 9"
+        },
+        {
+          "start": 490,
+          "label": "Summary"
+        }
+      ],
+      "checks": [
+        {
+          "id": "q1",
+          "stage": "Directed numbers",
+          "archetype": "Integers",
+          "question": "What is −3 + 5?",
+          "options": [
+            "2",
+            "−8",
+            "8"
+          ],
+          "correct": 0,
+          "why": "Adding a positive to a negative moves right on the number line, up to 2."
+        },
+        {
+          "id": "q2",
+          "stage": "Arithmetic",
+          "archetype": "Decimals",
+          "question": "To work out 9 × 2.54 without a calculator, what do you do?",
+          "options": [
+            "Partition into 9 × 2 plus 9 × 0.54",
+            "Multiply 9 × 254 then guess",
+            "Add 2.54 nine times only"
+          ],
+          "correct": 0,
+          "why": "Splitting into whole and decimal parts keeps the mental sum clean."
+        },
+        {
+          "id": "q3",
+          "stage": "BIDMAS",
+          "archetype": "Order",
+          "question": "What does 20 + 8 × 2 equal?",
+          "options": [
+            "36",
+            "56",
+            "20"
+          ],
+          "correct": 0,
+          "why": "Multiplication comes before addition, so 8 × 2 = 16, then 20 + 16."
+        },
+        {
+          "id": "q4",
+          "stage": "Powers of 10",
+          "archetype": "Decimals",
+          "question": "What is 65.83 × 100?",
+          "options": [
+            "6583",
+            "6.583",
+            "658.3"
+          ],
+          "correct": 0,
+          "why": "Multiplying by 100 moves the decimal point two places to the right."
+        },
+        {
+          "id": "q5",
+          "stage": "Averages",
+          "archetype": "Range",
+          "question": "How do you find the range of a set of numbers?",
+          "options": [
+            "Largest minus smallest",
+            "Add them all up",
+            "Pick the middle one"
+          ],
+          "correct": 0,
+          "why": "Range measures spread: biggest value take away smallest value."
+        }
+      ]
+    },
+    "tquk-maths-l1-sample-1-section-b": {
+      "id": "tquk-maths-l1-sample-1-section-b",
+      "ytId": "dWgFf2RdhFw",
+      "mode": "mock",
+      "title": "TQUK Maths Level 1 Sample 1 • Section B: Calculator",
+      "tutor": "Emma",
+      "subject": "maths",
+      "chapters": [
+        {
+          "start": 0,
+          "label": "Intro"
+        },
+        {
+          "start": 32,
+          "label": "Question 1"
+        },
+        {
+          "start": 75,
+          "label": "Question 2"
+        },
+        {
+          "start": 119,
+          "label": "Question 3"
+        },
+        {
+          "start": 165,
+          "label": "Question 4"
+        },
+        {
+          "start": 224,
+          "label": "Question 5"
+        },
+        {
+          "start": 292,
+          "label": "Question 6"
+        },
+        {
+          "start": 348,
+          "label": "Question 7"
+        },
+        {
+          "start": 409,
+          "label": "Question 8"
+        },
+        {
+          "start": 470,
+          "label": "Question 9"
+        },
+        {
+          "start": 535,
+          "label": "Question 10"
+        },
+        {
+          "start": 595,
+          "label": "Question 11"
+        },
+        {
+          "start": 688,
+          "label": "Question 12"
+        },
+        {
+          "start": 758,
+          "label": "Question 13"
+        },
+        {
+          "start": 816,
+          "label": "Question 14"
+        },
+        {
+          "start": 888,
+          "label": "Question 15"
+        },
+        {
+          "start": 966,
+          "label": "Summary"
+        }
+      ],
+      "checks": [
+        {
+          "id": "q1",
+          "stage": "Powers",
+          "archetype": "Indices",
+          "question": "What is 48²?",
+          "options": [
+            "2304",
+            "96",
+            "4800"
+          ],
+          "correct": 0,
+          "why": "48 squared is 48 × 48, which is 2304."
+        },
+        {
+          "id": "q2",
+          "stage": "Money",
+          "archetype": "Units",
+          "question": "How many pence are in £2.48?",
+          "options": [
+            "248",
+            "2480",
+            "2.48"
+          ],
+          "correct": 0,
+          "why": "There are 100 pence in a pound, so £2.48 is 248 pence."
+        },
+        {
+          "id": "q3",
+          "stage": "FDP",
+          "archetype": "Convert",
+          "question": "To turn 5/8 into a percentage, which route do you follow?",
+          "options": [
+            "Divide 5 by 8, then multiply by 100",
+            "Multiply 5 by 8",
+            "Divide 8 by 5"
+          ],
+          "correct": 0,
+          "why": "5 ÷ 8 = 0.625, and 0.625 × 100 = 62.5%."
+        },
+        {
+          "id": "q4",
+          "stage": "3D shape",
+          "archetype": "Nets",
+          "question": "How many faces does a cuboid net need?",
+          "options": [
+            "6 rectangles",
+            "4 squares",
+            "3 rectangles"
+          ],
+          "correct": 0,
+          "why": "A cuboid has six faces, so its net must show six faces."
+        },
+        {
+          "id": "q5",
+          "stage": "Ratio",
+          "archetype": "Sharing",
+          "question": "Copper and gold mix in the ratio 1 : 3. With 600 g of copper, how much gold?",
+          "options": [
+            "1800 g",
+            "200 g",
+            "1200 g"
+          ],
+          "correct": 0,
+          "why": "The gold is 3 times the copper, so 600 × 3 = 1800 g."
+        }
+      ]
+    },
+    "tquk-maths-l2-sample-1-section-a": {
+      "id": "tquk-maths-l2-sample-1-section-a",
+      "ytId": "qK9Um-Pcybc",
+      "mode": "mock",
+      "title": "TQUK Maths Level 2 Sample 1 • Section A: Non-Calculator",
+      "tutor": "Subi",
+      "subject": "maths",
+      "chapters": [
+        {
+          "start": 0,
+          "label": "Intro"
+        },
+        {
+          "start": 24,
+          "label": "Question 1"
+        },
+        {
+          "start": 78,
+          "label": "Question 2"
+        },
+        {
+          "start": 114,
+          "label": "Question 3"
+        },
+        {
+          "start": 153,
+          "label": "Question 4"
+        },
+        {
+          "start": 212,
+          "label": "Question 5"
+        },
+        {
+          "start": 272,
+          "label": "Question 6"
+        },
+        {
+          "start": 316,
+          "label": "Question 7"
+        },
+        {
+          "start": 376,
+          "label": "Question 8"
+        },
+        {
+          "start": 435,
+          "label": "Summary"
+        }
+      ],
+      "checks": [
+        {
+          "id": "q1",
+          "stage": "Fractions",
+          "archetype": "Simplify",
+          "question": "What is 12/60 in its simplest form?",
+          "options": [
+            "1/5",
+            "6/30",
+            "2/10"
+          ],
+          "correct": 0,
+          "why": "Divide top and bottom by 12 to reach 1/5."
+        },
+        {
+          "id": "q2",
+          "stage": "Decimals",
+          "archetype": "Order",
+          "question": "To order 0.77, 0.701, 0.72, 0.707 and 0.077, what first?",
+          "options": [
+            "Pad them all to the same decimal places",
+            "Line them up by length",
+            "Sort the whole numbers"
+          ],
+          "correct": 0,
+          "why": "Equal decimal places let you compare digit by digit."
+        },
+        {
+          "id": "q3",
+          "stage": "Percentages",
+          "archetype": "Increase",
+          "question": "How do you find a 2% increase on £435.50?",
+          "options": [
+            "Find 1% by dividing by 100, double it, then add",
+            "Divide by 2",
+            "Multiply by 2"
+          ],
+          "correct": 0,
+          "why": "1% is £435.50 ÷ 100; 2% is double that; then add it to the original."
+        },
+        {
+          "id": "q4",
+          "stage": "Speed",
+          "archetype": "Formula",
+          "question": "How do you work out average speed?",
+          "options": [
+            "Distance divided by time",
+            "Time divided by distance",
+            "Distance plus time"
+          ],
+          "correct": 0,
+          "why": "Speed is how far you go in a set time, so it is distance ÷ time."
+        },
+        {
+          "id": "q5",
+          "stage": "Averages",
+          "archetype": "Grouped mean",
+          "question": "For a grouped frequency table, what do you use for each group?",
+          "options": [
+            "The midpoint of each group",
+            "The largest value",
+            "The smallest value"
+          ],
+          "correct": 0,
+          "why": "The midpoint stands in for every value in that group."
+        }
+      ]
+    },
+    "tquk-maths-l2-sample-1-section-b": {
+      "id": "tquk-maths-l2-sample-1-section-b",
+      "ytId": "5vrpomfPkU4",
+      "mode": "mock",
+      "title": "TQUK Maths Level 2 Sample 1 • Section B: Calculator",
+      "tutor": "Sonya",
+      "subject": "maths",
+      "chapters": [
+        {
+          "start": 0,
+          "label": "Intro"
+        },
+        {
+          "start": 26,
+          "label": "Question 1"
+        },
+        {
+          "start": 69,
+          "label": "Question 2"
+        },
+        {
+          "start": 110,
+          "label": "Question 3"
+        },
+        {
+          "start": 166,
+          "label": "Question 4"
+        },
+        {
+          "start": 217,
+          "label": "Question 5"
+        },
+        {
+          "start": 275,
+          "label": "Question 6"
+        },
+        {
+          "start": 338,
+          "label": "Question 7"
+        },
+        {
+          "start": 382,
+          "label": "Question 8"
+        },
+        {
+          "start": 438,
+          "label": "Question 9"
+        },
+        {
+          "start": 503,
+          "label": "Question 10"
+        },
+        {
+          "start": 562,
+          "label": "Question 11"
+        },
+        {
+          "start": 623,
+          "label": "Question 12"
+        },
+        {
+          "start": 683,
+          "label": "Question 13"
+        },
+        {
+          "start": 739,
+          "label": "Question 14"
+        },
+        {
+          "start": 809,
+          "label": "Question 15"
+        },
+        {
+          "start": 878,
+          "label": "Summary"
+        }
+      ],
+      "checks": [
+        {
+          "id": "q1",
+          "stage": "Measures",
+          "archetype": "Circle",
+          "question": "What is the formula for the circumference of a circle?",
+          "options": [
+            "π × diameter",
+            "π × radius²",
+            "radius + diameter"
+          ],
+          "correct": 0,
+          "why": "Circumference is the distance around, which is π times the diameter."
+        },
+        {
+          "id": "q2",
+          "stage": "Coordinates",
+          "archetype": "Plot",
+          "question": "In the coordinate pair (2, 3), which comes first?",
+          "options": [
+            "The x value (across), then y (up)",
+            "The y value, then x",
+            "It does not matter"
+          ],
+          "correct": 0,
+          "why": "Coordinates are always written x first, then y."
+        },
+        {
+          "id": "q3",
+          "stage": "Measures",
+          "archetype": "Cylinder",
+          "question": "What is the formula for the volume of a cylinder?",
+          "options": [
+            "π × radius² × height",
+            "π × radius",
+            "radius × height"
+          ],
+          "correct": 0,
+          "why": "Volume is the circular base area times the height."
+        },
+        {
+          "id": "q4",
+          "stage": "Finance",
+          "archetype": "Compound",
+          "question": "What does compound interest mean?",
+          "options": [
+            "Interest is worked out on the growing total each year",
+            "Interest stays the same each year",
+            "No interest after year one"
+          ],
+          "correct": 0,
+          "why": "Each year's interest is added before the next is calculated."
+        },
+        {
+          "id": "q5",
+          "stage": "Ratio",
+          "archetype": "Parts",
+          "question": "Paint mixes blue and yellow in the ratio 5 : 2. How many parts in total?",
+          "options": [
+            "7",
+            "10",
+            "5"
+          ],
+          "correct": 0,
+          "why": "Add the parts: 5 + 2 = 7 parts altogether."
+        }
+      ]
+    },
+    "tquk-english-l1-reading-sample-1": {
+      "id": "tquk-english-l1-reading-sample-1",
+      "ytId": "NILjTOkhC5g",
+      "mode": "mock",
+      "title": "TQUK English Level 1 Sample 1 • Reading",
+      "tutor": "Emma",
+      "subject": "reading",
+      "chapters": [
+        {
+          "start": 0,
+          "label": "Intro"
+        },
+        {
+          "start": 126,
+          "label": "Question 1"
+        },
+        {
+          "start": 161,
+          "label": "Question 2"
+        },
+        {
+          "start": 197,
+          "label": "Question 3"
+        },
+        {
+          "start": 232,
+          "label": "Question 4"
+        },
+        {
+          "start": 261,
+          "label": "Question 5"
+        },
+        {
+          "start": 293,
+          "label": "Question 6"
+        },
+        {
+          "start": 321,
+          "label": "Question 7"
+        },
+        {
+          "start": 353,
+          "label": "Section 2"
+        },
+        {
+          "start": 471,
+          "label": "Question 8"
+        },
+        {
+          "start": 507,
+          "label": "Question 9"
+        },
+        {
+          "start": 533,
+          "label": "Question 10"
+        },
+        {
+          "start": 567,
+          "label": "Question 11"
+        },
+        {
+          "start": 595,
+          "label": "Question 12"
+        },
+        {
+          "start": 629,
+          "label": "Question 13"
+        },
+        {
+          "start": 658,
+          "label": "Question 14"
+        },
+        {
+          "start": 688,
+          "label": "Question 15"
+        },
+        {
+          "start": 770,
+          "label": "Summary"
+        }
+      ],
+      "checks": [
+        {
+          "id": "q1",
+          "stage": "Vocabulary",
+          "archetype": "Meaning",
+          "question": "What does \"equipment\" mean?",
+          "options": [
+            "The tools or gear you use for a task",
+            "The price of an item",
+            "A person's opinion"
+          ],
+          "correct": 0,
+          "why": "Equipment is the kit you need, like a helmet and gloves for cycling."
+        },
+        {
+          "id": "q2",
+          "stage": "Fact & opinion",
+          "archetype": "Tell apart",
+          "question": "How do you tell a fact from an opinion?",
+          "options": [
+            "A fact can be checked; an opinion is a feeling",
+            "Opinions are always longer",
+            "Facts use capital letters"
+          ],
+          "correct": 0,
+          "why": "If you can prove it, it is a fact; if it is a view, it is an opinion."
+        },
+        {
+          "id": "q3",
+          "stage": "Language",
+          "archetype": "Persuade",
+          "question": "Which of these is a persuasive device?",
+          "options": [
+            "A rhetorical question",
+            "A page number",
+            "A comma"
+          ],
+          "correct": 0,
+          "why": "A rhetorical question pushes the reader to agree without needing an answer."
+        },
+        {
+          "id": "q4",
+          "stage": "Layout",
+          "archetype": "Purpose",
+          "question": "Why does a text use bold text or badges?",
+          "options": [
+            "To draw the reader's eye to key points",
+            "To fill empty space",
+            "To make it harder to read"
+          ],
+          "correct": 0,
+          "why": "Bold and badges highlight what the writer wants you to notice."
+        },
+        {
+          "id": "q5",
+          "stage": "Compare",
+          "archetype": "Both texts",
+          "question": "When comparing two texts, what must you name for each?",
+          "options": [
+            "The technique and its effect",
+            "Only the author",
+            "Only the length"
+          ],
+          "correct": 0,
+          "why": "A full comparison names the device used and what it does to the reader."
+        }
+      ]
+    },
+    "tquk-english-l2-reading-sample-1": {
+      "id": "tquk-english-l2-reading-sample-1",
+      "ytId": "XO_7ye63-fM",
+      "mode": "mock",
+      "title": "TQUK English Level 2 Sample 1 • Reading",
+      "tutor": "Sonya",
+      "subject": "reading",
+      "chapters": [
+        {
+          "start": 0,
+          "label": "Intro"
+        },
+        {
+          "start": 95,
+          "label": "Question 1"
+        },
+        {
+          "start": 129,
+          "label": "Question 2"
+        },
+        {
+          "start": 163,
+          "label": "Question 3"
+        },
+        {
+          "start": 258,
+          "label": "Question 4"
+        },
+        {
+          "start": 287,
+          "label": "Question 5"
+        },
+        {
+          "start": 315,
+          "label": "Question 6"
+        },
+        {
+          "start": 421,
+          "label": "Section 3"
+        },
+        {
+          "start": 464,
+          "label": "Question 7"
+        },
+        {
+          "start": 493,
+          "label": "Question 8"
+        },
+        {
+          "start": 525,
+          "label": "Question 9"
+        },
+        {
+          "start": 555,
+          "label": "Question 10"
+        },
+        {
+          "start": 664,
+          "label": "Summary"
+        }
+      ],
+      "checks": [
+        {
+          "id": "q1",
+          "stage": "Fact & opinion",
+          "archetype": "Tell apart",
+          "question": "Which statement is a fact rather than an opinion?",
+          "options": [
+            "The festival ran over two days",
+            "The festival was the best ever",
+            "Everyone enjoyed it"
+          ],
+          "correct": 0,
+          "why": "A fact can be checked; the other two are personal views."
+        },
+        {
+          "id": "q2",
+          "stage": "Layout",
+          "archetype": "Structure",
+          "question": "What do subheadings do in a text?",
+          "options": [
+            "Organise the text and signpost each part",
+            "Decorate the page",
+            "Repeat the title"
+          ],
+          "correct": 0,
+          "why": "Subheadings break the text into clear sections and guide the reader."
+        },
+        {
+          "id": "q3",
+          "stage": "Viewpoint",
+          "archetype": "Bias",
+          "question": "What does \"bias\" mean?",
+          "options": [
+            "A one-sided view that favours one side",
+            "A balanced argument",
+            "A list of facts"
+          ],
+          "correct": 0,
+          "why": "Bias leans one way and is the opposite of fair and balanced."
+        },
+        {
+          "id": "q4",
+          "stage": "Viewpoint",
+          "archetype": "Attitude",
+          "question": "What is a writer's \"attitude\" in a text?",
+          "options": [
+            "Their feeling or point of view",
+            "The page layout",
+            "The number of paragraphs"
+          ],
+          "correct": 0,
+          "why": "Attitude is the writer's stance or feeling towards the topic."
+        },
+        {
+          "id": "q5",
+          "stage": "Compare",
+          "archetype": "Both texts",
+          "question": "How do you compare the methods in two texts?",
+          "options": [
+            "Name the device and its effect for each",
+            "Summarise only one text",
+            "Copy the longest quote"
+          ],
+          "correct": 0,
+          "why": "A comparison names what each writer does and the effect it has."
         }
       ]
     }

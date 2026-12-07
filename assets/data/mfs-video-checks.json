@@ -1629,14 +1629,14 @@
           "chapterIdx": 1,
           "cueSec": 29,
           "cueLabel": "Layout by Purpose",
-          "question": "When turning plain text into a 1-page event flyer or notice, what establishes clear visual hierarchy immediately?",
+          "question": "When turning plain text into a 1-page event flyer or notice, what gives it a clear visual layout straight away?",
           "options": [
             "Making every single sentence bold and centred",
             "Consistent heading levels, clear body font size, bullet points, and aligned margins",
             "Using five different novelty script fonts"
           ],
           "correct": 1,
-          "why": "Clear visual hierarchy uses a distinct title, clean subheadings, readable body text, and structured lists rather than cluttered formatting."
+          "why": "A clear visual layout uses a bold title, tidy subheadings, readable body text, and bulleted lists rather than messy formatting."
         },
         {
           "id": "q2",
@@ -1878,7 +1878,7 @@
           "question": "What notes are you allowed to take into your Speaking, Listening & Communicating presentation?",
           "options": [
             "A full word-for-word essay script to read aloud",
-            "A concise 1-page prompt sheet or cue cards with bullet points and key facts",
+            "A short 1-page prompt sheet or cue cards with bullet points and key facts",
             "No notes or visuals at all"
           ],
           "correct": 1,
@@ -2620,7 +2620,7 @@
             "Make every paragraph a single 80-word sentence"
           ],
           "correct": 1,
-          "why": "Controlled variety — mixing concise punchy statements with well-punctuated complex clauses — lifts clarity and Band 3–4 composition marks."
+          "why": "Controlled variety — mixing short, punchy statements with well-punctuated longer clauses — lifts clarity and Band 3–4 writing marks."
         },
         {
           "id": "q2",
@@ -3108,7 +3108,7 @@
           "question": "What makes an effective Subject line in a formal workplace email?",
           "options": [
             "'Hi' or leaving it blank",
-            "A concise, specific summary (e.g. 'Staff Rota Update: Bank Holiday Cover')",
+            "A short, specific summary (e.g. 'Staff Rota Update: Bank Holiday Cover')",
             "Writing your entire message inside the Subject box"
           ],
           "correct": 1,
@@ -3493,7 +3493,7 @@
           "question": "When a Level 2 Reading question asks you to 'Explain in your own words...', what loses marks?",
           "options": [
             "Lifting and copying an entire sentence verbatim with no rewording",
-            "Paraphrasing the core idea accurately and concisely",
+            "Putting the main idea accurately into your own words clearly and briefly",
             "Checking which text the question specifies"
           ],
           "correct": 0,
@@ -4358,7 +4358,7 @@
             "Say the writer is confused"
           ],
           "correct": 1,
-          "why": "Many Level 2 texts have a primary and secondary purpose; linking them ('informs readers in order to persuade them to...') shows nuanced reading."
+          "why": "Many Level 2 texts have a main and a second purpose; linking them ('informs readers in order to persuade them to...') shows careful reading."
         },
         {
           "id": "q3",
@@ -9571,7 +9571,7 @@
           "cueLabel": "Task B: Flyer Design",
           "question": "In 'Task B: Flyer Design', after formatting the document, flyer, or slide, what final check protects your task marks?",
           "options": [
-            "Confirm clean 1-page/slide hierarchy with readable contrast, Alt Text/captions if asked, and save with the EXACT requested filename & folder",
+            "Confirm a clean 1-page or 1-slide layout with readable text contrast, Alt Text or captions if asked, and save with the EXACT requested filename and folder",
             "Leave the starter filename unchanged",
             "Let two lines spill onto an extra blank page"
           ],
@@ -15933,7 +15933,7 @@
           "question": "What happens to trailing zeros when rounding 3,842 to 2 significant figures?",
           "options": [
             "Write 38",
-            "Keep placeholder zeros so the magnitude stays in thousands: 3,800",
+            "Keep placeholder zeros so the value stays in thousands: 3,800",
             "Write 38.0"
           ],
           "correct": 1,
@@ -17158,7 +17158,7 @@
           "cueLabel": "UK Pilot Trial [L2.6 Thomas]",
           "question": "How does a strong participant open Task 2 (Group Discussion) cleanly?",
           "options": [
-            "Frame the shared workplace problem concisely and invite another member's perspective",
+            "Set out the shared workplace issue clearly and briefly, then invite another member's view",
             "Talk silently for 30 seconds",
             "Vote immediately without hearing anyone else"
           ],

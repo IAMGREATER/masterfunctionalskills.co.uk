@@ -374,16 +374,16 @@
       applyDyslexiaMode(true, false);
     }
     initTouchDropdowns();
-    // Inject visible Global Search button into navbar & mobile controls
+    // Inject compact Global Search icon button ONLY on legacy pages missing #mfsNavSearchBtn
     var navActions = document.querySelector('.mfs-nav-actions');
     if (navActions && !document.getElementById('mfsNavSearchBtn')) {
       var sBtn = document.createElement('button');
       sBtn.type = 'button';
       sBtn.id = 'mfsNavSearchBtn';
+      sBtn.className = 'mfs-nav-icon-btn';
       sBtn.title = 'Search MFS (Ctrl+K)';
       sBtn.setAttribute('aria-label', 'Search site');
-      sBtn.style.cssText = 'display:inline-flex;align-items:center;gap:6px;background:#f1f5f9;color:#0f172a;border:1.5px solid #cbd5e1;border-radius:999px;padding:8px 14px;font-size:0.86rem;font-weight:700;cursor:pointer;min-height:40px;margin-right:8px;';
-      sBtn.innerHTML = '<i class="fa-solid fa-magnifying-glass"></i><span>Search</span>';
+      sBtn.innerHTML = '<i class="fa-solid fa-magnifying-glass"></i>';
       sBtn.onclick = function(e) { if (window.openGlobalSearch) window.openGlobalSearch(e); };
       navActions.insertBefore(sBtn, navActions.firstChild);
     }
@@ -394,7 +394,7 @@
       mBtn.id = 'mfsMobSearchBtn';
       mBtn.title = 'Search MFS';
       mBtn.setAttribute('aria-label', 'Search');
-      mBtn.style.cssText = 'display:inline-flex;align-items:center;justify-content:center;width:42px;height:42px;border-radius:10px;background:#f1f5f9;color:#0f172a;border:1.5px solid #cbd5e1;cursor:pointer;font-size:0.95rem;';
+      mBtn.style.cssText = 'display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:9999px;background:rgba(255,255,255,0.12);color:#ffffff;border:1px solid rgba(255,255,255,0.22);cursor:pointer;font-size:0.88rem;flex-shrink:0;';
       mBtn.innerHTML = '<i class="fa-solid fa-magnifying-glass"></i>';
       mBtn.onclick = function(e) { if (window.openGlobalSearch) window.openGlobalSearch(e); };
       mobCtrl.insertBefore(mBtn, mobCtrl.firstChild);

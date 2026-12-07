@@ -406,15 +406,10 @@ a {
 /* ==========================================================================
    TOP TRUST BAR
    ========================================================================== */
-.mfs-top-bar {
-  background: var(--navy-dark);
-  color: var(--text-light);
-  font-size: 0.80rem;
-  padding: 7px 0;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
-  position: relative;
-  z-index: 10005;
-  overflow: visible !important;
+.mfs-top-bar,
+.mfs-promo-banner,
+.mfs-promo-banner:empty {
+  display: none !important;
 }
 
 @media (max-width: 1024px), 
@@ -531,8 +526,8 @@ a {
   box-shadow: var(--shadow-sm);
 }
 
-/* Ensure mobile & tablet header is strictly non-persisting across all mobile & tablet viewports in both orientations */
-@media (max-width: 1279px),
+/* Ensure mobile & tablet header is strictly non-persisting on compact viewports */
+@media (max-width: 1024px),
        (orientation: landscape) and (max-height: 850px),
        (max-height: 650px),
        (hover: none) and (pointer: coarse) {
@@ -549,7 +544,28 @@ a {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  height: 76px;
+  gap: 16px;
+  height: 64px;
+}
+
+.mfs-navbar .mfs-brand {
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.mfs-navbar .mfs-brand-icon {
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+}
+
+.mfs-navbar .mfs-brand-title {
+  font-size: 1.08rem;
+  white-space: nowrap;
+}
+
+.mfs-navbar .mfs-brand-subtitle {
+  display: none !important;
 }
 
 /* Brand Logo */
@@ -973,11 +989,93 @@ a {
   color: var(--accent);
 }
 
-/* Nav Actions (CTA) */
+/* Nav Actions (Compact Search + Dyslexia/Tint Utility Menu) */
 .mfs-nav-actions {
   display: flex;
   align-items: center;
-  gap: 12px;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.mfs-nav-icon-btn {
+  width: 38px;
+  height: 38px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--bg-card-alt);
+  color: var(--navy-dark);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.9rem;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: all 0.16s ease;
+}
+
+.mfs-nav-icon-btn:hover {
+  background: var(--accent-light);
+  border-color: var(--accent-border);
+  color: var(--accent);
+}
+
+.mfs-navbar .btn-tint-toggle {
+  height: 38px;
+  padding: 0 12px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--bg-card-alt);
+  color: var(--navy-dark);
+  font-size: 0.82rem;
+  font-weight: 600;
+  gap: 7px;
+}
+
+.mfs-navbar .btn-tint-toggle:hover {
+  background: var(--accent-light);
+  border-color: var(--accent-border);
+  color: var(--accent);
+}
+
+.mfs-navbar .tint-picker-menu {
+  left: auto;
+  right: 0;
+  min-width: 244px;
+}
+
+.tint-access-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: 1px solid #e2e8f0;
+  background: #f8fafc;
+  color: #0f172a;
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+  gap: 8px;
+  transition: all 0.15s ease;
+}
+
+.tint-access-row:hover {
+  background: #eff6ff;
+  border-color: #93c5fd;
+  color: #1d4ed8;
+}
+
+.tint-access-row.active {
+  background: #eff6ff;
+  border-color: #2563eb;
+  color: #1d4ed8;
+}
+
+.tint-access-row-left {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
 }
 
 .btn-login {
@@ -4074,18 +4172,41 @@ body.dyslexia-mode .moat-badge {
 
 
 
-/* 6-Step Learner Loop Navigation Bar */
+/* Secondary Subject Hub Buttons (Decluttered, calm hierarchy beside Revise & Masterclass) */
+.btn-mfs-sheet,
+.btn-mfs-test {
+  background: var(--bg-card-alt) !important;
+  color: var(--text-secondary) !important;
+  border: 1px solid var(--border) !important;
+  font-family: var(--font-body);
+  font-size: 0.80rem !important;
+  font-weight: 600 !important;
+  padding: 5px 11px !important;
+  box-shadow: none !important;
+}
+.btn-mfs-sheet i,
+.btn-mfs-sheet.btn-mfs-workout i,
+.btn-mfs-workout i,
+.btn-mfs-test i {
+  color: var(--text-muted) !important;
+}
+.btn-mfs-sheet:hover,
+.btn-mfs-sheet.btn-mfs-workout:hover,
+.btn-mfs-workout:hover,
+.btn-mfs-test:hover {
+  background: var(--bg-card) !important;
+  border-color: var(--accent) !important;
+  color: var(--accent) !important;
+}
+.btn-mfs-sheet:hover i,
+.btn-mfs-workout:hover i,
+.btn-mfs-test:hover i {
+  color: var(--accent) !important;
+}
+
+/* 6-Step Learner Loop Navigation Bar - Decluttered in favour of Floating Contents Pill */
 .mfs-learner-loop {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 8px;
-  background: #f0f9ff;
-  border: 1.5px solid #bae6fd;
-  border-radius: 12px;
-  padding: 12px 16px;
-  margin: 0 0 22px 0;
-  font-size: 0.85rem;
+  display: none !important;
 }
 .mfs-learner-loop-title {
   font-weight: 800;

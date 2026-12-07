@@ -48,12 +48,9 @@ p {
   font-size: 1.02rem;
 }
 
-/* Breadcrumbs Bar */
+/* Breadcrumbs Bar - Decluttered cleanly across revision pages */
 .revision-breadcrumb-bar {
-  background: var(--bg-card, #ffffff);
-  border-bottom: 1px solid var(--border, #e2e8f0);
-  padding: 14px 0;
-  font-size: 0.88rem;
+  display: none !important;
 }
 .revision-breadcrumbs {
   display: flex;
@@ -83,7 +80,7 @@ p {
 .revision-hero-card {
   background: linear-gradient(135deg, var(--navy-dark, #070d1e) 0%, #0d1e3d 100%);
   color: #ffffff;
-  padding: 42px 0 46px;
+  padding: 28px 0 32px;
   position: relative;
   overflow: hidden;
   border-bottom: 3px solid var(--accent, #2563eb);
@@ -6144,12 +6141,32 @@ html[data-dyslexia="true"] .mfs-l1-tutor-tip {
   box-sizing: border-box !important;
 }
 
+/* ==========================================================================
+   DECLUTTERED INLINE #videoMasterclassStation (All Viewports)
+   ========================================================================== */
+#videoMasterclassStation {
+  border: 1px solid #1e293b !important;
+  border-radius: 14px !important;
+  overflow: hidden !important;
+  box-shadow: 0 10px 28px rgba(15, 23, 42, 0.18) !important;
+}
+
 #videoMasterclassStation .video-exemplar-head {
   background: #0b1224 !important;
   border: none !important;
   border-bottom: 1px solid rgba(148, 163, 184, 0.14) !important;
   border-radius: 0 !important;
-  padding: 10px 16px !important;
+  padding: 12px 18px !important;
+}
+
+#videoMasterclassStation #mcTutorAvatar {
+  width: 38px !important;
+  height: 38px !important;
+  border-width: 1.5px !important;
+}
+
+#videoMasterclassStation .video-exemplar-head > div:last-child:not(:only-child) {
+  display: none !important;
 }
 
 #videoMasterclassStation .mc-part-tabs-bar + .video-exemplar-head {
@@ -6167,9 +6184,42 @@ html[data-dyslexia="true"] .mfs-l1-tutor-tip {
   border-radius: 0 !important;
 }
 
+#videoMasterclassStation .mfs-chapters-toggle {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  width: 100% !important;
+  min-height: 40px !important;
+  padding: 9px 18px !important;
+  background: #0f172a !important;
+  color: #cbd5e1 !important;
+  border: none !important;
+  border-top: 1px solid rgba(255, 255, 255, 0.08) !important;
+  border-radius: 0 !important;
+  font-size: 0.84rem !important;
+  font-weight: 700 !important;
+  cursor: pointer !important;
+  box-sizing: border-box !important;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+#videoMasterclassStation .mfs-chapters-toggle:hover {
+  background: #172540 !important;
+  color: #ffffff !important;
+}
+
+#videoMasterclassStation .mfs-chapters-toggle[aria-expanded="true"] .mfs-chapters-chev {
+  transform: rotate(180deg);
+}
+
+#videoMasterclassStation .mfs-chapters-chev {
+  color: #38bdf8;
+  transition: transform 0.2s ease;
+}
+
 #videoMasterclassStation #mcJumpBar,
 #videoMasterclassStation .video-jump-bar {
-  display: flex !important;
+  display: none !important;
   flex-wrap: wrap !important;
   align-items: center !important;
   gap: 6px !important;
@@ -6177,8 +6227,26 @@ html[data-dyslexia="true"] .mfs-l1-tutor-tip {
   border: none !important;
   border-top: 1px solid rgba(148, 163, 184, 0.14) !important;
   border-radius: 0 !important;
-  padding: 10px 14px !important;
+  padding: 10px 18px !important;
   margin-bottom: 0 !important;
+}
+
+#videoMasterclassStation #mcJumpBar.is-mobile-open,
+#videoMasterclassStation .video-jump-bar.is-mobile-open {
+  display: flex !important;
+}
+
+#videoMasterclassStation > div:last-child:not(.video-screen-wrap):not(.video-jump-bar) {
+  border: none !important;
+  border-top: 1px solid rgba(148, 163, 184, 0.12) !important;
+  border-radius: 0 !important;
+  padding: 8px 18px !important;
+  background: #091122 !important;
+  justify-content: flex-end !important;
+}
+
+#videoMasterclassStation > div:last-child > span:first-child {
+  display: none !important;
 }
 
 #videoMasterclassStation #mcJumpBar .jump-btn,
@@ -6375,6 +6443,10 @@ html[data-dyslexia="true"] .mfs-l1-tutor-tip {
     left: 14px !important;
     width: calc(100vw - 28px) !important;
   }
+}
+
+.mobile-toc-bar {
+  display: none !important;
 }
 
 

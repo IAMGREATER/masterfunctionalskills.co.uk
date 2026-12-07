@@ -17,7 +17,7 @@
   display: none;
 }
 
-@media (max-width: 1279px),
+@media (max-width: 1024px),
        (hover: none) and (pointer: coarse) {
   /* Eliminate bulky top trust bar and empty promo banners */
   .mfs-top-bar,
@@ -4354,7 +4354,7 @@
    - Resizes all geometry/chart/net SVGs, images, math boards, and inline fonts
      to crisp, proportional, PFS-like mobile dimensions.
    -------------------------------------------------------------------------- */
-@media (max-width: 1279px),
+@media (max-width: 1024px),
        (orientation: landscape) and (max-height: 850px),
        (max-height: 650px),
        (hover: none) and (pointer: coarse) {
@@ -5269,7 +5269,7 @@ html, body {
   overflow-x: clip;
 }
 
-@media (max-width: 1279px), (hover: none) and (pointer: coarse) {
+@media (max-width: 1024px), (hover: none) and (pointer: coarse) {
   .mfs-nav-wrapper,
   .mfs-nav-menu {
     display: none !important;
@@ -6592,4 +6592,23 @@ a[href^="mailto:"] { overflow-wrap: anywhere !important; word-break: break-word 
   .revision-hero-meta-bar .meta-item:not(.hero-quick-actions) { display: none !important; }
   .hero-quick-actions { display: flex !important; flex-wrap: wrap !important; gap: 8px !important; width: 100% !important; }
   .hero-quick-actions a { min-height: 42px !important; display: inline-flex !important; align-items: center !important; }
+}
+
+/* MFS DECLUTTER PASS: Hide duplicate top bars & redundant mobile-toc-bar (replaced by Floating Contents Pill) */
+.mfs-top-bar,
+.mfs-promo-banner,
+.mobile-toc-bar {
+  display: none !important;
+}
+
+@media (max-width: 1024px), (hover: none) and (pointer: coarse) {
+  .mfs-navbar .mfs-nav-actions {
+    display: none !important;
+  }
+  .btn-mobile-tint-toggle,
+  .mfs-menu-pill,
+  #mfsMobSearchBtn {
+    min-height: 36px !important;
+    height: 36px !important;
+  }
 }

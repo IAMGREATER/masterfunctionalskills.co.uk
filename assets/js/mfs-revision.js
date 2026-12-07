@@ -167,7 +167,8 @@ document.addEventListener('click', function(e) {
 });
 
 // Toggle Dyslexia High-Readability Mode
-function toggleDyslexiaMode() {
+function toggleDyslexiaMode(ev) {
+  if (ev && ev.stopPropagation) ev.stopPropagation();
   const isCurrentlyOn = document.documentElement.getAttribute('data-dyslexia') === 'true' ||
                         (document.body && document.body.classList.contains('dyslexia-mode'));
   const nextState = !isCurrentlyOn;
@@ -192,6 +193,34 @@ function toggleDyslexiaMode() {
   }
 }
 window.toggleDyslexiaMode = toggleDyslexiaMode;
+
+if (typeof window.openGlobalSearch !== 'function') {
+  window.openGlobalSearch = function(ev) {
+    if (ev && ev.stopPropagation) ev.stopPropagation();
+    if (window.MfsSearch && typeof window.MfsSearch.open === 'function') {
+      window.MfsSearch.open();
+      return;
+    }
+    var existing = document.getElementById('mfsSearchScript');
+    if (existing) {
+      existing.addEventListener('load', function() {
+        if (window.MfsSearch && typeof window.MfsSearch.open === 'function') {
+          window.MfsSearch.open();
+        }
+      }, { once: true });
+      return;
+    }
+    var sc = document.createElement('script');
+    sc.id = 'mfsSearchScript';
+    sc.src = MFS_REV_ROOT + 'assets/js/mfs-search.js?v=20261120v12';
+    sc.onload = function() {
+      if (window.MfsSearch && typeof window.MfsSearch.open === 'function') {
+        window.MfsSearch.open();
+      }
+    };
+    document.head.appendChild(sc);
+  };
+}
 
 // Toggle Theme (Subject Palette vs Emerald)
 function toggleTheme(ev) {
@@ -898,46 +927,36 @@ document.addEventListener('DOMContentLoaded', function() {
 
     var metaEl = document.getElementById('mcTutorMeta');
     if (metaEl) {
-      var mq = window.matchMedia ? window.matchMedia('(max-width: 768px)') : null;
       function syncCompactMeta() {
         var rawFull = metaEl.getAttribute('data-mfs-full-meta') || metaEl.innerHTML;
         if (!metaEl.getAttribute('data-mfs-full-meta')) {
           metaEl.setAttribute('data-mfs-full-meta', rawFull);
         }
-        var currentText = metaEl.textContent || '';
         var isAlreadyCondensed = metaEl.getAttribute('data-mfs-condensed') === '1';
         if (!isAlreadyCondensed) {
           metaEl.setAttribute('data-mfs-full-meta', metaEl.innerHTML);
         }
-        if (mq && mq.matches) {
-          var fullStr = metaEl.getAttribute('data-mfs-full-meta') || '';
-          var tmp = document.createElement('div');
-          tmp.innerHTML = fullStr;
-          var txt = (tmp.textContent || '').replace(/\s+/g, ' ').trim();
-          var tutorMatch = txt.match(/(?:Presented by|Tutor)\s+([A-Za-z]+)/i);
-          var durMatch = txt.match(/(?:\(|\u2022\s*)(\d+m\s*\d+s)\)?/i);
-          if (tutorMatch || durMatch) {
-            var parts = [];
-            if (tutorMatch) parts.push('Tutor ' + tutorMatch[1]);
-            if (durMatch) parts.push(durMatch[1]);
-            metaEl.textContent = parts.join(' \u2022 ');
-            metaEl.setAttribute('data-mfs-condensed', '1');
-          }
-        } else if (metaEl.getAttribute('data-mfs-condensed') === '1') {
-          metaEl.innerHTML = metaEl.getAttribute('data-mfs-full-meta') || currentText;
-          metaEl.removeAttribute('data-mfs-condensed');
+        var fullStr = metaEl.getAttribute('data-mfs-full-meta') || '';
+        var tmp = document.createElement('div');
+        tmp.innerHTML = fullStr;
+        var txt = (tmp.textContent || '').replace(/\s+/g, ' ').trim();
+        var tutorMatch = txt.match(/(?:Presented by|Tutor)\s+([A-Za-z]+)/i);
+        var durMatch = txt.match(/(?:\(|\u2022\s*)(\d+m\s*\d+s)\)?/i);
+        if (tutorMatch || durMatch) {
+          var parts = [];
+          if (tutorMatch) parts.push('Tutor ' + tutorMatch[1]);
+          if (durMatch) parts.push(durMatch[1]);
+          metaEl.textContent = parts.join(' \u2022 ');
+          metaEl.setAttribute('data-mfs-condensed', '1');
         }
       }
 
       syncCompactMeta();
-      if (mq && mq.addEventListener) {
-        mq.addEventListener('change', syncCompactMeta);
-      }
       if (window.MutationObserver) {
         var syncing = false;
         var metaObs = new MutationObserver(function() {
           if (syncing) return;
-          if (metaEl.getAttribute('data-mfs-condensed') === '1' && mq && mq.matches) {
+          if (metaEl.getAttribute('data-mfs-condensed') === '1') {
             return;
           }
           syncing = true;

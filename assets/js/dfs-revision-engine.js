@@ -89,10 +89,47 @@
     }
   };
 
-  window.toggleDyslexiaMode = function () {
+  window.toggleDyslexiaMode = function (ev) {
+    if (ev && ev.stopPropagation) ev.stopPropagation();
     const isDyslexia = document.body.classList.toggle('dyslexia-mode');
     localStorage.setItem('mfs_dyslexia_mode', isDyslexia ? 'true' : 'false');
+    const btn = document.getElementById('dyslexiaToggle');
+    if (btn) btn.classList.toggle('active', isDyslexia);
   };
+
+  if (typeof window.openGlobalSearch !== 'function') {
+    window.openGlobalSearch = function (ev) {
+      if (ev && ev.stopPropagation) ev.stopPropagation();
+      if (window.MfsSearch && typeof window.MfsSearch.open === 'function') {
+        window.MfsSearch.open();
+        return;
+      }
+      var dfsRoot = (document.querySelector('script[src*="dfs-revision-engine.js"]') || {}).src || '';
+      var root = window.location.pathname.includes('/digital-skills/') ? '../../' : '';
+      var sc = document.createElement('script');
+      sc.id = 'mfsSearchScript';
+      sc.src = root + 'assets/js/mfs-search.js?v=20261120v12';
+      sc.onload = function () {
+        if (window.MfsSearch && typeof window.MfsSearch.open === 'function') window.MfsSearch.open();
+      };
+      document.head.appendChild(sc);
+    };
+  }
+
+  if (typeof window.toggleTheme !== 'function') {
+    window.toggleTheme = function (ev) {
+      if (ev && ev.stopPropagation) ev.stopPropagation();
+      var current = document.documentElement.getAttribute('data-theme') || 'digital';
+      var orig = document.documentElement.getAttribute('data-orig-theme') || (current === 'emerald' ? 'digital' : current);
+      if (!document.documentElement.getAttribute('data-orig-theme')) {
+        document.documentElement.setAttribute('data-orig-theme', orig);
+      }
+      var next = (current === 'emerald') ? orig : 'emerald';
+      document.documentElement.setAttribute('data-theme', next);
+      var lbl = document.getElementById('themeLabel');
+      if (lbl) lbl.textContent = next === 'emerald' ? 'Emerald' : (next.charAt(0).toUpperCase() + next.slice(1));
+    };
+  }
 
   // --------------------------------------------------------------------------
   // 2. Interactive Fluency Drill Evaluator

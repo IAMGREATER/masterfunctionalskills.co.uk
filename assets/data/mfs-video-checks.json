@@ -836,6 +836,38 @@
           ],
           "correct": 1,
           "why": "Hold Ctrl while selecting non-adjacent ranges and include the column headers so chart axis labels and titles generate cleanly."
+        },
+        {
+          "id": "q4",
+          "stage": "Your Turn Check",
+          "archetype": "Conditional Formatting",
+          "chapterIdx": 5,
+          "cueSec": 121,
+          "cueLabel": "Your Turn",
+          "question": "You want any row with stock below 10 to turn red automatically whenever numbers are updated. What should you use?",
+          "options": [
+            "Change the cell fill colour to red by hand on those rows",
+            "Sort the table smallest-to-largest and bold the top rows",
+            "Set a Conditional Formatting rule on the stock column for values less than 10"
+          ],
+          "correct": 2,
+          "why": "Conditional Formatting updates cell colours automatically when values change, whereas manual shading stops working as soon as figures are edited."
+        },
+        {
+          "id": "q5",
+          "stage": "Watch Out!",
+          "archetype": "Chart Titles & Axes",
+          "chapterIdx": 6,
+          "cueSec": 150,
+          "cueLabel": "Watch Out!",
+          "question": "After inserting a column chart from two separated columns, what finish check protects your chart marks?",
+          "options": [
+            "Replace the generic Chart Title with a clear heading and label both axes",
+            "Delete the horizontal category labels so the bars look wider",
+            "Leave 'Chart Title' as it is because the spreadsheet adds units by itself"
+          ],
+          "correct": 0,
+          "why": "Default titles like 'Chart Title' and missing axis labels leave readers guessing what the numbers show, which loses presentation marks."
         }
       ]
     },
@@ -952,6 +984,38 @@
           ],
           "correct": 0,
           "why": "Keeping 3 copies across 2 media types with 1 off-site/cloud copy protects against both hardware failure and fire or theft."
+        },
+        {
+          "id": "q4",
+          "stage": "Naming & Archiving",
+          "archetype": "Naming & Archiving",
+          "chapterIdx": 3,
+          "cueSec": 81,
+          "cueLabel": "Naming & Archiving",
+          "question": "You need to hand over six finished project files to a manager in one tidy file. What is the cleanest way to name and pack them?",
+          "options": [
+            "Leave them named doc1 and final_final2 inside Downloads",
+            "Use YYYY-MM-DD dates with clear titles and compress the folder into one .zip archive",
+            "Save six separate copies straight onto the Desktop with today's time in each name"
+          ],
+          "correct": 1,
+          "why": "Using YYYY-MM-DD dates and clear names makes versions easy to spot, and a .zip archive bundles all files cleanly for handover."
+        },
+        {
+          "id": "q5",
+          "stage": "Watch Out!",
+          "archetype": "Folder Depth",
+          "chapterIdx": 6,
+          "cueSec": 160,
+          "cueLabel": "Watch Out!",
+          "question": "Why should you stop at 2 to 3 folder levels deep instead of creating 6 or 7 nested subfolders?",
+          "options": [
+            "Windows and Mac cannot open any folder that has more than 3 subfolders",
+            "Cloud backups delete files stored more than 3 folders deep",
+            "Shallow 2-to-3-level folders keep paths short and make files quick to find"
+          ],
+          "correct": 2,
+          "why": "Keeping folders to 2 or 3 clear levels stops files from getting lost in deep paths and makes your evidence easy to check."
         }
       ]
     },
@@ -1068,6 +1132,38 @@
           ],
           "correct": 0,
           "why": "Descriptive Alternative Text (Alt Text) allows screen readers to convey key visual information accurately."
+        },
+        {
+          "id": "q4",
+          "stage": "Updates & Licences",
+          "archetype": "Software Updates",
+          "chapterIdx": 4,
+          "cueSec": 111,
+          "cueLabel": "Updates, Cloud & Licences",
+          "question": "Your laptop prompts you to install an operating system update before a busy work week. Why should you apply genuine updates rather than ignoring them?",
+          "options": [
+            "Updates patch security holes, fix bugs, and keep apps working smoothly",
+            "Updates delete old personal documents automatically to free up storage",
+            "Updates let unpaid trial software run without a licence"
+          ],
+          "correct": 0,
+          "why": "Official updates close security gaps and fix glitches, while unlicensed or outdated apps leave workplace devices at risk."
+        },
+        {
+          "id": "q5",
+          "stage": "Your Turn Check",
+          "archetype": "Accessibility Tools",
+          "chapterIdx": 5,
+          "cueSec": 138,
+          "cueLabel": "Your Turn",
+          "question": "A colleague with hearing loss joins a training call, and another finds it hard to hold two keys down together for shortcuts. Which built-in tools help them?",
+          "options": [
+            "High Contrast theme and Magnifier",
+            "Closed Captions and Sticky Keys",
+            "Dark Mode and larger mouse pointers"
+          ],
+          "correct": 1,
+          "why": "Closed Captions show spoken words as on-screen text, and Sticky Keys lets someone press shortcut keys one at a time instead of together."
         }
       ]
     },
@@ -1184,6 +1280,38 @@
           ],
           "correct": 1,
           "why": "UK GDPR requires personal data to be collected only for a clear lawful purpose, kept secure, and never shared or marketed without consent."
+        },
+        {
+          "id": "q4",
+          "stage": "Online Safety",
+          "archetype": "HTTPS & Public Wi-Fi",
+          "chapterIdx": 3,
+          "cueSec": 80,
+          "cueLabel": "HTTPS & Public Wi-Fi",
+          "question": "You are in a cafe on open public Wi-Fi and need to log into your workplace payroll account. What is the safest choice?",
+          "options": [
+            "Log in straight away as long as the cafe network has no password",
+            "Save your password in the cafe browser so you do not have to type it again",
+            "Avoid sensitive logins on open public Wi-Fi and switch to your own mobile data"
+          ],
+          "correct": 2,
+          "why": "Open public Wi-Fi can be snooped on by others nearby, so use mobile data for sensitive logins and check for https:// and the padlock."
+        },
+        {
+          "id": "q5",
+          "stage": "Watch Out!",
+          "archetype": "Shared Desk Security",
+          "chapterIdx": 6,
+          "cueSec": 171,
+          "cueLabel": "Watch Out!",
+          "question": "You are working on a shared office computer and need to step away for five minutes to print a form. What should you do before leaving the desk?",
+          "options": [
+            "Turn off the monitor screen and leave your account signed in",
+            "Press Windows + L to lock the screen straight away",
+            "Minimise your work windows so the desktop wallpaper shows"
+          ],
+          "correct": 1,
+          "why": "Turning off the monitor or minimising windows leaves your account open; pressing Windows + L locks the computer so nobody else can access it."
         }
       ]
     },
@@ -1300,6 +1428,38 @@
           ],
           "correct": 0,
           "why": "Assessors deduct marks for blank subject lines, wrong recipient privacy (CC vs BCC), or forgetting to attach the requested file."
+        },
+        {
+          "id": "q4",
+          "stage": "Your Turn Check",
+          "archetype": "Subject Lines & Tone",
+          "chapterIdx": 5,
+          "cueSec": 138,
+          "cueLabel": "Your Turn",
+          "question": "You are emailing a supplier about a late order due on 14 May. Which subject line and opening fit a workplace email best?",
+          "options": [
+            "Subject: 'Late Delivery - Order 482 (14 May)' and opening 'Dear Orders Team,'",
+            "Subject: 'Quick question!!' and opening 'Hey guys,'",
+            "Leave the subject line blank and start straight away with 'Where is my order?'"
+          ],
+          "correct": 0,
+          "why": "A specific subject with the topic and date helps the reader act quickly, and a polite greeting sets the right workplace tone."
+        },
+        {
+          "id": "q5",
+          "stage": "Watch Out!",
+          "archetype": "To vs CC",
+          "chapterIdx": 6,
+          "cueSec": 172,
+          "cueLabel": "Watch Out!",
+          "question": "You are emailing a supplier to confirm a delivery slot, and your line manager asked to stay visibly copied in for reference only. Where should your manager's address go?",
+          "options": [
+            "In the To box so both people think they need to reply",
+            "In the Subject line so everyone can read their email address",
+            "In the CC box so the manager stays informed while the supplier takes action"
+          ],
+          "correct": 2,
+          "why": "Put the person who needs to reply in To, and use CC for internal colleagues who just need a visible copy to stay in the loop."
         }
       ]
     },
@@ -1423,6 +1583,38 @@
           ],
           "correct": 1,
           "why": "Unsaved edits, missing uploads, or submitting a shortcut instead of the saved file are the biggest avoidable DFS losses."
+        },
+        {
+          "id": "q4",
+          "stage": "Exam Pacing",
+          "archetype": "Split-Screen & Saving",
+          "chapterIdx": 2,
+          "cueSec": 65,
+          "cueLabel": "Split-Screen & Starter Files",
+          "question": "During Part 1 (short knowledge questions), you hit a tricky 1-mark question while Part 2 practical tasks are still ahead. What is the smartest move?",
+          "options": [
+            "Spend 15 minutes thinking until you are 100% certain before moving on",
+            "Give your best answer, flag it if needed, and move on so you save time for Part 2",
+            "Skip Part 2 altogether and check Part 1 answers three times"
+          ],
+          "correct": 1,
+          "why": "Part 2 practical tasks carry the heaviest marks, so move briskly through Part 1, keep the brief visible on screen, and save every 2 minutes."
+        },
+        {
+          "id": "q5",
+          "stage": "Brief Check",
+          "archetype": "Practical Deliverables",
+          "chapterIdx": 4,
+          "cueSec": 116,
+          "cueLabel": "Checking Every Brief Bullet",
+          "question": "Before moving past a word-processed poster and screenshot task in Part 2, which check avoids easy lost marks?",
+          "options": [
+            "Check 1-page Print Preview with proportional images, and keep the folder path visible in screenshots",
+            "Crop out the folder path bar in screenshots so the picture looks neater",
+            "Stretch images by their side handles to fill blank space on page 2"
+          ],
+          "correct": 0,
+          "why": "Assessors check that flyers fit cleanly on one page without distorted images and that screenshots show the exact folder path."
         }
       ]
     },
@@ -1546,6 +1738,38 @@
           ],
           "correct": 0,
           "why": "Always Extract All into a named folder first so edits save cleanly to real files you can upload."
+        },
+        {
+          "id": "q4",
+          "stage": "Security Check",
+          "archetype": "Spotting Phishing",
+          "chapterIdx": 5,
+          "cueSec": 142,
+          "cueLabel": "Spotting Phishing Emails",
+          "question": "An email claiming to be from PayPal says your account is locked and comes from 'alerts@paypa1-support.co'. What gives it away as phishing?",
+          "options": [
+            "The message has a subject line and a timestamp",
+            "The real domain after '@' uses a number '1' instead of 'l' and a suspicious ending",
+            "The email uses plain text without a large background photo"
+          ],
+          "correct": 1,
+          "why": "Scammers often swap lookalike characters in the domain after '@' (such as paypa1 instead of paypal.com), so check the real address before trusting any link."
+        },
+        {
+          "id": "q5",
+          "stage": "Your Turn Check",
+          "archetype": "Passphrases & 2FA",
+          "chapterIdx": 6,
+          "cueSec": 168,
+          "cueLabel": "Your Turn",
+          "question": "You are setting up a new cloud storage account for work files. Which login setup gives strong everyday protection?",
+          "options": [
+            "Three random words with numbers and a symbol, plus Two-Factor Authentication (2FA)",
+            "Your work postcode and birth year used across all work apps so you do not forget it",
+            "A short 6-letter dictionary word with 2FA switched off for faster logins"
+          ],
+          "correct": 0,
+          "why": "A 3-random-word passphrase with numbers and symbols is hard to guess, and 2FA adds a second lock like a 6-digit phone code."
         }
       ]
     },
@@ -1669,6 +1893,38 @@
           ],
           "correct": 0,
           "why": "Print Preview catches 2-line page overflows, clipped tables, and awkward page breaks before you export."
+        },
+        {
+          "id": "q4",
+          "stage": "Layout & Fonts",
+          "archetype": "Font Choice & Size",
+          "chapterIdx": 2,
+          "cueSec": 58,
+          "cueLabel": "Hierarchy & Fonts",
+          "question": "You are laying out a clean workplace information sheet. Which font setup makes the page easiest to scan?",
+          "options": [
+            "Use four different decorative script fonts to separate every paragraph",
+            "Use one clean sans-serif font like Arial or Calibri, with a bold 20–24 title, 14–16 subheadings, and 11–12 body text",
+            "Set the entire page to size 18 bold italic so nothing looks small"
+          ],
+          "correct": 1,
+          "why": "Sticking to one clean sans-serif font with clear size steps between title, subheadings, and body text makes facts stand out at a glance."
+        },
+        {
+          "id": "q5",
+          "stage": "Watch Out!",
+          "archetype": "Resizing Images",
+          "chapterIdx": 7,
+          "cueSec": 232,
+          "cueLabel": "Watch Out!",
+          "question": "You insert a photo into an event flyer and need to make it smaller without squashing or stretching people's faces. How should you resize it?",
+          "options": [
+            "Drag the top edge handle straight down",
+            "Drag the right side handle inwards",
+            "Drag a corner handle so height and width stay in proportion"
+          ],
+          "correct": 2,
+          "why": "Side or top handles distort an image by changing only one direction; dragging a corner handle locks the proportions."
         }
       ]
     },
@@ -1792,6 +2048,38 @@
           ],
           "correct": 0,
           "why": "Plotting the Total row distorts the scale and duplicates data; always exclude totals and add clear titles and axis labels."
+        },
+        {
+          "id": "q4",
+          "stage": "Formulas",
+          "archetype": "=IF Decisions",
+          "chapterIdx": 3,
+          "cueSec": 101,
+          "cueLabel": "Level 1 =IF Decisions",
+          "question": "You want cell D2 to show the word Reorder when stock in B2 is below 10, and OK otherwise. Which formula is written properly?",
+          "options": [
+            "=IF(B2<10, \"Reorder\", \"OK\")",
+            "=IF(B2<10, Reorder, OK)",
+            "IF(B2<10; \"Reorder\")"
+          ],
+          "correct": 0,
+          "why": "An =IF formula must start with '=', include all three comma-separated parts inside brackets, and wrap text words like \"Reorder\" and \"OK\" in double speech quotes."
+        },
+        {
+          "id": "q5",
+          "stage": "Data Handling",
+          "archetype": "Sorting & Filtering",
+          "chapterIdx": 4,
+          "cueSec": 142,
+          "cueLabel": "Currency, Sort & Filter",
+          "question": "Before sorting a cafe sales table from highest total to lowest, what must you select so prices stay matched to the right item?",
+          "options": [
+            "Select only the Total column so the item names do not move",
+            "Select the entire data table including headings before sorting",
+            "Delete the Currency formatting first so Excel can sort the numbers"
+          ],
+          "correct": 1,
+          "why": "Sorting only one column scrambles the rows and mismatches items with wrong totals; selecting the full table keeps every row intact."
         }
       ]
     },
@@ -1915,6 +2203,38 @@
           ],
           "correct": 1,
           "why": "A composed pause and bridge phrase keeps communication professional and buys time to give a reasoned response."
+        },
+        {
+          "id": "q4",
+          "stage": "Preparation",
+          "archetype": "1-Page Prompt Sheet",
+          "chapterIdx": 2,
+          "cueSec": 66,
+          "cueLabel": "1-Page Prompt Sheet",
+          "question": "What should you put on your 1-page prompt sheet for your Level 2 presentation?",
+          "options": [
+            "Every sentence written out in full so you can read the whole talk aloud",
+            "Empty blank paper with no numbers or reminders at all",
+            "Short bullet keywords, 3 key figures, signposts, 1 counter-view, and 2 open questions"
+          ],
+          "correct": 2,
+          "why": "A clean bullet sheet keeps your eyes up on the audience and gives instant facts without tempting you to read a script word for word."
+        },
+        {
+          "id": "q5",
+          "stage": "Watch Out!",
+          "archetype": "Online Assessment Setup",
+          "chapterIdx": 7,
+          "cueSec": 241,
+          "cueLabel": "Watch Out!",
+          "question": "If you sit your Level 2 SLC assessment online, which check prevents tech delays before you start?",
+          "options": [
+            "Position the camera at eye level with front lighting, frame head and shoulders, test your mic, and keep photo ID ready",
+            "Sit with a bright window directly behind you and keep your camera aimed at the ceiling",
+            "Join from a noisy cafe with your microphone muted until the last minute"
+          ],
+          "correct": 0,
+          "why": "Front lighting, an eye-level camera, tested audio, a quiet room, and photo ID ready let the assessor hear and verify you clearly."
         }
       ]
     },
@@ -2038,6 +2358,38 @@
           ],
           "correct": 0,
           "why": "Interrupting blocks turn-taking, and bare 'I agree' comments show no evidence of reasoning or probing."
+        },
+        {
+          "id": "q4",
+          "stage": "Group Skills",
+          "archetype": "Inviting Quiet Peers",
+          "chapterIdx": 3,
+          "cueSec": 93,
+          "cueLabel": "Polite Disagreement & Agenda",
+          "question": "One group member has stayed quiet for several minutes during Task 2. What is the most supportive way to bring them in?",
+          "options": [
+            "Ask an open question by name, such as 'Sam, how would that affect weekend shift staff?'",
+            "Ignore them so you can get extra speaking turns yourself",
+            "Say sharply, 'Why haven't you said anything yet?'"
+          ],
+          "correct": 0,
+          "why": "Using a polite open question with their name invites a real viewpoint and shows strong teamwork and active listening."
+        },
+        {
+          "id": "q5",
+          "stage": "Discussion Upgrade",
+          "archetype": "Developing Turns",
+          "chapterIdx": 5,
+          "cueSec": 169,
+          "cueLabel": "Discussion Turn Upgrade",
+          "question": "How can you turn a weak 'I agree with Jordan' reply into a strong Level 2 discussion turn?",
+          "options": [
+            "Repeat Jordan's exact words slowly without adding anything new",
+            "Say 'I agree' louder and move straight onto a totally unrelated topic",
+            "Name Jordan, link to their idea, and add a fresh reason or example to move the plan forward"
+          ],
+          "correct": 2,
+          "why": "Naming the previous speaker and adding fresh evidence or a practical follow-up shows you listened closely and helps the group reach a decision."
         }
       ]
     },
@@ -2161,6 +2513,38 @@
           ],
           "correct": 0,
           "why": "Glancing briefly at bullet cue cards lets you project clearly, vary tone, and connect directly with listeners."
+        },
+        {
+          "id": "q4",
+          "stage": "Talk Structure",
+          "archetype": "4-Stage Roadmap",
+          "chapterIdx": 2,
+          "cueSec": 70,
+          "cueLabel": "5-to-8 Minute Structure",
+          "question": "Which order gives a clear, well-paced 5-to-8 minute Level 2 presentation?",
+          "options": [
+            "Jump straight into random facts, finish abruptly, and skip questions",
+            "Hook and clear aim -> three signposted points with examples -> balanced counter-view -> summary and Q&A",
+            "Read five pages of statistics first, then introduce your topic at the end"
+          ],
+          "correct": 1,
+          "why": "A 4-stage roadmap with clear signposts ('First...', 'Furthermore...') and a balanced counter-view keeps listeners engaged and sets up strong Q&A."
+        },
+        {
+          "id": "q5",
+          "stage": "Q&A Upgrade",
+          "archetype": "Responding With Evidence",
+          "chapterIdx": 5,
+          "cueSec": 211,
+          "cueLabel": "Q&A Response Upgrade",
+          "question": "In the Q&A, an audience member doubts whether your workplace proposal is worth the cost. What upgrades a basic 'Yes, it is' answer to Level 2 standard?",
+          "options": [
+            "Acknowledge their cost concern fairly, share a specific figure or real example, and check they are satisfied with your reply",
+            "Tell them they did not listen properly during Stage 2 of your talk",
+            "Change the subject immediately without answering the cost question"
+          ],
+          "correct": 0,
+          "why": "Acknowledging the concern, giving a concrete example or figure, and checking back with the questioner shows calm, confident Level 2 speaking."
         }
       ]
     },
@@ -2284,6 +2668,38 @@
           ],
           "correct": 1,
           "why": "Two independent clauses cannot be joined by just a comma — replace it with a full stop, semicolon, or conjunction."
+        },
+        {
+          "id": "q4",
+          "stage": "Apply & Check",
+          "archetype": "Error Spot",
+          "chapterIdx": 3,
+          "cueSec": 103,
+          "cueLabel": "Spot 4 Exam Slips",
+          "question": "Which draft line has BOTH a missing capital letter and a wrong homophone?",
+          "options": [
+            "i asked Mr Patel to check there latest safety rota.",
+            "We sent the updated safety rota to Mr Patel yesterday.",
+            "I asked Mr Patel to check their latest safety rota."
+          ],
+          "correct": 0,
+          "why": "'i' needs a capital 'I' when talking about yourself, and 'there' should be 'their' (meaning belonging to them)."
+        },
+        {
+          "id": "q5",
+          "stage": "Final Check",
+          "archetype": "Time Management",
+          "chapterIdx": 7,
+          "cueSec": 209,
+          "cueLabel": "Watch Out!",
+          "question": "If Task 1 is a shorter email (about 20 to 25 minutes) and Task 2 is a longer article (about 35 minutes), what pacing mistake costs marks?",
+          "options": [
+            "Saving 4 to 5 minutes at the end of each task for three quick checks",
+            "Spending 45 minutes perfecting Task 1 and rushing Task 2 unfinished",
+            "Spending 3 to 4 minutes planning each task before writing"
+          ],
+          "correct": 1,
+          "why": "Letting Task 1 eat up your time leaves Task 2 rushed or unfinished, which costs far more marks than a tiny slip in Task 1."
         }
       ]
     },
@@ -2407,6 +2823,38 @@
           ],
           "correct": 1,
           "why": "Double c and double m in accommodation, n before m in environment, finite inside definitely, and 'a rat' inside separate."
+        },
+        {
+          "id": "q4",
+          "stage": "Apply & Check",
+          "archetype": "Word Choice",
+          "chapterIdx": 3,
+          "cueSec": 97,
+          "cueLabel": "Accept & Stationery",
+          "question": "Choose the right spellings: 'We can [ ? ] your order for office [ ? ], [ ? ] the coloured folders.'",
+          "options": [
+            "except / stationary / accept",
+            "accept / stationary / except",
+            "accept / stationery / except"
+          ],
+          "correct": 2,
+          "why": "'Accept' means agree to take, 'stationery' (with an 'e' for envelopes) means office supplies, and 'except' means leaving out."
+        },
+        {
+          "id": "q5",
+          "stage": "Final Check",
+          "archetype": "Affect vs Effect",
+          "chapterIdx": 5,
+          "cueSec": 165,
+          "cueLabel": "Sentence Surgery",
+          "question": "Using the RAVEN clue, which sentence uses 'affect' and 'effect' correctly?",
+          "options": [
+            "The roadworks will affect morning buses and have a big effect on arrivals.",
+            "The roadworks will effect morning buses and have a big affect on arrivals.",
+            "The roadworks will effect morning buses and have a big effect on arrivals."
+          ],
+          "correct": 0,
+          "why": "'Affect' is the action verb (will affect buses) and 'effect' is the end-result noun (a big effect)."
         }
       ]
     },
@@ -2530,6 +2978,38 @@
           ],
           "correct": 1,
           "why": "Deliberate time shifts (reporting past findings, current status, and future recommendations) are expected in reports; only unmotivated drift is penalised."
+        },
+        {
+          "id": "q4",
+          "stage": "Apply & Check",
+          "archetype": "Time Shift",
+          "chapterIdx": 2,
+          "cueSec": 64,
+          "cueLabel": "Deliberate Time Shifts",
+          "question": "Which sentence clearly signals a planned time shift from the past to the future?",
+          "options": [
+            "Last year complaints rose, and extra staff join the desk all the time.",
+            "Last year complaints rose, and from next month extra staff will join the desk.",
+            "Complaints rise last year, and extra staff joined the desk next month."
+          ],
+          "correct": 1,
+          "why": "Clear time markers ('Last year' and 'from next month') tell the reader when each action happens so the tense shift makes sense."
+        },
+        {
+          "id": "q5",
+          "stage": "Final Check",
+          "archetype": "Active Voice",
+          "chapterIdx": 5,
+          "cueSec": 164,
+          "cueLabel": "Active Voice Upgrade",
+          "question": "How do you rewrite 'The broken lock was reported by three tenants' into direct active voice?",
+          "options": [
+            "The broken lock had been reported by three tenants.",
+            "Reporting of the broken lock was done by three tenants.",
+            "Three tenants reported the broken lock."
+          ],
+          "correct": 2,
+          "why": "Putting the doer ('Three tenants') first with the direct verb ('reported') makes the sentence shorter, clearer, and stronger."
         }
       ]
     },
@@ -2653,6 +3133,38 @@
           ],
           "correct": 0,
           "why": "When a subordinate clause leads the sentence ('Although traffic increased,'), place a comma right after it before the main clause."
+        },
+        {
+          "id": "q4",
+          "stage": "Apply & Check",
+          "archetype": "Grammar Fix",
+          "chapterIdx": 4,
+          "cueSec": 141,
+          "cueLabel": "Should Have vs Should Of",
+          "question": "Which sentence uses standard written English instead of the spoken sound 'of'?",
+          "options": [
+            "The delivery team should have called before arriving.",
+            "The delivery team should of called before arriving.",
+            "The delivery team could of left a note at reception."
+          ],
+          "correct": 0,
+          "why": "'Should've' sounds like 'should of' when spoken aloud, but in writing it must always be 'should have' (or 'could have')."
+        },
+        {
+          "id": "q5",
+          "stage": "Final Check",
+          "archetype": "Subject-Verb Match",
+          "chapterIdx": 7,
+          "cueSec": 217,
+          "cueLabel": "Watch Out!",
+          "question": "Why does 'Each of the training rooms are ready' have a grammar error?",
+          "options": [
+            "'Training rooms' needs a capital letter in the middle of the sentence.",
+            "'Each' is singular, so the verb should be 'is', not 'are'.",
+            "'Ready' is in the wrong tense for a workplace report."
+          ],
+          "correct": 1,
+          "why": "Match the verb to 'Each' (one at a time), not to the plural word 'rooms' beside it: 'Each of the training rooms is ready.'"
         }
       ]
     },
@@ -2776,6 +3288,38 @@
           ],
           "correct": 0,
           "why": "Lack of paragraphing caps Composition & Organisation marks regardless of vocabulary quality."
+        },
+        {
+          "id": "q4",
+          "stage": "Apply & Check",
+          "archetype": "Linking Words",
+          "chapterIdx": 3,
+          "cueSec": 118,
+          "cueLabel": "Discourse Markers",
+          "question": "Which linking phrase cleanly signals a contrasting point at the start of a new sentence?",
+          "options": [
+            "Furthermore, the bus stop needs brighter lighting.",
+            "For example, three extra buses run every Tuesday morning.",
+            "However, the new timetable leaves night-shift workers without a bus."
+          ],
+          "correct": 2,
+          "why": "'However,' followed by a comma signals a turn to the opposite point, whereas 'Furthermore,' adds a point and 'For example,' gives an illustration."
+        },
+        {
+          "id": "q5",
+          "stage": "Final Check",
+          "archetype": "Paragraph Flow",
+          "chapterIdx": 5,
+          "cueSec": 192,
+          "cueLabel": "Model Paragraph",
+          "question": "In a PEEL body paragraph, what do the two E's ('Evidence' and 'Explain') add after your opening point?",
+          "options": [
+            "A real fact or figure, followed by how it affects people in everyday life",
+            "Your postal address and today's date",
+            "A short greeting and your signature"
+          ],
+          "correct": 0,
+          "why": "A strong Level 2 paragraph backs up its Point with specific Evidence (a fact or number) and then Explains the real impact on readers or users."
         }
       ]
     },
@@ -2899,6 +3443,38 @@
           ],
           "correct": 0,
           "why": "Do not paste email headers or letter greetings onto a Report; stick strictly to Title + Subheadings + Recommendations."
+        },
+        {
+          "id": "q4",
+          "stage": "Apply & Check",
+          "archetype": "Report Structure",
+          "chapterIdx": 1,
+          "cueSec": 27,
+          "cueLabel": "Formal Report Blueprint",
+          "question": "Which three sections make up the core blueprint of a Level 2 Formal Report?",
+          "options": [
+            "Dear Sir, Personal Story, and Yours faithfully",
+            "Introduction, Key Findings, and Recommendations",
+            "Catchy Headline, Byline, and Star Rating"
+          ],
+          "correct": 1,
+          "why": "A formal report states what was looked into (Introduction), sets out neutral facts and figures (Key Findings), and finishes with clear actions (Recommendations)."
+        },
+        {
+          "id": "q5",
+          "stage": "Final Check",
+          "archetype": "Balanced Review",
+          "chapterIdx": 5,
+          "cueSec": 168,
+          "cueLabel": "Review Sentence Surgery",
+          "question": "Which closing line fits a balanced Level 2 Review best?",
+          "options": [
+            "This place is completely amazing and has zero faults at all!",
+            "Please find attached my findings; yours sincerely, Alex.",
+            "Overall, I give the community cafe 4 out of 5 stars: great value lunches, though weekend queues can be slow."
+          ],
+          "correct": 2,
+          "why": "A good review weighs both strengths and honest downsides before giving a clear final verdict or rating."
         }
       ]
     },
@@ -3022,6 +3598,38 @@
           ],
           "correct": 0,
           "why": "Never use letter sign-offs ('Yours sincerely') on an article or blog; close with a punchy call to action or lasting takeaway."
+        },
+        {
+          "id": "q4",
+          "stage": "Apply & Check",
+          "archetype": "Persuasive Voice",
+          "chapterIdx": 3,
+          "cueSec": 83,
+          "cueLabel": "Lively Persuasive Voice",
+          "question": "Which sentence uses both direct address and a rule of three to engage article readers?",
+          "options": [
+            "You can make our local park cleaner, safer, and greener starting this weekend.",
+            "The park committee hereby notifies residents of Saturday maintenance.",
+            "I am writing to complain about the park bins on Oak Street."
+          ],
+          "correct": 0,
+          "why": "Using 'You' pulls the reader in, and 'cleaner, safer, and greener' gives a catchy three-part rhythm."
+        },
+        {
+          "id": "q5",
+          "stage": "Final Check",
+          "archetype": "Article Opening",
+          "chapterIdx": 5,
+          "cueSec": 147,
+          "cueLabel": "5-Part Blueprint",
+          "question": "In Paragraph 1 of an article or blog, what is the best way to hook the reader immediately?",
+          "options": [
+            "List your home postcode and today's full date in the top-right corner",
+            "Open with a thought-provoking question or a striking real-life fact",
+            "Start with 'Dear Editor,' and end with 'Yours faithfully'"
+          ],
+          "correct": 1,
+          "why": "A sharp question or surprising fact grabs attention straight away and sets up the main topic."
         }
       ]
     },
@@ -3145,6 +3753,38 @@
           ],
           "correct": 0,
           "why": "Level 2 rewards polite firmness backed by facts; angry outbursts or text-speak breach audience and register criteria."
+        },
+        {
+          "id": "q4",
+          "stage": "Apply & Check",
+          "archetype": "Email Clarity",
+          "chapterIdx": 2,
+          "cueSec": 68,
+          "cueLabel": "Model Email Anatomy",
+          "question": "Why do short bulleted action items work so well inside a busy workplace email?",
+          "options": [
+            "They replace the need for a Subject line or greeting",
+            "They allow you to use text slang like 'asap' and 'cos'",
+            "They let busy readers scan key tasks and deadlines in seconds"
+          ],
+          "correct": 2,
+          "why": "Clear bullet points break up dense text so colleagues can spot what needs doing and by when right away."
+        },
+        {
+          "id": "q5",
+          "stage": "Final Check",
+          "archetype": "Professional Tone",
+          "chapterIdx": 3,
+          "cueSec": 100,
+          "cueLabel": "Sentence Surgery",
+          "question": "Which rewrite turns 'Send me the rota asap cos I need it now' into polite, clear workplace English?",
+          "options": [
+            "Could you please send me the updated rota by 4 pm on Thursday?",
+            "Send the rota asap, cheers!",
+            "I demand the rota immediately because you are late."
+          ],
+          "correct": 0,
+          "why": "Replacing slang and commands with a polite request and an exact time deadline keeps the tone calm and professional."
         }
       ]
     },
@@ -3268,6 +3908,38 @@
           ],
           "correct": 0,
           "why": "Formal letters open immediately with purpose ('I am writing to express concern regarding...') before developing detail and action."
+        },
+        {
+          "id": "q4",
+          "stage": "Apply & Check",
+          "archetype": "Letter Structure",
+          "chapterIdx": 3,
+          "cueSec": 100,
+          "cueLabel": "3-Part Body Blueprint",
+          "question": "What should the middle and closing paragraphs of a formal complaint or request letter cover?",
+          "options": [
+            "Personal jokes in Paragraph 2 and a list of hobbies at the end",
+            "Specific dates and facts in the middle, then the clear action or reply you want",
+            "Repeating your home address and postcode in every paragraph"
+          ],
+          "correct": 1,
+          "why": "After stating why you are writing in Paragraph 1, back it up with clear dates and details, then end with the exact next step you are asking for."
+        },
+        {
+          "id": "q5",
+          "stage": "Final Check",
+          "archetype": "Layout Check",
+          "chapterIdx": 5,
+          "cueSec": 165,
+          "cueLabel": "6-Step Letter Check",
+          "question": "Which detail should NEVER be written above your own street address in the top-right corner of a formal letter?",
+          "options": [
+            "Your postcode",
+            "Today's date",
+            "Your full name"
+          ],
+          "correct": 2,
+          "why": "Your name goes only at the very bottom after 'Yours sincerely,' or 'Yours faithfully,' — never at the top above your address."
         }
       ]
     },
@@ -3391,6 +4063,38 @@
           ],
           "correct": 0,
           "why": "Register must match the Audience — friendly and engaging for peers, formal and respectful for councils or employers."
+        },
+        {
+          "id": "q4",
+          "stage": "Apply & Check",
+          "archetype": "Paragraph Plan",
+          "chapterIdx": 4,
+          "cueSec": 153,
+          "cueLabel": "4-Box Roadmap",
+          "question": "Why is jotting short key words inside a 4-box roadmap better than writing full draft sentences in your plan?",
+          "options": [
+            "Short key words save time and map every task bullet to its own paragraph",
+            "Examiners mark your rough plan more heavily than your finished letter",
+            "Full sentences in a plan cannot be used in your real answer"
+          ],
+          "correct": 0,
+          "why": "A quick 4-box plan with trigger words takes about a minute, stops you going off-topic, and makes sure every bullet gets a clear paragraph."
+        },
+        {
+          "id": "q5",
+          "stage": "Final Check",
+          "archetype": "Audience & Format",
+          "chapterIdx": 7,
+          "cueSec": 252,
+          "cueLabel": "Watch Out!",
+          "question": "If a task asks for an informal advice post for new college students, which mistake loses tone and audience marks?",
+          "options": [
+            "Using friendly 'you' and practical everyday tips",
+            "Using stiff legal language like 'Hereby' and 'Dear Sir or Madam'",
+            "Organising your advice under clear, helpful subheadings"
+          ],
+          "correct": 1,
+          "why": "Stiff, distant wording does not fit young college readers — always match how formal or friendly you sound to who is reading."
         }
       ]
     },
@@ -3514,6 +4218,38 @@
           ],
           "correct": 0,
           "why": "Always double-check which source letter (Text A, B, or C) a question names — outside knowledge never scores in Reading exams."
+        },
+        {
+          "id": "q4",
+          "stage": "Apply & Check",
+          "archetype": "Question Wording",
+          "chapterIdx": 3,
+          "cueSec": 109,
+          "cueLabel": "Exact Quote vs Own Words",
+          "question": "When a Reading question says 'Give a word or phrase from Text A that shows...', what should you write?",
+          "options": [
+            "Rewrite the idea completely in your own words",
+            "Write a full summary of the whole paragraph",
+            "Copy the exact short word or phrase straight from Text A"
+          ],
+          "correct": 2,
+          "why": "When asked for a word or phrase from the text, lift those exact words cleanly instead of changing them."
+        },
+        {
+          "id": "q5",
+          "stage": "Final Check",
+          "archetype": "Exam Pacing",
+          "chapterIdx": 4,
+          "cueSec": 142,
+          "cueLabel": "60-Minute Pacing Plan",
+          "question": "How should you manage your time between quick 1-mark 'List' questions and longer 3-to-4-mark 'Compare' questions?",
+          "options": [
+            "Answer quick 1-mark questions briefly and save more minutes for extended answers",
+            "Write half a page for every 1-mark question so you look thorough",
+            "Skip all 1-mark questions until the very last 30 seconds"
+          ],
+          "correct": 0,
+          "why": "Matching your answer length to the marks available keeps you moving on 1-mark tasks and leaves plenty of time for higher-mark questions."
         }
       ]
     },
@@ -3637,6 +4373,38 @@
           ],
           "correct": 0,
           "why": "Always check whether the writer is quoting an opponent in order to challenge them rather than stating their own opinion."
+        },
+        {
+          "id": "q4",
+          "stage": "Apply & Check",
+          "archetype": "Argument Chain",
+          "chapterIdx": 2,
+          "cueSec": 54,
+          "cueLabel": "The 4-Stage Argument Chain",
+          "question": "In Stage 3 of an argument ('Critics claim the scheme costs too much; however, it saves money long term'), what is the writer doing?",
+          "options": [
+            "Changing their mind to agree completely with the critics",
+            "Mentioning the other side briefly and then knocking it down with their own point",
+            "Repeating the opening headline word for word"
+          ],
+          "correct": 1,
+          "why": "Acknowledging a counter-argument and answering it back ('however...') makes the writer's case seem fair and harder to argue against."
+        },
+        {
+          "id": "q5",
+          "stage": "Final Check",
+          "archetype": "Point of View",
+          "chapterIdx": 8,
+          "cueSec": 275,
+          "cueLabel": "Summary",
+          "question": "What is the clearest difference between a writer's 'Point of View' and their 'Line of Argument'?",
+          "options": [
+            "Point of view is only for blogs; line of argument is only for letters",
+            "Point of view is the title; line of argument is the page layout",
+            "Point of view is what they think; line of argument is how they build and prove it step by step"
+          ],
+          "correct": 2,
+          "why": "Think of Point of View as the destination (for, against, or balanced) and Line of Argument as the step-by-step route used to prove it."
         }
       ]
     },
@@ -3760,6 +4528,38 @@
           ],
           "correct": 0,
           "why": "Style questions test HOW the text sounds and addresses readers, not a summary of its topic."
+        },
+        {
+          "id": "q4",
+          "stage": "Apply & Check",
+          "archetype": "Tone Word",
+          "chapterIdx": 2,
+          "cueSec": 69,
+          "cueLabel": "Level 2 Tone Vocabulary",
+          "question": "An article writes calmly with balanced facts and figures, avoiding extreme words. Which tone word describes this best?",
+          "options": [
+            "Measured",
+            "Sarcastic",
+            "Panicked"
+          ],
+          "correct": 0,
+          "why": "'Measured' describes a calm, fair, and factual tone — far more accurate than vague words like 'good' or 'nice'."
+        },
+        {
+          "id": "q5",
+          "stage": "Final Check",
+          "archetype": "Register Check",
+          "chapterIdx": 4,
+          "cueSec": 153,
+          "cueLabel": "Contrasting Two Voices",
+          "question": "Which clue shows a writer is using a conversational style rather than a strictly formal one?",
+          "options": [
+            "Impersonal third-person phrasing with zero contractions",
+            "Contractions like 'you'll' and speaking directly to the reader as 'you'",
+            "Numbered legal clauses and no personal pronouns"
+          ],
+          "correct": 1,
+          "why": "Everyday contractions ('you'll', 'don't') and talking to 'you' create a warm, conversational feel."
         }
       ]
     },
@@ -3883,6 +4683,38 @@
           ],
           "correct": 0,
           "why": "When asked to quote a fact vs an opinion from a mixed sentence, isolate ONLY the exact clause that fits what was asked."
+        },
+        {
+          "id": "q4",
+          "stage": "Apply & Check",
+          "archetype": "Detecting Bias",
+          "chapterIdx": 3,
+          "cueSec": 100,
+          "cueLabel": "Detecting Writer Bias",
+          "question": "A council leaflet praises a new car park's 200 spaces and bright lights, but leaves out the £5-an-hour fee and traffic queues. What kind of bias is this?",
+          "options": [
+            "Purely neutral reporting of both sides",
+            "A spelling mistake in the leaflet heading",
+            "One-sided selection of facts that hides any downsides"
+          ],
+          "correct": 2,
+          "why": "Leaving out drawbacks while showing only good points slants the text unfairly in favour of one side."
+        },
+        {
+          "id": "q5",
+          "stage": "Final Check",
+          "archetype": "Fact Separation",
+          "chapterIdx": 5,
+          "cueSec": 173,
+          "cueLabel": "Model Answer Upgrade",
+          "question": "From 'The overdue £4 million bridge repair is a complete waste of money', which part can be copied as a pure Fact?",
+          "options": [
+            "'the bridge repair cost £4 million'",
+            "'is a complete waste of money'",
+            "'complete waste'"
+          ],
+          "correct": 0,
+          "why": "Only the £4 million figure can be checked in real records; calling it a 'complete waste' is a personal judgement."
         }
       ]
     },
@@ -4006,6 +4838,38 @@
           ],
           "correct": 1,
           "why": "Always tie the effect directly to the text's actual topic and target reader rather than using vague stock phrases."
+        },
+        {
+          "id": "q4",
+          "stage": "Apply & Check",
+          "archetype": "Language Device",
+          "chapterIdx": 2,
+          "cueSec": 65,
+          "cueLabel": "Rhetorical Devices: Part 2",
+          "question": "Why might a campaign leaflet include a nurse's quote alongside a survey percentage?",
+          "options": [
+            "To fill empty space at the bottom of the page",
+            "To add trusted experience and hard proof so readers take the point seriously",
+            "To replace the need for a clear heading or bullet points"
+          ],
+          "correct": 1,
+          "why": "Expert quotes give trusted authority and statistics give hard numbers, which together make an argument much more convincing."
+        },
+        {
+          "id": "q5",
+          "stage": "Final Check",
+          "archetype": "Device & Effect",
+          "chapterIdx": 5,
+          "cueSec": 185,
+          "cueLabel": "Model Answer Upgrade",
+          "question": "Which answer uses the 3-Part Formula (Device + Quote + Effect) properly for emotive language?",
+          "options": [
+            "The writer uses emotive words to make the text sound good.",
+            "The writer uses a bold subheading to break up the page.",
+            "The writer uses emotive language in 'families left shivering in damp rooms' to stir sympathy and show why urgent repairs are needed."
+          ],
+          "correct": 2,
+          "why": "This answer names the language feature, gives a short exact quote, and explains the clear effect on the reader."
         }
       ]
     },
@@ -4129,6 +4993,38 @@
           ],
           "correct": 0,
           "why": "Never confuse Language features (word craft) with Presentational features (page layout, headings, graphics, typography)."
+        },
+        {
+          "id": "q4",
+          "stage": "Apply & Check",
+          "archetype": "Layout Purpose",
+          "chapterIdx": 2,
+          "cueSec": 55,
+          "cueLabel": "Structural Layout Devices",
+          "question": "What is the main job of a boxed callout on an information leaflet?",
+          "options": [
+            "To make key facts like deadlines, phone numbers, or prices stand out at a glance",
+            "To hide minor details that readers do not need",
+            "To show that the leaflet is written as a formal complaint letter"
+          ],
+          "correct": 0,
+          "why": "A boxed callout pulls urgent or vital details out of the main text so readers spot them straight away."
+        },
+        {
+          "id": "q5",
+          "stage": "Final Check",
+          "archetype": "Specific Detail",
+          "chapterIdx": 5,
+          "cueSec": 170,
+          "cueLabel": "Model Answer Upgrade",
+          "question": "Which explanation of subheadings earns marks instead of relying on a vague phrase?",
+          "options": [
+            "The subheadings break up the writing and catch the reader's eye.",
+            "Subheadings like 'Opening Times' and 'Ticket Prices' let visitors jump straight to the details they need.",
+            "The subheadings make the page look nice and colourful."
+          ],
+          "correct": 1,
+          "why": "Naming real subheadings from the text and explaining how they help the reader find specific facts earns full marks."
         }
       ]
     },
@@ -4252,6 +5148,38 @@
           ],
           "correct": 0,
           "why": "Always interpret idioms and figurative phrases figuratively in the context of the writer's argument."
+        },
+        {
+          "id": "q4",
+          "stage": "Apply & Check",
+          "archetype": "Context Clue",
+          "chapterIdx": 2,
+          "cueSec": 57,
+          "cueLabel": "Context Detective",
+          "question": "Read: 'While the old printer was sluggish, the new model runs swiftly.' What does 'sluggish' most likely mean?",
+          "options": [
+            "Brand new",
+            "Easy to carry",
+            "Very slow"
+          ],
+          "correct": 2,
+          "why": "The contrast word 'While' pairs 'sluggish' with 'runs swiftly', showing that 'sluggish' means very slow."
+        },
+        {
+          "id": "q5",
+          "stage": "Final Check",
+          "archetype": "Implied Meaning",
+          "chapterIdx": 4,
+          "cueSec": 137,
+          "cueLabel": "Worked Workplace Memo",
+          "question": "A staff memo says: 'Several keys were left on reception desks overnight again.' What does 'again' imply?",
+          "options": [
+            "This is a repeated problem that management is frustrated about",
+            "This was a rare one-off mistake that has never happened before",
+            "Staff are no longer allowed to use reception desks"
+          ],
+          "correct": 0,
+          "why": "Even though the writer doesn't say 'we are annoyed' directly, the word 'again' hints that the problem keeps happening."
         }
       ]
     },
@@ -4375,6 +5303,38 @@
           ],
           "correct": 0,
           "why": "Purpose always starts with an infinitive verb of intention ('to inform / persuade / advise / complain about...'), never just the topic."
+        },
+        {
+          "id": "q4",
+          "stage": "Apply & Check",
+          "archetype": "Purpose Formula",
+          "chapterIdx": 1,
+          "cueSec": 23,
+          "cueLabel": "The Level 2 Purpose Rule",
+          "question": "Which answer follows the Level 2 Purpose Formula (Purpose Verb + Reader + Topic/Action)?",
+          "options": [
+            "To inform readers about things.",
+            "To advise first-time renters on how to check a flat's heating and damp before signing.",
+            "It is a colourful magazine article with two photographs."
+          ],
+          "correct": 1,
+          "why": "This names the exact purpose ('to advise'), the target reader ('first-time renters'), and the specific topic ('checking heating and damp')."
+        },
+        {
+          "id": "q5",
+          "stage": "Final Check",
+          "archetype": "Purpose Clue",
+          "chapterIdx": 5,
+          "cueSec": 160,
+          "cueLabel": "Model Answer Upgrade",
+          "question": "A leaflet uses direct commands like 'Unplug the kettle', 'Check the seal', and 'Press reset'. What is its main purpose?",
+          "options": [
+            "To entertain the reader with a funny story",
+            "To argue against buying new kettles",
+            "To instruct the reader step by step on what to do"
+          ],
+          "correct": 2,
+          "why": "Clear step-by-step action verbs ('Unplug', 'Check', 'Press') show that the text is written to instruct."
         }
       ]
     },
@@ -4498,6 +5458,38 @@
           ],
           "correct": 0,
           "why": "The main idea captures the big picture across the whole text, not a single isolated supporting detail."
+        },
+        {
+          "id": "q4",
+          "stage": "Apply & Check",
+          "archetype": "Source Check",
+          "chapterIdx": 2,
+          "cueSec": 61,
+          "cueLabel": "Navigating Multi-Text Tabs",
+          "question": "When a Reading question asks for 'Maya_92's opinion on the new cycle lane' in a forum thread, what should you check first?",
+          "options": [
+            "Only the comments written under the username Maya_92",
+            "The top comment on the page, whoever wrote it",
+            "The website footer at the very bottom"
+          ],
+          "correct": 0,
+          "why": "Forum texts contain several different speakers, so always match the exact username named in the question."
+        },
+        {
+          "id": "q5",
+          "stage": "Final Check",
+          "archetype": "Scanning Habit",
+          "chapterIdx": 4,
+          "cueSec": 142,
+          "cueLabel": "Worked Source Navigation",
+          "question": "After your eyes spot a number or date while scanning a page, what must you do before writing your answer?",
+          "options": [
+            "Copy the number immediately without reading the words around it",
+            "Read the whole sentence around that number to be sure it answers the exact question",
+            "Close the text and guess the rest from memory"
+          ],
+          "correct": 1,
+          "why": "Texts often hold two similar numbers (such as weekday vs weekend times), so reading the full sentence stops you lifting the wrong one."
         }
       ]
     },
@@ -4621,6 +5613,38 @@
           ],
           "correct": 0,
           "why": "Never fuse clauses with nothing (run-on) or just a comma; use a full stop, semicolon, or comma + coordinating conjunction ('so')."
+        },
+        {
+          "id": "q4",
+          "stage": "Apply & Check",
+          "archetype": "Semicolon Rule",
+          "chapterIdx": 2,
+          "cueSec": 61,
+          "cueLabel": "Semicolon Power Move",
+          "question": "Which sentence punctuates the linking word 'however' accurately between two complete thoughts?",
+          "options": [
+            "The budget is tight, however; staff safety comes first.",
+            "The budget is tight however, staff safety comes first.",
+            "The budget is tight; however, staff safety comes first."
+          ],
+          "correct": 2,
+          "why": "Use a semicolon before 'however' to end the first complete thought, and a comma straight after 'however'."
+        },
+        {
+          "id": "q5",
+          "stage": "Final Check",
+          "archetype": "Apostrophe Check",
+          "chapterIdx": 4,
+          "cueSec": 121,
+          "cueLabel": "Spot the 3 Errors",
+          "question": "Which sentence uses 'its' and 'it's' correctly?",
+          "options": [
+            "The shop changed its opening hours, so it's open until eight.",
+            "The shop changed it's opening hours, so its open until eight.",
+            "The shop changed its' opening hours, so it's open until eight."
+          ],
+          "correct": 0,
+          "why": "'Its' without an apostrophe shows belonging (its opening hours), while 'it's' means 'it is' (it is open)."
         }
       ]
     },
@@ -4751,6 +5775,38 @@
           ],
           "correct": 0,
           "why": "Format accuracy is explicitly assessed across Level 1 and Level 2 Writing mark schemes; always check the required text type before writing."
+        },
+        {
+          "id": "q4",
+          "stage": "Apply & Check",
+          "archetype": "Format Match",
+          "chapterIdx": 3,
+          "cueSec": 107,
+          "cueLabel": "2 & 3. Emails & Memos",
+          "question": "Which layout feature belongs at the top of an Email or Memo, instead of a postal street address?",
+          "options": [
+            "A handwritten signature on the top-right corner",
+            "A clear 'To:' and 'Subject:' header block",
+            "A star rating out of five"
+          ],
+          "correct": 1,
+          "why": "Emails and internal memos start with 'To:' and a specific 'Subject:' line, never full street addresses."
+        },
+        {
+          "id": "q5",
+          "stage": "Final Check",
+          "archetype": "Speech Format",
+          "chapterIdx": 6,
+          "cueSec": 210,
+          "cueLabel": "9–11. Leaflets, Reviews & Speeches",
+          "question": "If an exam asks you to write a Speech for a college assembly, how should you open and close it?",
+          "options": [
+            "Use 'To:' and 'Subject:' at the top and sign off with 'Yours faithfully'",
+            "Write a postal address in the top right and add 'Re:' underneath",
+            "Greet the listeners directly (like 'Good morning everyone,') and end by thanking them for listening"
+          ],
+          "correct": 2,
+          "why": "A speech is written to be spoken aloud to a live crowd, so a spoken welcome and thank-you fit the format."
         }
       ]
     },
@@ -4874,6 +5930,38 @@
           ],
           "correct": 0,
           "why": "Always anchor broad claims like 'positive vs negative' with concrete ideas or brief quotes from both texts."
+        },
+        {
+          "id": "q4",
+          "stage": "Apply & Check",
+          "archetype": "Linking Texts",
+          "chapterIdx": 2,
+          "cueSec": 61,
+          "cueLabel": "Comparative Connectives",
+          "question": "Which sentence uses a linking word properly to compare two different views on a town cycle lane?",
+          "options": [
+            "Text A says the lane saves commuters £90 a month; in contrast, Text B warns it blocks pavements for pedestrians.",
+            "Text A is about bikes. Text B is about pavements.",
+            "Both texts use headings and bullet points, whereas they are long."
+          ],
+          "correct": 0,
+          "why": "'In contrast,' joins Text A's specific point directly to Text B's opposing point inside one clear comparison."
+        },
+        {
+          "id": "q5",
+          "stage": "Final Check",
+          "archetype": "Tone Comparison",
+          "chapterIdx": 5,
+          "cueSec": 163,
+          "cueLabel": "Model Answer Upgrade",
+          "question": "Besides comparing what both texts say, what else helps you reach top marks on a Level 2 comparison question?",
+          "options": [
+            "Counting the exact number of paragraphs in Text A and Text B",
+            "Comparing the writers' attitudes or tone (such as upbeat versus urgent) with short quotes",
+            "Copying the whole first paragraph of Text A without mentioning Text B"
+          ],
+          "correct": 1,
+          "why": "Looking at how the writers sound (for example, cheerful and hopeful vs worried and urgent) alongside short quotes adds real depth."
         }
       ]
     },
@@ -7554,6 +8642,38 @@
           ],
           "correct": 0,
           "why": "Newsletters engage readers using a headline, byline, subheadings, vivid personal description, and a warm conclusion."
+        },
+        {
+          "id": "q4",
+          "stage": "Task 1 Finish",
+          "archetype": "Verdict & Sign-Off",
+          "chapterIdx": 8,
+          "cueSec": 144,
+          "cueLabel": "Model: verdict & sign-off",
+          "question": "How should you finish Task 1's local council online consultation form (200–250 words)?",
+          "options": [
+            "End with 'Yours faithfully' and your full home address on the right",
+            "Stop straight after listing the drawbacks without giving your own view",
+            "State a clear recommendation (such as improving the High Street and buses) and end with 'Submitted by' and your name"
+          ],
+          "correct": 2,
+          "why": "Task 1 asks for positives, negatives, and your own view on an online form, so finish with a clear recommendation and a simple 'Submitted by' sign-off."
+        },
+        {
+          "id": "q5",
+          "stage": "Task 2 Planning",
+          "archetype": "Article Plan",
+          "chapterIdx": 10,
+          "cueSec": 180,
+          "cueLabel": "Article plan",
+          "question": "When planning Task 2's newsletter article thanking a helpful mentor (150–200 words), what must your plan cover?",
+          "options": [
+            "Only the mentor's job title and the date the college opened",
+            "A catchy headline, who the mentor is, what they did to help, and why you are thanking them",
+            "A formal complaint about local bus times and council parking charges"
+          ],
+          "correct": 1,
+          "why": "Covering all three prompt points in clear paragraphs with a catchy headline keeps your article focused, friendly, and within 150–200 words."
         }
       ]
     },
@@ -12045,6 +13165,38 @@
           ],
           "correct": 1,
           "why": "Reading from the right (U, T, H, Th, TTh), the 6 sits in the ten-thousands column, so its value is 60,000."
+        },
+        {
+          "id": "q4",
+          "stage": "Method Check",
+          "archetype": "Writing Large Numbers",
+          "chapterIdx": 4,
+          "cueSec": 127,
+          "cueLabel": "Writing Large Numbers",
+          "question": "A charity raises three million, eighty thousand and forty pounds. How is this written in figures?",
+          "options": [
+            "£3,080,040",
+            "£3,800,040",
+            "£3,080,400"
+          ],
+          "correct": 0,
+          "why": "Three million is 3,000,000, eighty thousand is 80,000, and forty is 40. Put them together with zeros holding empty columns to get £3,080,040."
+        },
+        {
+          "id": "q5",
+          "stage": "Your Turn",
+          "archetype": "Multiplying by 100",
+          "chapterIdx": 7,
+          "cueSec": 229,
+          "cueLabel": "Your Turn! Practice Challenge",
+          "question": "One box of 10 folders costs £12.40. How much do 100 boxes cost?",
+          "options": [
+            "£124.00",
+            "£124.40",
+            "£1,240.00"
+          ],
+          "correct": 2,
+          "why": "Multiplying £12.40 by 100 moves every digit two places to the left, giving £1,240.00."
         }
       ]
     },
@@ -12189,6 +13341,38 @@
           ],
           "correct": 0,
           "why": "Always check the requested direction (ascending vs descending) and copy back the original decimal figures given in the question."
+        },
+        {
+          "id": "q4",
+          "stage": "Calculation Check",
+          "archetype": "Decimal Ordering",
+          "chapterIdx": 3,
+          "cueSec": 73,
+          "cueLabel": "Ordering Decimals",
+          "question": "A runner records four sprint times: 12.3 s, 12.09 s, 12.25 s, and 12.1 s. Which time is the fastest (smallest)?",
+          "options": [
+            "12.3 s",
+            "12.09 s",
+            "12.1 s"
+          ],
+          "correct": 1,
+          "why": "Pad to two decimal places: 12.30, 12.09, 12.25, 12.10. Comparing hundredths shows 12.09 s is the smallest."
+        },
+        {
+          "id": "q5",
+          "stage": "Real-World Check",
+          "archetype": "Temperature Difference",
+          "chapterIdx": 5,
+          "cueSec": 153,
+          "cueLabel": "Number Line Comparison",
+          "question": "At midnight the temperature is −5 °C. By midday it rises to 4 °C. How many degrees warmer did it get?",
+          "options": [
+            "9 °C",
+            "1 °C",
+            "−1 °C"
+          ],
+          "correct": 0,
+          "why": "From −5 °C up to 0 °C is 5 °C, and from 0 °C up to 4 °C is another 4 °C. That is 5 + 4 = 9 °C warmer."
         }
       ]
     },
@@ -12319,6 +13503,38 @@
           ],
           "correct": 1,
           "why": "Adding your answer (336) back to the subtracted number (164) must reconstruct the starting amount (500)."
+        },
+        {
+          "id": "q4",
+          "stage": "Worked Model",
+          "archetype": "Money Subtraction",
+          "chapterIdx": 5,
+          "cueSec": 186,
+          "cueLabel": "Model Solution: Stage 1",
+          "question": "You have a £450.00 budget and spend £186.75 on paint. How much money is left?",
+          "options": [
+            "£274.25",
+            "£264.35",
+            "£263.25"
+          ],
+          "correct": 2,
+          "why": "Subtract £186.75 from £450.00 column by column, borrowing across the zeros to get £263.25. Check: £263.25 + £186.75 = £450.00."
+        },
+        {
+          "id": "q5",
+          "stage": "Your Turn",
+          "archetype": "Total Cost Addition",
+          "chapterIdx": 7,
+          "cueSec": 263,
+          "cueLabel": "Your Turn! Practice Challenge",
+          "question": "A shopper buys items costing £24.80, £7.00, and £13.45. What is the total bill?",
+          "options": [
+            "£38.95",
+            "£45.25",
+            "£44.25"
+          ],
+          "correct": 1,
+          "why": "Line up the decimal points and write £7 as £7.00: £24.80 + £7.00 + £13.45 = £45.25."
         }
       ]
     },
@@ -12456,6 +13672,38 @@
           ],
           "correct": 0,
           "why": "A quick 1-second rounded estimate catches misplaced decimal points instantly."
+        },
+        {
+          "id": "q4",
+          "stage": "Method Check",
+          "archetype": "Grid Multiplication",
+          "chapterIdx": 2,
+          "cueSec": 44,
+          "cueLabel": "Visual Grid Method",
+          "question": "Using the grid method for 34 × 26, which four part-products do you add together?",
+          "options": [
+            "600 + 180 + 80 + 24",
+            "600 + 120 + 80 + 24",
+            "60 + 18 + 8 + 24"
+          ],
+          "correct": 0,
+          "why": "Split 34 into 30 + 4 and 26 into 20 + 6. Multiply each pair: 30 × 20 = 600, 30 × 6 = 180, 4 × 20 = 80, and 4 × 6 = 24 (total 884)."
+        },
+        {
+          "id": "q5",
+          "stage": "Your Turn",
+          "archetype": "Decimal Money Total",
+          "chapterIdx": 8,
+          "cueSec": 251,
+          "cueLabel": "Your Turn! Practice Challenge",
+          "question": "A cafe sells 1.5 kg of coffee beans at £8.40 per kg. What is the total cost?",
+          "options": [
+            "£9.90",
+            "£12.06",
+            "£12.60"
+          ],
+          "correct": 2,
+          "why": "Multiply 15 × 84 = 1,260, or find 1 × £8.40 plus half of £8.40 (£4.20) = £12.60."
         }
       ]
     },
@@ -12593,6 +13841,38 @@
           ],
           "correct": 1,
           "why": "When limited by a budget, ribbon length, or flour stock, any fractional remainder cannot form another full item — round DOWN."
+        },
+        {
+          "id": "q4",
+          "stage": "Worked Model",
+          "archetype": "Short Division",
+          "chapterIdx": 6,
+          "cueSec": 199,
+          "cueLabel": "Model Solution: Part A",
+          "question": "A warehouse packs 576 mugs equally into 8 boxes. How many mugs go into each box?",
+          "options": [
+            "68",
+            "72",
+            "76"
+          ],
+          "correct": 1,
+          "why": "Using bus-stop division: 8 goes into 57 seven times (56) with 1 carried to make 16, and 8 goes into 16 twice, giving 72 mugs."
+        },
+        {
+          "id": "q5",
+          "stage": "Your Turn",
+          "archetype": "Remainder Rounding",
+          "chapterIdx": 8,
+          "cueSec": 287,
+          "cueLabel": "Your Turn! Practice Challenge",
+          "question": "A baker makes 95 cupcakes and packs them in boxes of 6. How many boxes are needed to pack ALL 95 cupcakes?",
+          "options": [
+            "16 boxes",
+            "15 boxes",
+            "15.8 boxes"
+          ],
+          "correct": 0,
+          "why": "95 ÷ 6 = 15 with 5 cupcakes left over. Because all cupcakes must fit in boxes, you round up to 16 boxes."
         }
       ]
     },
@@ -12723,6 +14003,38 @@
           ],
           "correct": 1,
           "why": "Squaring multiplies the number by itself (5 × 5 = 25), never multiplying by 2!"
+        },
+        {
+          "id": "q4",
+          "stage": "Common Mistake",
+          "archetype": "Order of Operations",
+          "chapterIdx": 4,
+          "cueSec": 140,
+          "cueLabel": "Spot the Mistake",
+          "question": "A student works out 4 + 6 × 3 and gets 30. What is the right answer using BIDMAS?",
+          "options": [
+            "30",
+            "13",
+            "22"
+          ],
+          "correct": 2,
+          "why": "Multiply before you add: 6 × 3 = 18 first, then 4 + 18 = 22. Working left to right gives the wrong answer 30."
+        },
+        {
+          "id": "q5",
+          "stage": "Your Turn",
+          "archetype": "Brackets & Indices",
+          "chapterIdx": 7,
+          "cueSec": 251,
+          "cueLabel": "Your Turn! Practice Challenge",
+          "question": "Work out the value of 2 × (3 + 4)² − 10.",
+          "options": [
+            "186",
+            "88",
+            "78"
+          ],
+          "correct": 1,
+          "why": "Brackets first: 3 + 4 = 7. Indices next: 7² = 49. Then multiply: 2 × 49 = 98. Subtract last: 98 − 10 = 88."
         }
       ]
     },
@@ -12846,6 +14158,38 @@
           ],
           "correct": 0,
           "why": "Mentally fold from the base square: each side edge of an adjacent face must match the edge it meets, with no two faces landing on the same side."
+        },
+        {
+          "id": "q4",
+          "stage": "Method Check",
+          "archetype": "3D Nets",
+          "chapterIdx": 2,
+          "cueSec": 77,
+          "cueLabel": "Unfolding 3D Solids into 2D Nets",
+          "question": "Which 2D shapes make up the net of a closed cylinder (such as a soup tin)?",
+          "options": [
+            "2 circles and 1 rectangle",
+            "2 circles and 1 square only",
+            "3 rectangles and 2 triangles"
+          ],
+          "correct": 0,
+          "why": "The top and bottom ends of a cylinder are 2 circles, and the curved side unrolls flat into 1 rectangle."
+        },
+        {
+          "id": "q5",
+          "stage": "Your Turn",
+          "archetype": "Faces, Edges & Vertices",
+          "chapterIdx": 6,
+          "cueSec": 280,
+          "cueLabel": "Your Turn! Practice Challenge",
+          "question": "A triangular prism (like a tent shape) has 2 triangular ends and 3 rectangular sides. How many edges does it have in total?",
+          "options": [
+            "5",
+            "6",
+            "9"
+          ],
+          "correct": 2,
+          "why": "A triangular prism has 3 edges on the front triangle, 3 on the back triangle, and 3 joining them along the length: 3 + 3 + 3 = 9 edges."
         }
       ]
     },
@@ -12976,6 +14320,38 @@
           ],
           "correct": 0,
           "why": "The hypotenuse is always the longest side of a right-angled triangle; any leg longer than the hypotenuse flags an immediate add/subtract mix-up."
+        },
+        {
+          "id": "q4",
+          "stage": "Calculation Check",
+          "archetype": "Pythagoras Shorter Side",
+          "chapterIdx": 4,
+          "cueSec": 192,
+          "cueLabel": "Pythagoras: Shorter Side",
+          "question": "A 5 m ladder leans against a wall with its base 3 m from the wall. How high up the wall does it reach?",
+          "options": [
+            "5.8 m",
+            "4 m",
+            "16 m"
+          ],
+          "correct": 1,
+          "why": "The ladder (5 m) is the longest side. Subtract: 5² − 3² = 25 − 9 = 16, then take the square root: √16 = 4 m."
+        },
+        {
+          "id": "q5",
+          "stage": "Your Turn",
+          "archetype": "Parallel Line Angles",
+          "chapterIdx": 7,
+          "cueSec": 321,
+          "cueLabel": "Your Turn! Practice Challenge",
+          "question": "Two parallel rails are crossed by a straight brace. One acute angle is 65°. What is the obtuse angle beside it on the straight line?",
+          "options": [
+            "115°",
+            "25°",
+            "295°"
+          ],
+          "correct": 0,
+          "why": "Angles on a straight line add up to 180°, so 180° − 65° = 115°."
         }
       ]
     },
@@ -13113,6 +14489,38 @@
           ],
           "correct": 0,
           "why": "Never mix cm and m inside an area multiplication; match both dimensions to the same unit first."
+        },
+        {
+          "id": "q4",
+          "stage": "Method Check",
+          "archetype": "Trapezium Area",
+          "chapterIdx": 3,
+          "cueSec": 94,
+          "cueLabel": "Area of a Trapezium",
+          "question": "A garden bed is a trapezium with parallel sides of 4 m and 6 m, and a vertical height of 3 m. What is its area?",
+          "options": [
+            "30 m²",
+            "13 m²",
+            "15 m²"
+          ],
+          "correct": 2,
+          "why": "Add the parallel sides (4 + 6 = 10), divide by 2 (5), then multiply by the height (5 × 3 = 15 m²)."
+        },
+        {
+          "id": "q5",
+          "stage": "Worked Model",
+          "archetype": "Area & Costing",
+          "chapterIdx": 7,
+          "cueSec": 206,
+          "cueLabel": "Model Solution: Costing",
+          "question": "An L-shaped patio splits into two rectangles of 4 m × 3 m and 5 m × 2 m. Tiles cost £20 per m². What is the total tile cost?",
+          "options": [
+            "£240",
+            "£440",
+            "£400"
+          ],
+          "correct": 1,
+          "why": "Total area = (4 × 3) + (5 × 2) = 12 + 10 = 22 m². Multiply by £20 per m² to get £440."
         }
       ]
     },
@@ -13243,6 +14651,38 @@
           ],
           "correct": 0,
           "why": "Average (mean/median) measures typical size; Range measures spread/consistency — a SMALLER range means MORE consistent."
+        },
+        {
+          "id": "q4",
+          "stage": "Method Check",
+          "archetype": "Even List Median",
+          "chapterIdx": 3,
+          "cueSec": 95,
+          "cueLabel": "Median (Odd vs Even)",
+          "question": "Find the median of these six test scores: 12, 15, 18, 22, 25, 30.",
+          "options": [
+            "20",
+            "18",
+            "22"
+          ],
+          "correct": 0,
+          "why": "The numbers are already in order and there are two middle numbers (18 and 22). Add them and divide by 2: (18 + 22) ÷ 2 = 20."
+        },
+        {
+          "id": "q5",
+          "stage": "Your Turn",
+          "archetype": "Mean Calculation",
+          "chapterIdx": 7,
+          "cueSec": 253,
+          "cueLabel": "Your Turn! Practice Challenge",
+          "question": "Five daily shop sales are £120, £150, £110, £180, and £140. What is the mean daily sale?",
+          "options": [
+            "£70",
+            "£700",
+            "£140"
+          ],
+          "correct": 2,
+          "why": "Add all 5 amounts (£120 + £150 + £110 + £180 + £140 = £700), then divide by 5 days to get £140."
         }
       ]
     },
@@ -13380,6 +14820,38 @@
           ],
           "correct": 0,
           "why": "Angles show shares of each chart's total; 25% of 200 (50 people) beats 50% of 60 (30 people)!"
+        },
+        {
+          "id": "q4",
+          "stage": "Calculation Check",
+          "archetype": "Pie Chart Proportions",
+          "chapterIdx": 4,
+          "cueSec": 132,
+          "cueLabel": "Reading Proportions from Pie Charts",
+          "question": "A pie chart shows the favourite drinks of 120 students. The Tea sector measures 90°. How many students chose Tea?",
+          "options": [
+            "90 students",
+            "30 students",
+            "40 students"
+          ],
+          "correct": 1,
+          "why": "A full circle is 360°, so 90° is one quarter (90 ÷ 360 = 1/4). One quarter of 120 students is 30."
+        },
+        {
+          "id": "q5",
+          "stage": "Method Check",
+          "archetype": "Dual Bar Chart Keys",
+          "chapterIdx": 2,
+          "cueSec": 45,
+          "cueLabel": "Dual Bar Charts & Keys",
+          "question": "On a dual bar chart comparing 2025 (blue) and 2026 (orange) sales, what tells the reader which bar belongs to which year?",
+          "options": [
+            "A clear key matching each bar colour or pattern to its year",
+            "Making the 2026 bars twice as wide as the 2025 bars",
+            "Leaving the vertical axis unlabelled"
+          ],
+          "correct": 0,
+          "why": "A dual bar chart needs a clear key so anyone reading the chart can tell the two sets of bars apart straight away."
         }
       ]
     },
@@ -13503,6 +14975,38 @@
           ],
           "correct": 0,
           "why": "Opposite directions differ by 180° (half a turn): add 180° if the bearing is under 180°, or subtract 180° if it is 180° or more."
+        },
+        {
+          "id": "q4",
+          "stage": "Method Check",
+          "archetype": "Compass Bearing",
+          "chapterIdx": 3,
+          "cueSec": 120,
+          "cueLabel": "Clockwise Angle Check",
+          "question": "A hiker walks due West from camp. What is their three-figure compass bearing?",
+          "options": [
+            "090°",
+            "180°",
+            "270°"
+          ],
+          "correct": 2,
+          "why": "Measuring clockwise from North (000°): East is 090°, South is 180°, and West is 270°."
+        },
+        {
+          "id": "q5",
+          "stage": "Your Turn",
+          "archetype": "Back Bearing Calculation",
+          "chapterIdx": 6,
+          "cueSec": 230,
+          "cueLabel": "Your Turn! Practice Challenge",
+          "question": "The bearing from Port A to Lighthouse B is 215°. What is the back bearing from Lighthouse B to Port A?",
+          "options": [
+            "395°",
+            "035°",
+            "145°"
+          ],
+          "correct": 1,
+          "why": "Because 215° is 180° or more, subtract 180°: 215° − 180° = 35°, written with three digits as 035°."
         }
       ]
     },
@@ -13626,6 +15130,38 @@
           ],
           "correct": 0,
           "why": "Top/first number = horizontal (right/left); bottom/second number = vertical (up/down). Check the same matching corner before and after!"
+        },
+        {
+          "id": "q4",
+          "stage": "Method Check",
+          "archetype": "Translation Coordinates",
+          "chapterIdx": 3,
+          "cueSec": 99,
+          "cueLabel": "Reflections & Translations",
+          "question": "A point at (2, 5) is moved 4 units left and 3 units down. What are its new coordinates?",
+          "options": [
+            "(−2, 2)",
+            "(6, 8)",
+            "(−1, 1)"
+          ],
+          "correct": 0,
+          "why": "Moving 4 left subtracts 4 from x (2 − 4 = −2). Moving 3 down subtracts 3 from y (5 − 3 = 2), giving (−2, 2)."
+        },
+        {
+          "id": "q5",
+          "stage": "Your Turn",
+          "archetype": "Missing Rectangle Corner",
+          "chapterIdx": 6,
+          "cueSec": 205,
+          "cueLabel": "Your Turn! Practice Challenge",
+          "question": "Three corners of a rectangle are at (1, 2), (5, 2), and (5, 6). What are the coordinates of the fourth corner?",
+          "options": [
+            "(6, 1)",
+            "(2, 5)",
+            "(1, 6)"
+          ],
+          "correct": 2,
+          "why": "The missing corner lines up vertically with x = 1 and horizontally with y = 6, so it sits at (1, 6)."
         }
       ]
     },
@@ -13749,6 +15285,38 @@
           ],
           "correct": 0,
           "why": "UK currency (£) and Euros (€) always take 2 decimal places — £214.3 means £214.30 (30 pence), never 3 pence!"
+        },
+        {
+          "id": "q4",
+          "stage": "Worked Model",
+          "archetype": "Converting to Pounds",
+          "chapterIdx": 5,
+          "cueSec": 175,
+          "cueLabel": "Step-by-Step Model Solution",
+          "question": "The exchange rate is £1 = $1.25 (US Dollars). A hotel room costs $200. How much is that in pounds (£)?",
+          "options": [
+            "£250.00",
+            "£160.00",
+            "£175.00"
+          ],
+          "correct": 1,
+          "why": "To convert back from dollars to pounds, divide by the exchange rate: $200 ÷ 1.25 = £160.00."
+        },
+        {
+          "id": "q5",
+          "stage": "Your Turn",
+          "archetype": "Comparing Currency Prices",
+          "chapterIdx": 6,
+          "cueSec": 227,
+          "cueLabel": "Your Turn! Practice Challenge",
+          "question": "A watch costs £85 in the UK or €108 online. With £1 = €1.20, which price is cheaper and by how much in pounds?",
+          "options": [
+            "UK is cheaper by £5",
+            "Online (€108) is cheaper by £5",
+            "Both cost the exact same"
+          ],
+          "correct": 0,
+          "why": "Convert €108 into pounds: 108 ÷ 1.20 = £90. Comparing £85 with £90 shows the UK price is £5 cheaper."
         }
       ]
     },
@@ -13900,6 +15468,38 @@
           ],
           "correct": 1,
           "why": "How many 0.5 halves fit inside 18? 36 halves! Dividing by decimals below 1 produces a larger answer."
+        },
+        {
+          "id": "q4",
+          "stage": "Calculation Check",
+          "archetype": "Decimal Subtraction",
+          "chapterIdx": 3,
+          "cueSec": 85,
+          "cueLabel": "Subtracting Decimals",
+          "question": "A plank is 2.4 m long. You saw off a piece 0.65 m long. How much plank is left?",
+          "options": [
+            "1.85 m",
+            "2.25 m",
+            "1.75 m"
+          ],
+          "correct": 2,
+          "why": "Write 2.4 as 2.40 so both numbers have two decimal places, then subtract: 2.40 − 0.65 = 1.75 m."
+        },
+        {
+          "id": "q5",
+          "stage": "Method Check",
+          "archetype": "Decimal Point Placement",
+          "chapterIdx": 4,
+          "cueSec": 113,
+          "cueLabel": "Decimal Multiplication",
+          "question": "You know that 24 × 15 = 360. Without a calculator, what is 2.4 × 0.15?",
+          "options": [
+            "3.6",
+            "0.36",
+            "0.036"
+          ],
+          "correct": 1,
+          "why": "2.4 has 1 decimal place and 0.15 has 2 decimal places (3 total). Put 3 decimal places back into 360 to get 0.360, which is 0.36."
         }
       ]
     },
@@ -14023,6 +15623,38 @@
           ],
           "correct": 1,
           "why": "Decision marks require BOTH a clear Yes/No verdict AND the explicit numerical comparison with units."
+        },
+        {
+          "id": "q4",
+          "stage": "Worked Model",
+          "archetype": "Density Calculation",
+          "chapterIdx": 5,
+          "cueSec": 237,
+          "cueLabel": "Step-by-Step Model Solution",
+          "question": "A metal block has a mass of 360 g and a volume of 40 cm³. What is its density?",
+          "options": [
+            "9 g/cm³",
+            "14,400 g/cm³",
+            "0.11 g/cm³"
+          ],
+          "correct": 0,
+          "why": "Density = Mass ÷ Volume = 360 g ÷ 40 cm³ = 9 g/cm³."
+        },
+        {
+          "id": "q5",
+          "stage": "Your Turn",
+          "archetype": "Volume From Mass & Density",
+          "chapterIdx": 6,
+          "cueSec": 292,
+          "cueLabel": "Your Turn! Practice Challenge",
+          "question": "Olive oil has a density of 0.9 g/cm³. What volume is taken up by 450 g of olive oil?",
+          "options": [
+            "405 cm³",
+            "50 cm³",
+            "500 cm³"
+          ],
+          "correct": 2,
+          "why": "Volume = Mass ÷ Density = 450 ÷ 0.9 = 500 cm³. Check: 0.9 × 500 = 450 g."
         }
       ]
     },
@@ -14146,6 +15778,38 @@
           ],
           "correct": 1,
           "why": "To convert decimal → %, multiply by 100 (0.04 × 100 = 4%, whereas 0.40 = 40%)."
+        },
+        {
+          "id": "q4",
+          "stage": "Worked Model",
+          "archetype": "Decimal to Fraction",
+          "chapterIdx": 5,
+          "cueSec": 198,
+          "cueLabel": "Step-by-Step Model Solution",
+          "question": "Write the decimal 0.35 as a fraction in its simplest form.",
+          "options": [
+            "3/5",
+            "7/20",
+            "35/10"
+          ],
+          "correct": 1,
+          "why": "0.35 means 35 out of 100 (35/100). Divide top and bottom by 5 to simplify to 7/20."
+        },
+        {
+          "id": "q5",
+          "stage": "Your Turn",
+          "archetype": "Ordering FDP",
+          "chapterIdx": 6,
+          "cueSec": 272,
+          "cueLabel": "Your Turn! Practice Challenge",
+          "question": "In a sale, Shop A offers 1/4 off, Shop B offers 20% off, and Shop C offers 0.3 off. Which shop gives the BIGGEST discount?",
+          "options": [
+            "Shop C (0.3 = 30%)",
+            "Shop A (1/4 = 25%)",
+            "Shop B (20%)"
+          ],
+          "correct": 0,
+          "why": "Change all three into percentages: 1/4 = 25%, 20% = 20%, and 0.3 = 30%. So 0.3 (30%) is the biggest discount."
         }
       ]
     },
@@ -14269,6 +15933,38 @@
           ],
           "correct": 0,
           "why": "Undo the last operation first: subtract 20 (160), then divide by 40 to isolate m = 4 kg."
+        },
+        {
+          "id": "q4",
+          "stage": "Worked Model",
+          "archetype": "Word Formula Substitution",
+          "chapterIdx": 5,
+          "cueSec": 214,
+          "cueLabel": "Step-by-Step Model Solution",
+          "question": "A plumber charges £35 call-out plus £40 per hour: Cost = 35 + 40h. What is the bill for a 3-hour job?",
+          "options": [
+            "£225",
+            "£115",
+            "£155"
+          ],
+          "correct": 2,
+          "why": "Multiply first: 40 × 3 = 120, then add the £35 call-out fee: 35 + 120 = £155."
+        },
+        {
+          "id": "q5",
+          "stage": "Your Turn",
+          "archetype": "Bracketed Formula",
+          "chapterIdx": 6,
+          "cueSec": 275,
+          "cueLabel": "Your Turn! Practice Challenge",
+          "question": "The formula for taxi fare in pence is F = 150(m + 2), where m is miles. What is F when m = 4?",
+          "options": [
+            "602",
+            "900",
+            "600"
+          ],
+          "correct": 1,
+          "why": "Work inside the brackets first: 4 + 2 = 6. Then multiply by 150: 150 × 6 = 900 (or £9.00)."
         }
       ]
     },
@@ -14392,6 +16088,38 @@
           ],
           "correct": 0,
           "why": "Always check whether both top and bottom still share a factor (like 2, 3, 5, or 6) when simplest form is requested."
+        },
+        {
+          "id": "q4",
+          "stage": "Method Check",
+          "archetype": "Simplifying Fractions",
+          "chapterIdx": 1,
+          "cueSec": 20,
+          "cueLabel": "Equivalent & Simplifying",
+          "question": "In a team of 24 staff, 18 walk to work. What fraction of the staff walk to work, in its simplest form?",
+          "options": [
+            "3/4",
+            "6/8",
+            "9/12"
+          ],
+          "correct": 0,
+          "why": "Start with 18/24 and divide both top and bottom by 6 (the biggest common factor) to get 3/4."
+        },
+        {
+          "id": "q5",
+          "stage": "Your Turn",
+          "archetype": "Subtracting Fractions",
+          "chapterIdx": 6,
+          "cueSec": 210,
+          "cueLabel": "Your Turn! Practice Challenge",
+          "question": "A recipe uses 5/6 of a bag of flour. You have 1/2 a bag left in the cupboard. How much MORE flour do you need?",
+          "options": [
+            "4/4",
+            "2/3",
+            "1/3"
+          ],
+          "correct": 2,
+          "why": "Change 1/2 into 3/6 so the bottom numbers match, then subtract: 5/6 − 3/6 = 2/6, which simplifies to 1/3."
         }
       ]
     },
@@ -14529,6 +16257,38 @@
           ],
           "correct": 0,
           "why": "The whole original amount must always be larger than the partial fraction, and taking 3/5 of it returns you straight to £150."
+        },
+        {
+          "id": "q4",
+          "stage": "Worked Model",
+          "archetype": "Remaining Fraction",
+          "chapterIdx": 6,
+          "cueSec": 158,
+          "cueLabel": "Model Solution: Stage 1",
+          "question": "A hall holds 320 people. If 5/8 of the seats are booked, how many seats are still FREE?",
+          "options": [
+            "200 seats",
+            "120 seats",
+            "40 seats"
+          ],
+          "correct": 1,
+          "why": "If 5/8 are booked, 3/8 are free. Divide by the bottom (320 ÷ 8 = 40) and multiply by 3 (40 × 3 = 120 seats)."
+        },
+        {
+          "id": "q5",
+          "stage": "Your Turn",
+          "archetype": "Reverse Fraction",
+          "chapterIdx": 8,
+          "cueSec": 231,
+          "cueLabel": "Your Turn! Practice Challenge",
+          "question": "After spending 1/4 of her savings, Maya has £180 left. How much money did she have to start with?",
+          "options": [
+            "£240",
+            "£225",
+            "£720"
+          ],
+          "correct": 0,
+          "why": "Spending 1/4 leaves 3/4 = £180. Divide by 3 to find 1/4 (£60), then multiply by 4 to find the full original amount (£240)."
         }
       ]
     },
@@ -14666,6 +16426,38 @@
           ],
           "correct": 0,
           "why": "Cross-checking both row sums and column sums against the bottom-right Grand Total catches every slip automatically."
+        },
+        {
+          "id": "q4",
+          "stage": "Method Check",
+          "archetype": "Grouped Table Midpoint",
+          "chapterIdx": 4,
+          "cueSec": 138,
+          "cueLabel": "Estimating Mean from Grouped Table",
+          "question": "In a grouped table showing delivery times of '10 to 20 minutes' (frequency 6), what midpoint value do you multiply by 6?",
+          "options": [
+            "10",
+            "20",
+            "15"
+          ],
+          "correct": 2,
+          "why": "For an estimated mean from a grouped table, use the midpoint halfway between 10 and 20, which is 15."
+        },
+        {
+          "id": "q5",
+          "stage": "Your Turn",
+          "archetype": "Two-Way Table Missing Cell",
+          "chapterIdx": 8,
+          "cueSec": 309,
+          "cueLabel": "Your Turn! Practice Challenge",
+          "question": "Out of 80 gym members, 45 are adults and the rest are juniors. 30 adults swim and 20 juniors swim. How many juniors do NOT swim?",
+          "options": [
+            "25",
+            "15",
+            "35"
+          ],
+          "correct": 1,
+          "why": "First find total juniors: 80 − 45 = 35. Subtract the 20 juniors who swim: 35 − 20 = 15 juniors do not swim."
         }
       ]
     },
@@ -14789,6 +16581,38 @@
           ],
           "correct": 1,
           "why": "0.6 equals 60%; single-digit percentages always need a placeholder zero after the point (6% = 0.06)."
+        },
+        {
+          "id": "q4",
+          "stage": "Worked Model",
+          "archetype": "Percentage Discount",
+          "chapterIdx": 5,
+          "cueSec": 175,
+          "cueLabel": "Step-by-Step Model Solution",
+          "question": "A coat priced at £80 is reduced by 15% in a sale. What is the new sale price?",
+          "options": [
+            "£68",
+            "£12",
+            "£65"
+          ],
+          "correct": 0,
+          "why": "Find 15%: 10% is £8 and 5% is £4, so the discount is £12. Subtract £12 from £80 to get £68."
+        },
+        {
+          "id": "q5",
+          "stage": "Your Turn",
+          "archetype": "Percentage Comparison",
+          "chapterIdx": 6,
+          "cueSec": 228,
+          "cueLabel": "Your Turn! Practice Challenge",
+          "question": "In a survey of 200 shoppers, 46 said they shop online weekly. What percentage is 46 out of 200?",
+          "options": [
+            "46%",
+            "11.5%",
+            "23%"
+          ],
+          "correct": 2,
+          "why": "Divide 46 by 200 (= 0.23) and multiply by 100, or halve both numbers to make 23 out of 100 = 23%."
         }
       ]
     },
@@ -14912,6 +16736,38 @@
           ],
           "correct": 0,
           "why": "Always divide the change by the ORIGINAL starting value — dividing by the new figure is the #1 percentage-change trap."
+        },
+        {
+          "id": "q4",
+          "stage": "Calculation Check",
+          "archetype": "Percentage Change",
+          "chapterIdx": 2,
+          "cueSec": 68,
+          "cueLabel": "Percentage Increase/Decrease",
+          "question": "A train ticket goes up from £40 to £46. What is the percentage increase?",
+          "options": [
+            "6%",
+            "15%",
+            "13%"
+          ],
+          "correct": 1,
+          "why": "The rise is £46 − £40 = £6. Divide the change by the original price and multiply by 100: (6 ÷ 40) × 100 = 15%."
+        },
+        {
+          "id": "q5",
+          "stage": "Your Turn",
+          "archetype": "Reverse Percentage",
+          "chapterIdx": 6,
+          "cueSec": 240,
+          "cueLabel": "Your Turn! Practice Challenge",
+          "question": "A laptop costs £440 AFTER a 20% discount. What was the original price before the discount?",
+          "options": [
+            "£550",
+            "£528",
+            "£352"
+          ],
+          "correct": 0,
+          "why": "After 20% off, £440 is 80% (0.80) of the original price. Divide by 0.80: 440 ÷ 0.80 = £550."
         }
       ]
     },
@@ -15042,6 +16898,38 @@
           ],
           "correct": 1,
           "why": "Even a decimal like .08 or .27 means you need part of an extra pack/tin — always round UP for materials and coverage."
+        },
+        {
+          "id": "q4",
+          "stage": "Worked Model",
+          "archetype": "Composite Plan Area",
+          "chapterIdx": 5,
+          "cueSec": 168,
+          "cueLabel": "Model Solution: Stage 1",
+          "question": "A rectangular hall is 8 m by 5 m, with a 2 m by 1.5 m cupboard cut out of one corner. What is the remaining floor area?",
+          "options": [
+            "43 m²",
+            "26 m²",
+            "37 m²"
+          ],
+          "correct": 2,
+          "why": "Find the full rectangle area (8 × 5 = 40 m²) and subtract the cut-out cupboard (2 × 1.5 = 3 m²) to get 37 m²."
+        },
+        {
+          "id": "q5",
+          "stage": "Common Mistake",
+          "archetype": "Wastage Allowance",
+          "chapterIdx": 8,
+          "cueSec": 288,
+          "cueLabel": "Watch Out! Common Mistakes",
+          "question": "A room needs 20 m² of laminate flooring, plus 10% extra for cutting waste. How many m² of flooring must you allow for?",
+          "options": [
+            "30 m²",
+            "22 m²",
+            "18 m²"
+          ],
+          "correct": 1,
+          "why": "10% of 20 m² is 2 m². Add the extra 2 m² for offcuts: 20 + 2 = 22 m²."
         }
       ]
     },
@@ -15165,6 +17053,38 @@
           ],
           "correct": 0,
           "why": "Watch out for doors, gates, or walls already bordering a side — subtract gaps you are NOT fencing or skirting."
+        },
+        {
+          "id": "q4",
+          "stage": "Calculation Check",
+          "archetype": "Circle Circumference",
+          "chapterIdx": 2,
+          "cueSec": 69,
+          "cueLabel": "Circles: Circumference & Area",
+          "question": "A circular pond has a radius of 3 m (so its diameter is 6 m). Using π = 3.14, what is the distance around the outside?",
+          "options": [
+            "18.84 m",
+            "9.42 m",
+            "28.26 m"
+          ],
+          "correct": 0,
+          "why": "Circumference = π × diameter. Since radius is 3 m, diameter is 6 m: 3.14 × 6 = 18.84 m."
+        },
+        {
+          "id": "q5",
+          "stage": "Your Turn",
+          "archetype": "L-Shape Perimeter",
+          "chapterIdx": 6,
+          "cueSec": 237,
+          "cueLabel": "Your Turn! Practice Challenge",
+          "question": "An L-shaped garden has edges going clockwise of 9 m, 3 m, 4 m, 4 m, 5 m, and 7 m. What is its perimeter?",
+          "options": [
+            "28 m",
+            "63 m",
+            "32 m"
+          ],
+          "correct": 2,
+          "why": "Add every edge around the outside once: 9 + 3 + 4 + 4 + 5 + 7 = 32 m."
         }
       ]
     },
@@ -15295,6 +17215,38 @@
           ],
           "correct": 0,
           "why": "Without replacement leaves 9 items in the bag for the second pick — keeping /10 on the second branch is a classic Level 2 trap."
+        },
+        {
+          "id": "q4",
+          "stage": "Method Check",
+          "archetype": "OR Rule in Trees",
+          "chapterIdx": 3,
+          "cueSec": 107,
+          "cueLabel": "Add Matching Outcomes (OR)",
+          "question": "In two games, P(Win then Lose) = 0.24 and P(Lose then Win) = 0.24. What is the probability of getting EXACTLY ONE win?",
+          "options": [
+            "0.0576",
+            "0.48",
+            "0.24"
+          ],
+          "correct": 1,
+          "why": "Either Win-then-Lose OR Lose-then-Win gives one win. For OR outcomes at the ends of branches, add them together: 0.24 + 0.24 = 0.48."
+        },
+        {
+          "id": "q5",
+          "stage": "Your Turn",
+          "archetype": "Combined AND Probability",
+          "chapterIdx": 7,
+          "cueSec": 292,
+          "cueLabel": "Your Turn! Practice Challenge",
+          "question": "The probability that a bus is late on any day is 0.2. Assuming days are independent, what is the probability it is late on BOTH Monday AND Tuesday?",
+          "options": [
+            "0.04",
+            "0.4",
+            "0.22"
+          ],
+          "correct": 0,
+          "why": "Multiply along the two 'Late' branches: 0.2 × 0.2 = 0.04 (not 0.4)."
         }
       ]
     },
@@ -15439,6 +17391,38 @@
           ],
           "correct": 0,
           "why": "All outcomes total 1, so P(Not A) = 1 − P(A) = 1 − 0.18 = 0.82."
+        },
+        {
+          "id": "q4",
+          "stage": "Method",
+          "archetype": "Two-Event Grid",
+          "chapterIdx": 4,
+          "cueSec": 158,
+          "cueLabel": "Visual Grid Method",
+          "question": "You roll a fair 6-sided dice and flip a fair coin. Using a sample space grid, how many total outcomes are possible?",
+          "options": [
+            "12 outcomes (6 × 2)",
+            "8 outcomes (6 + 2)",
+            "6 outcomes"
+          ],
+          "correct": 0,
+          "why": "Multiply the 6 dice numbers by the 2 coin sides in a grid: 6 × 2 = 12 equally likely outcomes."
+        },
+        {
+          "id": "q5",
+          "stage": "Checking",
+          "archetype": "Independent Events",
+          "chapterIdx": 1,
+          "cueSec": 21,
+          "cueLabel": "Common Myth-Buster",
+          "question": "You flip a fair coin 4 times and get Heads every time. What is the probability of getting Heads on the 5th flip?",
+          "options": [
+            "Lower than 0.5 because Tails is now due",
+            "Higher than 0.5 because Heads is on a streak",
+            "Still 0.5 (or 1/2), because each coin flip is independent"
+          ],
+          "correct": 2,
+          "why": "A fair coin has no memory. Past flips do not change the next flip, so the chance stays 0.5."
         }
       ]
     },
@@ -15562,6 +17546,38 @@
           ],
           "correct": 1,
           "why": "0.2 hours is two-tenths of 60 minutes (0.2 × 60 = 12 mins), NOT 20 minutes!"
+        },
+        {
+          "id": "q4",
+          "stage": "Practice",
+          "archetype": "Unitary Direct Proportion",
+          "chapterIdx": 6,
+          "cueSec": 213,
+          "cueLabel": "Your Turn! Practice Challenge",
+          "question": "A machine packs 150 boxes in 6 minutes. At the same rate, how many boxes does it pack in 10 minutes?",
+          "options": [
+            "90 boxes",
+            "250 boxes",
+            "154 boxes"
+          ],
+          "correct": 1,
+          "why": "Find the amount for 1 minute first: 150 ÷ 6 = 25 boxes per minute. Then multiply by 10: 25 × 10 = 250 boxes."
+        },
+        {
+          "id": "q5",
+          "stage": "Worked Exam Model",
+          "archetype": "Inverse Proportion Check",
+          "chapterIdx": 5,
+          "cueSec": 157,
+          "cueLabel": "Step-by-Step Model Solution",
+          "question": "5 volunteers take 12 hours to clear a park. How long would 6 volunteers take working at the same speed?",
+          "options": [
+            "14.4 hours",
+            "13 hours",
+            "10 hours"
+          ],
+          "correct": 2,
+          "why": "More workers means less time. Total work is 5 × 12 = 60 hours, so 6 volunteers take 60 ÷ 6 = 10 hours."
         }
       ]
     },
@@ -15685,6 +17701,38 @@
           ],
           "correct": 0,
           "why": "Ratios must share identical units before simplifying (40 cm : 200 cm = 1 : 5), and final simplified ratios have no units."
+        },
+        {
+          "id": "q4",
+          "stage": "Setup",
+          "archetype": "Simplifying Ratios",
+          "chapterIdx": 1,
+          "cueSec": 19,
+          "cueLabel": "Simplifying Ratios",
+          "question": "Write the ratio 24 : 36 in its simplest whole-number form.",
+          "options": [
+            "2 : 3",
+            "4 : 6",
+            "3 : 2"
+          ],
+          "correct": 0,
+          "why": "Divide both numbers by their largest shared factor, 12: 24 ÷ 12 = 2 and 36 ÷ 12 = 3, keeping the same order 2 : 3."
+        },
+        {
+          "id": "q5",
+          "stage": "Practice",
+          "archetype": "Ratio Difference Problem",
+          "chapterIdx": 6,
+          "cueSec": 240,
+          "cueLabel": "Your Turn! Practice Challenge",
+          "question": "Sam and Jo share bonus pay in the ratio 7 : 4. Sam gets £90 more than Jo. How much is 1 part worth?",
+          "options": [
+            "£11",
+            "£30",
+            "£10"
+          ],
+          "correct": 1,
+          "why": "The £90 difference matches 7 − 4 = 3 parts. Divide £90 by 3 to find 1 part = £30."
         }
       ]
     },
@@ -15808,6 +17856,38 @@
           ],
           "correct": 0,
           "why": "Cheaper cost per unit = lower £/g; higher weight per £ = more g/£1. Always label your units so you pick the right direction!"
+        },
+        {
+          "id": "q4",
+          "stage": "Method",
+          "archetype": "Multi-Part Mixtures",
+          "chapterIdx": 3,
+          "cueSec": 121,
+          "cueLabel": "Multi-Part Mixtures",
+          "question": "Concrete is mixed in the ratio 1 : 2 : 3 (cement : sand : gravel). You need 48 kg of concrete in total. How much sand do you need?",
+          "options": [
+            "8 kg",
+            "24 kg",
+            "16 kg"
+          ],
+          "correct": 2,
+          "why": "Add the parts: 1 + 2 + 3 = 6 parts. Divide 48 kg by 6 to get 8 kg per part. Sand has 2 parts, so 2 × 8 = 16 kg."
+        },
+        {
+          "id": "q5",
+          "stage": "Practice",
+          "archetype": "Recipe Scaling",
+          "chapterIdx": 6,
+          "cueSec": 241,
+          "cueLabel": "Your Turn! Practice Challenge",
+          "question": "A soup recipe for 4 people uses 300 ml of stock. How much stock is needed for 10 people?",
+          "options": [
+            "750 ml",
+            "600 ml",
+            "1,200 ml"
+          ],
+          "correct": 0,
+          "why": "For 1 person you need 300 ÷ 4 = 75 ml. Multiply by 10 people: 75 × 10 = 750 ml."
         }
       ]
     },
@@ -15938,6 +18018,38 @@
           ],
           "correct": 1,
           "why": "3,842 is nearly four thousand — dropping placeholder zeros and writing 38 destroys its size; pad with zeros to 3,800."
+        },
+        {
+          "id": "q4",
+          "stage": "Rule",
+          "archetype": "Significant Figures",
+          "chapterIdx": 3,
+          "cueSec": 94,
+          "cueLabel": "Significant Figures",
+          "question": "What is 47.62 rounded to 1 significant figure (1 s.f.)?",
+          "options": [
+            "48",
+            "50",
+            "47.6"
+          ],
+          "correct": 1,
+          "why": "The first non-zero digit is 4 (in the tens column). The next digit is 7 (5 or more), so it rounds up to 50."
+        },
+        {
+          "id": "q5",
+          "stage": "Practice",
+          "archetype": "Estimation Check",
+          "chapterIdx": 7,
+          "cueSec": 261,
+          "cueLabel": "Your Turn! Practice Challenge",
+          "question": "A builder estimates the cost of 19 tiles at £4.85 each by rounding each number to 1 significant figure. What estimate does the builder get?",
+          "options": [
+            "£80",
+            "£95",
+            "£100"
+          ],
+          "correct": 2,
+          "why": "Round 19 to 20 and £4.85 to £5. Then multiply: 20 × £5 = £100."
         }
       ]
     },
@@ -16061,6 +18173,38 @@
           ],
           "correct": 0,
           "why": "Always check what 1 grid square equals (1 cm or 0.5 cm!) and verify doors, walkways, or boundary clearance rules in the prompt."
+        },
+        {
+          "id": "q4",
+          "stage": "Worked Exam Model",
+          "archetype": "Scale Map Distance",
+          "chapterIdx": 5,
+          "cueSec": 210,
+          "cueLabel": "Step-by-Step Model Solution",
+          "question": "On a map with scale 1 : 50,000, two towns are 6 cm apart. What is the real distance in kilometres?",
+          "options": [
+            "3 km",
+            "30 km",
+            "0.3 km"
+          ],
+          "correct": 0,
+          "why": "Multiply by the scale: 6 × 50,000 = 300,000 cm. Divide by 100 to get 3,000 m, then divide by 1,000 to get 3 km."
+        },
+        {
+          "id": "q5",
+          "stage": "Practice",
+          "archetype": "Scale Plan Reverse",
+          "chapterIdx": 6,
+          "cueSec": 279,
+          "cueLabel": "Your Turn! Practice Challenge",
+          "question": "A room is 4.5 m wide. On a floor plan with scale 1 cm = 0.5 m, how many centimetres wide should you draw the room?",
+          "options": [
+            "2.25 cm",
+            "9 cm",
+            "4.5 cm"
+          ],
+          "correct": 1,
+          "why": "Every 0.5 m in real life needs 1 cm on the drawing. Divide 4.5 by 0.5: 4.5 ÷ 0.5 = 9 cm."
         }
       ]
     },
@@ -16184,6 +18328,38 @@
           ],
           "correct": 0,
           "why": "Upward slope = positive correlation; downward slope = negative correlation; random cloud = no correlation."
+        },
+        {
+          "id": "q4",
+          "stage": "Rule",
+          "archetype": "Correlation Type",
+          "chapterIdx": 2,
+          "cueSec": 57,
+          "cueLabel": "Positive, Negative & No Correlation",
+          "question": "On a scatter graph, as outdoor temperature goes up, hot soup sales go down. What type of correlation does this show?",
+          "options": [
+            "Positive correlation",
+            "No correlation",
+            "Negative correlation"
+          ],
+          "correct": 2,
+          "why": "When one value goes up while the other goes down, the points slope downwards from left to right — that is negative correlation."
+        },
+        {
+          "id": "q5",
+          "stage": "Practice",
+          "archetype": "Predicting Safely",
+          "chapterIdx": 6,
+          "cueSec": 257,
+          "cueLabel": "Your Turn! Practice Challenge",
+          "question": "Why should you avoid using your line of best fit to predict far outside the plotted data range?",
+          "options": [
+            "The trend may not carry on at the same rate outside the measured values",
+            "Because lines of best fit must always start at (0, 0)",
+            "Because scatter graphs only work for whole numbers"
+          ],
+          "correct": 0,
+          "why": "Predicting inside the data range is reliable, but outside the data range the real pattern may bend or stop."
         }
       ]
     },
@@ -16307,6 +18483,38 @@
           ],
           "correct": 0,
           "why": "Balance × multiplierⁿ gives the FINAL TOTAL BALANCE; subtract the original principal if the prompt asks only for the interest earned!"
+        },
+        {
+          "id": "q4",
+          "stage": "Worked Exam Model",
+          "archetype": "Simple Interest Calculation",
+          "chapterIdx": 5,
+          "cueSec": 196,
+          "cueLabel": "Step-by-Step Model Solution",
+          "question": "£800 is put into a savings account earning 3% SIMPLE interest per year. How much interest is earned in 4 years?",
+          "options": [
+            "£24",
+            "£96",
+            "£100.41"
+          ],
+          "correct": 1,
+          "why": "Find 1 year of simple interest first: £800 × 0.03 = £24. Simple interest stays the same each year, so 4 × £24 = £96."
+        },
+        {
+          "id": "q5",
+          "stage": "Practice",
+          "archetype": "Compound Interest Value",
+          "chapterIdx": 6,
+          "cueSec": 269,
+          "cueLabel": "Your Turn! Practice Challenge",
+          "question": "£1,000 is invested for 2 years at 5% COMPOUND interest per year. What is the total balance after 2 years?",
+          "options": [
+            "£1,100.00",
+            "£1,050.00",
+            "£1,102.50"
+          ],
+          "correct": 2,
+          "why": "Year 1: £1,000 × 1.05 = £1,050. Year 2: £1,050 × 1.05 = £1,102.50 (you earn 5% on the Year 1 interest too)."
         }
       ]
     },
@@ -16430,6 +18638,38 @@
           ],
           "correct": 1,
           "why": "Multiply the decimal fraction of an hour by 60 (0.75 × 60 = 45 minutes) when converting back to hours and minutes."
+        },
+        {
+          "id": "q4",
+          "stage": "Worked Exam Model",
+          "archetype": "Average Speed",
+          "chapterIdx": 5,
+          "cueSec": 172,
+          "cueLabel": "Step-by-Step Model Solution",
+          "question": "A delivery van travels 135 miles in 3 hours. What is its average speed?",
+          "options": [
+            "45 mph",
+            "405 mph",
+            "42 mph"
+          ],
+          "correct": 0,
+          "why": "Speed = Distance ÷ Time, so 135 ÷ 3 = 45 mph."
+        },
+        {
+          "id": "q5",
+          "stage": "Practice",
+          "archetype": "Time From Speed & Distance",
+          "chapterIdx": 6,
+          "cueSec": 222,
+          "cueLabel": "Your Turn! Practice Challenge",
+          "question": "A cyclist rides 36 km at an average speed of 16 km/h. How long does the journey take?",
+          "options": [
+            "2 hours 25 minutes",
+            "2 hours 15 minutes",
+            "2 hours 40 minutes"
+          ],
+          "correct": 1,
+          "why": "Time = 36 ÷ 16 = 2.25 hours. Remember 0.25 of an hour is 0.25 × 60 = 15 minutes, so 2 hours 15 minutes."
         }
       ]
     },
@@ -16560,6 +18800,38 @@
           ],
           "correct": 0,
           "why": "Every shape lands back on itself once in a full 360° turn (Order 1); order 2+ means it matches multiple times before 360°."
+        },
+        {
+          "id": "q4",
+          "stage": "Rule",
+          "archetype": "Rotational Symmetry",
+          "chapterIdx": 3,
+          "cueSec": 84,
+          "cueLabel": "Rot Sym",
+          "question": "What is the order of rotational symmetry of a square?",
+          "options": [
+            "Order 2",
+            "Order 8",
+            "Order 4"
+          ],
+          "correct": 2,
+          "why": "As you turn a square through one full 360° turn, it looks identical 4 times (every 90°), so its order is 4."
+        },
+        {
+          "id": "q5",
+          "stage": "Practice",
+          "archetype": "Tessellation Angles",
+          "chapterIdx": 7,
+          "cueSec": 244,
+          "cueLabel": "Your Turn! Student Practice Task",
+          "question": "A regular hexagon has interior angles of 120°. Can regular hexagons tessellate (tile flat with no gaps)?",
+          "options": [
+            "Yes, because 360 ÷ 120 = 3 (three hexagons meet cleanly around a point)",
+            "No, because 6-sided shapes always leave triangular gaps",
+            "Yes, because 120 × 2 = 240°"
+          ],
+          "correct": 0,
+          "why": "Angles meeting at a point must add up to 360°. Since 3 × 120° = 360°, three regular hexagons fit together with no gaps."
         }
       ]
     },
@@ -16683,6 +18955,38 @@
           ],
           "correct": 1,
           "why": "Square units scale in BOTH length and width (100 × 100 = 10,000 cm²), and cubic volume scales three times (1,000,000 cm³)."
+        },
+        {
+          "id": "q4",
+          "stage": "Rule",
+          "archetype": "Mass & Capacity",
+          "chapterIdx": 2,
+          "cueSec": 70,
+          "cueLabel": "Mass & Capacity Units",
+          "question": "A baker needs 2.4 kg of flour and already has a 650 g bag. How many more grams of flour does the baker need?",
+          "options": [
+            "1,350 g",
+            "1,750 g",
+            "647.6 g"
+          ],
+          "correct": 1,
+          "why": "Convert 2.4 kg to grams first: 2.4 × 1,000 = 2,400 g. Then subtract: 2,400 − 650 = 1,750 g."
+        },
+        {
+          "id": "q5",
+          "stage": "Practice",
+          "archetype": "Metric-Imperial Conversion",
+          "chapterIdx": 6,
+          "cueSec": 232,
+          "cueLabel": "Your Turn! Practice Challenge",
+          "question": "Use 5 miles ≈ 8 km. A cycle route is 40 km long. Roughly how many miles is that?",
+          "options": [
+            "64 miles",
+            "32 miles",
+            "25 miles"
+          ],
+          "correct": 2,
+          "why": "Divide 40 km by 8 to find how many 8-km groups there are (5), then multiply by 5 miles: 5 × 5 = 25 miles."
         }
       ]
     },
@@ -16806,6 +19110,38 @@
           ],
           "correct": 0,
           "why": "Always check for air-gap/fill-line instructions AND convert cm gaps into metres before subtracting."
+        },
+        {
+          "id": "q4",
+          "stage": "Method",
+          "archetype": "Cylinder Volume",
+          "chapterIdx": 2,
+          "cueSec": 67,
+          "cueLabel": "Volume & Cylinders",
+          "question": "A cylindrical tin has radius 5 cm and height 10 cm. Using π ≈ 3.14, what is its volume?",
+          "options": [
+            "785 cm³",
+            "157 cm³",
+            "314 cm³"
+          ],
+          "correct": 0,
+          "why": "Use Volume = π × r² × h: 3.14 × 5 × 5 × 10 = 3.14 × 250 = 785 cm³."
+        },
+        {
+          "id": "q5",
+          "stage": "Practice",
+          "archetype": "Cuboid Volume",
+          "chapterIdx": 6,
+          "cueSec": 246,
+          "cueLabel": "Your Turn! Practice Challenge",
+          "question": "A storage box is 50 cm long, 30 cm wide, and 20 cm high. What is its volume in cm³?",
+          "options": [
+            "100 cm³",
+            "30,000 cm³",
+            "3,000 cm³"
+          ],
+          "correct": 1,
+          "why": "Multiply length × width × height: 50 × 30 × 20 = 30,000 cm³."
         }
       ]
     },
@@ -16929,6 +19265,38 @@
           ],
           "correct": 0,
           "why": "Always read whether a box, pool, or tin is open-top (5 faces) or closed (6 faces) before summing areas."
+        },
+        {
+          "id": "q4",
+          "stage": "Worked Exam Model",
+          "archetype": "Cuboid Surface Area",
+          "chapterIdx": 5,
+          "cueSec": 203,
+          "cueLabel": "Step-by-Step Model Solution",
+          "question": "A closed wooden crate measures 4 m long, 3 m wide, and 2 m high. What is its total surface area?",
+          "options": [
+            "24 m²",
+            "26 m²",
+            "52 m²"
+          ],
+          "correct": 2,
+          "why": "Add the 3 pairs of opposite faces: 2 × (4×3) + 2 × (4×2) + 2 × (3×2) = 24 + 16 + 12 = 52 m²."
+        },
+        {
+          "id": "q5",
+          "stage": "Practice",
+          "archetype": "Cube Surface Area",
+          "chapterIdx": 6,
+          "cueSec": 269,
+          "cueLabel": "Your Turn! Practice Challenge",
+          "question": "A cube has edges of 5 cm. What is the total surface area of all 6 square faces?",
+          "options": [
+            "150 cm²",
+            "125 cm²",
+            "30 cm²"
+          ],
+          "correct": 0,
+          "why": "Each square face has area 5 × 5 = 25 cm². A cube has 6 faces, so 6 × 25 = 150 cm²."
         }
       ]
     },
@@ -17066,6 +19434,38 @@
           ],
           "correct": 0,
           "why": "Inviting contributions and wrapping up clearly earns top Speaking & Listening interaction marks."
+        },
+        {
+          "id": "q4",
+          "stage": "Handling Q&A",
+          "archetype": "De-escalation & Policy",
+          "chapterIdx": 7,
+          "cueSec": 135,
+          "cueLabel": "De-escalation &amp; Policy [L2.3]",
+          "question": "In the Q&A model, Thomas asks what staff should do when a customer shouts abuse. How does the presenter handle his question well?",
+          "options": [
+            "She agrees staff should shout back louder so the customer stops",
+            "She tells Thomas that shouting customers are not part of her talk and moves on",
+            "She calmly acknowledges the safety worry, explains the de-escalation steps and clear boundary in policy, and checks Thomas is happy"
+          ],
+          "correct": 2,
+          "why": "Staying calm, backing the reply with clear workplace policy steps, and checking back with the questioner shows strong Level 2 Q&A control."
+        },
+        {
+          "id": "q5",
+          "stage": "Active Listening",
+          "archetype": "Peer Questions in Q&A",
+          "chapterIdx": 8,
+          "cueSec": 157,
+          "cueLabel": "No-Receipt Return [L2.4 Amara]",
+          "question": "When Amara asks about handling a no-receipt return, why are peer questions like hers and Thomas's so important in SLC Task 1?",
+          "options": [
+            "They allow the audience to interrupt the presenter mid-sentence during the talk",
+            "They let listeners show active listening while giving the presenter a chance to apply policy to real cases",
+            "They are optional filler and carry no assessment value for anyone in the room"
+          ],
+          "correct": 1,
+          "why": "Asking relevant follow-up questions shows active listening for peers, and answering with balanced solutions shows real understanding from the presenter."
         }
       ]
     },
@@ -17196,6 +19596,38 @@
           ],
           "correct": 0,
           "why": "Synthesising a clear consensus or agreed compromise proves collaborative problem-solving across the group."
+        },
+        {
+          "id": "q4",
+          "stage": "Sharing Viewpoints",
+          "archetype": "Raising Practical Concerns",
+          "chapterIdx": 4,
+          "cueSec": 99,
+          "cueLabel": "Warehouse Fatigue [L2.8 Constantin]",
+          "question": "In the discussion model, Constantin raises warehouse fatigue as a real problem with longer shifts. Why is raising a counter-point valuable in Task 2?",
+          "options": [
+            "It shows the group is weighing real drawbacks instead of giving empty 'I agree' replies",
+            "It stops the discussion early so nobody has to suggest a solution",
+            "It proves only one person's workplace matters in the team"
+          ],
+          "correct": 0,
+          "why": "Bringing up practical drawbacks backed by workplace reality helps the group test ideas properly and reach a stronger solution together."
+        },
+        {
+          "id": "q5",
+          "stage": "Problem Solving",
+          "archetype": "Proposing Solutions",
+          "chapterIdx": 5,
+          "cueSec": 115,
+          "cueLabel": "100:80:100 Solution [L2.10 Thomas]",
+          "question": "Thomas suggests the 100:80:100 trial after hearing about parent pickups and warehouse fatigue. Why does that move the group forward?",
+          "options": [
+            "It changes the topic away from working hours completely",
+            "It forces everyone to accept a pay cut without discussion",
+            "It responds directly to earlier points from Amara and Constantin so the team can shape a shared plan"
+          ],
+          "correct": 2,
+          "why": "Linking your suggestion directly to concerns raised by other speakers turns separate viewpoints into a realistic group action plan."
         }
       ]
     },
@@ -17305,6 +19737,38 @@
           ],
           "correct": 0,
           "why": "Subtracting 3 moves further left below zero: −4 − 3 = −7."
+        },
+        {
+          "id": "q4",
+          "stage": "Worked Exam Model",
+          "archetype": "Descending Sequence",
+          "chapterIdx": 3,
+          "cueSec": 68,
+          "cueLabel": "Exam",
+          "question": "A gym loyalty scheme deducts the same number of points each week: 84, 76, 68, [ ? ], 52. What is the missing number?",
+          "options": [
+            "62",
+            "60",
+            "58"
+          ],
+          "correct": 1,
+          "why": "Each step goes down by 8 (84 − 76 = 8). So 68 − 8 = 60, and 60 − 8 = 52 confirms it."
+        },
+        {
+          "id": "q5",
+          "stage": "Practice",
+          "archetype": "Decimal Sequence",
+          "chapterIdx": 4,
+          "cueSec": 101,
+          "cueLabel": "Your Turn! Practice Challenge",
+          "question": "Continue the pattern: 1.5, 2.25, 3.0, 3.75, [ ? ].",
+          "options": [
+            "4.25",
+            "4.0",
+            "4.5"
+          ],
+          "correct": 2,
+          "why": "Each number increases by 0.75. Adding 0.75 to 3.75 gives 4.5 (or 4.50)."
         }
       ]
     },
@@ -17414,6 +19878,38 @@
           ],
           "correct": 0,
           "why": "Moving from −18 up to −4 is an increase of +14 °C (towards 0), not subtracting past zero."
+        },
+        {
+          "id": "q4",
+          "stage": "Practice",
+          "archetype": "Scale Reading",
+          "chapterIdx": 4,
+          "cueSec": 117,
+          "cueLabel": "Your Turn! Practice Challenge",
+          "question": "A kitchen scale has major marks at 200 g and 300 g with 4 equal gaps between them. What weight does the arrow show at 1 tick past 200 g?",
+          "options": [
+            "225 g",
+            "210 g",
+            "220 g"
+          ],
+          "correct": 0,
+          "why": "The gap from 200 g to 300 g is 100 g split into 4 equal spaces, so each tick is 100 ÷ 4 = 25 g. One tick past 200 g is 225 g."
+        },
+        {
+          "id": "q5",
+          "stage": "Checking",
+          "archetype": "Timetable Duration",
+          "chapterIdx": 5,
+          "cueSec": 152,
+          "cueLabel": "Watch Out! Common Mistakes",
+          "question": "A train leaves at 14:35 and arrives at 16:10. How long is the journey?",
+          "options": [
+            "1 hour 75 minutes",
+            "1 hour 35 minutes",
+            "2 hours 25 minutes"
+          ],
+          "correct": 1,
+          "why": "Count up to the next hour: 14:35 to 15:00 is 25 minutes. From 15:00 to 16:10 is 1 hour 10 minutes. Total: 1 hour 35 minutes."
         }
       ]
     },
@@ -17516,6 +20012,38 @@
           ],
           "correct": 0,
           "why": "Summing your Frequency column and checking it equals the total survey count catches skipped or double-counted items immediately."
+        },
+        {
+          "id": "q4",
+          "stage": "Practice",
+          "archetype": "Line Graph Reading",
+          "chapterIdx": 3,
+          "cueSec": 71,
+          "cueLabel": "Your Turn! Practice Challenge",
+          "question": "On a line graph showing patient waiting times, 12 pm is 20 minutes and 2 pm is 32 minutes. Between 12 pm and 2 pm, how much did the waiting time increase?",
+          "options": [
+            "26 minutes",
+            "52 minutes",
+            "12 minutes"
+          ],
+          "correct": 2,
+          "why": "Subtract the earlier value from the later value: 32 − 20 = 12 minutes."
+        },
+        {
+          "id": "q5",
+          "stage": "Rule",
+          "archetype": "Sorted Lists & Checking",
+          "chapterIdx": 5,
+          "cueSec": 131,
+          "cueLabel": "Key Rules Checklist",
+          "question": "A shop records daily cake sales: 12, 18, 15, 21, 14. Before putting numbers in order, why is crossing off each number as you copy it useful?",
+          "options": [
+            "It stops you missing a number or counting the same item twice",
+            "It automatically calculates the total for you",
+            "It turns a tally chart into a line graph"
+          ],
+          "correct": 0,
+          "why": "Crossing off each value as you sort or tally ensures every single item is counted once and nothing is left out."
         }
       ]
     },
@@ -17625,6 +20153,38 @@
           ],
           "correct": 0,
           "why": "Subtracting 100 changes ONLY the hundreds digit (7 → 6), keeping 50 unchanged to give 650."
+        },
+        {
+          "id": "q4",
+          "stage": "Practice",
+          "archetype": "Ordering Numbers",
+          "chapterIdx": 4,
+          "cueSec": 121,
+          "cueLabel": "Your Turn",
+          "question": "Which list puts these house numbers in order from SMALLEST to LARGEST: 529, 295, 592?",
+          "options": [
+            "529, 592, 295",
+            "295, 529, 592",
+            "295, 592, 529"
+          ],
+          "correct": 1,
+          "why": "Compare the Hundreds first: 295 is smallest (2 hundreds). Between 529 and 592, 2 tens is smaller than 9 tens, so 295, 529, 592."
+        },
+        {
+          "id": "q5",
+          "stage": "Checking",
+          "archetype": "Writing Numbers in Figures",
+          "chapterIdx": 5,
+          "cueSec": 153,
+          "cueLabel": "Watch Out!",
+          "question": "How do you write 'seven hundred and nine' in figures?",
+          "options": [
+            "79",
+            "790",
+            "709"
+          ],
+          "correct": 2,
+          "why": "Seven hundreds is 7, zero tens needs a 0 placeholder in the middle, and nine units is 9: 709."
         }
       ]
     },
@@ -17734,6 +20294,38 @@
           ],
           "correct": 0,
           "why": "Adding your answer back to what you subtracted returns the exact starting amount (215 + 127 = 342)."
+        },
+        {
+          "id": "q4",
+          "stage": "Worked Exam Model",
+          "archetype": "3-Digit Subtraction",
+          "chapterIdx": 3,
+          "cueSec": 92,
+          "cueLabel": "Everyday Stock Problem",
+          "question": "A warehouse has 580 boxes of tea. 235 boxes are delivered to shops. How many boxes are left?",
+          "options": [
+            "345 boxes",
+            "355 boxes",
+            "815 boxes"
+          ],
+          "correct": 0,
+          "why": "Subtract 235 from 580: 580 − 235 = 345. Check by adding back: 345 + 235 = 580."
+        },
+        {
+          "id": "q5",
+          "stage": "Practice",
+          "archetype": "3-Digit Addition",
+          "chapterIdx": 4,
+          "cueSec": 125,
+          "cueLabel": "Your Turn",
+          "question": "Work out 276 + 148.",
+          "options": [
+            "314",
+            "424",
+            "414"
+          ],
+          "correct": 1,
+          "why": "Units: 6 + 8 = 14 (write 4, carry 1 ten). Tens: 7 + 4 + 1 = 12 (write 2, carry 1 hundred). Hundreds: 2 + 1 + 1 = 4. Total: 424."
         }
       ]
     },
@@ -17843,6 +20435,38 @@
           ],
           "correct": 1,
           "why": "Always check the real-life situation: 6 taxis only seat 24, so you round UP to 7 taxis for everyone."
+        },
+        {
+          "id": "q4",
+          "stage": "Practice",
+          "archetype": "2-Digit Multiplication",
+          "chapterIdx": 4,
+          "cueSec": 108,
+          "cueLabel": "Your Turn",
+          "question": "A shop sells packs of 6 water bottles. A cafe buys 24 packs. How many bottles is that altogether?",
+          "options": [
+            "30 bottles",
+            "124 bottles",
+            "144 bottles"
+          ],
+          "correct": 2,
+          "why": "Split 24 into 20 and 4. Tens: 20 × 6 = 120. Units: 4 × 6 = 24. Add them: 120 + 24 = 144 bottles."
+        },
+        {
+          "id": "q5",
+          "stage": "Checking",
+          "archetype": "Checking Remainders",
+          "chapterIdx": 5,
+          "cueSec": 139,
+          "cueLabel": "Watch Out!",
+          "question": "Sam writes 31 ÷ 5 = 5 remainder 6. How can you spot straight away that this answer is wrong?",
+          "options": [
+            "The remainder (6) is bigger than the number you divided by (5), so another 5 fits in",
+            "You can never have a remainder when dividing by 5",
+            "Because 31 is an odd number"
+          ],
+          "correct": 0,
+          "why": "A remainder must always be smaller than the number you divide by. Since 5 fits into 31 six times (6 × 5 = 30), the right answer is 6 remainder 1."
         }
       ]
     },
@@ -17952,6 +20576,38 @@
           ],
           "correct": 0,
           "why": "297 lies between 290 and 300 — because the units digit is 7 (5 or more), it rounds up to 300."
+        },
+        {
+          "id": "q4",
+          "stage": "Rule",
+          "archetype": "Rounding to Nearest 100",
+          "chapterIdx": 2,
+          "cueSec": 52,
+          "cueLabel": "Rounding to the Nearest 100",
+          "question": "What is 648 rounded to the nearest 100?",
+          "options": [
+            "650",
+            "600",
+            "700"
+          ],
+          "correct": 1,
+          "why": "Look next door at the Tens digit (4). Since 4 is under 5, round down to 600."
+        },
+        {
+          "id": "q5",
+          "stage": "Practice",
+          "archetype": "Rounding to Nearest 10",
+          "chapterIdx": 4,
+          "cueSec": 117,
+          "cueLabel": "Your Turn",
+          "question": "A parcel weighs 85 g. What is 85 g rounded to the nearest 10 g?",
+          "options": [
+            "80 g",
+            "100 g",
+            "90 g"
+          ],
+          "correct": 2,
+          "why": "Look at the Units digit (5). Halfway numbers ending in 5 always round up, so 85 g rounds up to 90 g."
         }
       ]
     },
@@ -18061,6 +20717,38 @@
           ],
           "correct": 0,
           "why": "For unit fractions (top = 1), a BIGGER bottom number means MORE shares and therefore a SMALLER slice!"
+        },
+        {
+          "id": "q4",
+          "stage": "Method",
+          "archetype": "Unit Fraction of Amount",
+          "chapterIdx": 2,
+          "cueSec": 52,
+          "cueLabel": "Unit Fraction of an Amount",
+          "question": "There are 40 leaflets in a box. You hand out 1/10 of them. How many leaflets did you hand out?",
+          "options": [
+            "4 leaflets",
+            "10 leaflets",
+            "30 leaflets"
+          ],
+          "correct": 0,
+          "why": "To find 1/10 of an amount, divide by the bottom number (10): 40 ÷ 10 = 4 leaflets."
+        },
+        {
+          "id": "q5",
+          "stage": "Practice",
+          "archetype": "Three-Quarters of Amount",
+          "chapterIdx": 4,
+          "cueSec": 101,
+          "cueLabel": "Your Turn",
+          "question": "A coach trip costs £32, and you pay 3/4 of the cost as a deposit. How much is the deposit?",
+          "options": [
+            "£8",
+            "£24",
+            "£16"
+          ],
+          "correct": 1,
+          "why": "First find 1/4 by dividing by 4: £32 ÷ 4 = £8. Then multiply by 3 for 3/4: £8 × 3 = £24."
         }
       ]
     },
@@ -18170,6 +20858,38 @@
           ],
           "correct": 0,
           "why": "Never mix £ and p on the same number (like £3.40p), and always write 2 decimal places when using £."
+        },
+        {
+          "id": "q4",
+          "stage": "Method",
+          "archetype": "Adding Money",
+          "chapterIdx": 2,
+          "cueSec": 50,
+          "cueLabel": "Adding Money Vertically",
+          "question": "You buy a coffee for £3 and a muffin for £1.85. When lining them up to add, how should you write £3?",
+          "options": [
+            "Write 3 under the 85p",
+            "Write £3.0",
+            "Write £3.00 so the decimal points and pence line up cleanly"
+          ],
+          "correct": 2,
+          "why": "Adding .00 to whole pounds (£3.00) keeps the pounds and pence in matching columns so £3.00 + £1.85 = £4.85."
+        },
+        {
+          "id": "q5",
+          "stage": "Practice",
+          "archetype": "Shopping Total & Change",
+          "chapterIdx": 4,
+          "cueSec": 110,
+          "cueLabel": "Your Turn",
+          "question": "You buy a notebook for £3.25 and pens for £2.00, and pay with a £10 note. How much change should you get?",
+          "options": [
+            "£4.75",
+            "£5.25",
+            "£5.75"
+          ],
+          "correct": 0,
+          "why": "Total cost is £3.25 + £2.00 = £5.25. Subtract from £10.00: £10.00 − £5.25 = £4.75."
         }
       ]
     },
@@ -18279,6 +20999,38 @@
           ],
           "correct": 0,
           "why": "Counting weeks across month boundaries relies on knowing which months have 30 days vs 31 days (and 28/29 in February)."
+        },
+        {
+          "id": "q4",
+          "stage": "Method",
+          "archetype": "Calendar Weeks",
+          "chapterIdx": 3,
+          "cueSec": 86,
+          "cueLabel": "Reading Calendars & Weeks",
+          "question": "Today is Tuesday 6 June. Your next appointment is in 3 weeks. What date is your next appointment?",
+          "options": [
+            "Tuesday 20 June",
+            "Tuesday 27 June",
+            "Tuesday 21 June"
+          ],
+          "correct": 1,
+          "why": "3 weeks is 3 × 7 = 21 days. Add 21 to 6: 6 + 21 = 27, so it is Tuesday 27 June."
+        },
+        {
+          "id": "q5",
+          "stage": "Practice",
+          "archetype": "Clock Quarter To",
+          "chapterIdx": 4,
+          "cueSec": 114,
+          "cueLabel": "Your Turn",
+          "question": "A clock shows 'quarter to 7' in the evening. How is this written in digital 12-hour time?",
+          "options": [
+            "7:15 pm",
+            "7:45 pm",
+            "6:45 pm"
+          ],
+          "correct": 2,
+          "why": "Quarter to 7 means 15 minutes before 7 o'clock, which is 6:45 pm."
         }
       ]
     },
@@ -18388,6 +21140,38 @@
           ],
           "correct": 0,
           "why": "Checking both the gap size and writing the right unit secures full measurement marks."
+        },
+        {
+          "id": "q4",
+          "stage": "Method",
+          "archetype": "Temperature Difference",
+          "chapterIdx": 2,
+          "cueSec": 52,
+          "cueLabel": "Temperature in °C",
+          "question": "At 7 am the temperature is 8 °C. By 2 pm it rises to 21 °C. How many degrees warmer did it get?",
+          "options": [
+            "13 °C",
+            "29 °C",
+            "12 °C"
+          ],
+          "correct": 0,
+          "why": "Subtract the lower temperature from the higher one: 21 − 8 = 13 °C warmer."
+        },
+        {
+          "id": "q5",
+          "stage": "Practice",
+          "archetype": "Scale Step Reading",
+          "chapterIdx": 4,
+          "cueSec": 118,
+          "cueLabel": "Your Turn",
+          "question": "A kitchen scale has 5 equal spaces between 0 g and 500 g. What weight does 3 lines past 0 g show?",
+          "options": [
+            "150 g",
+            "300 g",
+            "350 g"
+          ],
+          "correct": 1,
+          "why": "Divide 500 g by 5 spaces to get 100 g per line. Three lines past 0 g is 3 × 100 = 300 g."
         }
       ]
     },
@@ -18497,6 +21281,38 @@
           ],
           "correct": 0,
           "why": "2D shapes are flat (circle, triangle, rectangle, hexagon); 3D solids have depth (cube, cuboid, cylinder, sphere, pyramid)."
+        },
+        {
+          "id": "q4",
+          "stage": "Rule",
+          "archetype": "3D Shape Faces",
+          "chapterIdx": 2,
+          "cueSec": 40,
+          "cueLabel": "Symmetry & 3D Shapes",
+          "question": "How many flat square faces does a cube have?",
+          "options": [
+            "4 faces",
+            "8 faces",
+            "6 faces"
+          ],
+          "correct": 2,
+          "why": "A cube has 6 flat square faces (top, bottom, front, back, left, and right) — just like a standard dice."
+        },
+        {
+          "id": "q5",
+          "stage": "Practice",
+          "archetype": "Compass Turns",
+          "chapterIdx": 4,
+          "cueSec": 103,
+          "cueLabel": "Your Turn",
+          "question": "You are facing EAST and make a HALF turn (two quarter turns). Which compass direction are you facing now?",
+          "options": [
+            "West",
+            "North",
+            "South"
+          ],
+          "correct": 0,
+          "why": "A half turn points you in the exact opposite direction. Opposite East on the compass is West."
         }
       ]
     },
@@ -18606,6 +21422,38 @@
           ],
           "correct": 0,
           "why": "Reading the axis step size first and ensuring uniform numbered scales when drawing bars avoids the #1 E3 chart slip."
+        },
+        {
+          "id": "q4",
+          "stage": "Method",
+          "archetype": "Bar Chart Scale",
+          "chapterIdx": 3,
+          "cueSec": 72,
+          "cueLabel": "Bar Charts & Line Graphs",
+          "question": "On a bar chart, the vertical scale goes up in 10s (0, 10, 20, 30, 40). A bar stops halfway between 20 and 30. What number does it show?",
+          "options": [
+            "21",
+            "25",
+            "35"
+          ],
+          "correct": 1,
+          "why": "Halfway between 20 and 30 is 25 (since half of a 10-step is 5)."
+        },
+        {
+          "id": "q5",
+          "stage": "Practice",
+          "archetype": "Tally Count",
+          "chapterIdx": 4,
+          "cueSec": 98,
+          "cueLabel": "Your Turn",
+          "question": "A tally chart shows 3 crossed 5-gates and 4 single lines for bus passengers. How many passengers is that?",
+          "options": [
+            "7 passengers",
+            "18 passengers",
+            "19 passengers"
+          ],
+          "correct": 2,
+          "why": "Count the three 5-gates in 5s: 5, 10, 15. Then add the 4 single lines: 15 + 4 = 19 passengers."
         }
       ]
     },
@@ -18715,6 +21563,38 @@
           ],
           "correct": 0,
           "why": "Always check the exact count asked for ('give TWO') and lift the facts strictly from the source text."
+        },
+        {
+          "id": "q4",
+          "stage": "Apply & Check",
+          "archetype": "Notice Reading",
+          "chapterIdx": 3,
+          "cueSec": 81,
+          "cueLabel": "Worked Library Notice",
+          "question": "On a notice with numbered steps ('1. Put on gloves, 2. Switch off the machine, 3. Wipe the tray'), why are the steps numbered?",
+          "options": [
+            "To make the page look like a friendly postcard",
+            "To tell you the shop's closing times",
+            "To show the exact order you must follow to stay safe"
+          ],
+          "correct": 2,
+          "why": "Numbered steps always show the exact order to do things from first to last."
+        },
+        {
+          "id": "q5",
+          "stage": "Final Check",
+          "archetype": "Text Purpose",
+          "chapterIdx": 6,
+          "cueSec": 171,
+          "cueLabel": "Summary",
+          "question": "A local poster says 'Join our Saturday Park Run — free tea for all runners!' Why was this poster written?",
+          "options": [
+            "To invite people to come along and take part in the event",
+            "To tell staff about a broken machine at work",
+            "To list safety steps for locking up the park"
+          ],
+          "correct": 0,
+          "why": "Friendly adverts and posters try to get people interested so they visit, join in, or take part."
         }
       ]
     },
@@ -18824,6 +21704,38 @@
           ],
           "correct": 1,
           "why": "Use 'was' for one person/thing (I/he/she/the hall was); use 'were' for plural groups and 'you' (we/they/you were)."
+        },
+        {
+          "id": "q4",
+          "stage": "Apply & Check",
+          "archetype": "Joining Words",
+          "chapterIdx": 2,
+          "cueSec": 58,
+          "cueLabel": "Joining Words",
+          "question": "Which joining word fits this reason best: 'We took umbrellas [ ? ] the forecast warned of rain'?",
+          "options": [
+            "but",
+            "because",
+            "or"
+          ],
+          "correct": 1,
+          "why": "Use 'because' when the second part gives the reason why something happened."
+        },
+        {
+          "id": "q5",
+          "stage": "Final Check",
+          "archetype": "Sentence Endings",
+          "chapterIdx": 5,
+          "cueSec": 153,
+          "cueLabel": "Watch Out!",
+          "question": "What is wrong with writing: 'I woke up early and I made tea and I caught the bus and I got to work on time'?",
+          "options": [
+            "The word 'I' should be written as a small letter",
+            "It should end with a question mark",
+            "It chains too many ideas with 'and' instead of using full stops"
+          ],
+          "correct": 2,
+          "why": "Join at most two ideas with 'and', then put a full stop and start a fresh sentence so your writing is easy to read."
         }
       ]
     },
@@ -18933,6 +21845,38 @@
           ],
           "correct": 0,
           "why": "Sound out tricky letters slowly when spelling ('Wed-nes-day', 'Feb-ru-ary', silent 'k' in know, silent 'w' in write)."
+        },
+        {
+          "id": "q4",
+          "stage": "Apply & Check",
+          "archetype": "Word Choice",
+          "chapterIdx": 4,
+          "cueSec": 124,
+          "cueLabel": "Your Turn",
+          "question": "Pick the right words: 'Please check [ ? ] you need to [ ? ] safety boots.'",
+          "options": [
+            "where / wear",
+            "wear / where",
+            "were / wear"
+          ],
+          "correct": 0,
+          "why": "'Where' (with 'here' inside it) asks about a place, and 'wear' is for clothes and safety boots."
+        },
+        {
+          "id": "q5",
+          "stage": "Final Check",
+          "archetype": "Plural Rule",
+          "chapterIdx": 5,
+          "cueSec": 150,
+          "cueLabel": "Watch Out!",
+          "question": "Which word keeps its 'y' and simply adds '-s' for more than one?",
+          "options": [
+            "babys",
+            "days",
+            "deliverys"
+          ],
+          "correct": 1,
+          "why": "In 'day', there is a vowel ('a') before 'y', so you just add '-s' to make 'days'. Words like 'baby' and 'delivery' change 'y' to '-ies'."
         }
       ]
     },
@@ -19042,6 +21986,38 @@
           ],
           "correct": 0,
           "why": "Forms test following exact instructions — follow BLOCK CAPITALS, tick-boxes, and UK DD/MM/YYYY date formats strictly."
+        },
+        {
+          "id": "q4",
+          "stage": "Apply & Check",
+          "archetype": "Subject Line",
+          "chapterIdx": 4,
+          "cueSec": 119,
+          "cueLabel": "Your Turn",
+          "question": "You are emailing your manager, Sam, to ask to swap your Friday shift. Which Subject line is clearest?",
+          "options": [
+            "Hi Sam",
+            "Read this please",
+            "Friday Shift Swap"
+          ],
+          "correct": 2,
+          "why": "A short, clear Subject line like 'Friday Shift Swap' tells Sam what the email is about straight away."
+        },
+        {
+          "id": "q5",
+          "stage": "Final Check",
+          "archetype": "Form & Email Check",
+          "chapterIdx": 5,
+          "cueSec": 150,
+          "cueLabel": "Watch Out!",
+          "question": "If an email task asks you to explain why you are off, offer another day, and ask for a reply, what common mistake loses marks?",
+          "options": [
+            "Forgetting to include one of the three points from the task",
+            "Writing short, clear sentences for each point",
+            "Signing off politely with 'Kind regards,' and your name"
+          ],
+          "correct": 0,
+          "why": "Even a neat email loses easy marks if you miss one of the bullet points asked for in the task."
         }
       ]
     },
@@ -19200,6 +22176,38 @@
           ],
           "correct": 0,
           "why": "Add 's to singular time nouns showing belonging ('Saturday morning's rota', 'tomorrow's notes')."
+        },
+        {
+          "id": "q4",
+          "stage": "Task 1 Content",
+          "archetype": "Advert Details",
+          "chapterIdx": 5,
+          "cueSec": 104,
+          "cueLabel": "Model: food & hours",
+          "question": "Besides special offers and tasty food descriptions, what practical facts must Task 1's restaurant advert include so readers can visit or book?",
+          "options": [
+            "The chef's home address and full CV",
+            "Street location with postcode, opening days and times, plus phone number and website",
+            "A formal 'Yours sincerely' sign-off at the bottom corner"
+          ],
+          "correct": 1,
+          "why": "An effective advert gives clear visiting details — street, postcode, opening hours, and contact info — alongside persuasive offers."
+        },
+        {
+          "id": "q5",
+          "stage": "Task 2 Content",
+          "archetype": "Workplace Email",
+          "chapterIdx": 11,
+          "cueSec": 236,
+          "cueLabel": "Model: making up time",
+          "question": "In Task 2's email to your manager Michael Western about a cancelled flight, what makes your message helpful and professional?",
+          "options": [
+            "Stating your updated return time clearly and suggesting how you will make up the missed hours",
+            "Blaming the airline staff in capital letters without saying when you will be back",
+            "Writing only two sentences so you finish well below the 150-word minimum"
+          ],
+          "correct": 0,
+          "why": "Giving your manager clear facts about your return and a practical plan to make up the time shows responsibility and fits the 150–250 word target."
         }
       ]
     },
@@ -19365,6 +22373,38 @@
           ],
           "correct": 0,
           "why": "Staying strictly within the stated 250-350 word band while matching persuasive leaflet layout protects full Level 2 compliance."
+        },
+        {
+          "id": "q4",
+          "stage": "Task 1 Content",
+          "archetype": "Complaint Opening",
+          "chapterIdx": 5,
+          "cueSec": 114,
+          "cueLabel": "Model: opening and faults",
+          "question": "Why should the opening paragraph of Task 1's complaint letter to Price Electronics state the product, order reference, and purchase date straight away?",
+          "options": [
+            "It lets you skip explaining why you are writing by post instead of email",
+            "It replaces the need for a subject line or any closing sentence",
+            "It gives the Customer Services Manager exact details to trace the order before reading the three faults"
+          ],
+          "correct": 2,
+          "why": "Starting with the product, order number, and date makes a formal complaint clear and easy to act on before listing faults and next steps."
+        },
+        {
+          "id": "q5",
+          "stage": "Task 2 Content",
+          "archetype": "Charity Leaflet Details",
+          "chapterIdx": 11,
+          "cueSec": 268,
+          "cueLabel": "Model: details & costs",
+          "question": "When writing Task 2's charity outing leaflet for workplace colleagues, which combination of details makes it clear and encouraging?",
+          "options": [
+            "A dramatic headline with no date, price, or sign-up contact details",
+            "A welcoming title and subheadings covering date, travel, costs, how to join in, and how the funds help",
+            "A formal postal letter layout addressed to 'Dear Sir or Madam'"
+          ],
+          "correct": 1,
+          "why": "Colleagues need clear practical details — date, cost, how to take part, and charity impact — laid out with clean subheadings inside 250–350 words."
         }
       ]
     },

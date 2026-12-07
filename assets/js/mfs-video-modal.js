@@ -1537,10 +1537,10 @@
       poster: 'assets/img/posters/eng-l2-p10-reading-poster.jpg'
     },
     'edexcel-english-l2-past-paper-10-writing': {
-      ytId: 'UtmbWpbKi-g',
+      ytId: 'LKgvYd8trbQ',
       title: 'English L2 Past Paper 10 • Writing Walkthrough',
       series: 'Pearson Edexcel Functional Skills English Level 2',
-      tutor: 'Tutor Subi',
+      tutor: 'Tutor Sonya',
       companionSlug: 'edexcel-english-l2-past-paper-10-reading',
       companionLabel: 'Reading Past Paper 10 (15m 58s)',
       poster: 'assets/img/posters/eng-l2-p10-writing-poster.jpg'
@@ -1551,11 +1551,11 @@
       series: 'Pearson Edexcel Functional Skills English Level 1',
       tutor: 'Tutor Sonya',
       companionSlug: 'edexcel-english-l1-past-paper-10-writing',
-      companionLabel: 'Writing Past Paper 10 (9m 02s)',
+      companionLabel: 'Writing Past Paper 10 (5m 12s)',
       poster: 'assets/img/posters/eng-l1-p10-reading-poster.jpg'
     },
     'edexcel-english-l1-past-paper-10-writing': {
-      ytId: 'lCmXSlwsCCw',
+      ytId: 'WDqJT9cLBmQ',
       title: 'English L1 Past Paper 10 • Writing Walkthrough',
       series: 'Pearson Edexcel Functional Skills English Level 1',
       tutor: 'Tutor Subi',
@@ -1571,14 +1571,14 @@
       series: 'Open Awards Functional Skills English Level 2',
       tutor: 'Tutor Emma',
       companionSlug: 'open-awards-english-l2-writing-sam',
-      companionLabel: 'Writing SAM (5m 55s)',
+      companionLabel: 'Writing SAM (6m 10s)',
       poster: 'assets/img/posters/oa-eng-l2-reading-sam-poster.jpg'
     },
     'open-awards-english-l2-writing-sam': {
-      ytId: 'MuvJu-iMpM4',
+      ytId: 'Uk4yDZ9GDNM',
       title: 'Open Awards English L2 • Writing SAM Walkthrough',
       series: 'Open Awards Functional Skills English Level 2',
-      tutor: 'Tutor Subi',
+      tutor: 'Tutor Emma',
       companionSlug: 'open-awards-english-l2-reading-sam',
       companionLabel: 'Reading SAM (11m 58s)',
       poster: 'assets/img/posters/oa-eng-l2-writing-sam-poster.jpg'
@@ -1589,14 +1589,131 @@
       series: 'Open Awards Functional Skills English Level 1',
       tutor: 'Tutor Subi',
       companionSlug: 'open-awards-english-l1-writing-sam',
-      companionLabel: 'Writing SAM (5m 10s)',
+      companionLabel: 'Writing SAM (5m 11s)',
       poster: 'assets/img/posters/oa-eng-l1-reading-sam-poster.jpg'
     },
+    'negative-numbers': {
+      ytId: '9NDmYpf0qoI',
+      title: 'Negative Numbers & Financial Balances • Masterclass Walkthrough',
+      series: 'Pearson Edexcel Functional Skills Maths Level 2',
+      tutor: 'Tutor Subi',
+      poster: 'assets/img/posters/negative-numbers-subi-poster.jpg',
+      companionSlug: 'negative-numbers',
+      companionLabel: 'Negative Numbers & Financial Balances'
+    },
+    'two-way-tables': {
+      ytId: '9d2YKeNR4wk',
+      title: 'Two-Way Tables & Conditional Totals • Masterclass Walkthrough',
+      series: 'Pearson Edexcel Functional Skills Maths Level 2',
+      tutor: 'Tutor Subi',
+      poster: 'assets/img/posters/two-way-tables-subi-poster.jpg',
+      companionSlug: 'two-way-tables',
+      companionLabel: 'Two-Way Tables & Conditional Totals'
+    },
+    'pressure': {
+      ytId: 'MionHHj8-UM',
+      title: 'Pressure, Force & Area • Masterclass Walkthrough',
+      series: 'Pearson Edexcel Functional Skills Maths Level 2',
+      tutor: 'Tutor Subi',
+      poster: 'assets/img/posters/pressure-subi-poster.jpg',
+      companionSlug: 'pressure',
+      companionLabel: 'Pressure, Force & Area'
+    },
+    'cg-english-l1-writing': {
+      ytId: 'G72vbVw1P4k',
+      title: 'C&G English L1 • Writing Walkthrough',
+      series: 'City & Guilds Functional Skills English Level 1',
+      tutor: 'Tutor Subi',
+      poster: 'assets/img/posters/cg-english-l1-writing-v6-poster.jpg',
+      companionSlug: 'cg-english-l1-sample-1-reading',
+      companionLabel: 'Reading Sample 1'
+    },
+    'cg-english-l2-writing': {
+      ytId: 'ULL2lwYn8w0',
+      title: 'C&G English L2 • Writing Walkthrough',
+      series: 'City & Guilds Functional Skills English Level 2',
+      tutor: 'Tutor Subi',
+      poster: 'assets/img/posters/cg-english-l2-writing-v6-poster.jpg',
+      companionSlug: 'cg-english-l2-practice-paper-reading',
+      companionLabel: 'Reading Practice Paper'
+    },
+    'ncfe-english-l1-writing': {
+      ytId: 'AGs96cYKHX8',
+      title: 'NCFE English L1 • Writing Walkthrough',
+      series: 'NCFE Functional Skills English Level 1',
+      tutor: 'Tutor Subi',
+      poster: 'assets/img/posters/ncfe-english-l1-writing-v6-poster.jpg',
+      companionSlug: '',
+      companionLabel: 'Reading walkthrough'
+    },
+    'ncfe-english-l2-writing': {
+      ytId: 'gIc1ohelBcs',
+      title: 'NCFE English L2 • Writing Walkthrough',
+      series: 'NCFE Functional Skills English Level 2',
+      tutor: 'Tutor Subi',
+      poster: 'assets/img/posters/ncfe-english-l2-writing-v6-poster.jpg',
+      companionSlug: '',
+      companionLabel: 'Reading walkthrough'
+    },
+    'aqa-english-l1-writing': {
+      ytId: 'i9FtdrTgiPE',
+      title: 'AQA English L1 • Writing Walkthrough',
+      series: 'AQA Functional Skills English Level 1',
+      tutor: 'Tutor Subi',
+      poster: 'assets/img/posters/aqa-english-l1-writing-v6-poster.jpg',
+      companionSlug: '',
+      companionLabel: 'Reading walkthrough'
+    },
+    'aqa-english-l2-writing': {
+      ytId: 'Fyv7XhL13tA',
+      title: 'AQA English L2 • Writing Walkthrough',
+      series: 'AQA Functional Skills English Level 2',
+      tutor: 'Tutor Emma',
+      poster: 'assets/img/posters/aqa-english-l2-writing-v6-poster.jpg',
+      companionSlug: '',
+      companionLabel: 'Reading walkthrough'
+    },
+    'nocn-english-l1-writing': {
+      ytId: 'Hg9EeWD5KMs',
+      title: 'NOCN English L1 • Writing Walkthrough',
+      series: 'NOCN Functional Skills English Level 1',
+      tutor: 'Tutor Sonya',
+      poster: 'assets/img/posters/nocn-english-l1-writing-v6-poster.jpg',
+      companionSlug: 'nocn-english-l1-reading-sample-1',
+      companionLabel: 'Reading Sample 1'
+    },
+    'nocn-english-l2-writing': {
+      ytId: 'JCZ7Hxfkces',
+      title: 'NOCN English L2 • Writing Walkthrough',
+      series: 'NOCN Functional Skills English Level 2',
+      tutor: 'Tutor Emma',
+      poster: 'assets/img/posters/nocn-english-l2-writing-v6-poster.jpg',
+      companionSlug: 'nocn-english-l2-reading-sample-1',
+      companionLabel: 'Reading Sample 1'
+    },
+    'tquk-english-l1-writing': {
+      ytId: 'itIXV0C4VpI',
+      title: 'TQUK English L1 • Writing Walkthrough',
+      series: 'TQUK Functional Skills English Level 1',
+      tutor: 'Tutor Subi',
+      poster: 'assets/img/posters/tquk-english-l1-writing-v6-poster.jpg',
+      companionSlug: 'tquk-english-l1-reading-sample-1',
+      companionLabel: 'Reading Sample 1'
+    },
+    'tquk-english-l2-writing': {
+      ytId: 'Gl_K36soMCE',
+      title: 'TQUK English L2 • Writing Walkthrough',
+      series: 'TQUK Functional Skills English Level 2',
+      tutor: 'Tutor Subi',
+      poster: 'assets/img/posters/tquk-english-l2-writing-v6-poster.jpg',
+      companionSlug: 'tquk-english-l2-reading-sample-1',
+      companionLabel: 'Reading Sample 1'
+    },
     'open-awards-english-l1-writing-sam': {
-      ytId: '0svQJ1SYj7s',
+      ytId: 'Mhqo4JbUezg',
       title: 'Open Awards English L1 • Writing SAM Walkthrough',
       series: 'Open Awards Functional Skills English Level 1',
-      tutor: 'Tutor Subi',
+      tutor: 'Tutor Sonya',
       companionSlug: 'open-awards-english-l1-reading-sam',
       companionLabel: 'Reading SAM (11m 40s)',
       poster: 'assets/img/posters/oa-eng-l1-writing-sam-poster.jpg'
@@ -2043,7 +2160,7 @@
       `;
     }
 
-    // Mount Concept Check / Examiner Trap Drawer inside modal
+    // Mount Concept Check / Common Mistake Drawer inside modal
     const modalCheckEl = document.getElementById('mfsModalConceptCheck');
     const modalCheckSlug = options.slug || normTopic;
     const tryMountModalChecks = function (attempt) {

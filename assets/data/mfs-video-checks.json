@@ -125,7 +125,7 @@
     "fobT_DEnKvI": "e3-english-sentence-basics",
     "rC3eBmHbbyc": "e3-english-everyday-spellings",
     "h60SvDd-fuA": "e3-english-writing-emails-and-forms",
-    "lCmXSlwsCCw": "edexcel-english-l1-past-paper-10-writing",
+    "WDqJT9cLBmQ": "edexcel-english-l1-past-paper-10-writing",
     "71FYfx40UFA": "nocn-maths-l1-sample-1",
     "Bj_DNDvvL1s": "nocn-maths-l2-sample-1",
     "katw4IrcmdQ": "nocn-english-l1-reading-sample-1",
@@ -154,78 +154,150 @@
     "ia_QVKvMwLY": "ncfe-maths-l2-2023-section-b",
     "KEXFCBjIiGA": "ncfe-english-l1-2023-reading",
     "wBLgYOCGYbI": "ncfe-english-l2-practice-paper-reading",
-    "iilJ_am81co": "cg-english-l1-writing",
-    "QLwUhLQ2tRI": "cg-english-l2-writing",
-    "UtmbWpbKi-g": "edexcel-english-l2-past-paper-10-writing",
-    "MuvJu-iMpM4": "open-awards-english-l2-writing-sam",
-    "0svQJ1SYj7s": "open-awards-english-l1-writing-sam",
-    "ls6w0ClItF8": "ncfe-english-l2-writing",
-    "Yk8K1UUYy_Q": "ncfe-english-l1-writing",
-    "q458X2LCN-Y": "aqa-english-l1-writing",
-    "txKpoE8_YUg": "aqa-english-l2-writing",
-    "CX1TZbQYVes": "nocn-english-l1-writing",
-    "O_ksq1IPn9A": "nocn-english-l2-writing"
+    "G72vbVw1P4k": "cg-english-l1-writing",
+    "ULL2lwYn8w0": "cg-english-l2-writing",
+    "LKgvYd8trbQ": "edexcel-english-l2-past-paper-10-writing",
+    "Uk4yDZ9GDNM": "open-awards-english-l2-writing-sam",
+    "Mhqo4JbUezg": "open-awards-english-l1-writing-sam",
+    "gIc1ohelBcs": "ncfe-english-l2-writing",
+    "AGs96cYKHX8": "ncfe-english-l1-writing",
+    "i9FtdrTgiPE": "aqa-english-l1-writing",
+    "Fyv7XhL13tA": "aqa-english-l2-writing",
+    "Hg9EeWD5KMs": "nocn-english-l1-writing",
+    "JCZ7Hxfkces": "nocn-english-l2-writing",
+    "itIXV0C4VpI": "tquk-english-l1-writing",
+    "Gl_K36soMCE": "tquk-english-l2-writing",
+    "9NDmYpf0qoI": "negative-numbers",
+    "9d2YKeNR4wk": "two-way-tables",
+    "MionHHj8-UM": "pressure"
   },
   "videos": {
     "aqa-english-l2-writing": {
       "id": "aqa-english-l2-writing",
-      "ytId": "txKpoE8_YUg",
+      "ytId": "Fyv7XhL13tA",
       "mode": "mock",
       "title": "AQA English L2 Writing (March 2023)",
-      "tutor": "Subi",
+      "tutor": "Emma",
       "subject": "english",
       "chapters": [
         {
+          "idx": 0,
           "start": 0,
-          "label": "Intro & Goals"
+          "end": 16,
+          "label": "Intro & Goals",
+          "isQuestion": false
         },
         {
+          "idx": 1,
           "start": 16,
-          "label": "Task 1 prompt"
+          "end": 25,
+          "label": "Task 1 overview",
+          "isQuestion": false
         },
         {
-          "start": 38,
-          "label": "Email plan"
+          "idx": 2,
+          "start": 25,
+          "end": 34,
+          "label": "Task 1 article",
+          "isQuestion": false
         },
         {
-          "start": 57,
-          "label": "Model: the opening"
+          "idx": 3,
+          "start": 34,
+          "end": 48,
+          "label": "Task 1 prompt",
+          "isQuestion": false
         },
         {
-          "start": 74,
-          "label": "Model: agree, then turn"
+          "idx": 4,
+          "start": 48,
+          "end": 68,
+          "label": "Email plan",
+          "isQuestion": false
         },
         {
-          "start": 92,
-          "label": "Model: the fix and close"
+          "idx": 5,
+          "start": 68,
+          "end": 84,
+          "label": "Model: the opening",
+          "isQuestion": false
         },
         {
-          "start": 110,
-          "label": "Task 2 prompt"
+          "idx": 6,
+          "start": 84,
+          "end": 103,
+          "label": "Model: agree, then turn",
+          "isQuestion": false
         },
         {
-          "start": 131,
-          "label": "Account plan"
+          "idx": 7,
+          "start": 103,
+          "end": 120,
+          "label": "Model: the fix and close",
+          "isQuestion": false
         },
         {
-          "start": 151,
-          "label": "Model: headline and hook"
+          "idx": 8,
+          "start": 120,
+          "end": 129,
+          "label": "Task 2 overview",
+          "isQuestion": false
         },
         {
-          "start": 169,
-          "label": "Model: the setting"
+          "idx": 9,
+          "start": 129,
+          "end": 138,
+          "label": "Task 2 invitation",
+          "isQuestion": false
         },
         {
-          "start": 185,
-          "label": "Model: the summit"
+          "idx": 10,
+          "start": 138,
+          "end": 152,
+          "label": "Task 2 prompt",
+          "isQuestion": false
         },
         {
-          "start": 203,
-          "label": "Model: the ending"
+          "idx": 11,
+          "start": 152,
+          "end": 172,
+          "label": "Account plan",
+          "isQuestion": false
         },
         {
-          "start": 220,
-          "label": "Summary"
+          "idx": 12,
+          "start": 172,
+          "end": 189,
+          "label": "Model: headline and hook",
+          "isQuestion": false
+        },
+        {
+          "idx": 13,
+          "start": 189,
+          "end": 205,
+          "label": "Model: the setting",
+          "isQuestion": false
+        },
+        {
+          "idx": 14,
+          "start": 205,
+          "end": 223,
+          "label": "Model: the summit",
+          "isQuestion": false
+        },
+        {
+          "idx": 15,
+          "start": 223,
+          "end": 239,
+          "label": "Model: the ending",
+          "isQuestion": false
+        },
+        {
+          "idx": 16,
+          "start": 239,
+          "end": 278,
+          "label": "Summary",
+          "isQuestion": false
         }
       ],
       "checks": [
@@ -298,63 +370,102 @@
     },
     "ncfe-english-l1-writing": {
       "id": "ncfe-english-l1-writing",
-      "ytId": "Yk8K1UUYy_Q",
+      "ytId": "AGs96cYKHX8",
       "mode": "mock",
       "title": "NCFE English L1 Writing Sample Paper",
       "tutor": "Subi",
       "subject": "english",
       "chapters": [
         {
+          "idx": 0,
           "start": 0,
-          "label": "Intro & Goals"
+          "end": 16,
+          "label": "Intro & Goals",
+          "isQuestion": false
         },
         {
+          "idx": 1,
           "start": 16,
-          "label": "Activity 1 prompt"
+          "end": 43,
+          "label": "Activity 1 prompt",
+          "isQuestion": false
         },
         {
+          "idx": 2,
           "start": 43,
-          "label": "Review plan"
+          "end": 67,
+          "label": "Review plan",
+          "isQuestion": false
         },
         {
-          "start": 66,
-          "label": "Model: headline and byline"
+          "idx": 3,
+          "start": 67,
+          "end": 83,
+          "label": "Model: headline and byline",
+          "isQuestion": false
         },
         {
+          "idx": 4,
           "start": 83,
-          "label": "Model: the opening"
+          "end": 97,
+          "label": "Model: the opening",
+          "isQuestion": false
         },
         {
-          "start": 96,
-          "label": "Model: what works and what must change"
+          "idx": 5,
+          "start": 97,
+          "end": 117,
+          "label": "Model: what works and what must change",
+          "isQuestion": false
         },
         {
-          "start": 116,
-          "label": "Model: improvements"
+          "idx": 6,
+          "start": 117,
+          "end": 139,
+          "label": "Model: improvements",
+          "isQuestion": false
         },
         {
-          "start": 138,
-          "label": "Activity 2 prompt"
+          "idx": 7,
+          "start": 139,
+          "end": 157,
+          "label": "Activity 2 prompt",
+          "isQuestion": false
         },
         {
-          "start": 156,
-          "label": "Model: address and subject"
+          "idx": 8,
+          "start": 157,
+          "end": 168,
+          "label": "Model: address and subject",
+          "isQuestion": false
         },
         {
+          "idx": 9,
           "start": 168,
-          "label": "Model: the warm opening"
+          "end": 182,
+          "label": "Model: the warm opening",
+          "isQuestion": false
         },
         {
-          "start": 181,
-          "label": "Model: map details"
+          "idx": 10,
+          "start": 182,
+          "end": 196,
+          "label": "Model: map details",
+          "isQuestion": false
         },
         {
-          "start": 195,
-          "label": "Model: details and invite"
+          "idx": 11,
+          "start": 196,
+          "end": 217,
+          "label": "Model: details and invite",
+          "isQuestion": false
         },
         {
+          "idx": 12,
           "start": 217,
-          "label": "Summary"
+          "end": 254,
+          "label": "Summary",
+          "isQuestion": false
         }
       ],
       "checks": [
@@ -427,67 +538,116 @@
     },
     "ncfe-english-l2-writing": {
       "id": "ncfe-english-l2-writing",
-      "ytId": "ls6w0ClItF8",
+      "ytId": "gIc1ohelBcs",
       "mode": "mock",
       "title": "NCFE English L2 Practice Paper \u2022 Writing",
       "tutor": "Subi",
       "subject": "english",
       "chapters": [
         {
+          "idx": 0,
           "start": 0,
-          "label": "Intro & Goals"
+          "end": 17,
+          "label": "Intro & Goals",
+          "isQuestion": false
         },
         {
-          "start": 16,
-          "label": "Activity 1 prompt"
+          "idx": 1,
+          "start": 17,
+          "end": 42,
+          "label": "Activity 1 prompt",
+          "isQuestion": false
         },
         {
+          "idx": 2,
           "start": 42,
-          "label": "Report plan"
+          "end": 76,
+          "label": "Report plan",
+          "isQuestion": false
         },
         {
-          "start": 75,
-          "label": "Model: title and opening"
+          "idx": 3,
+          "start": 76,
+          "end": 100,
+          "label": "Model: title and opening",
+          "isQuestion": false
         },
         {
+          "idx": 4,
           "start": 100,
-          "label": "Model: the three groups"
+          "end": 120,
+          "label": "Model: staff & visitors",
+          "isQuestion": false
         },
         {
-          "start": 126,
-          "label": "Model: colon and tiers"
+          "idx": 5,
+          "start": 120,
+          "end": 136,
+          "label": "Model: residents & Sec 3 intro",
+          "isQuestion": false
         },
         {
-          "start": 161,
-          "label": "Model: the close"
+          "idx": 6,
+          "start": 136,
+          "end": 171,
+          "label": "Model: colon and tiers",
+          "isQuestion": false
         },
         {
-          "start": 181,
-          "label": "Activity 2 prompt"
+          "idx": 7,
+          "start": 171,
+          "end": 190,
+          "label": "Model: the close",
+          "isQuestion": false
         },
         {
-          "start": 205,
-          "label": "Article plan"
+          "idx": 8,
+          "start": 190,
+          "end": 214,
+          "label": "Activity 2 prompt",
+          "isQuestion": false
         },
         {
-          "start": 228,
-          "label": "Model: headline and opening"
+          "idx": 9,
+          "start": 214,
+          "end": 237,
+          "label": "Article plan",
+          "isQuestion": false
         },
         {
-          "start": 247,
-          "label": "Model: benefits"
+          "idx": 10,
+          "start": 237,
+          "end": 256,
+          "label": "Model: headline and opening",
+          "isQuestion": false
         },
         {
-          "start": 262,
-          "label": "Model: drawbacks"
+          "idx": 11,
+          "start": 256,
+          "end": 272,
+          "label": "Model: benefits",
+          "isQuestion": false
         },
         {
-          "start": 283,
-          "label": "Model: view and close"
+          "idx": 12,
+          "start": 272,
+          "end": 292,
+          "label": "Model: drawbacks",
+          "isQuestion": false
         },
         {
-          "start": 303,
-          "label": "Summary"
+          "idx": 13,
+          "start": 292,
+          "end": 312,
+          "label": "Model: view and close",
+          "isQuestion": false
+        },
+        {
+          "idx": 14,
+          "start": 312,
+          "end": 345,
+          "label": "Summary",
+          "isQuestion": false
         }
       ],
       "checks": [
@@ -659,7 +819,7 @@
         {
           "id": "q3",
           "stage": "Sense-Check & Trap",
-          "archetype": "Examiner Trap",
+          "archetype": "Common Mistake",
           "chapterIdx": 4,
           "cueSec": 96,
           "cueLabel": "Chart Titles, Axes & Legends",
@@ -775,7 +935,7 @@
         {
           "id": "q3",
           "stage": "Sense-Check & Trap",
-          "archetype": "Examiner Trap",
+          "archetype": "Common Mistake",
           "chapterIdx": 4,
           "cueSec": 107,
           "cueLabel": "Cloud Sync & 3-2-1 Backups",
@@ -891,7 +1051,7 @@
         {
           "id": "q3",
           "stage": "Sense-Check & Trap",
-          "archetype": "Examiner Trap",
+          "archetype": "Common Mistake",
           "chapterIdx": 3,
           "cueSec": 91,
           "cueLabel": "Shortcuts & Accessible Docs",
@@ -1123,7 +1283,7 @@
         {
           "id": "q3",
           "stage": "Sense-Check & Trap",
-          "archetype": "Examiner Trap",
+          "archetype": "Common Mistake",
           "chapterIdx": 4,
           "cueSec": 106,
           "cueLabel": "Attachments & File Names",
@@ -1246,7 +1406,7 @@
         {
           "id": "q3",
           "stage": "Sense-Check & Trap",
-          "archetype": "Examiner Trap",
+          "archetype": "Common Mistake",
           "chapterIdx": 5,
           "cueSec": 162,
           "cueLabel": "Final 5-Minute Upload Check",
@@ -1369,7 +1529,7 @@
         {
           "id": "q3",
           "stage": "Sense-Check & Trap",
-          "archetype": "Examiner Trap",
+          "archetype": "Common Mistake",
           "chapterIdx": 4,
           "cueSec": 116,
           "cueLabel": "Passphrases & 2FA",
@@ -1492,7 +1652,7 @@
         {
           "id": "q3",
           "stage": "Sense-Check & Trap",
-          "archetype": "Examiner Trap",
+          "archetype": "Common Mistake",
           "chapterIdx": 5,
           "cueSec": 162,
           "cueLabel": "Proofreading & 1-Page PDF",
@@ -1615,7 +1775,7 @@
         {
           "id": "q3",
           "stage": "Sense-Check & Trap",
-          "archetype": "Examiner Trap",
+          "archetype": "Common Mistake",
           "chapterIdx": 5,
           "cueSec": 181,
           "cueLabel": "Creating Clear Charts",
@@ -1738,7 +1898,7 @@
         {
           "id": "q3",
           "stage": "Sense-Check & Trap",
-          "archetype": "Examiner Trap",
+          "archetype": "Common Mistake",
           "chapterIdx": 4,
           "cueSec": 146,
           "cueLabel": "Nerves & Recovery Phrases",
@@ -1861,7 +2021,7 @@
         {
           "id": "q3",
           "stage": "Sense-Check & Trap",
-          "archetype": "Examiner Trap",
+          "archetype": "Common Mistake",
           "chapterIdx": 7,
           "cueSec": 229,
           "cueLabel": "Watch Out!",
@@ -1984,7 +2144,7 @@
         {
           "id": "q3",
           "stage": "Sense-Check & Trap",
-          "archetype": "Examiner Trap",
+          "archetype": "Common Mistake",
           "chapterIdx": 7,
           "cueSec": 280,
           "cueLabel": "Watch Out!",
@@ -2107,7 +2267,7 @@
         {
           "id": "q3",
           "stage": "Sense-Check & Trap",
-          "archetype": "Examiner Trap",
+          "archetype": "Common Mistake",
           "chapterIdx": 5,
           "cueSec": 145,
           "cueLabel": "60-Second Final Check",
@@ -2230,7 +2390,7 @@
         {
           "id": "q3",
           "stage": "Sense-Check & Trap",
-          "archetype": "Examiner Trap",
+          "archetype": "Common Mistake",
           "chapterIdx": 4,
           "cueSec": 122,
           "cueLabel": "Top 6 Workplace Words",
@@ -2353,7 +2513,7 @@
         {
           "id": "q3",
           "stage": "Sense-Check & Trap",
-          "archetype": "Examiner Trap",
+          "archetype": "Common Mistake",
           "chapterIdx": 4,
           "cueSec": 141,
           "cueLabel": "Tense Surgery",
@@ -2476,7 +2636,7 @@
         {
           "id": "q3",
           "stage": "Sense-Check & Trap",
-          "archetype": "Examiner Trap",
+          "archetype": "Common Mistake",
           "chapterIdx": 2,
           "cueSec": 68,
           "cueLabel": "Fronted Clauses",
@@ -2599,7 +2759,7 @@
         {
           "id": "q3",
           "stage": "Sense-Check & Trap",
-          "archetype": "Examiner Trap",
+          "archetype": "Common Mistake",
           "chapterIdx": 7,
           "cueSec": 262,
           "cueLabel": "Watch Out!",
@@ -2722,7 +2882,7 @@
         {
           "id": "q3",
           "stage": "Sense-Check & Trap",
-          "archetype": "Examiner Trap",
+          "archetype": "Common Mistake",
           "chapterIdx": 7,
           "cueSec": 228,
           "cueLabel": "Watch Out!",
@@ -2845,7 +3005,7 @@
         {
           "id": "q3",
           "stage": "Sense-Check & Trap",
-          "archetype": "Examiner Trap",
+          "archetype": "Common Mistake",
           "chapterIdx": 7,
           "cueSec": 213,
           "cueLabel": "Watch Out!",
@@ -2968,7 +3128,7 @@
         {
           "id": "q3",
           "stage": "Sense-Check & Trap",
-          "archetype": "Examiner Trap",
+          "archetype": "Common Mistake",
           "chapterIdx": 7,
           "cueSec": 232,
           "cueLabel": "Watch Out!",
@@ -3091,7 +3251,7 @@
         {
           "id": "q3",
           "stage": "Sense-Check & Trap",
-          "archetype": "Examiner Trap",
+          "archetype": "Common Mistake",
           "chapterIdx": 7,
           "cueSec": 234,
           "cueLabel": "Watch Out!",
@@ -3214,7 +3374,7 @@
         {
           "id": "q3",
           "stage": "Sense-Check & Trap",
-          "archetype": "Examiner Trap",
+          "archetype": "Common Mistake",
           "chapterIdx": 3,
           "cueSec": 115,
           "cueLabel": "Audience & Register",
@@ -3337,7 +3497,7 @@
         {
           "id": "q3",
           "stage": "Sense-Check & Trap",
-          "archetype": "Examiner Trap",
+          "archetype": "Common Mistake",
           "chapterIdx": 7,
           "cueSec": 252,
           "cueLabel": "Watch Out!",
@@ -3460,7 +3620,7 @@
         {
           "id": "q3",
           "stage": "Sense-Check & Trap",
-          "archetype": "Examiner Trap",
+          "archetype": "Common Mistake",
           "chapterIdx": 7,
           "cueSec": 233,
           "cueLabel": "Watch Out!",
@@ -3583,7 +3743,7 @@
         {
           "id": "q3",
           "stage": "Sense-Check & Trap",
-          "archetype": "Examiner Trap",
+          "archetype": "Common Mistake",
           "chapterIdx": 7,
           "cueSec": 246,
           "cueLabel": "Watch Out!",
@@ -3706,7 +3866,7 @@
         {
           "id": "q3",
           "stage": "Sense-Check & Trap",
-          "archetype": "Examiner Trap",
+          "archetype": "Common Mistake",
           "chapterIdx": 7,
           "cueSec": 232,
           "cueLabel": "Watch Out!",
@@ -3829,7 +3989,7 @@
         {
           "id": "q3",
           "stage": "Sense-Check & Trap",
-          "archetype": "Examiner Trap",
+          "archetype": "Common Mistake",
           "chapterIdx": 7,
           "cueSec": 251,
           "cueLabel": "Watch Out!",
@@ -3952,7 +4112,7 @@
         {
           "id": "q3",
           "stage": "Sense-Check & Trap",
-          "archetype": "Examiner Trap",
+          "archetype": "Common Mistake",
           "chapterIdx": 7,
           "cueSec": 233,
           "cueLabel": "Watch Out!",
@@ -4075,7 +4235,7 @@
         {
           "id": "q3",
           "stage": "Sense-Check & Trap",
-          "archetype": "Examiner Trap",
+          "archetype": "Common Mistake",
           "chapterIdx": 7,
           "cueSec": 226,
           "cueLabel": "Watch Out!",
@@ -4198,7 +4358,7 @@
         {
           "id": "q3",
           "stage": "Sense-Check & Trap",
-          "archetype": "Examiner Trap",
+          "archetype": "Common Mistake",
           "chapterIdx": 7,
           "cueSec": 225,
           "cueLabel": "Watch Out!",
@@ -4321,7 +4481,7 @@
         {
           "id": "q3",
           "stage": "Sense-Check & Trap",
-          "archetype": "Examiner Trap",
+          "archetype": "Common Mistake",
           "chapterIdx": 7,
           "cueSec": 234,
           "cueLabel": "Watch Out!",
@@ -4444,7 +4604,7 @@
         {
           "id": "q3",
           "stage": "Sense-Check & Trap",
-          "archetype": "Examiner Trap",
+          "archetype": "Common Mistake",
           "chapterIdx": 7,
           "cueSec": 192,
           "cueLabel": "Watch Out!",
@@ -4574,7 +4734,7 @@
         {
           "id": "q3",
           "stage": "Sense-Check & Trap",
-          "archetype": "Examiner Trap",
+          "archetype": "Common Mistake",
           "chapterIdx": 8,
           "cueSec": 281,
           "cueLabel": "Watch Out!",
@@ -4697,7 +4857,7 @@
         {
           "id": "q3",
           "stage": "Sense-Check & Trap",
-          "archetype": "Examiner Trap",
+          "archetype": "Common Mistake",
           "chapterIdx": 7,
           "cueSec": 222,
           "cueLabel": "Watch Out!",
@@ -4719,11 +4879,61 @@
       "title": "Past Paper 10 \u2022 Section A (Non-Calc)",
       "tutor": "Subi",
       "subject": "maths",
-      "chapters": [],
+      "chapters": [
+        {
+          "idx": 0,
+          "start": 0,
+          "end": 24,
+          "label": "Intro",
+          "isQuestion": false
+        },
+        {
+          "idx": 1,
+          "start": 24,
+          "end": 42,
+          "label": "Exam Instructions",
+          "isQuestion": false
+        },
+        {
+          "idx": 2,
+          "start": 42,
+          "end": 231,
+          "label": "Question 1",
+          "isQuestion": true
+        },
+        {
+          "idx": 3,
+          "start": 231,
+          "end": 363,
+          "label": "Question 2",
+          "isQuestion": true
+        },
+        {
+          "idx": 4,
+          "start": 363,
+          "end": 558,
+          "label": "Question 3",
+          "isQuestion": true
+        },
+        {
+          "idx": 5,
+          "start": 558,
+          "end": 783,
+          "label": "Question 4",
+          "isQuestion": true
+        },
+        {
+          "idx": 6,
+          "start": 783,
+          "end": 808,
+          "label": "Summary",
+          "isQuestion": false
+        }
+      ],
       "checks": [
         {
           "id": "m1",
-          "stage": "Examiner Trap 1",
+          "stage": "Common Mistake 1",
           "archetype": "Unit & Capacity Trap",
           "chapterIdx": null,
           "cueSec": null,
@@ -4739,7 +4949,7 @@
         },
         {
           "id": "m2",
-          "stage": "Examiner Trap 2",
+          "stage": "Common Mistake 2",
           "archetype": "Rounding Direction Trap",
           "chapterIdx": null,
           "cueSec": null,
@@ -4755,7 +4965,7 @@
         },
         {
           "id": "m3",
-          "stage": "Examiner Trap 3",
+          "stage": "Common Mistake 3",
           "archetype": "Yes/No Verdict Trap",
           "chapterIdx": null,
           "cueSec": null,
@@ -4771,7 +4981,7 @@
         },
         {
           "id": "m4",
-          "stage": "Examiner Trap 4",
+          "stage": "Common Mistake 4",
           "archetype": "Reverse Check Trap",
           "chapterIdx": null,
           "cueSec": null,
@@ -4921,7 +5131,7 @@
         {
           "id": "c3",
           "stage": "Question 2",
-          "archetype": "Examiner Trap",
+          "archetype": "Common Mistake",
           "chapterIdx": 3,
           "cueSec": 131,
           "cueLabel": "Question 2",
@@ -4969,7 +5179,7 @@
         {
           "id": "c6",
           "stage": "Question 5",
-          "archetype": "Examiner Trap",
+          "archetype": "Common Mistake",
           "chapterIdx": 6,
           "cueSec": 397,
           "cueLabel": "Question 5",
@@ -5049,7 +5259,7 @@
         {
           "id": "c11",
           "stage": "Question 10",
-          "archetype": "Examiner Trap",
+          "archetype": "Common Mistake",
           "chapterIdx": 11,
           "cueSec": 837,
           "cueLabel": "Question 10",
@@ -5103,11 +5313,61 @@
       "title": "Past Paper 9 \u2022 Section A (Non-Calc)",
       "tutor": "Subi",
       "subject": "maths",
-      "chapters": [],
+      "chapters": [
+        {
+          "idx": 0,
+          "start": 0,
+          "end": 18,
+          "label": "Intro",
+          "isQuestion": false
+        },
+        {
+          "idx": 1,
+          "start": 18,
+          "end": 33,
+          "label": "Exam Instructions",
+          "isQuestion": false
+        },
+        {
+          "idx": 2,
+          "start": 33,
+          "end": 144,
+          "label": "Question 1",
+          "isQuestion": true
+        },
+        {
+          "idx": 3,
+          "start": 144,
+          "end": 240,
+          "label": "Question 2",
+          "isQuestion": true
+        },
+        {
+          "idx": 4,
+          "start": 240,
+          "end": 357,
+          "label": "Question 3",
+          "isQuestion": true
+        },
+        {
+          "idx": 5,
+          "start": 357,
+          "end": 531,
+          "label": "Question 4",
+          "isQuestion": true
+        },
+        {
+          "idx": 6,
+          "start": 531,
+          "end": 559,
+          "label": "Summary",
+          "isQuestion": false
+        }
+      ],
       "checks": [
         {
           "id": "m1",
-          "stage": "Examiner Trap 1",
+          "stage": "Common Mistake 1",
           "archetype": "Unit & Capacity Trap",
           "chapterIdx": null,
           "cueSec": null,
@@ -5123,7 +5383,7 @@
         },
         {
           "id": "m2",
-          "stage": "Examiner Trap 2",
+          "stage": "Common Mistake 2",
           "archetype": "Rounding Direction Trap",
           "chapterIdx": null,
           "cueSec": null,
@@ -5139,7 +5399,7 @@
         },
         {
           "id": "m3",
-          "stage": "Examiner Trap 3",
+          "stage": "Common Mistake 3",
           "archetype": "Yes/No Verdict Trap",
           "chapterIdx": null,
           "cueSec": null,
@@ -5155,7 +5415,7 @@
         },
         {
           "id": "m4",
-          "stage": "Examiner Trap 4",
+          "stage": "Common Mistake 4",
           "archetype": "Reverse Check Trap",
           "chapterIdx": null,
           "cueSec": null,
@@ -5178,11 +5438,117 @@
       "title": "Past Paper 9 \u2022 Section B (Calculator)",
       "tutor": "Subi",
       "subject": "maths",
-      "chapters": [],
+      "chapters": [
+        {
+          "idx": 0,
+          "start": 0,
+          "end": 18,
+          "label": "Intro",
+          "isQuestion": false
+        },
+        {
+          "idx": 1,
+          "start": 18,
+          "end": 33,
+          "label": "Exam Instructions",
+          "isQuestion": false
+        },
+        {
+          "idx": 2,
+          "start": 33,
+          "end": 111,
+          "label": "Question 1",
+          "isQuestion": true
+        },
+        {
+          "idx": 3,
+          "start": 111,
+          "end": 180,
+          "label": "Question 2",
+          "isQuestion": true
+        },
+        {
+          "idx": 4,
+          "start": 180,
+          "end": 285,
+          "label": "Question 3",
+          "isQuestion": true
+        },
+        {
+          "idx": 5,
+          "start": 285,
+          "end": 372,
+          "label": "Question 4",
+          "isQuestion": true
+        },
+        {
+          "idx": 6,
+          "start": 372,
+          "end": 501,
+          "label": "Question 5",
+          "isQuestion": true
+        },
+        {
+          "idx": 7,
+          "start": 501,
+          "end": 597,
+          "label": "Question 6",
+          "isQuestion": true
+        },
+        {
+          "idx": 8,
+          "start": 597,
+          "end": 669,
+          "label": "Question 7",
+          "isQuestion": true
+        },
+        {
+          "idx": 9,
+          "start": 669,
+          "end": 825,
+          "label": "Question 8",
+          "isQuestion": true
+        },
+        {
+          "idx": 10,
+          "start": 825,
+          "end": 864,
+          "label": "Question 9",
+          "isQuestion": true
+        },
+        {
+          "idx": 11,
+          "start": 864,
+          "end": 939,
+          "label": "Question 10",
+          "isQuestion": true
+        },
+        {
+          "idx": 12,
+          "start": 939,
+          "end": 1080,
+          "label": "Question 11",
+          "isQuestion": true
+        },
+        {
+          "idx": 13,
+          "start": 1080,
+          "end": 1242,
+          "label": "Question 12",
+          "isQuestion": true
+        },
+        {
+          "idx": 14,
+          "start": 1242,
+          "end": 1271,
+          "label": "Summary",
+          "isQuestion": false
+        }
+      ],
       "checks": [
         {
           "id": "m1",
-          "stage": "Examiner Trap 1",
+          "stage": "Common Mistake 1",
           "archetype": "Unit & Capacity Trap",
           "chapterIdx": null,
           "cueSec": null,
@@ -5198,7 +5564,7 @@
         },
         {
           "id": "m2",
-          "stage": "Examiner Trap 2",
+          "stage": "Common Mistake 2",
           "archetype": "Yes/No Verdict Trap",
           "chapterIdx": null,
           "cueSec": null,
@@ -5214,7 +5580,7 @@
         },
         {
           "id": "m3",
-          "stage": "Examiner Trap 3",
+          "stage": "Common Mistake 3",
           "archetype": "Rounding Direction Trap",
           "chapterIdx": null,
           "cueSec": null,
@@ -5230,7 +5596,7 @@
         },
         {
           "id": "m4",
-          "stage": "Examiner Trap 4",
+          "stage": "Common Mistake 4",
           "archetype": "Reverse Check Trap",
           "chapterIdx": null,
           "cueSec": null,
@@ -5253,11 +5619,61 @@
       "title": "Past Paper 8 \u2022 Section A (Non-Calc)",
       "tutor": "Subi",
       "subject": "maths",
-      "chapters": [],
+      "chapters": [
+        {
+          "idx": 0,
+          "start": 0,
+          "end": 3,
+          "label": "Intro",
+          "isQuestion": false
+        },
+        {
+          "idx": 1,
+          "start": 3,
+          "end": 18,
+          "label": "Exam Instructions",
+          "isQuestion": false
+        },
+        {
+          "idx": 2,
+          "start": 18,
+          "end": 144,
+          "label": "Question 1",
+          "isQuestion": true
+        },
+        {
+          "idx": 3,
+          "start": 144,
+          "end": 231,
+          "label": "Question 2",
+          "isQuestion": true
+        },
+        {
+          "idx": 4,
+          "start": 231,
+          "end": 357,
+          "label": "Question 3",
+          "isQuestion": true
+        },
+        {
+          "idx": 5,
+          "start": 357,
+          "end": 534,
+          "label": "Question 4",
+          "isQuestion": true
+        },
+        {
+          "idx": 6,
+          "start": 534,
+          "end": 564,
+          "label": "Summary",
+          "isQuestion": false
+        }
+      ],
       "checks": [
         {
           "id": "m1",
-          "stage": "Examiner Trap 1",
+          "stage": "Common Mistake 1",
           "archetype": "Unit & Capacity Trap",
           "chapterIdx": null,
           "cueSec": null,
@@ -5273,7 +5689,7 @@
         },
         {
           "id": "m2",
-          "stage": "Examiner Trap 2",
+          "stage": "Common Mistake 2",
           "archetype": "Rounding Direction Trap",
           "chapterIdx": null,
           "cueSec": null,
@@ -5289,7 +5705,7 @@
         },
         {
           "id": "m3",
-          "stage": "Examiner Trap 3",
+          "stage": "Common Mistake 3",
           "archetype": "Yes/No Verdict Trap",
           "chapterIdx": null,
           "cueSec": null,
@@ -5305,7 +5721,7 @@
         },
         {
           "id": "m4",
-          "stage": "Examiner Trap 4",
+          "stage": "Common Mistake 4",
           "archetype": "Reverse Check Trap",
           "chapterIdx": null,
           "cueSec": null,
@@ -5439,7 +5855,7 @@
         {
           "id": "c2",
           "stage": "Question 1",
-          "archetype": "Examiner Trap",
+          "archetype": "Common Mistake",
           "chapterIdx": 2,
           "cueSec": 41,
           "cueLabel": "Question 1",
@@ -5487,7 +5903,7 @@
         {
           "id": "c5",
           "stage": "Question 4",
-          "archetype": "Examiner Trap",
+          "archetype": "Common Mistake",
           "chapterIdx": 5,
           "cueSec": 248,
           "cueLabel": "Question 4",
@@ -5519,7 +5935,7 @@
         {
           "id": "c7",
           "stage": "Question 6",
-          "archetype": "Examiner Trap",
+          "archetype": "Common Mistake",
           "chapterIdx": 7,
           "cueSec": 426,
           "cueLabel": "Question 6",
@@ -5583,7 +5999,7 @@
         {
           "id": "c11",
           "stage": "Question 10",
-          "archetype": "Examiner Trap",
+          "archetype": "Common Mistake",
           "chapterIdx": 11,
           "cueSec": 741,
           "cueLabel": "Question 10",
@@ -5866,7 +6282,7 @@
         {
           "id": "c2",
           "stage": "Question 1",
-          "archetype": "Examiner Trap",
+          "archetype": "Common Mistake",
           "chapterIdx": 2,
           "cueSec": 28,
           "cueLabel": "Question 1",
@@ -5914,7 +6330,7 @@
         {
           "id": "c5",
           "stage": "Question 4",
-          "archetype": "Examiner Trap",
+          "archetype": "Common Mistake",
           "chapterIdx": 5,
           "cueSec": 223,
           "cueLabel": "Question 4",
@@ -5930,7 +6346,7 @@
         {
           "id": "c6",
           "stage": "Question 5",
-          "archetype": "Examiner Trap",
+          "archetype": "Common Mistake",
           "chapterIdx": 6,
           "cueSec": 265,
           "cueLabel": "Question 5",
@@ -6010,7 +6426,7 @@
         {
           "id": "c11",
           "stage": "Question 10",
-          "archetype": "Examiner Trap",
+          "archetype": "Common Mistake",
           "chapterIdx": 11,
           "cueSec": 499,
           "cueLabel": "Question 10",
@@ -6421,59 +6837,108 @@
     },
     "edexcel-english-l2-past-paper-10-writing": {
       "id": "edexcel-english-l2-past-paper-10-writing",
-      "ytId": "UtmbWpbKi-g",
+      "ytId": "LKgvYd8trbQ",
       "mode": "mock",
       "title": "English L2 Past Paper 10 \u2022 Writing",
-      "tutor": "Subi",
+      "tutor": "Sonya",
       "subject": "english",
       "chapters": [
         {
           "idx": 0,
           "start": 0,
-          "end": 20,
-          "label": "Intro & Writing Plan",
+          "end": 18,
+          "label": "Intro & Goals",
           "isQuestion": false
         },
         {
           "idx": 1,
-          "start": 20,
-          "end": 42,
-          "label": "Exam Strategy",
+          "start": 18,
+          "end": 43,
+          "label": "Task 1 prompt",
           "isQuestion": false
         },
         {
           "idx": 2,
-          "start": 42,
-          "end": 101,
-          "label": "Task 1: Prompt & Plan",
-          "isQuestion": true
+          "start": 43,
+          "end": 75,
+          "label": "Article plan",
+          "isQuestion": false
         },
         {
           "idx": 3,
-          "start": 101,
-          "end": 252,
-          "label": "Task 1: Article Construction",
-          "isQuestion": true
+          "start": 75,
+          "end": 94,
+          "label": "Model: article top",
+          "isQuestion": false
         },
         {
           "idx": 4,
-          "start": 252,
-          "end": 304,
-          "label": "Task 2: Prompt & Plan",
-          "isQuestion": true
+          "start": 94,
+          "end": 109,
+          "label": "Model: subheading & voting",
+          "isQuestion": false
         },
         {
           "idx": 5,
-          "start": 304,
-          "end": 426,
-          "label": "Task 2: Review Construction",
-          "isQuestion": true
+          "start": 109,
+          "end": 124,
+          "label": "Model: limits & evidence",
+          "isQuestion": false
         },
         {
           "idx": 6,
-          "start": 426,
-          "end": 450,
-          "label": "Writing Recap",
+          "start": 124,
+          "end": 151,
+          "label": "Model: reforms & close",
+          "isQuestion": false
+        },
+        {
+          "idx": 7,
+          "start": 151,
+          "end": 172,
+          "label": "Task 2 prompt",
+          "isQuestion": false
+        },
+        {
+          "idx": 8,
+          "start": 172,
+          "end": 202,
+          "label": "Review plan",
+          "isQuestion": false
+        },
+        {
+          "idx": 9,
+          "start": 202,
+          "end": 218,
+          "label": "Model: rating & context",
+          "isQuestion": false
+        },
+        {
+          "idx": 10,
+          "start": 218,
+          "end": 234,
+          "label": "Model: rides & prices",
+          "isQuestion": false
+        },
+        {
+          "idx": 11,
+          "start": 234,
+          "end": 256,
+          "label": "Model: verdict & tips",
+          "isQuestion": false
+        },
+        {
+          "idx": 12,
+          "start": 256,
+          "end": 266,
+          "label": "Model: final line",
+          "isQuestion": false
+        },
+        {
+          "idx": 13,
+          "start": 266,
+          "end": 308,
+          "label": "Summary",
           "isQuestion": false
         }
       ],
@@ -6924,7 +7389,7 @@
     },
     "edexcel-english-l1-past-paper-10-writing": {
       "id": "edexcel-english-l1-past-paper-10-writing",
-      "ytId": "lCmXSlwsCCw",
+      "ytId": "WDqJT9cLBmQ",
       "mode": "mock",
       "title": "English L1 Past Paper 10 \u2022 Writing",
       "tutor": "Subi",
@@ -6933,78 +7398,106 @@
         {
           "idx": 0,
           "start": 0,
-          "end": 23,
-          "label": "Intro & Writing Plan",
+          "end": 19,
+          "label": "Intro & Goals",
           "isQuestion": false
         },
         {
           "idx": 1,
-          "start": 23,
-          "end": 46,
-          "label": "Exam Strategy",
+          "start": 19,
+          "end": 28,
+          "label": "Task 1 full brief",
           "isQuestion": false
         },
         {
           "idx": 2,
-          "start": 46,
-          "end": 110,
-          "label": "Task 1: Prompt & Plan",
-          "isQuestion": true
+          "start": 28,
+          "end": 46,
+          "label": "Task 1: council plan",
+          "isQuestion": false
         },
         {
           "idx": 3,
-          "start": 110,
-          "end": 202,
-          "label": "Task 1: Opening & Advantages",
-          "isQuestion": true
+          "start": 46,
+          "end": 60,
+          "label": "Task 1: form task",
+          "isQuestion": false
         },
         {
           "idx": 4,
-          "start": 202,
-          "end": 285,
-          "label": "Task 1: Disadvantages & View",
-          "isQuestion": true
+          "start": 60,
+          "end": 93,
+          "label": "Online form plan",
+          "isQuestion": false
         },
         {
           "idx": 5,
-          "start": 285,
-          "end": 318,
-          "label": "Task 1: SPaG & Word Check",
+          "start": 93,
+          "end": 110,
+          "label": "Model: form top & opening",
           "isQuestion": false
         },
         {
           "idx": 6,
-          "start": 318,
-          "end": 351,
-          "label": "Task 2: Prompt & Plan",
-          "isQuestion": true
+          "start": 110,
+          "end": 127,
+          "label": "Model: advantages paragraph",
+          "isQuestion": false
         },
         {
           "idx": 7,
-          "start": 351,
-          "end": 430,
-          "label": "Task 2: Headline & Description",
-          "isQuestion": true
+          "start": 127,
+          "end": 144,
+          "label": "Model: drawbacks & stance",
+          "isQuestion": false
         },
         {
           "idx": 8,
-          "start": 430,
-          "end": 488,
-          "label": "Task 2: Reasons & Closing",
-          "isQuestion": true
+          "start": 144,
+          "end": 160,
+          "label": "Model: verdict & sign-off",
+          "isQuestion": false
         },
         {
           "idx": 9,
-          "start": 488,
-          "end": 520,
-          "label": "Task 2: SPaG & Word Check",
+          "start": 160,
+          "end": 180,
+          "label": "Task 2 prompt",
           "isQuestion": false
         },
         {
           "idx": 10,
-          "start": 520,
-          "end": 542,
-          "label": "Writing Recap",
+          "start": 180,
+          "end": 214,
+          "label": "Article plan",
+          "isQuestion": false
+        },
+        {
+          "idx": 11,
+          "start": 214,
+          "end": 236,
+          "label": "Model: headline & lead",
+          "isQuestion": false
+        },
+        {
+          "idx": 12,
+          "start": 236,
+          "end": 253,
+          "label": "Model: mentor description",
+          "isQuestion": false
+        },
+        {
+          "idx": 13,
+          "start": 253,
+          "end": 270,
+          "label": "Model: reasons & thank-you",
+          "isQuestion": false
+        },
+        {
+          "idx": 14,
+          "start": 270,
+          "end": 312,
+          "label": "Summary",
           "isQuestion": false
         }
       ],
@@ -9285,11 +9778,61 @@
       "title": "Past Paper 7 \u2022 Section A (Non-Calc)",
       "tutor": "Subi",
       "subject": "maths",
-      "chapters": [],
+      "chapters": [
+        {
+          "idx": 0,
+          "start": 0,
+          "end": 18,
+          "label": "Intro",
+          "isQuestion": false
+        },
+        {
+          "idx": 1,
+          "start": 18,
+          "end": 33,
+          "label": "Exam Instructions",
+          "isQuestion": false
+        },
+        {
+          "idx": 2,
+          "start": 33,
+          "end": 126,
+          "label": "Question 1",
+          "isQuestion": true
+        },
+        {
+          "idx": 3,
+          "start": 126,
+          "end": 258,
+          "label": "Question 2",
+          "isQuestion": true
+        },
+        {
+          "idx": 4,
+          "start": 258,
+          "end": 399,
+          "label": "Question 3",
+          "isQuestion": true
+        },
+        {
+          "idx": 5,
+          "start": 399,
+          "end": 591,
+          "label": "Question 4",
+          "isQuestion": true
+        },
+        {
+          "idx": 6,
+          "start": 591,
+          "end": 621,
+          "label": "Summary",
+          "isQuestion": false
+        }
+      ],
       "checks": [
         {
           "id": "m1",
-          "stage": "Examiner Trap 1",
+          "stage": "Common Mistake 1",
           "archetype": "Unit & Capacity Trap",
           "chapterIdx": null,
           "cueSec": null,
@@ -9305,7 +9848,7 @@
         },
         {
           "id": "m2",
-          "stage": "Examiner Trap 2",
+          "stage": "Common Mistake 2",
           "archetype": "Rounding Direction Trap",
           "chapterIdx": null,
           "cueSec": null,
@@ -9321,7 +9864,7 @@
         },
         {
           "id": "m3",
-          "stage": "Examiner Trap 3",
+          "stage": "Common Mistake 3",
           "archetype": "Yes/No Verdict Trap",
           "chapterIdx": null,
           "cueSec": null,
@@ -9337,7 +9880,7 @@
         },
         {
           "id": "m4",
-          "stage": "Examiner Trap 4",
+          "stage": "Common Mistake 4",
           "archetype": "Reverse Check Trap",
           "chapterIdx": null,
           "cueSec": null,
@@ -9360,11 +9903,117 @@
       "title": "Past Paper 7 \u2022 Section B (Calculator)",
       "tutor": "Subi",
       "subject": "maths",
-      "chapters": [],
+      "chapters": [
+        {
+          "idx": 0,
+          "start": 0,
+          "end": 18,
+          "label": "Intro",
+          "isQuestion": false
+        },
+        {
+          "idx": 1,
+          "start": 18,
+          "end": 36,
+          "label": "Exam Instructions",
+          "isQuestion": false
+        },
+        {
+          "idx": 2,
+          "start": 36,
+          "end": 123,
+          "label": "Question 1",
+          "isQuestion": true
+        },
+        {
+          "idx": 3,
+          "start": 123,
+          "end": 231,
+          "label": "Question 2",
+          "isQuestion": true
+        },
+        {
+          "idx": 4,
+          "start": 231,
+          "end": 354,
+          "label": "Question 3",
+          "isQuestion": true
+        },
+        {
+          "idx": 5,
+          "start": 354,
+          "end": 444,
+          "label": "Question 4",
+          "isQuestion": true
+        },
+        {
+          "idx": 6,
+          "start": 444,
+          "end": 573,
+          "label": "Question 5",
+          "isQuestion": true
+        },
+        {
+          "idx": 7,
+          "start": 573,
+          "end": 648,
+          "label": "Question 6",
+          "isQuestion": true
+        },
+        {
+          "idx": 8,
+          "start": 648,
+          "end": 753,
+          "label": "Question 7",
+          "isQuestion": true
+        },
+        {
+          "idx": 9,
+          "start": 753,
+          "end": 906,
+          "label": "Question 8",
+          "isQuestion": true
+        },
+        {
+          "idx": 10,
+          "start": 906,
+          "end": 1041,
+          "label": "Question 9",
+          "isQuestion": true
+        },
+        {
+          "idx": 11,
+          "start": 1041,
+          "end": 1077,
+          "label": "Question 10",
+          "isQuestion": true
+        },
+        {
+          "idx": 12,
+          "start": 1077,
+          "end": 1221,
+          "label": "Question 11",
+          "isQuestion": true
+        },
+        {
+          "idx": 13,
+          "start": 1221,
+          "end": 1326,
+          "label": "Question 12",
+          "isQuestion": true
+        },
+        {
+          "idx": 14,
+          "start": 1326,
+          "end": 1355,
+          "label": "Summary",
+          "isQuestion": false
+        }
+      ],
       "checks": [
         {
           "id": "m1",
-          "stage": "Examiner Trap 1",
+          "stage": "Common Mistake 1",
           "archetype": "Unit & Capacity Trap",
           "chapterIdx": null,
           "cueSec": null,
@@ -9380,7 +10029,7 @@
         },
         {
           "id": "m2",
-          "stage": "Examiner Trap 2",
+          "stage": "Common Mistake 2",
           "archetype": "Yes/No Verdict Trap",
           "chapterIdx": null,
           "cueSec": null,
@@ -9396,7 +10045,7 @@
         },
         {
           "id": "m3",
-          "stage": "Examiner Trap 3",
+          "stage": "Common Mistake 3",
           "archetype": "Rounding Direction Trap",
           "chapterIdx": null,
           "cueSec": null,
@@ -9412,7 +10061,7 @@
         },
         {
           "id": "m4",
-          "stage": "Examiner Trap 4",
+          "stage": "Common Mistake 4",
           "archetype": "Reverse Check Trap",
           "chapterIdx": null,
           "cueSec": null,
@@ -9435,11 +10084,61 @@
       "title": "Past Paper 6 \u2022 Section A (Non-Calc)",
       "tutor": "Subi",
       "subject": "maths",
-      "chapters": [],
+      "chapters": [
+        {
+          "idx": 0,
+          "start": 0,
+          "end": 18,
+          "label": "Intro",
+          "isQuestion": false
+        },
+        {
+          "idx": 1,
+          "start": 18,
+          "end": 33,
+          "label": "Exam Instructions",
+          "isQuestion": false
+        },
+        {
+          "idx": 2,
+          "start": 33,
+          "end": 126,
+          "label": "Question 1",
+          "isQuestion": true
+        },
+        {
+          "idx": 3,
+          "start": 126,
+          "end": 231,
+          "label": "Question 2",
+          "isQuestion": true
+        },
+        {
+          "idx": 4,
+          "start": 231,
+          "end": 366,
+          "label": "Question 3",
+          "isQuestion": true
+        },
+        {
+          "idx": 5,
+          "start": 366,
+          "end": 567,
+          "label": "Question 4",
+          "isQuestion": true
+        },
+        {
+          "idx": 6,
+          "start": 567,
+          "end": 596,
+          "label": "Summary",
+          "isQuestion": false
+        }
+      ],
       "checks": [
         {
           "id": "m1",
-          "stage": "Examiner Trap 1",
+          "stage": "Common Mistake 1",
           "archetype": "Unit & Capacity Trap",
           "chapterIdx": null,
           "cueSec": null,
@@ -9455,7 +10154,7 @@
         },
         {
           "id": "m2",
-          "stage": "Examiner Trap 2",
+          "stage": "Common Mistake 2",
           "archetype": "Rounding Direction Trap",
           "chapterIdx": null,
           "cueSec": null,
@@ -9471,7 +10170,7 @@
         },
         {
           "id": "m3",
-          "stage": "Examiner Trap 3",
+          "stage": "Common Mistake 3",
           "archetype": "Yes/No Verdict Trap",
           "chapterIdx": null,
           "cueSec": null,
@@ -9487,7 +10186,7 @@
         },
         {
           "id": "m4",
-          "stage": "Examiner Trap 4",
+          "stage": "Common Mistake 4",
           "archetype": "Reverse Check Trap",
           "chapterIdx": null,
           "cueSec": null,
@@ -9510,11 +10209,117 @@
       "title": "Past Paper 6 \u2022 Section B (Calculator)",
       "tutor": "Subi",
       "subject": "maths",
-      "chapters": [],
+      "chapters": [
+        {
+          "idx": 0,
+          "start": 0,
+          "end": 18,
+          "label": "Intro",
+          "isQuestion": false
+        },
+        {
+          "idx": 1,
+          "start": 18,
+          "end": 36,
+          "label": "Exam Instructions",
+          "isQuestion": false
+        },
+        {
+          "idx": 2,
+          "start": 36,
+          "end": 105,
+          "label": "Question 1",
+          "isQuestion": true
+        },
+        {
+          "idx": 3,
+          "start": 105,
+          "end": 210,
+          "label": "Question 2",
+          "isQuestion": true
+        },
+        {
+          "idx": 4,
+          "start": 210,
+          "end": 327,
+          "label": "Question 3",
+          "isQuestion": true
+        },
+        {
+          "idx": 5,
+          "start": 327,
+          "end": 408,
+          "label": "Question 4",
+          "isQuestion": true
+        },
+        {
+          "idx": 6,
+          "start": 408,
+          "end": 555,
+          "label": "Question 5",
+          "isQuestion": true
+        },
+        {
+          "idx": 7,
+          "start": 555,
+          "end": 603,
+          "label": "Question 6",
+          "isQuestion": true
+        },
+        {
+          "idx": 8,
+          "start": 603,
+          "end": 696,
+          "label": "Question 7",
+          "isQuestion": true
+        },
+        {
+          "idx": 9,
+          "start": 696,
+          "end": 828,
+          "label": "Question 8",
+          "isQuestion": true
+        },
+        {
+          "idx": 10,
+          "start": 828,
+          "end": 894,
+          "label": "Question 9",
+          "isQuestion": true
+        },
+        {
+          "idx": 11,
+          "start": 894,
+          "end": 966,
+          "label": "Question 10",
+          "isQuestion": true
+        },
+        {
+          "idx": 12,
+          "start": 966,
+          "end": 1134,
+          "label": "Question 11",
+          "isQuestion": true
+        },
+        {
+          "idx": 13,
+          "start": 1134,
+          "end": 1302,
+          "label": "Question 12",
+          "isQuestion": true
+        },
+        {
+          "idx": 14,
+          "start": 1302,
+          "end": 1328,
+          "label": "Summary",
+          "isQuestion": false
+        }
+      ],
       "checks": [
         {
           "id": "m1",
-          "stage": "Examiner Trap 1",
+          "stage": "Common Mistake 1",
           "archetype": "Unit & Capacity Trap",
           "chapterIdx": null,
           "cueSec": null,
@@ -9530,7 +10335,7 @@
         },
         {
           "id": "m2",
-          "stage": "Examiner Trap 2",
+          "stage": "Common Mistake 2",
           "archetype": "Yes/No Verdict Trap",
           "chapterIdx": null,
           "cueSec": null,
@@ -9546,7 +10351,7 @@
         },
         {
           "id": "m3",
-          "stage": "Examiner Trap 3",
+          "stage": "Common Mistake 3",
           "archetype": "Rounding Direction Trap",
           "chapterIdx": null,
           "cueSec": null,
@@ -9562,7 +10367,7 @@
         },
         {
           "id": "m4",
-          "stage": "Examiner Trap 4",
+          "stage": "Common Mistake 4",
           "archetype": "Reverse Check Trap",
           "chapterIdx": null,
           "cueSec": null,
@@ -9585,11 +10390,61 @@
       "title": "Past Paper 5 \u2022 Section A (Non-Calc)",
       "tutor": "Subi",
       "subject": "maths",
-      "chapters": [],
+      "chapters": [
+        {
+          "idx": 0,
+          "start": 0,
+          "end": 18,
+          "label": "Intro",
+          "isQuestion": false
+        },
+        {
+          "idx": 1,
+          "start": 18,
+          "end": 33,
+          "label": "Exam Instructions",
+          "isQuestion": false
+        },
+        {
+          "idx": 2,
+          "start": 33,
+          "end": 123,
+          "label": "Question 1",
+          "isQuestion": true
+        },
+        {
+          "idx": 3,
+          "start": 123,
+          "end": 237,
+          "label": "Question 2",
+          "isQuestion": true
+        },
+        {
+          "idx": 4,
+          "start": 237,
+          "end": 378,
+          "label": "Question 3",
+          "isQuestion": true
+        },
+        {
+          "idx": 5,
+          "start": 378,
+          "end": 543,
+          "label": "Question 4",
+          "isQuestion": true
+        },
+        {
+          "idx": 6,
+          "start": 543,
+          "end": 572,
+          "label": "Summary",
+          "isQuestion": false
+        }
+      ],
       "checks": [
         {
           "id": "m1",
-          "stage": "Examiner Trap 1",
+          "stage": "Common Mistake 1",
           "archetype": "Unit & Capacity Trap",
           "chapterIdx": null,
           "cueSec": null,
@@ -9605,7 +10460,7 @@
         },
         {
           "id": "m2",
-          "stage": "Examiner Trap 2",
+          "stage": "Common Mistake 2",
           "archetype": "Rounding Direction Trap",
           "chapterIdx": null,
           "cueSec": null,
@@ -9621,7 +10476,7 @@
         },
         {
           "id": "m3",
-          "stage": "Examiner Trap 3",
+          "stage": "Common Mistake 3",
           "archetype": "Yes/No Verdict Trap",
           "chapterIdx": null,
           "cueSec": null,
@@ -9637,7 +10492,7 @@
         },
         {
           "id": "m4",
-          "stage": "Examiner Trap 4",
+          "stage": "Common Mistake 4",
           "archetype": "Reverse Check Trap",
           "chapterIdx": null,
           "cueSec": null,
@@ -9660,11 +10515,117 @@
       "title": "Past Paper 5 \u2022 Section B (Calculator)",
       "tutor": "Subi",
       "subject": "maths",
-      "chapters": [],
+      "chapters": [
+        {
+          "idx": 0,
+          "start": 0,
+          "end": 18,
+          "label": "Intro",
+          "isQuestion": false
+        },
+        {
+          "idx": 1,
+          "start": 18,
+          "end": 33,
+          "label": "Exam Instructions",
+          "isQuestion": false
+        },
+        {
+          "idx": 2,
+          "start": 33,
+          "end": 102,
+          "label": "Question 1",
+          "isQuestion": true
+        },
+        {
+          "idx": 3,
+          "start": 102,
+          "end": 177,
+          "label": "Question 2",
+          "isQuestion": true
+        },
+        {
+          "idx": 4,
+          "start": 177,
+          "end": 240,
+          "label": "Question 3",
+          "isQuestion": true
+        },
+        {
+          "idx": 5,
+          "start": 240,
+          "end": 318,
+          "label": "Question 4",
+          "isQuestion": true
+        },
+        {
+          "idx": 6,
+          "start": 318,
+          "end": 447,
+          "label": "Question 5",
+          "isQuestion": true
+        },
+        {
+          "idx": 7,
+          "start": 447,
+          "end": 510,
+          "label": "Question 6",
+          "isQuestion": true
+        },
+        {
+          "idx": 8,
+          "start": 510,
+          "end": 591,
+          "label": "Question 7",
+          "isQuestion": true
+        },
+        {
+          "idx": 9,
+          "start": 591,
+          "end": 696,
+          "label": "Question 8",
+          "isQuestion": true
+        },
+        {
+          "idx": 10,
+          "start": 696,
+          "end": 756,
+          "label": "Question 9",
+          "isQuestion": true
+        },
+        {
+          "idx": 11,
+          "start": 756,
+          "end": 831,
+          "label": "Question 10",
+          "isQuestion": true
+        },
+        {
+          "idx": 12,
+          "start": 831,
+          "end": 918,
+          "label": "Question 11",
+          "isQuestion": true
+        },
+        {
+          "idx": 13,
+          "start": 918,
+          "end": 1041,
+          "label": "Question 12",
+          "isQuestion": true
+        },
+        {
+          "idx": 14,
+          "start": 1041,
+          "end": 1067,
+          "label": "Summary",
+          "isQuestion": false
+        }
+      ],
       "checks": [
         {
           "id": "m1",
-          "stage": "Examiner Trap 1",
+          "stage": "Common Mistake 1",
           "archetype": "Unit & Capacity Trap",
           "chapterIdx": null,
           "cueSec": null,
@@ -9680,7 +10641,7 @@
         },
         {
           "id": "m2",
-          "stage": "Examiner Trap 2",
+          "stage": "Common Mistake 2",
           "archetype": "Yes/No Verdict Trap",
           "chapterIdx": null,
           "cueSec": null,
@@ -9696,7 +10657,7 @@
         },
         {
           "id": "m3",
-          "stage": "Examiner Trap 3",
+          "stage": "Common Mistake 3",
           "archetype": "Rounding Direction Trap",
           "chapterIdx": null,
           "cueSec": null,
@@ -9712,7 +10673,7 @@
         },
         {
           "id": "m4",
-          "stage": "Examiner Trap 4",
+          "stage": "Common Mistake 4",
           "archetype": "Reverse Check Trap",
           "chapterIdx": null,
           "cueSec": null,
@@ -9735,11 +10696,61 @@
       "title": "Past Paper 4 \u2022 Section A (Non-Calc)",
       "tutor": "Subi",
       "subject": "maths",
-      "chapters": [],
+      "chapters": [
+        {
+          "idx": 0,
+          "start": 0,
+          "end": 18,
+          "label": "Intro",
+          "isQuestion": false
+        },
+        {
+          "idx": 1,
+          "start": 18,
+          "end": 33,
+          "label": "Exam Instructions",
+          "isQuestion": false
+        },
+        {
+          "idx": 2,
+          "start": 33,
+          "end": 138,
+          "label": "Question 1",
+          "isQuestion": true
+        },
+        {
+          "idx": 3,
+          "start": 138,
+          "end": 219,
+          "label": "Question 2",
+          "isQuestion": true
+        },
+        {
+          "idx": 4,
+          "start": 219,
+          "end": 345,
+          "label": "Question 3",
+          "isQuestion": true
+        },
+        {
+          "idx": 5,
+          "start": 345,
+          "end": 522,
+          "label": "Question 4",
+          "isQuestion": true
+        },
+        {
+          "idx": 6,
+          "start": 522,
+          "end": 551,
+          "label": "Summary",
+          "isQuestion": false
+        }
+      ],
       "checks": [
         {
           "id": "m1",
-          "stage": "Examiner Trap 1",
+          "stage": "Common Mistake 1",
           "archetype": "Unit & Capacity Trap",
           "chapterIdx": null,
           "cueSec": null,
@@ -9755,7 +10766,7 @@
         },
         {
           "id": "m2",
-          "stage": "Examiner Trap 2",
+          "stage": "Common Mistake 2",
           "archetype": "Rounding Direction Trap",
           "chapterIdx": null,
           "cueSec": null,
@@ -9771,7 +10782,7 @@
         },
         {
           "id": "m3",
-          "stage": "Examiner Trap 3",
+          "stage": "Common Mistake 3",
           "archetype": "Yes/No Verdict Trap",
           "chapterIdx": null,
           "cueSec": null,
@@ -9787,7 +10798,7 @@
         },
         {
           "id": "m4",
-          "stage": "Examiner Trap 4",
+          "stage": "Common Mistake 4",
           "archetype": "Reverse Check Trap",
           "chapterIdx": null,
           "cueSec": null,
@@ -9810,11 +10821,117 @@
       "title": "Past Paper 4 \u2022 Section B (Calculator)",
       "tutor": "Subi",
       "subject": "maths",
-      "chapters": [],
+      "chapters": [
+        {
+          "idx": 0,
+          "start": 0,
+          "end": 18,
+          "label": "Intro",
+          "isQuestion": false
+        },
+        {
+          "idx": 1,
+          "start": 18,
+          "end": 33,
+          "label": "Exam Instructions",
+          "isQuestion": false
+        },
+        {
+          "idx": 2,
+          "start": 33,
+          "end": 135,
+          "label": "Question 1",
+          "isQuestion": true
+        },
+        {
+          "idx": 3,
+          "start": 135,
+          "end": 210,
+          "label": "Question 2",
+          "isQuestion": true
+        },
+        {
+          "idx": 4,
+          "start": 210,
+          "end": 351,
+          "label": "Question 3",
+          "isQuestion": true
+        },
+        {
+          "idx": 5,
+          "start": 351,
+          "end": 405,
+          "label": "Question 4",
+          "isQuestion": true
+        },
+        {
+          "idx": 6,
+          "start": 405,
+          "end": 525,
+          "label": "Question 5",
+          "isQuestion": true
+        },
+        {
+          "idx": 7,
+          "start": 525,
+          "end": 624,
+          "label": "Question 6",
+          "isQuestion": true
+        },
+        {
+          "idx": 8,
+          "start": 624,
+          "end": 747,
+          "label": "Question 7",
+          "isQuestion": true
+        },
+        {
+          "idx": 9,
+          "start": 747,
+          "end": 909,
+          "label": "Question 8",
+          "isQuestion": true
+        },
+        {
+          "idx": 10,
+          "start": 909,
+          "end": 987,
+          "label": "Question 9",
+          "isQuestion": true
+        },
+        {
+          "idx": 11,
+          "start": 987,
+          "end": 1095,
+          "label": "Question 10",
+          "isQuestion": true
+        },
+        {
+          "idx": 12,
+          "start": 1095,
+          "end": 1200,
+          "label": "Question 11",
+          "isQuestion": true
+        },
+        {
+          "idx": 13,
+          "start": 1200,
+          "end": 1359,
+          "label": "Question 12",
+          "isQuestion": true
+        },
+        {
+          "idx": 14,
+          "start": 1359,
+          "end": 1385,
+          "label": "Summary",
+          "isQuestion": false
+        }
+      ],
       "checks": [
         {
           "id": "m1",
-          "stage": "Examiner Trap 1",
+          "stage": "Common Mistake 1",
           "archetype": "Unit & Capacity Trap",
           "chapterIdx": null,
           "cueSec": null,
@@ -9830,7 +10947,7 @@
         },
         {
           "id": "m2",
-          "stage": "Examiner Trap 2",
+          "stage": "Common Mistake 2",
           "archetype": "Yes/No Verdict Trap",
           "chapterIdx": null,
           "cueSec": null,
@@ -9846,7 +10963,7 @@
         },
         {
           "id": "m3",
-          "stage": "Examiner Trap 3",
+          "stage": "Common Mistake 3",
           "archetype": "Rounding Direction Trap",
           "chapterIdx": null,
           "cueSec": null,
@@ -9862,7 +10979,7 @@
         },
         {
           "id": "m4",
-          "stage": "Examiner Trap 4",
+          "stage": "Common Mistake 4",
           "archetype": "Reverse Check Trap",
           "chapterIdx": null,
           "cueSec": null,
@@ -9885,11 +11002,61 @@
       "title": "Past Paper 3 \u2022 Section A (Non-Calc)",
       "tutor": "Subi",
       "subject": "maths",
-      "chapters": [],
+      "chapters": [
+        {
+          "idx": 0,
+          "start": 0,
+          "end": 18,
+          "label": "Intro",
+          "isQuestion": false
+        },
+        {
+          "idx": 1,
+          "start": 18,
+          "end": 33,
+          "label": "Exam Instructions",
+          "isQuestion": false
+        },
+        {
+          "idx": 2,
+          "start": 33,
+          "end": 129,
+          "label": "Question 1",
+          "isQuestion": true
+        },
+        {
+          "idx": 3,
+          "start": 129,
+          "end": 231,
+          "label": "Question 2",
+          "isQuestion": true
+        },
+        {
+          "idx": 4,
+          "start": 231,
+          "end": 288,
+          "label": "Question 3",
+          "isQuestion": true
+        },
+        {
+          "idx": 5,
+          "start": 288,
+          "end": 456,
+          "label": "Question 4",
+          "isQuestion": true
+        },
+        {
+          "idx": 6,
+          "start": 456,
+          "end": 483,
+          "label": "Summary",
+          "isQuestion": false
+        }
+      ],
       "checks": [
         {
           "id": "m1",
-          "stage": "Examiner Trap 1",
+          "stage": "Common Mistake 1",
           "archetype": "Unit & Capacity Trap",
           "chapterIdx": null,
           "cueSec": null,
@@ -9905,7 +11072,7 @@
         },
         {
           "id": "m2",
-          "stage": "Examiner Trap 2",
+          "stage": "Common Mistake 2",
           "archetype": "Rounding Direction Trap",
           "chapterIdx": null,
           "cueSec": null,
@@ -9921,7 +11088,7 @@
         },
         {
           "id": "m3",
-          "stage": "Examiner Trap 3",
+          "stage": "Common Mistake 3",
           "archetype": "Yes/No Verdict Trap",
           "chapterIdx": null,
           "cueSec": null,
@@ -9937,7 +11104,7 @@
         },
         {
           "id": "m4",
-          "stage": "Examiner Trap 4",
+          "stage": "Common Mistake 4",
           "archetype": "Reverse Check Trap",
           "chapterIdx": null,
           "cueSec": null,
@@ -9960,11 +11127,117 @@
       "title": "Past Paper 3 \u2022 Section B (Calculator)",
       "tutor": "Subi",
       "subject": "maths",
-      "chapters": [],
+      "chapters": [
+        {
+          "idx": 0,
+          "start": 0,
+          "end": 18,
+          "label": "Intro",
+          "isQuestion": false
+        },
+        {
+          "idx": 1,
+          "start": 18,
+          "end": 33,
+          "label": "Exam Instructions",
+          "isQuestion": false
+        },
+        {
+          "idx": 2,
+          "start": 33,
+          "end": 168,
+          "label": "Question 1",
+          "isQuestion": true
+        },
+        {
+          "idx": 3,
+          "start": 168,
+          "end": 264,
+          "label": "Question 2",
+          "isQuestion": true
+        },
+        {
+          "idx": 4,
+          "start": 264,
+          "end": 369,
+          "label": "Question 3",
+          "isQuestion": true
+        },
+        {
+          "idx": 5,
+          "start": 369,
+          "end": 456,
+          "label": "Question 4",
+          "isQuestion": true
+        },
+        {
+          "idx": 6,
+          "start": 456,
+          "end": 621,
+          "label": "Question 5",
+          "isQuestion": true
+        },
+        {
+          "idx": 7,
+          "start": 621,
+          "end": 714,
+          "label": "Question 6",
+          "isQuestion": true
+        },
+        {
+          "idx": 8,
+          "start": 714,
+          "end": 807,
+          "label": "Question 7",
+          "isQuestion": true
+        },
+        {
+          "idx": 9,
+          "start": 807,
+          "end": 942,
+          "label": "Question 8",
+          "isQuestion": true
+        },
+        {
+          "idx": 10,
+          "start": 942,
+          "end": 1005,
+          "label": "Question 9",
+          "isQuestion": true
+        },
+        {
+          "idx": 11,
+          "start": 1005,
+          "end": 1065,
+          "label": "Question 10",
+          "isQuestion": true
+        },
+        {
+          "idx": 12,
+          "start": 1065,
+          "end": 1206,
+          "label": "Question 11",
+          "isQuestion": true
+        },
+        {
+          "idx": 13,
+          "start": 1206,
+          "end": 1356,
+          "label": "Question 12",
+          "isQuestion": true
+        },
+        {
+          "idx": 14,
+          "start": 1356,
+          "end": 1380,
+          "label": "Summary",
+          "isQuestion": false
+        }
+      ],
       "checks": [
         {
           "id": "m1",
-          "stage": "Examiner Trap 1",
+          "stage": "Common Mistake 1",
           "archetype": "Unit & Capacity Trap",
           "chapterIdx": null,
           "cueSec": null,
@@ -9980,7 +11253,7 @@
         },
         {
           "id": "m2",
-          "stage": "Examiner Trap 2",
+          "stage": "Common Mistake 2",
           "archetype": "Yes/No Verdict Trap",
           "chapterIdx": null,
           "cueSec": null,
@@ -9996,7 +11269,7 @@
         },
         {
           "id": "m3",
-          "stage": "Examiner Trap 3",
+          "stage": "Common Mistake 3",
           "archetype": "Rounding Direction Trap",
           "chapterIdx": null,
           "cueSec": null,
@@ -10012,7 +11285,7 @@
         },
         {
           "id": "m4",
-          "stage": "Examiner Trap 4",
+          "stage": "Common Mistake 4",
           "archetype": "Reverse Check Trap",
           "chapterIdx": null,
           "cueSec": null,
@@ -10035,11 +11308,61 @@
       "title": "Past Paper 2 \u2022 Section A (Non-Calc)",
       "tutor": "Subi",
       "subject": "maths",
-      "chapters": [],
+      "chapters": [
+        {
+          "idx": 0,
+          "start": 0,
+          "end": 15,
+          "label": "Intro",
+          "isQuestion": false
+        },
+        {
+          "idx": 1,
+          "start": 15,
+          "end": 33,
+          "label": "Exam Instructions",
+          "isQuestion": false
+        },
+        {
+          "idx": 2,
+          "start": 33,
+          "end": 111,
+          "label": "Question 1",
+          "isQuestion": true
+        },
+        {
+          "idx": 3,
+          "start": 111,
+          "end": 186,
+          "label": "Question 2",
+          "isQuestion": true
+        },
+        {
+          "idx": 4,
+          "start": 186,
+          "end": 273,
+          "label": "Question 3",
+          "isQuestion": true
+        },
+        {
+          "idx": 5,
+          "start": 273,
+          "end": 450,
+          "label": "Question 4",
+          "isQuestion": true
+        },
+        {
+          "idx": 6,
+          "start": 450,
+          "end": 459,
+          "label": "Summary",
+          "isQuestion": false
+        }
+      ],
       "checks": [
         {
           "id": "m1",
-          "stage": "Examiner Trap 1",
+          "stage": "Common Mistake 1",
           "archetype": "Unit & Capacity Trap",
           "chapterIdx": null,
           "cueSec": null,
@@ -10055,7 +11378,7 @@
         },
         {
           "id": "m2",
-          "stage": "Examiner Trap 2",
+          "stage": "Common Mistake 2",
           "archetype": "Rounding Direction Trap",
           "chapterIdx": null,
           "cueSec": null,
@@ -10071,7 +11394,7 @@
         },
         {
           "id": "m3",
-          "stage": "Examiner Trap 3",
+          "stage": "Common Mistake 3",
           "archetype": "Yes/No Verdict Trap",
           "chapterIdx": null,
           "cueSec": null,
@@ -10087,7 +11410,7 @@
         },
         {
           "id": "m4",
-          "stage": "Examiner Trap 4",
+          "stage": "Common Mistake 4",
           "archetype": "Reverse Check Trap",
           "chapterIdx": null,
           "cueSec": null,
@@ -10110,11 +11433,117 @@
       "title": "Past Paper 2 \u2022 Section B (Calculator)",
       "tutor": "Subi",
       "subject": "maths",
-      "chapters": [],
+      "chapters": [
+        {
+          "idx": 0,
+          "start": 0,
+          "end": 15,
+          "label": "Intro",
+          "isQuestion": false
+        },
+        {
+          "idx": 1,
+          "start": 15,
+          "end": 30,
+          "label": "Exam Instructions",
+          "isQuestion": false
+        },
+        {
+          "idx": 2,
+          "start": 30,
+          "end": 147,
+          "label": "Question 1",
+          "isQuestion": true
+        },
+        {
+          "idx": 3,
+          "start": 147,
+          "end": 210,
+          "label": "Question 2",
+          "isQuestion": true
+        },
+        {
+          "idx": 4,
+          "start": 210,
+          "end": 342,
+          "label": "Question 3",
+          "isQuestion": true
+        },
+        {
+          "idx": 5,
+          "start": 342,
+          "end": 426,
+          "label": "Question 4",
+          "isQuestion": true
+        },
+        {
+          "idx": 6,
+          "start": 426,
+          "end": 543,
+          "label": "Question 5",
+          "isQuestion": true
+        },
+        {
+          "idx": 7,
+          "start": 543,
+          "end": 639,
+          "label": "Question 6",
+          "isQuestion": true
+        },
+        {
+          "idx": 8,
+          "start": 639,
+          "end": 696,
+          "label": "Question 7",
+          "isQuestion": true
+        },
+        {
+          "idx": 9,
+          "start": 696,
+          "end": 861,
+          "label": "Question 8",
+          "isQuestion": true
+        },
+        {
+          "idx": 10,
+          "start": 861,
+          "end": 948,
+          "label": "Question 9",
+          "isQuestion": true
+        },
+        {
+          "idx": 11,
+          "start": 948,
+          "end": 1005,
+          "label": "Question 10",
+          "isQuestion": true
+        },
+        {
+          "idx": 12,
+          "start": 1005,
+          "end": 1131,
+          "label": "Question 11",
+          "isQuestion": true
+        },
+        {
+          "idx": 13,
+          "start": 1131,
+          "end": 1275,
+          "label": "Question 12",
+          "isQuestion": true
+        },
+        {
+          "idx": 14,
+          "start": 1275,
+          "end": 1289,
+          "label": "Summary",
+          "isQuestion": false
+        }
+      ],
       "checks": [
         {
           "id": "m1",
-          "stage": "Examiner Trap 1",
+          "stage": "Common Mistake 1",
           "archetype": "Unit & Capacity Trap",
           "chapterIdx": null,
           "cueSec": null,
@@ -10130,7 +11559,7 @@
         },
         {
           "id": "m2",
-          "stage": "Examiner Trap 2",
+          "stage": "Common Mistake 2",
           "archetype": "Yes/No Verdict Trap",
           "chapterIdx": null,
           "cueSec": null,
@@ -10146,7 +11575,7 @@
         },
         {
           "id": "m3",
-          "stage": "Examiner Trap 3",
+          "stage": "Common Mistake 3",
           "archetype": "Rounding Direction Trap",
           "chapterIdx": null,
           "cueSec": null,
@@ -10162,7 +11591,7 @@
         },
         {
           "id": "m4",
-          "stage": "Examiner Trap 4",
+          "stage": "Common Mistake 4",
           "archetype": "Reverse Check Trap",
           "chapterIdx": null,
           "cueSec": null,
@@ -10185,11 +11614,61 @@
       "title": "Past Paper 1 \u2022 Section A (Non-Calc)",
       "tutor": "Subi",
       "subject": "maths",
-      "chapters": [],
+      "chapters": [
+        {
+          "idx": 0,
+          "start": 0,
+          "end": 15,
+          "label": "Intro",
+          "isQuestion": false
+        },
+        {
+          "idx": 1,
+          "start": 15,
+          "end": 33,
+          "label": "Exam Instructions",
+          "isQuestion": false
+        },
+        {
+          "idx": 2,
+          "start": 33,
+          "end": 120,
+          "label": "Question 1",
+          "isQuestion": true
+        },
+        {
+          "idx": 3,
+          "start": 120,
+          "end": 222,
+          "label": "Question 2",
+          "isQuestion": true
+        },
+        {
+          "idx": 4,
+          "start": 222,
+          "end": 333,
+          "label": "Question 3",
+          "isQuestion": true
+        },
+        {
+          "idx": 5,
+          "start": 333,
+          "end": 471,
+          "label": "Question 4",
+          "isQuestion": true
+        },
+        {
+          "idx": 6,
+          "start": 471,
+          "end": 482,
+          "label": "Summary",
+          "isQuestion": false
+        }
+      ],
       "checks": [
         {
           "id": "m1",
-          "stage": "Examiner Trap 1",
+          "stage": "Common Mistake 1",
           "archetype": "Unit & Capacity Trap",
           "chapterIdx": null,
           "cueSec": null,
@@ -10205,7 +11684,7 @@
         },
         {
           "id": "m2",
-          "stage": "Examiner Trap 2",
+          "stage": "Common Mistake 2",
           "archetype": "Rounding Direction Trap",
           "chapterIdx": null,
           "cueSec": null,
@@ -10221,7 +11700,7 @@
         },
         {
           "id": "m3",
-          "stage": "Examiner Trap 3",
+          "stage": "Common Mistake 3",
           "archetype": "Yes/No Verdict Trap",
           "chapterIdx": null,
           "cueSec": null,
@@ -10237,7 +11716,7 @@
         },
         {
           "id": "m4",
-          "stage": "Examiner Trap 4",
+          "stage": "Common Mistake 4",
           "archetype": "Reverse Check Trap",
           "chapterIdx": null,
           "cueSec": null,
@@ -10260,11 +11739,117 @@
       "title": "Past Paper 1 \u2022 Section B (Calculator)",
       "tutor": "Subi",
       "subject": "maths",
-      "chapters": [],
+      "chapters": [
+        {
+          "idx": 0,
+          "start": 0,
+          "end": 15,
+          "label": "Intro",
+          "isQuestion": false
+        },
+        {
+          "idx": 1,
+          "start": 15,
+          "end": 30,
+          "label": "Exam Instructions",
+          "isQuestion": false
+        },
+        {
+          "idx": 2,
+          "start": 30,
+          "end": 105,
+          "label": "Question 1",
+          "isQuestion": true
+        },
+        {
+          "idx": 3,
+          "start": 105,
+          "end": 165,
+          "label": "Question 2",
+          "isQuestion": true
+        },
+        {
+          "idx": 4,
+          "start": 165,
+          "end": 234,
+          "label": "Question 3",
+          "isQuestion": true
+        },
+        {
+          "idx": 5,
+          "start": 234,
+          "end": 294,
+          "label": "Question 4",
+          "isQuestion": true
+        },
+        {
+          "idx": 6,
+          "start": 294,
+          "end": 390,
+          "label": "Question 5",
+          "isQuestion": true
+        },
+        {
+          "idx": 7,
+          "start": 390,
+          "end": 459,
+          "label": "Question 6",
+          "isQuestion": true
+        },
+        {
+          "idx": 8,
+          "start": 459,
+          "end": 540,
+          "label": "Question 7",
+          "isQuestion": true
+        },
+        {
+          "idx": 9,
+          "start": 540,
+          "end": 663,
+          "label": "Question 8",
+          "isQuestion": true
+        },
+        {
+          "idx": 10,
+          "start": 663,
+          "end": 738,
+          "label": "Question 9",
+          "isQuestion": true
+        },
+        {
+          "idx": 11,
+          "start": 738,
+          "end": 807,
+          "label": "Question 10",
+          "isQuestion": true
+        },
+        {
+          "idx": 12,
+          "start": 807,
+          "end": 924,
+          "label": "Question 11",
+          "isQuestion": true
+        },
+        {
+          "idx": 13,
+          "start": 924,
+          "end": 1044,
+          "label": "Question 12",
+          "isQuestion": true
+        },
+        {
+          "idx": 14,
+          "start": 1044,
+          "end": 1059,
+          "label": "Summary",
+          "isQuestion": false
+        }
+      ],
       "checks": [
         {
           "id": "m1",
-          "stage": "Examiner Trap 1",
+          "stage": "Common Mistake 1",
           "archetype": "Unit & Capacity Trap",
           "chapterIdx": null,
           "cueSec": null,
@@ -10280,7 +11865,7 @@
         },
         {
           "id": "m2",
-          "stage": "Examiner Trap 2",
+          "stage": "Common Mistake 2",
           "archetype": "Yes/No Verdict Trap",
           "chapterIdx": null,
           "cueSec": null,
@@ -10296,7 +11881,7 @@
         },
         {
           "id": "m3",
-          "stage": "Examiner Trap 3",
+          "stage": "Common Mistake 3",
           "archetype": "Rounding Direction Trap",
           "chapterIdx": null,
           "cueSec": null,
@@ -10312,7 +11897,7 @@
         },
         {
           "id": "m4",
-          "stage": "Examiner Trap 4",
+          "stage": "Common Mistake 4",
           "archetype": "Reverse Check Trap",
           "chapterIdx": null,
           "cueSec": null,
@@ -10396,7 +11981,7 @@
           "idx": 8,
           "start": 261,
           "end": 302,
-          "label": "Watch Out! Examiner Traps",
+          "label": "Watch Out! Common Mistakes",
           "isQuestion": false
         },
         {
@@ -10443,10 +12028,10 @@
         {
           "id": "q3",
           "stage": "Sense-Check & Trap",
-          "archetype": "Examiner Trap",
+          "archetype": "Common Mistake",
           "chapterIdx": 8,
           "cueSec": 261,
-          "cueLabel": "Watch Out! Examiner Traps",
+          "cueLabel": "Watch Out! Common Mistakes",
           "question": "What is the true value of the digit 6 in 3,462,900?",
           "options": [
             "6,000",
@@ -10540,7 +12125,7 @@
           "idx": 10,
           "start": 307,
           "end": 341,
-          "label": "Watch Out! Examiner Traps",
+          "label": "Watch Out! Common Mistakes",
           "isQuestion": false
         },
         {
@@ -10587,10 +12172,10 @@
         {
           "id": "q3",
           "stage": "Sense-Check & Trap",
-          "archetype": "Examiner Trap",
+          "archetype": "Common Mistake",
           "chapterIdx": 10,
           "cueSec": 307,
-          "cueLabel": "Watch Out! Examiner Traps",
+          "cueLabel": "Watch Out! Common Mistakes",
           "question": "Once you finish sorting padded decimals like 0.400, what must you write on the official answer line?",
           "options": [
             "Write back the original unpadded forms (0.4) in the exact requested order (smallest-to-largest or largest-to-smallest)",
@@ -10670,7 +12255,7 @@
           "idx": 8,
           "start": 303,
           "end": 338,
-          "label": "Watch Out! Examiner Traps",
+          "label": "Watch Out! Common Mistakes",
           "isQuestion": false
         },
         {
@@ -10720,7 +12305,7 @@
           "archetype": "Reverse Check Trap",
           "chapterIdx": 8,
           "cueSec": 303,
-          "cueLabel": "Watch Out! Examiner Traps",
+          "cueLabel": "Watch Out! Common Mistakes",
           "question": "After working out 500 \u2212 164 = 336, which reverse check proves your answer is right?",
           "options": [
             "336 \u2212 164 = 172",
@@ -10807,7 +12392,7 @@
           "idx": 9,
           "start": 292,
           "end": 334,
-          "label": "Watch Out! Examiner Traps",
+          "label": "Watch Out! Common Mistakes",
           "isQuestion": false
         },
         {
@@ -10857,7 +12442,7 @@
           "archetype": "Estimation Check",
           "chapterIdx": 9,
           "cueSec": 292,
-          "cueLabel": "Watch Out! Examiner Traps",
+          "cueLabel": "Watch Out! Common Mistakes",
           "question": "Estimate 3.4 \u00d7 2.5 to check your decimal point placement: 3 \u00d7 3 = 9. What does that immediately expose if you wrote 85.0?",
           "options": [
             "85.0 is 10 times too big \u2014 the decimal point must sit after 8 (8.5)",
@@ -10944,7 +12529,7 @@
           "idx": 9,
           "start": 321,
           "end": 360,
-          "label": "Watch Out! Examiner Traps",
+          "label": "Watch Out! Common Mistakes",
           "isQuestion": false
         },
         {
@@ -10994,7 +12579,7 @@
           "archetype": "Rounding Direction Trap",
           "chapterIdx": 9,
           "cueSec": 321,
-          "cueLabel": "Watch Out! Examiner Traps",
+          "cueLabel": "Watch Out! Common Mistakes",
           "question": "Now flip it: you have \u00a350 to buy \u00a37 notebooks. 50 \u00f7 7 = 7.14. What is the maximum number of notebooks you can buy?",
           "options": [
             "8 notebooks",
@@ -11074,7 +12659,7 @@
           "idx": 8,
           "start": 300,
           "end": 342,
-          "label": "Watch Out! Examiner Traps",
+          "label": "Watch Out! Common Mistakes",
           "isQuestion": false
         },
         {
@@ -11121,10 +12706,10 @@
         {
           "id": "q3",
           "stage": "Sense-Check & Trap",
-          "archetype": "Examiner Trap",
+          "archetype": "Common Mistake",
           "chapterIdx": 8,
           "cueSec": 300,
-          "cueLabel": "Watch Out! Examiner Traps",
+          "cueLabel": "Watch Out! Common Mistakes",
           "question": "What does 5\u00b2 mean on a non-calculator paper?",
           "options": [
             "5 \u00d7 2 = 10",
@@ -11197,7 +12782,7 @@
           "idx": 7,
           "start": 328,
           "end": 378,
-          "label": "Watch Out! Examiner Traps",
+          "label": "Watch Out! Common Mistakes",
           "isQuestion": false
         },
         {
@@ -11244,10 +12829,10 @@
         {
           "id": "q3",
           "stage": "Sense-Check & Trap",
-          "archetype": "Examiner Trap",
+          "archetype": "Common Mistake",
           "chapterIdx": 7,
           "cueSec": 328,
-          "cueLabel": "Watch Out! Examiner Traps",
+          "cueLabel": "Watch Out! Common Mistakes",
           "question": "When folding a net on a grid, what instantly makes two flaps invalid as opposite faces?",
           "options": [
             "If two identical flaps fold onto the exact same face (overlapping) leaving another face uncovered",
@@ -11327,7 +12912,7 @@
           "idx": 8,
           "start": 366,
           "end": 414,
-          "label": "Watch Out! Examiner Traps",
+          "label": "Watch Out! Common Mistakes",
           "isQuestion": false
         },
         {
@@ -11374,10 +12959,10 @@
         {
           "id": "q3",
           "stage": "Sense-Check & Trap",
-          "archetype": "Examiner Trap",
+          "archetype": "Common Mistake",
           "chapterIdx": 8,
           "cueSec": 366,
-          "cueLabel": "Watch Out! Examiner Traps",
+          "cueLabel": "Watch Out! Common Mistakes",
           "question": "Your Pythagoras answer for a right-angled ladder's height against a wall comes out LONGER than the ladder itself. What happened?",
           "options": [
             "You added c\u00b2 + a\u00b2 instead of subtracting \u2014 a shorter side must always be less than the hypotenuse",
@@ -11464,7 +13049,7 @@
           "idx": 9,
           "start": 276,
           "end": 311,
-          "label": "Watch Out! Examiner Traps",
+          "label": "Watch Out! Common Mistakes",
           "isQuestion": false
         },
         {
@@ -11514,7 +13099,7 @@
           "archetype": "Unit & Capacity Trap",
           "chapterIdx": 9,
           "cueSec": 276,
-          "cueLabel": "Watch Out! Examiner Traps",
+          "cueLabel": "Watch Out! Common Mistakes",
           "question": "One wall edge is given as 450 cm and the other as 2.4 m. What must you do before multiplying for area in m\u00b2?",
           "options": [
             "Convert 450 cm to 4.5 m first so both lengths are in metres",
@@ -11594,7 +13179,7 @@
           "idx": 8,
           "start": 287,
           "end": 331,
-          "label": "Watch Out! Examiner Traps",
+          "label": "Watch Out! Common Mistakes",
           "isQuestion": false
         },
         {
@@ -11641,10 +13226,10 @@
         {
           "id": "q3",
           "stage": "Sense-Check & Trap",
-          "archetype": "Examiner Trap",
+          "archetype": "Common Mistake",
           "chapterIdx": 8,
           "cueSec": 287,
-          "cueLabel": "Watch Out! Examiner Traps",
+          "cueLabel": "Watch Out! Common Mistakes",
           "question": "Two runners have the same Mean time, while Runner B has a smaller Range. What does that tell you when comparing consistency?",
           "options": [
             "Runner B is MORE consistent because their spread between fastest and slowest is smaller",
@@ -11731,7 +13316,7 @@
           "idx": 9,
           "start": 334,
           "end": 382,
-          "label": "Watch Out! Examiner Traps",
+          "label": "Watch Out! Common Mistakes",
           "isQuestion": false
         },
         {
@@ -11778,10 +13363,10 @@
         {
           "id": "q3",
           "stage": "Sense-Check & Trap",
-          "archetype": "Examiner Trap",
+          "archetype": "Common Mistake",
           "chapterIdx": 9,
           "cueSec": 334,
-          "cueLabel": "Watch Out! Examiner Traps",
+          "cueLabel": "Watch Out! Common Mistakes",
           "question": "Pie Chart A has 60 people (50% = 30) and Pie Chart B has 200 people (25% = 50). Why can you NOT say the bigger angle always represents more people?",
           "options": [
             "Pie charts show proportions, not raw totals \u2014 you must multiply each fraction/angle by its own total sample size",
@@ -11854,7 +13439,7 @@
           "idx": 7,
           "start": 271,
           "end": 311,
-          "label": "Watch Out! Examiner Traps",
+          "label": "Watch Out! Common Mistakes",
           "isQuestion": false
         },
         {
@@ -11901,10 +13486,10 @@
         {
           "id": "q3",
           "stage": "Sense-Check & Trap",
-          "archetype": "Examiner Trap",
+          "archetype": "Common Mistake",
           "chapterIdx": 7,
           "cueSec": 271,
-          "cueLabel": "Watch Out! Examiner Traps",
+          "cueLabel": "Watch Out! Common Mistakes",
           "question": "The bearing of B from A is 070\u00b0. How do you find the Back Bearing of A from B without re-measuring?",
           "options": [
             "Add 180\u00b0 (070\u00b0 + 180\u00b0 = 250\u00b0) because 070\u00b0 < 180\u00b0",
@@ -11977,7 +13562,7 @@
           "idx": 7,
           "start": 246,
           "end": 290,
-          "label": "Watch Out! Examiner Traps",
+          "label": "Watch Out! Common Mistakes",
           "isQuestion": false
         },
         {
@@ -12024,10 +13609,10 @@
         {
           "id": "q3",
           "stage": "Sense-Check & Trap",
-          "archetype": "Examiner Trap",
+          "archetype": "Common Mistake",
           "chapterIdx": 7,
           "cueSec": 246,
-          "cueLabel": "Watch Out! Examiner Traps",
+          "cueLabel": "Watch Out! Common Mistakes",
           "question": "When translating a shape by vector (+4, \u22123), what common slip moves it the wrong way?",
           "options": [
             "Moving 4 UP and 3 RIGHT instead of 4 RIGHT and 3 DOWN (mixing x and y)",
@@ -12100,7 +13685,7 @@
           "idx": 7,
           "start": 268,
           "end": 316,
-          "label": "Watch Out! Examiner Traps",
+          "label": "Watch Out! Common Mistakes",
           "isQuestion": false
         },
         {
@@ -12150,7 +13735,7 @@
           "archetype": "Unit & Money Trap",
           "chapterIdx": 7,
           "cueSec": 268,
-          "cueLabel": "Watch Out! Examiner Traps",
+          "cueLabel": "Watch Out! Common Mistakes",
           "question": "Your calculator shows \u00a3214.3 for a currency payout. How must you write money on the answer line?",
           "options": [
             "\u00a3214.30 (always 2 decimal places for currency)",
@@ -12251,7 +13836,7 @@
           "idx": 11,
           "start": 323,
           "end": 363,
-          "label": "Watch Out! Examiner Traps",
+          "label": "Watch Out! Common Mistakes",
           "isQuestion": false
         },
         {
@@ -12298,10 +13883,10 @@
         {
           "id": "q3",
           "stage": "Sense-Check & Trap",
-          "archetype": "Examiner Trap",
+          "archetype": "Common Mistake",
           "chapterIdx": 11,
           "cueSec": 323,
-          "cueLabel": "Watch Out! Examiner Traps",
+          "cueLabel": "Watch Out! Common Mistakes",
           "question": "True or False: Dividing 18 by 0.5 makes the answer SMALLER than 18.",
           "options": [
             "True \u2014 dividing always shrinks a number",
@@ -12374,7 +13959,7 @@
           "idx": 7,
           "start": 339,
           "end": 387,
-          "label": "Watch Out! Examiner Traps",
+          "label": "Watch Out! Common Mistakes",
           "isQuestion": false
         },
         {
@@ -12424,7 +14009,7 @@
           "archetype": "Yes/No Verdict Trap",
           "chapterIdx": 7,
           "cueSec": 339,
-          "cueLabel": "Watch Out! Examiner Traps",
+          "cueLabel": "Watch Out! Common Mistakes",
           "question": "A crate's calculated mass is 480 kg and the van payload limit is 450 kg. What finishes the answer for full marks?",
           "options": [
             "Write '480 kg' only",
@@ -12497,7 +14082,7 @@
           "idx": 7,
           "start": 319,
           "end": 368,
-          "label": "Watch Out! Examiner Traps",
+          "label": "Watch Out! Common Mistakes",
           "isQuestion": false
         },
         {
@@ -12544,10 +14129,10 @@
         {
           "id": "q3",
           "stage": "Sense-Check & Trap",
-          "archetype": "Examiner Trap",
+          "archetype": "Common Mistake",
           "chapterIdx": 7,
           "cueSec": 319,
-          "cueLabel": "Watch Out! Examiner Traps",
+          "cueLabel": "Watch Out! Common Mistakes",
           "question": "What percentage does 0.04 equal?",
           "options": [
             "40%",
@@ -12620,7 +14205,7 @@
           "idx": 7,
           "start": 318,
           "end": 361,
-          "label": "Watch Out! Examiner Traps",
+          "label": "Watch Out! Common Mistakes",
           "isQuestion": false
         },
         {
@@ -12670,7 +14255,7 @@
           "archetype": "Reverse Check Trap",
           "chapterIdx": 7,
           "cueSec": 318,
-          "cueLabel": "Watch Out! Examiner Traps",
+          "cueLabel": "Watch Out! Common Mistakes",
           "question": "A formula gives cooking time T = 40m + 20 (in minutes) where m is mass in kg. How do you find m if total time T = 180 minutes?",
           "options": [
             "Work backwards using inverse operations: (180 \u2212 20) \u00f7 40 = 4 kg",
@@ -12743,7 +14328,7 @@
           "idx": 7,
           "start": 254,
           "end": 300,
-          "label": "Watch Out! Examiner Traps",
+          "label": "Watch Out! Common Mistakes",
           "isQuestion": false
         },
         {
@@ -12790,10 +14375,10 @@
         {
           "id": "q3",
           "stage": "Sense-Check & Trap",
-          "archetype": "Examiner Trap",
+          "archetype": "Common Mistake",
           "chapterIdx": 7,
           "cueSec": 254,
-          "cueLabel": "Watch Out! Examiner Traps",
+          "cueLabel": "Watch Out! Common Mistakes",
           "question": "If a question asks for your fraction answer 'in its simplest form' and you get 12/18, what final check completes the mark?",
           "options": [
             "Divide top and bottom by their highest common factor (6) to give 2/3",
@@ -12880,7 +14465,7 @@
           "idx": 9,
           "start": 264,
           "end": 307,
-          "label": "Watch Out! Examiner Traps",
+          "label": "Watch Out! Common Mistakes",
           "isQuestion": false
         },
         {
@@ -12930,7 +14515,7 @@
           "archetype": "Reverse Check Trap",
           "chapterIdx": 9,
           "cueSec": 264,
-          "cueLabel": "Watch Out! Examiner Traps",
+          "cueLabel": "Watch Out! Common Mistakes",
           "question": "How do you sanity-check your \u00a3250 reverse-fraction answer before moving on?",
           "options": [
             "Find 3/5 of \u00a3250 (250 \u00f7 5 \u00d7 3 = \u00a3150) and confirm it matches the \u00a3150 given in the prompt",
@@ -13017,7 +14602,7 @@
           "idx": 9,
           "start": 352,
           "end": 401,
-          "label": "Watch Out! Examiner Traps",
+          "label": "Watch Out! Common Mistakes",
           "isQuestion": false
         },
         {
@@ -13064,10 +14649,10 @@
         {
           "id": "q3",
           "stage": "Sense-Check & Trap",
-          "archetype": "Examiner Trap",
+          "archetype": "Common Mistake",
           "chapterIdx": 9,
           "cueSec": 352,
-          "cueLabel": "Watch Out! Examiner Traps",
+          "cueLabel": "Watch Out! Common Mistakes",
           "question": "After completing every empty box in a two-way table, what 5-second check guarantees zero arithmetic errors?",
           "options": [
             "Check that ALL row totals AND ALL column totals sum cleanly to the same Grand Total",
@@ -13140,7 +14725,7 @@
           "idx": 7,
           "start": 271,
           "end": 317,
-          "label": "Watch Out! Examiner Traps",
+          "label": "Watch Out! Common Mistakes",
           "isQuestion": false
         },
         {
@@ -13187,10 +14772,10 @@
         {
           "id": "q3",
           "stage": "Sense-Check & Trap",
-          "archetype": "Examiner Trap",
+          "archetype": "Common Mistake",
           "chapterIdx": 7,
           "cueSec": 271,
-          "cueLabel": "Watch Out! Examiner Traps",
+          "cueLabel": "Watch Out! Common Mistakes",
           "question": "On a calculator, which decimal converts 6% correctly (NOT 60%)?",
           "options": [
             "0.6",
@@ -13263,7 +14848,7 @@
           "idx": 7,
           "start": 284,
           "end": 324,
-          "label": "Watch Out! Examiner Traps",
+          "label": "Watch Out! Common Mistakes",
           "isQuestion": false
         },
         {
@@ -13313,7 +14898,7 @@
           "archetype": "Percentage Change Formula",
           "chapterIdx": 7,
           "cueSec": 284,
-          "cueLabel": "Watch Out! Examiner Traps",
+          "cueLabel": "Watch Out! Common Mistakes",
           "question": "Sales rose from \u00a3400 to \u00a3460. In the Percentage Change formula ((Change \u00f7 Original) \u00d7 100), what sits on the bottom?",
           "options": [
             "The Original value (\u00a3400): (60 \u00f7 400) \u00d7 100 = 15%",
@@ -13393,7 +14978,7 @@
           "idx": 8,
           "start": 288,
           "end": 323,
-          "label": "Watch Out! Examiner Traps",
+          "label": "Watch Out! Common Mistakes",
           "isQuestion": false
         },
         {
@@ -13516,7 +15101,7 @@
           "idx": 7,
           "start": 280,
           "end": 325,
-          "label": "Watch Out! Examiner Traps",
+          "label": "Watch Out! Common Mistakes",
           "isQuestion": false
         },
         {
@@ -13566,7 +15151,7 @@
           "archetype": "Unit & Gate Trap",
           "chapterIdx": 7,
           "cueSec": 280,
-          "cueLabel": "Watch Out! Examiner Traps",
+          "cueLabel": "Watch Out! Common Mistakes",
           "question": "When fencing a garden with a 1.2 m wide gate gap, what should you check in the wording before buying fence panels?",
           "options": [
             "Subtract the 1.2 m gate gap from the total perimeter if no fence goes across the gate",
@@ -13646,7 +15231,7 @@
           "idx": 8,
           "start": 344,
           "end": 389,
-          "label": "Watch Out! Examiner Traps",
+          "label": "Watch Out! Common Mistakes",
           "isQuestion": false
         },
         {
@@ -13790,7 +15375,7 @@
           "idx": 10,
           "start": 438,
           "end": 484,
-          "label": "Watch Out! Examiner Traps",
+          "label": "Watch Out! Common Mistakes",
           "isQuestion": false
         },
         {
@@ -13913,7 +15498,7 @@
           "idx": 7,
           "start": 259,
           "end": 304,
-          "label": "Watch Out! Examiner Traps",
+          "label": "Watch Out! Common Mistakes",
           "isQuestion": false
         },
         {
@@ -13963,7 +15548,7 @@
           "archetype": "Sense-Check Trap",
           "chapterIdx": 7,
           "cueSec": 259,
-          "cueLabel": "Watch Out! Examiner Traps",
+          "cueLabel": "Watch Out! Common Mistakes",
           "question": "You calculated 1.2 hours on your calculator for a proportion time question. What is 1.2 hours in hours and minutes?",
           "options": [
             "1 hour 20 minutes",
@@ -14036,7 +15621,7 @@
           "idx": 7,
           "start": 277,
           "end": 321,
-          "label": "Watch Out! Examiner Traps",
+          "label": "Watch Out! Common Mistakes",
           "isQuestion": false
         },
         {
@@ -14086,7 +15671,7 @@
           "archetype": "Reverse Check Trap",
           "chapterIdx": 7,
           "cueSec": 277,
-          "cueLabel": "Watch Out! Examiner Traps",
+          "cueLabel": "Watch Out! Common Mistakes",
           "question": "Simplifying a ratio with mixed units like 40 cm : 2 m: what must happen before dividing by common factors?",
           "options": [
             "Convert both to the same unit first: 40 cm : 200 cm \u2192 divide by 40 \u2192 1 : 5",
@@ -14159,7 +15744,7 @@
           "idx": 7,
           "start": 283,
           "end": 322,
-          "label": "Watch Out! Examiner Traps",
+          "label": "Watch Out! Common Mistakes",
           "isQuestion": false
         },
         {
@@ -14209,7 +15794,7 @@
           "archetype": "Yes/No Verdict Trap",
           "chapterIdx": 7,
           "cueSec": 283,
-          "cueLabel": "Watch Out! Examiner Traps",
+          "cueLabel": "Watch Out! Common Mistakes",
           "question": "When comparing two packs (e.g. \u00a3/100 g vs g/\u00a31), what reversal error catches students out?",
           "options": [
             "Dividing weight \u00f7 price (grams per \u00a31) and picking the SMALLER number instead of noticing more grams per \u00a31 is cheaper",
@@ -14289,7 +15874,7 @@
           "idx": 8,
           "start": 299,
           "end": 339,
-          "label": "Watch Out! Examiner Traps",
+          "label": "Watch Out! Common Mistakes",
           "isQuestion": false
         },
         {
@@ -14336,10 +15921,10 @@
         {
           "id": "q3",
           "stage": "Sense-Check & Trap",
-          "archetype": "Examiner Trap",
+          "archetype": "Common Mistake",
           "chapterIdx": 8,
           "cueSec": 299,
-          "cueLabel": "Watch Out! Examiner Traps",
+          "cueLabel": "Watch Out! Common Mistakes",
           "question": "What happens to trailing zeros when rounding 3,842 to 2 significant figures?",
           "options": [
             "Write 38",
@@ -14412,7 +15997,7 @@
           "idx": 7,
           "start": 319,
           "end": 372,
-          "label": "Watch Out! Examiner Traps",
+          "label": "Watch Out! Common Mistakes",
           "isQuestion": false
         },
         {
@@ -14459,10 +16044,10 @@
         {
           "id": "q3",
           "stage": "Sense-Check & Trap",
-          "archetype": "Examiner Trap",
+          "archetype": "Common Mistake",
           "chapterIdx": 7,
           "cueSec": 319,
-          "cueLabel": "Watch Out! Examiner Traps",
+          "cueLabel": "Watch Out! Common Mistakes",
           "question": "On a 1 cm grid plan, you need to draw a shed 3 m \u00d7 2 m using scale 1 : 100. Why should you check furniture clearance and grid counts carefully?",
           "options": [
             "1 : 100 means 1 cm = 1 m (1 grid square per metre), so draw 3 squares \u00d7 2 squares inside any boundary/clearance limits",
@@ -14535,7 +16120,7 @@
           "idx": 7,
           "start": 289,
           "end": 335,
-          "label": "Watch Out! Examiner Traps",
+          "label": "Watch Out! Common Mistakes",
           "isQuestion": false
         },
         {
@@ -14582,10 +16167,10 @@
         {
           "id": "q3",
           "stage": "Sense-Check & Trap",
-          "archetype": "Examiner Trap",
+          "archetype": "Common Mistake",
           "chapterIdx": 7,
           "cueSec": 289,
-          "cueLabel": "Watch Out! Examiner Traps",
+          "cueLabel": "Watch Out! Common Mistakes",
           "question": "Why does 'negative correlation' (points sloping down left-to-right) NOT mean 'no correlation'?",
           "options": [
             "Negative correlation IS a strong relationship: as one variable rises, the other falls; 'no correlation' has scattered points with no trend",
@@ -14658,7 +16243,7 @@
           "idx": 7,
           "start": 315,
           "end": 357,
-          "label": "Watch Out! Examiner Traps",
+          "label": "Watch Out! Common Mistakes",
           "isQuestion": false
         },
         {
@@ -14705,10 +16290,10 @@
         {
           "id": "q3",
           "stage": "Sense-Check & Trap",
-          "archetype": "Examiner Trap",
+          "archetype": "Common Mistake",
           "chapterIdx": 7,
           "cueSec": 315,
-          "cueLabel": "Watch Out! Examiner Traps",
+          "cueLabel": "Watch Out! Common Mistakes",
           "question": "After computing \u00a32,000 \u00d7 1.04\u00b3 = \u00a32,249.73, the question asks ONLY: 'How much INTEREST did she earn?' What must you do?",
           "options": [
             "Subtract the \u00a32,000 deposit: \u00a32,249.73 \u2212 \u00a32,000 = \u00a3249.73 interest",
@@ -14781,7 +16366,7 @@
           "idx": 7,
           "start": 267,
           "end": 314,
-          "label": "Watch Out! Examiner Traps",
+          "label": "Watch Out! Common Mistakes",
           "isQuestion": false
         },
         {
@@ -14831,7 +16416,7 @@
           "archetype": "Unit & Clock Trap",
           "chapterIdx": 7,
           "cueSec": 267,
-          "cueLabel": "Watch Out! Examiner Traps",
+          "cueLabel": "Watch Out! Common Mistakes",
           "question": "Your calculator says Time = 1.75 hours. What does 1.75 hours equal on a real clock?",
           "options": [
             "1 hour 75 minutes",
@@ -14958,7 +16543,7 @@
         {
           "id": "q3",
           "stage": "Sense-Check & Trap",
-          "archetype": "Examiner Trap",
+          "archetype": "Common Mistake",
           "chapterIdx": 8,
           "cueSec": 280,
           "cueLabel": "Watch Out! Common Exam Traps",
@@ -15034,7 +16619,7 @@
           "idx": 7,
           "start": 273,
           "end": 317,
-          "label": "Watch Out! Examiner Traps",
+          "label": "Watch Out! Common Mistakes",
           "isQuestion": false
         },
         {
@@ -15084,7 +16669,7 @@
           "archetype": "Unit & Capacity Trap",
           "chapterIdx": 7,
           "cueSec": 273,
-          "cueLabel": "Watch Out! Examiner Traps",
+          "cueLabel": "Watch Out! Common Mistakes",
           "question": "True or False: 1 m\u00b2 equals 100 cm\u00b2 because 1 m = 100 cm.",
           "options": [
             "True \u2014 area converts by 100",
@@ -15157,7 +16742,7 @@
           "idx": 7,
           "start": 290,
           "end": 333,
-          "label": "Watch Out! Examiner Traps",
+          "label": "Watch Out! Common Mistakes",
           "isQuestion": false
         },
         {
@@ -15204,10 +16789,10 @@
         {
           "id": "q3",
           "stage": "Sense-Check & Trap",
-          "archetype": "Examiner Trap",
+          "archetype": "Common Mistake",
           "chapterIdx": 7,
           "cueSec": 290,
-          "cueLabel": "Watch Out! Examiner Traps",
+          "cueLabel": "Watch Out! Common Mistakes",
           "question": "A tank is 1.5 m deep, and the prompt warns 'Leave a 20 cm air gap at the top'. What height do you multiply by?",
           "options": [
             "1.5 \u2212 0.20 = 1.30 m water depth (convert 20 cm to 0.20 m first!)",
@@ -15280,7 +16865,7 @@
           "idx": 7,
           "start": 316,
           "end": 362,
-          "label": "Watch Out! Examiner Traps",
+          "label": "Watch Out! Common Mistakes",
           "isQuestion": false
         },
         {
@@ -15327,10 +16912,10 @@
         {
           "id": "q3",
           "stage": "Sense-Check & Trap",
-          "archetype": "Examiner Trap",
+          "archetype": "Common Mistake",
           "chapterIdx": 7,
           "cueSec": 316,
-          "cueLabel": "Watch Out! Examiner Traps",
+          "cueLabel": "Watch Out! Common Mistakes",
           "question": "When painting the outside of an OPEN-TOP storage tank (no lid), how many faces go into the Surface Area?",
           "options": [
             "5 faces (base + 4 walls \u2014 skip the top lid!)",
@@ -15464,7 +17049,7 @@
         {
           "id": "q3",
           "stage": "Sense-Check & Trap",
-          "archetype": "Examiner Trap",
+          "archetype": "Common Mistake",
           "chapterIdx": 9,
           "cueSec": 165,
           "cueLabel": "Solutions vs Policy [L2.3]",
@@ -15656,7 +17241,7 @@
           "idx": 5,
           "start": 130,
           "end": 161,
-          "label": "Watch Out! Examiner Traps",
+          "label": "Watch Out! Common Mistakes",
           "isQuestion": false
         },
         {
@@ -15703,10 +17288,10 @@
         {
           "id": "q3",
           "stage": "Sense-Check & Trap",
-          "archetype": "Examiner Trap",
+          "archetype": "Common Mistake",
           "chapterIdx": 5,
           "cueSec": 130,
-          "cueLabel": "Watch Out! Examiner Traps",
+          "cueLabel": "Watch Out! Common Mistakes",
           "question": "For a descending temperature sequence like 5, 2, \u22121, \u22124, what is the next term?",
           "options": [
             "\u22127 (subtract 3 more past \u22124)",
@@ -15765,7 +17350,7 @@
           "idx": 5,
           "start": 152,
           "end": 186,
-          "label": "Watch Out! Examiner Traps",
+          "label": "Watch Out! Common Mistakes",
           "isQuestion": false
         },
         {
@@ -15867,7 +17452,7 @@
           "idx": 4,
           "start": 96,
           "end": 131,
-          "label": "Watch Out! Examiner Traps",
+          "label": "Watch Out! Common Mistakes",
           "isQuestion": false
         },
         {
@@ -15914,10 +17499,10 @@
         {
           "id": "q3",
           "stage": "Sense-Check & Trap",
-          "archetype": "Examiner Trap",
+          "archetype": "Common Mistake",
           "chapterIdx": 4,
           "cueSec": 96,
-          "cueLabel": "Watch Out! Examiner Traps",
+          "cueLabel": "Watch Out! Common Mistakes",
           "question": "When tallying 20 survey responses into a frequency table, what 3-second check catches a missed item?",
           "options": [
             "Add the Frequency column and verify it sums to 20",
@@ -16350,7 +17935,7 @@
         {
           "id": "q3",
           "stage": "Sense-Check & Trap",
-          "archetype": "Examiner Trap",
+          "archetype": "Common Mistake",
           "chapterIdx": 5,
           "cueSec": 146,
           "cueLabel": "Watch Out!",
@@ -16459,7 +18044,7 @@
         {
           "id": "q3",
           "stage": "Sense-Check & Trap",
-          "archetype": "Examiner Trap",
+          "archetype": "Common Mistake",
           "chapterIdx": 5,
           "cueSec": 131,
           "cueLabel": "Watch Out!",
@@ -17113,7 +18698,7 @@
         {
           "id": "q3",
           "stage": "Sense-Check & Trap",
-          "archetype": "Examiner Trap",
+          "archetype": "Common Mistake",
           "chapterIdx": 5,
           "cueSec": 136,
           "cueLabel": "Watch Out!",
@@ -17331,7 +18916,7 @@
         {
           "id": "q3",
           "stage": "Sense-Check & Trap",
-          "archetype": "Examiner Trap",
+          "archetype": "Common Mistake",
           "chapterIdx": 3,
           "cueSec": 91,
           "cueLabel": "Silent Letters & Tricky Words",
@@ -17457,73 +19042,108 @@
     },
     "open-awards-english-l1-writing-sam": {
       "id": "open-awards-english-l1-writing-sam",
-      "ytId": "0svQJ1SYj7s",
+      "ytId": "Mhqo4JbUezg",
       "mode": "mock",
       "title": "Open Awards English L1 \u2022 Writing SAM",
-      "tutor": "Subi",
+      "tutor": "Sonya",
       "subject": "english",
       "chapters": [
         {
           "idx": 0,
           "start": 0,
-          "end": 27,
-          "label": "Intro & Writing Plan",
+          "end": 17,
+          "label": "Intro & Goals",
           "isQuestion": false
         },
         {
           "idx": 1,
-          "start": 27,
-          "end": 54,
-          "label": "Exam Strategy",
+          "start": 17,
+          "end": 43,
+          "label": "Task 1 prompt",
           "isQuestion": false
         },
         {
           "idx": 2,
-          "start": 54,
-          "end": 118,
-          "label": "Task 1: Prompt & Plan",
-          "isQuestion": true
+          "start": 43,
+          "end": 71,
+          "label": "Advert plan",
+          "isQuestion": false
         },
         {
           "idx": 3,
-          "start": 118,
-          "end": 250,
-          "label": "Task 1: Advert Construction",
-          "isQuestion": true
+          "start": 71,
+          "end": 89,
+          "label": "Model: headline & location",
+          "isQuestion": false
         },
         {
           "idx": 4,
-          "start": 250,
-          "end": 289,
-          "label": "Task 1: SPaG & Word Check",
+          "start": 89,
+          "end": 104,
+          "label": "Model: special offers",
           "isQuestion": false
         },
         {
           "idx": 5,
-          "start": 289,
-          "end": 356,
-          "label": "Task 2: Prompt & Plan",
-          "isQuestion": true
+          "start": 104,
+          "end": 124,
+          "label": "Model: food & hours",
+          "isQuestion": false
         },
         {
           "idx": 6,
-          "start": 356,
-          "end": 507,
-          "label": "Task 2: Email Construction",
-          "isQuestion": true
+          "start": 124,
+          "end": 142,
+          "label": "Model: contact & count",
+          "isQuestion": false
         },
         {
           "idx": 7,
-          "start": 507,
-          "end": 538,
-          "label": "Task 2: SPaG & Word Check",
+          "start": 142,
+          "end": 162,
+          "label": "Task 2 prompt",
           "isQuestion": false
         },
         {
           "idx": 8,
-          "start": 538,
-          "end": 563,
-          "label": "Writing Recap",
+          "start": 162,
+          "end": 190,
+          "label": "Email plan",
+          "isQuestion": false
+        },
+        {
+          "idx": 9,
+          "start": 190,
+          "end": 220,
+          "label": "Model: email top",
+          "isQuestion": false
+        },
+        {
+          "idx": 10,
+          "start": 220,
+          "end": 236,
+          "label": "Model: return time",
+          "isQuestion": false
+        },
+        {
+          "idx": 11,
+          "start": 236,
+          "end": 255,
+          "label": "Model: making up time",
+          "isQuestion": false
+        },
+        {
+          "idx": 12,
+          "start": 255,
+          "end": 271,
+          "label": "Model: sign-off",
+          "isQuestion": false
+        },
+        {
+          "idx": 13,
+          "start": 271,
+          "end": 311,
+          "label": "Summary",
           "isQuestion": false
         }
       ],
@@ -17580,87 +19200,115 @@
     },
     "open-awards-english-l2-writing-sam": {
       "id": "open-awards-english-l2-writing-sam",
-      "ytId": "MuvJu-iMpM4",
+      "ytId": "Uk4yDZ9GDNM",
       "mode": "mock",
       "title": "Open Awards English L2 \u2022 Writing SAM",
-      "tutor": "Subi",
+      "tutor": "Emma",
       "subject": "english",
       "chapters": [
         {
           "idx": 0,
           "start": 0,
-          "end": 25,
-          "label": "Intro & Writing Plan",
+          "end": 17,
+          "label": "Intro & Goals",
           "isQuestion": false
         },
         {
           "idx": 1,
-          "start": 25,
-          "end": 56,
-          "label": "Exam Strategy",
+          "start": 17,
+          "end": 45,
+          "label": "Task 1 prompt",
           "isQuestion": false
         },
         {
           "idx": 2,
-          "start": 56,
-          "end": 116,
-          "label": "Task 1: Prompt & Plan",
-          "isQuestion": true
+          "start": 45,
+          "end": 82,
+          "label": "Letter plan",
+          "isQuestion": false
         },
         {
           "idx": 3,
-          "start": 116,
-          "end": 230,
-          "label": "Task 1: Letter Setup & Faults",
-          "isQuestion": true
+          "start": 82,
+          "end": 99,
+          "label": "Model: letter addresses",
+          "isQuestion": false
         },
         {
           "idx": 4,
-          "start": 230,
-          "end": 317,
-          "label": "Task 1: Troubleshooting & Remedy",
-          "isQuestion": true
+          "start": 99,
+          "end": 114,
+          "label": "Model: greeting & subject",
+          "isQuestion": false
         },
         {
           "idx": 5,
-          "start": 317,
-          "end": 349,
-          "label": "Task 1: SPaG & Word Check",
+          "start": 114,
+          "end": 142,
+          "label": "Model: opening and faults",
           "isQuestion": false
         },
         {
           "idx": 6,
-          "start": 349,
-          "end": 382,
-          "label": "Task 2: Prompt & Plan",
-          "isQuestion": true
+          "start": 142,
+          "end": 168,
+          "label": "Model: steps and advice",
+          "isQuestion": false
         },
         {
           "idx": 7,
-          "start": 382,
-          "end": 471,
-          "label": "Task 2: Leaflet Opening & Details",
-          "isQuestion": true
+          "start": 168,
+          "end": 191,
+          "label": "Model: rights and close",
+          "isQuestion": false
         },
         {
           "idx": 8,
-          "start": 471,
-          "end": 533,
-          "label": "Task 2: Inclusivity, Impact & CTA",
-          "isQuestion": true
+          "start": 191,
+          "end": 212,
+          "label": "Task 2 prompt",
+          "isQuestion": false
         },
         {
           "idx": 9,
-          "start": 533,
-          "end": 570,
-          "label": "Task 2: SPaG & Word Check",
+          "start": 212,
+          "end": 247,
+          "label": "Leaflet plan",
           "isQuestion": false
         },
         {
           "idx": 10,
-          "start": 570,
-          "end": 592,
-          "label": "Writing Recap",
+          "start": 247,
+          "end": 268,
+          "label": "Model: title & outing",
+          "isQuestion": false
+        },
+        {
+          "idx": 11,
+          "start": 268,
+          "end": 282,
+          "label": "Model: details & costs",
+          "isQuestion": false
+        },
+        {
+          "idx": 12,
+          "start": 282,
+          "end": 305,
+          "label": "Model: taking part",
+          "isQuestion": false
+        },
+        {
+          "idx": 13,
+          "start": 305,
+          "end": 328,
+          "label": "Model: funds and contact",
+          "isQuestion": false
+        },
+        {
+          "idx": 14,
+          "start": 328,
+          "end": 370,
+          "label": "Summary",
           "isQuestion": false
         }
       ],
@@ -17717,63 +19365,137 @@
     },
     "aqa-english-l1-writing": {
       "id": "aqa-english-l1-writing",
-      "ytId": "q458X2LCN-Y",
+      "ytId": "i9FtdrTgiPE",
       "mode": "mock",
       "title": "AQA English L1 Writing (March 2023)",
       "tutor": "Subi",
       "subject": "english",
       "chapters": [
         {
+          "idx": 0,
           "start": 0,
-          "label": "Intro & Goals"
+          "end": 16,
+          "label": "Intro & Goals",
+          "isQuestion": false
         },
         {
+          "idx": 1,
           "start": 16,
-          "label": "Task 1 prompt"
+          "end": 24,
+          "label": "Task 1 full brief",
+          "isQuestion": false
         },
         {
-          "start": 37,
-          "label": "Email plan"
+          "idx": 2,
+          "start": 24,
+          "end": 33,
+          "label": "Task 1: council notice",
+          "isQuestion": false
         },
         {
-          "start": 58,
-          "label": "Model: the opening"
+          "idx": 3,
+          "start": 33,
+          "end": 52,
+          "label": "Task 1: email task & length",
+          "isQuestion": false
         },
         {
-          "start": 78,
-          "label": "Model: what should be done"
+          "idx": 4,
+          "start": 52,
+          "end": 73,
+          "label": "Email plan",
+          "isQuestion": false
         },
         {
-          "start": 91,
-          "label": "Model: why it helps"
+          "idx": 5,
+          "start": 73,
+          "end": 93,
+          "label": "Model: the opening",
+          "isQuestion": false
         },
         {
-          "start": 104,
-          "label": "Task 2 prompt"
+          "idx": 6,
+          "start": 93,
+          "end": 107,
+          "label": "Model: what should be done",
+          "isQuestion": false
         },
         {
-          "start": 122,
-          "label": "Review plan"
+          "idx": 7,
+          "start": 107,
+          "end": 119,
+          "label": "Model: why it helps",
+          "isQuestion": false
         },
         {
-          "start": 144,
-          "label": "Model: headline"
+          "idx": 8,
+          "start": 119,
+          "end": 127,
+          "label": "Task 2 full brief",
+          "isQuestion": false
         },
         {
-          "start": 161,
-          "label": "Model: rides and food"
+          "idx": 9,
+          "start": 127,
+          "end": 136,
+          "label": "Task 2: Bramby Fair advert",
+          "isQuestion": false
         },
         {
-          "start": 174,
-          "label": "Model: details and feelings"
+          "idx": 10,
+          "start": 136,
+          "end": 156,
+          "label": "Task 2: review task & bullets",
+          "isQuestion": false
         },
         {
-          "start": 185,
-          "label": "Model: the close"
+          "idx": 11,
+          "start": 156,
+          "end": 177,
+          "label": "Review plan",
+          "isQuestion": false
         },
         {
-          "start": 197,
-          "label": "Summary"
+          "idx": 12,
+          "start": 177,
+          "end": 194,
+          "label": "Model: headline",
+          "isQuestion": false
+        },
+        {
+          "idx": 13,
+          "start": 194,
+          "end": 207,
+          "label": "Model: rides and food",
+          "isQuestion": false
+        },
+        {
+          "idx": 14,
+          "start": 207,
+          "end": 218,
+          "label": "Model: details and feelings",
+          "isQuestion": false
+        },
+        {
+          "idx": 15,
+          "start": 218,
+          "end": 226,
+          "label": "Model: the close",
+          "isQuestion": false
+        },
+        {
+          "idx": 16,
+          "start": 226,
+          "end": 233,
+          "label": "Model: final words",
+          "isQuestion": false
+        },
+        {
+          "idx": 17,
+          "start": 233,
+          "end": 265,
+          "label": "Summary",
+          "isQuestion": false
         }
       ],
       "checks": [
@@ -21861,67 +23583,137 @@
     },
     "nocn-english-l1-writing": {
       "id": "nocn-english-l1-writing",
-      "ytId": "CX1TZbQYVes",
+      "ytId": "Hg9EeWD5KMs",
       "mode": "mock",
       "title": "NOCN English L1 Writing (Sample Paper 1)",
-      "tutor": "Subi",
+      "tutor": "Sonya",
       "subject": "english",
       "chapters": [
         {
+          "idx": 0,
           "start": 0,
-          "label": "Intro & Goals"
+          "end": 18,
+          "label": "Intro & Goals",
+          "isQuestion": false
         },
         {
+          "idx": 1,
           "start": 18,
-          "label": "Task 1 prompt"
+          "end": 26,
+          "label": "Task 1 overview",
+          "isQuestion": false
         },
         {
-          "start": 43,
-          "label": "Email plan"
+          "idx": 2,
+          "start": 26,
+          "end": 34,
+          "label": "Task 1 customer email",
+          "isQuestion": false
         },
         {
-          "start": 74,
-          "label": "Model: the header"
+          "idx": 3,
+          "start": 34,
+          "end": 54,
+          "label": "Task 1 prompt",
+          "isQuestion": false
         },
         {
-          "start": 99,
-          "label": "Model: why and where"
+          "idx": 4,
+          "start": 54,
+          "end": 84,
+          "label": "Email plan",
+          "isQuestion": false
         },
         {
-          "start": 123,
-          "label": "Model: the experience"
+          "idx": 5,
+          "start": 84,
+          "end": 107,
+          "label": "Model: the header",
+          "isQuestion": false
         },
         {
-          "start": 147,
-          "label": "Model: the improvement"
+          "idx": 6,
+          "start": 107,
+          "end": 130,
+          "label": "Model: why and where",
+          "isQuestion": false
         },
         {
-          "start": 159,
-          "label": "Model: recommend and close"
+          "idx": 7,
+          "start": 130,
+          "end": 155,
+          "label": "Model: the experience",
+          "isQuestion": false
         },
         {
-          "start": 179,
-          "label": "Task 2 prompt"
+          "idx": 8,
+          "start": 155,
+          "end": 167,
+          "label": "Model: the improvement",
+          "isQuestion": false
         },
         {
-          "start": 201,
-          "label": "Speech plan"
+          "idx": 9,
+          "start": 167,
+          "end": 187,
+          "label": "Model: recommend and close",
+          "isQuestion": false
         },
         {
-          "start": 231,
-          "label": "Model: the opening"
+          "idx": 10,
+          "start": 187,
+          "end": 194,
+          "label": "Task 2 overview",
+          "isQuestion": false
         },
         {
-          "start": 249,
-          "label": "Model: why and course"
+          "idx": 11,
+          "start": 194,
+          "end": 203,
+          "label": "Task 2 Open Evening",
+          "isQuestion": false
         },
         {
-          "start": 273,
-          "label": "Model: goal and benefits"
+          "idx": 12,
+          "start": 203,
+          "end": 219,
+          "label": "Task 2 prompt",
+          "isQuestion": false
         },
         {
-          "start": 298,
-          "label": "Summary"
+          "idx": 13,
+          "start": 219,
+          "end": 247,
+          "label": "Speech plan",
+          "isQuestion": false
+        },
+        {
+          "idx": 14,
+          "start": 247,
+          "end": 264,
+          "label": "Model: the opening",
+          "isQuestion": false
+        },
+        {
+          "idx": 15,
+          "start": 264,
+          "end": 287,
+          "label": "Model: why and course",
+          "isQuestion": false
+        },
+        {
+          "idx": 16,
+          "start": 287,
+          "end": 311,
+          "label": "Model: goal and benefits",
+          "isQuestion": false
+        },
+        {
+          "idx": 17,
+          "start": 311,
+          "end": 350,
+          "label": "Summary",
+          "isQuestion": false
         }
       ],
       "checks": [
@@ -21994,67 +23786,137 @@
     },
     "nocn-english-l2-writing": {
       "id": "nocn-english-l2-writing",
-      "ytId": "O_ksq1IPn9A",
+      "ytId": "JCZ7Hxfkces",
       "mode": "mock",
       "title": "NOCN English L2 Writing (Sample Paper 1)",
-      "tutor": "Subi",
+      "tutor": "Emma",
       "subject": "english",
       "chapters": [
         {
+          "idx": 0,
           "start": 0,
-          "label": "Intro & Goals"
+          "end": 18,
+          "label": "Intro & Goals",
+          "isQuestion": false
         },
         {
+          "idx": 1,
           "start": 18,
-          "label": "Task 1 prompt"
+          "end": 27,
+          "label": "Task 1 overview",
+          "isQuestion": false
         },
         {
-          "start": 40,
-          "label": "Email plan"
+          "idx": 2,
+          "start": 27,
+          "end": 36,
+          "label": "Task 1 awards notice",
+          "isQuestion": false
         },
         {
-          "start": 69,
-          "label": "Model: the header"
+          "idx": 3,
+          "start": 36,
+          "end": 52,
+          "label": "Task 1 prompt",
+          "isQuestion": false
         },
         {
-          "start": 91,
-          "label": "Model: purpose and nominee"
+          "idx": 4,
+          "start": 52,
+          "end": 80,
+          "label": "Email plan",
+          "isQuestion": false
         },
         {
-          "start": 116,
-          "label": "Model: the impact"
+          "idx": 5,
+          "start": 80,
+          "end": 102,
+          "label": "Model: the header",
+          "isQuestion": false
         },
         {
-          "start": 139,
-          "label": "Model: the dignity"
+          "idx": 6,
+          "start": 102,
+          "end": 126,
+          "label": "Model: purpose and nominee",
+          "isQuestion": false
         },
         {
-          "start": 158,
-          "label": "Model: persuade and close"
+          "idx": 7,
+          "start": 126,
+          "end": 151,
+          "label": "Model: the impact",
+          "isQuestion": false
         },
         {
-          "start": 177,
-          "label": "Task 2 prompt"
+          "idx": 8,
+          "start": 151,
+          "end": 169,
+          "label": "Model: the dignity",
+          "isQuestion": false
         },
         {
-          "start": 199,
-          "label": "Article plan"
+          "idx": 9,
+          "start": 169,
+          "end": 188,
+          "label": "Model: persuade and close",
+          "isQuestion": false
         },
         {
-          "start": 227,
-          "label": "Model: headline and lead"
+          "idx": 10,
+          "start": 188,
+          "end": 196,
+          "label": "Task 2 overview",
+          "isQuestion": false
         },
         {
-          "start": 250,
-          "label": "Model: why and preparation"
+          "idx": 11,
+          "start": 196,
+          "end": 217,
+          "label": "Task 2 prompt",
+          "isQuestion": false
         },
         {
-          "start": 271,
-          "label": "Model: race day and thanks"
+          "idx": 12,
+          "start": 217,
+          "end": 244,
+          "label": "Article plan",
+          "isQuestion": false
         },
         {
-          "start": 293,
-          "label": "Summary"
+          "idx": 13,
+          "start": 244,
+          "end": 266,
+          "label": "Model: headline and lead",
+          "isQuestion": false
+        },
+        {
+          "idx": 14,
+          "start": 266,
+          "end": 287,
+          "label": "Model: why and preparation",
+          "isQuestion": false
+        },
+        {
+          "idx": 15,
+          "start": 287,
+          "end": 301,
+          "label": "Model: race day",
+          "isQuestion": false
+        },
+        {
+          "idx": 16,
+          "start": 301,
+          "end": 318,
+          "label": "Model: finish and thanks",
+          "isQuestion": false
+        },
+        {
+          "idx": 17,
+          "start": 318,
+          "end": 358,
+          "label": "Summary",
+          "isQuestion": false
         }
       ],
       "checks": [
@@ -22127,63 +23989,109 @@
     },
     "cg-english-l1-writing": {
       "id": "cg-english-l1-writing",
-      "ytId": "iilJ_am81co",
+      "ytId": "G72vbVw1P4k",
       "mode": "mock",
       "title": "City & Guilds English L1 Writing (Sample Paper 1)",
       "tutor": "Subi",
       "subject": "english",
       "chapters": [
         {
+          "idx": 0,
           "start": 0,
-          "label": "Intro & Goals"
+          "end": 18,
+          "label": "Intro & Goals",
+          "isQuestion": false
         },
         {
-          "start": 17,
-          "label": "Task 1 prompt"
+          "idx": 1,
+          "start": 18,
+          "end": 45,
+          "label": "Task 1 prompt",
+          "isQuestion": false
         },
         {
-          "start": 41,
-          "label": "Report plan"
+          "idx": 2,
+          "start": 45,
+          "end": 83,
+          "label": "Report plan",
+          "isQuestion": false
         },
         {
-          "start": 71,
-          "label": "Model: title and intro"
+          "idx": 3,
+          "start": 83,
+          "end": 108,
+          "label": "Model: title and intro",
+          "isQuestion": false
         },
         {
-          "start": 95,
-          "label": "Model: personal life"
+          "idx": 4,
+          "start": 108,
+          "end": 137,
+          "label": "Model: personal life",
+          "isQuestion": false
         },
         {
-          "start": 113,
-          "label": "Model: business and world"
+          "idx": 5,
+          "start": 137,
+          "end": 177,
+          "label": "Model: business and world",
+          "isQuestion": false
         },
         {
-          "start": 133,
-          "label": "Model: life without it"
+          "idx": 6,
+          "start": 177,
+          "end": 205,
+          "label": "Model: wider world finish and close",
+          "isQuestion": false
         },
         {
-          "start": 146,
-          "label": "Task 2 prompt"
+          "idx": 7,
+          "start": 205,
+          "end": 230,
+          "label": "Task 2 prompt",
+          "isQuestion": false
         },
         {
-          "start": 160,
-          "label": "Letter plan"
+          "idx": 8,
+          "start": 230,
+          "end": 270,
+          "label": "Letter plan",
+          "isQuestion": false
         },
         {
-          "start": 188,
-          "label": "Model: address and greeting"
+          "idx": 9,
+          "start": 270,
+          "end": 294,
+          "label": "Model: address and greeting",
+          "isQuestion": false
         },
         {
-          "start": 208,
-          "label": "Model: fault and response"
+          "idx": 10,
+          "start": 294,
+          "end": 333,
+          "label": "Model: fault and response",
+          "isQuestion": false
         },
         {
-          "start": 228,
-          "label": "Model: action and close"
+          "idx": 11,
+          "start": 333,
+          "end": 347,
+          "label": "Model: the action wanted",
+          "isQuestion": false
         },
         {
-          "start": 245,
-          "label": "Summary"
+          "idx": 12,
+          "start": 347,
+          "end": 368,
+          "label": "Model: replacement, close and sign-off",
+          "isQuestion": false
+        },
+        {
+          "idx": 13,
+          "start": 368,
+          "end": 405,
+          "label": "Summary",
+          "isQuestion": false
         }
       ],
       "checks": [
@@ -22256,63 +24164,137 @@
     },
     "cg-english-l2-writing": {
       "id": "cg-english-l2-writing",
-      "ytId": "QLwUhLQ2tRI",
+      "ytId": "ULL2lwYn8w0",
       "mode": "mock",
       "title": "City & Guilds English L2 Writing (Practice Paper)",
       "tutor": "Subi",
       "subject": "english",
       "chapters": [
         {
+          "idx": 0,
           "start": 0,
-          "label": "Intro & Goals"
+          "end": 17,
+          "label": "Intro & Goals",
+          "isQuestion": false
         },
         {
+          "idx": 1,
           "start": 17,
-          "label": "Task 1 prompt"
+          "end": 43,
+          "label": "Task 1 prompt",
+          "isQuestion": false
         },
         {
-          "start": 40,
-          "label": "Blog plan"
+          "idx": 2,
+          "start": 43,
+          "end": 80,
+          "label": "Blog plan",
+          "isQuestion": false
         },
         {
-          "start": 66,
-          "label": "Model: title and hook"
+          "idx": 3,
+          "start": 80,
+          "end": 121,
+          "label": "Model: headline and hook",
+          "isQuestion": false
         },
         {
-          "start": 88,
-          "label": "Model: the evidence"
+          "idx": 4,
+          "start": 121,
+          "end": 142,
+          "label": "Model: the food and soil",
+          "isQuestion": false
         },
         {
-          "start": 100,
-          "label": "Model: the jobs"
-        },
-        {
-          "start": 113,
-          "label": "Model: concession and close"
-        },
-        {
-          "start": 129,
-          "label": "Task 2 prompt"
-        },
-        {
+          "idx": 5,
           "start": 142,
-          "label": "Letter plan"
+          "end": 162,
+          "label": "Model: the green jobs",
+          "isQuestion": false
         },
         {
-          "start": 169,
-          "label": "Model: address and greeting"
+          "idx": 6,
+          "start": 162,
+          "end": 182,
+          "label": "Model: green work & concession",
+          "isQuestion": false
         },
         {
-          "start": 185,
-          "label": "Model: identity and case"
+          "idx": 7,
+          "start": 182,
+          "end": 202,
+          "label": "Model: pivot & word count",
+          "isQuestion": false
         },
         {
-          "start": 203,
-          "label": "Model: critique and close"
+          "idx": 8,
+          "start": 202,
+          "end": 226,
+          "label": "Task 2 prompt",
+          "isQuestion": false
         },
         {
-          "start": 217,
-          "label": "Summary"
+          "idx": 9,
+          "start": 226,
+          "end": 259,
+          "label": "Letter plan",
+          "isQuestion": false
+        },
+        {
+          "idx": 10,
+          "start": 259,
+          "end": 271,
+          "label": "Model: sender & recipient",
+          "isQuestion": false
+        },
+        {
+          "idx": 11,
+          "start": 271,
+          "end": 286,
+          "label": "Model: greeting & subject line",
+          "isQuestion": false
+        },
+        {
+          "idx": 12,
+          "start": 286,
+          "end": 306,
+          "label": "Model: who you are",
+          "isQuestion": false
+        },
+        {
+          "idx": 13,
+          "start": 306,
+          "end": 327,
+          "label": "Model: community garden case",
+          "isQuestion": false
+        },
+        {
+          "idx": 14,
+          "start": 327,
+          "end": 348,
+          "label": "Model: critiquing the rival bid",
+          "isQuestion": false
+        },
+        {
+          "idx": 15,
+          "start": 348,
+          "end": 362,
+          "label": "Model: the clear verdict",
+          "isQuestion": false
+        },
+        {
+          "idx": 16,
+          "start": 362,
+          "end": 376,
+          "label": "Model: sign-off and word count",
+          "isQuestion": false
+        },
+        {
+          "idx": 17,
+          "start": 376,
+          "end": 412,
+          "label": "Summary",
+          "isQuestion": false
         }
       ],
       "checks": [
@@ -22382,6 +24364,404 @@
           "why": "A strong case gives the benefits, then explains why the alternative is worse."
         }
       ]
+    },
+    "tquk-english-l1-writing": {
+      "id": "tquk-english-l1-writing",
+      "ytId": "itIXV0C4VpI",
+      "mode": "mock",
+      "title": "Tquk English L1 Writing",
+      "tutor": "Subi",
+      "subject": "english",
+      "chapters": [
+        {
+          "idx": 0,
+          "start": 0,
+          "end": 17,
+          "label": "Intro & Goals",
+          "isQuestion": false
+        },
+        {
+          "idx": 1,
+          "start": 17,
+          "end": 38,
+          "label": "Task 1 prompt",
+          "isQuestion": false
+        },
+        {
+          "idx": 2,
+          "start": 38,
+          "end": 62,
+          "label": "Email plan",
+          "isQuestion": false
+        },
+        {
+          "idx": 3,
+          "start": 62,
+          "end": 81,
+          "label": "Model: greeting and hook",
+          "isQuestion": false
+        },
+        {
+          "idx": 4,
+          "start": 81,
+          "end": 95,
+          "label": "Model: the town",
+          "isQuestion": false
+        },
+        {
+          "idx": 5,
+          "start": 95,
+          "end": 107,
+          "label": "Model: the sights",
+          "isQuestion": false
+        },
+        {
+          "idx": 6,
+          "start": 107,
+          "end": 120,
+          "label": "Model: the sign-off",
+          "isQuestion": false
+        },
+        {
+          "idx": 7,
+          "start": 120,
+          "end": 136,
+          "label": "Task 2 prompt",
+          "isQuestion": false
+        },
+        {
+          "idx": 8,
+          "start": 136,
+          "end": 160,
+          "label": "Leaflet plan",
+          "isQuestion": false
+        },
+        {
+          "idx": 9,
+          "start": 160,
+          "end": 177,
+          "label": "Model: title and learning",
+          "isQuestion": false
+        },
+        {
+          "idx": 10,
+          "start": 177,
+          "end": 188,
+          "label": "Model: what they spot",
+          "isQuestion": false
+        },
+        {
+          "idx": 11,
+          "start": 188,
+          "end": 200,
+          "label": "Model: fun and booking",
+          "isQuestion": false
+        },
+        {
+          "idx": 12,
+          "start": 200,
+          "end": 238,
+          "label": "Summary",
+          "isQuestion": false
+        }
+      ],
+      "checks": []
+    },
+    "tquk-english-l2-writing": {
+      "id": "tquk-english-l2-writing",
+      "ytId": "Gl_K36soMCE",
+      "mode": "mock",
+      "title": "Tquk English L2 Writing",
+      "tutor": "Subi",
+      "subject": "english",
+      "chapters": [
+        {
+          "idx": 0,
+          "start": 0,
+          "end": 19,
+          "label": "Intro & Goals",
+          "isQuestion": false
+        },
+        {
+          "idx": 1,
+          "start": 19,
+          "end": 39,
+          "label": "Task 1 prompt",
+          "isQuestion": false
+        },
+        {
+          "idx": 2,
+          "start": 39,
+          "end": 74,
+          "label": "Letter plan",
+          "isQuestion": false
+        },
+        {
+          "idx": 3,
+          "start": 74,
+          "end": 90,
+          "label": "Model: letter layout & greeting",
+          "isQuestion": false
+        },
+        {
+          "idx": 4,
+          "start": 90,
+          "end": 106,
+          "label": "Model: purpose & colon intro",
+          "isQuestion": false
+        },
+        {
+          "idx": 5,
+          "start": 106,
+          "end": 122,
+          "label": "Model: weekly sports & workshops",
+          "isQuestion": false
+        },
+        {
+          "idx": 6,
+          "start": 122,
+          "end": 140,
+          "label": "Model: seasonal events & impact",
+          "isQuestion": false
+        },
+        {
+          "idx": 7,
+          "start": 140,
+          "end": 154,
+          "label": "Model: question & formal close",
+          "isQuestion": false
+        },
+        {
+          "idx": 8,
+          "start": 154,
+          "end": 175,
+          "label": "Task 2 prompt",
+          "isQuestion": false
+        },
+        {
+          "idx": 9,
+          "start": 175,
+          "end": 209,
+          "label": "Email plan",
+          "isQuestion": false
+        },
+        {
+          "idx": 10,
+          "start": 209,
+          "end": 232,
+          "label": "Model: email header & schedule",
+          "isQuestion": false
+        },
+        {
+          "idx": 11,
+          "start": 232,
+          "end": 254,
+          "label": "Model: duties & free entry",
+          "isQuestion": false
+        },
+        {
+          "idx": 12,
+          "start": 254,
+          "end": 271,
+          "label": "Model: shared travel & CV value",
+          "isQuestion": false
+        },
+        {
+          "idx": 13,
+          "start": 271,
+          "end": 285,
+          "label": "Model: deadline CTA & sign-off",
+          "isQuestion": false
+        },
+        {
+          "idx": 14,
+          "start": 285,
+          "end": 323,
+          "label": "Summary",
+          "isQuestion": false
+        }
+      ],
+      "checks": []
+    },
+    "negative-numbers": {
+      "id": "negative-numbers",
+      "ytId": "9NDmYpf0qoI",
+      "mode": "topic",
+      "title": "Negative Numbers",
+      "tutor": "Subi",
+      "subject": "maths",
+      "chapters": [
+        {
+          "idx": 0,
+          "start": 0,
+          "end": 19,
+          "label": "Negative Numbers",
+          "isQuestion": false
+        },
+        {
+          "idx": 1,
+          "start": 19,
+          "end": 47,
+          "label": "Below Zero in Real Life",
+          "isQuestion": false
+        },
+        {
+          "idx": 2,
+          "start": 47,
+          "end": 79,
+          "label": "Rules & Number Line",
+          "isQuestion": false
+        },
+        {
+          "idx": 3,
+          "start": 79,
+          "end": 126,
+          "label": "Worked Exam Model",
+          "isQuestion": false
+        },
+        {
+          "idx": 4,
+          "start": 126,
+          "end": 158,
+          "label": "Your Turn",
+          "isQuestion": false
+        },
+        {
+          "idx": 5,
+          "start": 158,
+          "end": 202,
+          "label": "Watch Out!",
+          "isQuestion": false
+        },
+        {
+          "idx": 6,
+          "start": 202,
+          "end": 228,
+          "label": "Summary",
+          "isQuestion": false
+        }
+      ],
+      "checks": []
+    },
+    "two-way-tables": {
+      "id": "two-way-tables",
+      "ytId": "9d2YKeNR4wk",
+      "mode": "topic",
+      "title": "Two Way Tables",
+      "tutor": "Subi",
+      "subject": "maths",
+      "chapters": [
+        {
+          "idx": 0,
+          "start": 0,
+          "end": 20,
+          "label": "Two-Way Tables",
+          "isQuestion": false
+        },
+        {
+          "idx": 1,
+          "start": 20,
+          "end": 62,
+          "label": "Build the Survey Table",
+          "isQuestion": false
+        },
+        {
+          "idx": 2,
+          "start": 62,
+          "end": 93,
+          "label": "Fractions & Correct Totals",
+          "isQuestion": false
+        },
+        {
+          "idx": 3,
+          "start": 93,
+          "end": 136,
+          "label": "Worked Exam Model",
+          "isQuestion": false
+        },
+        {
+          "idx": 4,
+          "start": 136,
+          "end": 174,
+          "label": "Your Turn",
+          "isQuestion": false
+        },
+        {
+          "idx": 5,
+          "start": 174,
+          "end": 212,
+          "label": "Watch Out!",
+          "isQuestion": false
+        },
+        {
+          "idx": 6,
+          "start": 212,
+          "end": 238,
+          "label": "Summary",
+          "isQuestion": false
+        }
+      ],
+      "checks": []
+    },
+    "pressure": {
+      "id": "pressure",
+      "ytId": "MionHHj8-UM",
+      "mode": "topic",
+      "title": "Pressure",
+      "tutor": "Subi",
+      "subject": "maths",
+      "chapters": [
+        {
+          "idx": 0,
+          "start": 0,
+          "end": 19,
+          "label": "Pressure, Force & Area",
+          "isQuestion": false
+        },
+        {
+          "idx": 1,
+          "start": 19,
+          "end": 43,
+          "label": "Heel vs Wide Boot",
+          "isQuestion": false
+        },
+        {
+          "idx": 2,
+          "start": 43,
+          "end": 89,
+          "label": "Formula Triangle & Units",
+          "isQuestion": false
+        },
+        {
+          "idx": 3,
+          "start": 89,
+          "end": 137,
+          "label": "Worked Exam Model",
+          "isQuestion": false
+        },
+        {
+          "idx": 4,
+          "start": 137,
+          "end": 181,
+          "label": "Your Turn",
+          "isQuestion": false
+        },
+        {
+          "idx": 5,
+          "start": 181,
+          "end": 220,
+          "label": "Watch Out!",
+          "isQuestion": false
+        },
+        {
+          "idx": 6,
+          "start": 220,
+          "end": 245,
+          "label": "Summary",
+          "isQuestion": false
+        }
+      ],
+      "checks": []
     }
   }
 }

@@ -37,7 +37,7 @@ def grab(video, at, path):
     return Image.open(path).convert("RGB")
 
 
-def cream_added(inside, after, xr=(95, 975), yr=(120, 700), step=2):
+def cream_added(inside, after, xr=(52, 1372), yr=(92, 960), step=2):
     a, b = inside.load(), after.load()
     n = 0
     for y in range(yr[0], yr[1], step):

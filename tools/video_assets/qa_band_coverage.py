@@ -21,12 +21,32 @@ import pymupdf
 HAND = ("Kalam", "Caveat")
 
 
+def all_paper_scenes(path):
+    src = open(path, encoding="utf-8").read()
+    pat = re.compile(
+        r"paper_scene\(\s*c\s*,\s*([A-Z0-9_]+)\s*,\s*(\d+)\s*,\s*"
+        r"\(([\d.]+),\s*([\d.]+),\s*([\d.]+),\s*([\d.]+)\)"
+        r"([^)]*(?:\([^)]*\)[^)]*)*)\)"
+    )
+    out = []
+    for m in re.finditer(pat, src):
+        doc_key = m.group(1)
+        page = int(m.group(2))
+        rect = tuple(float(m.group(i)) for i in range(3, 7))
+        tail = m.group(7) or ""
+        is_overview = bool(re.search(r"\ballow_overview\s*=\s*True\b", tail))
+        bw = max(1.0, rect[2] - rect[0])
+        bh = max(1.0, rect[3] - rect[1])
+        scale = min(1320.0 / bw, 868.0 / bh)
+        out.append((doc_key, page, rect, scale, is_overview))
+    return out
+
+
 def bands_from_spec(path, doc_key="MS"):
-    pat = re.compile(r"paper_scene\(c,\s*%s,\s*(\d+),\s*\(([\d.]+),\s*([\d.]+),\s*([\d.]+),\s*([\d.]+)\)" % doc_key)
     out = {}
-    for m in re.finditer(pat, open(path, encoding="utf-8").read()):
-        page = int(m.group(1))
-        out.setdefault(page, []).append(tuple(float(m.group(i)) for i in range(2, 6)))
+    for dk, page, rect, _, _ in all_paper_scenes(path):
+        if dk == doc_key:
+            out.setdefault(page, []).append(rect)
     return out
 
 
@@ -47,7 +67,19 @@ def main():
     ap.add_argument("spec")
     ap.add_argument("--pdf", required=True)
     ap.add_argument("--pages", default="")
+    ap.add_argument("--min-scale", type=float, default=2.25)
     a = ap.parse_args()
+
+    scenes = all_paper_scenes(a.spec)
+    low_zoom = 0
+    print(f"Zoom check (PAPER_DOC_BOX 1320x868, min_scale={a.min_scale:.2f} px/pt):")
+    for dk, page, rect, scale, is_overview in scenes:
+        bw = rect[2] - rect[0]
+        bh = rect[3] - rect[1]
+        tag = "OVERVIEW" if is_overview else ("OK" if scale >= a.min_scale else "TOO_SMALL")
+        print(f"  {dk} p{page:<2d} ({bw:.0f}x{bh:.0f} pt) -> {scale:.2f} px/pt [{tag}]")
+        if not is_overview and scale < a.min_scale:
+            low_zoom += 1
 
     bands = bands_from_spec(a.spec)
     pages = [int(p) for p in a.pages.split(",")] if a.pages else sorted(bands)
@@ -72,8 +104,12 @@ def main():
         for t in missing:
             print(f"    not fully inside any band: {t[:70]!r}")
         missing_total += len(missing)
-    print("\nPASS - every answer line is shown" if not missing_total else f"\nFAIL - {missing_total} line(s) never fully visible")
-    return 0 if not missing_total else 1
+    ok = (missing_total == 0 and low_zoom == 0)
+    if ok:
+        print("\nPASS - every answer line is shown and all reading bands meet zoom floor")
+    else:
+        print(f"\nFAIL - {missing_total} missing line(s), {low_zoom} low-zoom band(s)")
+    return 0 if ok else 1
 
 
 if __name__ == "__main__":

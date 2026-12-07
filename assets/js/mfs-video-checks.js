@@ -416,7 +416,7 @@
       var fbCls = 'mfs-vc-feedback ' + (isRight ? 'is-good' : 'is-bad');
       var statusText = isRight
         ? '<i class="fa-solid fa-circle-check" style="color:#34d399;"></i> Spot on!'
-        : '<i class="fa-solid fa-circle-xmark" style="color:#f87171;"></i> Not quite — check the examiner trap below';
+        : '<i class="fa-solid fa-circle-xmark" style="color:#f87171;"></i> Not quite — check the common mistake below';
       var jumpBtn = '';
       if (typeof ch.cueSec === 'number' && !isNaN(ch.cueSec)) {
         var btnCls = isRight ? 'mfs-vc-btn-rewatch is-subtle' : 'mfs-vc-btn-rewatch';
@@ -500,7 +500,7 @@
         '<div class="mfs-vc-pause-banner">' +
         '<div class="mfs-vc-pause-banner-text">' +
         '<i class="fa-solid fa-circle-pause" style="color:#38bdf8; font-size:1.05rem;"></i>' +
-        '<span>Paused after <strong>' + escapeHtml(ctx.pausedChapter.label) + '</strong> — Quick Examiner Check</span>' +
+        '<span>Paused after <strong>' + escapeHtml(ctx.pausedChapter.label) + '</strong> — Quick Check</span>' +
         '</div>' +
         '<div class="mfs-vc-pause-actions">' +
         '<button type="button" class="mfs-vc-btn-continue" data-vc-continue="1">Continue to next question <i class="fa-solid fa-arrow-right"></i></button>' +

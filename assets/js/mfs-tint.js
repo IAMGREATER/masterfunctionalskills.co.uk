@@ -319,8 +319,8 @@
     function syncUnitsWithFilters() {
       var qInput = document.getElementById('topicSearchInput') || document.getElementById('topicSearch');
       var hasQuery = qInput && (qInput.value || '').trim().length > 0;
-      var activePill = document.querySelector('#mfsHubFilterBar .mfs-filter-pill.active, .category-filter-bar .btn-cat-filter.active, .category-filter-bar .filter-btn.active');
-      var activeCat = activePill ? (activePill.getAttribute('data-filter') || 'all') : 'all';
+      var activePill = document.querySelector('#mfsHubFilterBar .mfs-filter-pill.active, .category-filter-bar .btn-cat-filter.active, .category-filter-bar .filter-btn.active, .filter-chip.active');
+      var activeCat = activePill ? (activePill.getAttribute('data-filter') || (/^\s*all\b/i.test(activePill.textContent || '') ? 'all' : 'filtered')) : 'all';
       var isFiltered = hasQuery || (activeCat !== 'all');
 
       unitEls.forEach(function(unit) {
@@ -349,9 +349,105 @@
     if (searchInput) {
       searchInput.addEventListener('input', function() { setTimeout(syncUnitsWithFilters, 0); });
     }
-    document.querySelectorAll('#mfsHubFilterBar, .category-filter-bar').forEach(function(bar) {
+    var filterContainers = Array.prototype.slice.call(document.querySelectorAll('#mfsHubFilterBar, .category-filter-bar'));
+    document.querySelectorAll('.filter-chip').forEach(function(chip) {
+      if (chip.parentNode && filterContainers.indexOf(chip.parentNode) === -1) {
+        filterContainers.push(chip.parentNode);
+      }
+    });
+    filterContainers.forEach(function(bar) {
       bar.addEventListener('click', function() { setTimeout(syncUnitsWithFilters, 0); });
     });
+  }
+
+  function initHubMasteryTracker() {
+    if (document.getElementById('mfsMasteryLabel')) return;
+
+    var rowItems = Array.prototype.slice.call(document.querySelectorAll('.topic-row'));
+    var cardItems = rowItems.length === 0
+      ? Array.prototype.slice.call(document.querySelectorAll('.basics-unit-card'))
+      : [];
+    var items = rowItems.length > 0 ? rowItems : cardItems;
+    if (items.length === 0) return;
+
+    var pageSlug = (window.location.pathname.split('/').pop() || 'hub')
+      .replace(/\.html$/i, '')
+      .replace(/[^a-z0-9_-]/gi, '_');
+    var STORAGE_KEY = 'mfs_prog_' + pageSlug;
+    var saved = {};
+    try { saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}'); } catch (e) {}
+
+    var widget = document.createElement('div');
+    widget.className = 'mfs-mastery-widget';
+    widget.title = 'Tick topics as you complete them — saved automatically on this device';
+    widget.innerHTML =
+      '<span id="mfsMasteryLabel">0 / ' + items.length + ' Mastered</span>' +
+      '<div class="mfs-mastery-track"><div class="mfs-mastery-fill" id="mfsMasteryFill"></div></div>';
+
+    if (rowItems.length > 0) {
+      var firstChip = document.querySelector('.filter-chip');
+      var filterMount = document.querySelector('.category-filter-bar') || (firstChip ? firstChip.parentNode : null);
+      if (filterMount) {
+        filterMount.style.alignItems = 'center';
+        filterMount.appendChild(widget);
+      } else {
+        var standaloneRowBar = document.createElement('div');
+        standaloneRowBar.className = 'mfs-mastery-standalone-bar';
+        standaloneRowBar.innerHTML = '<span style="font-weight:700; font-size:0.9rem; color:var(--navy-dark,#0f172a);"><i class="fa-solid fa-list-check" style="color:var(--accent,#0284c7); margin-right:6px;"></i> Your Topic Progress</span>';
+        standaloneRowBar.appendChild(widget);
+        var host = document.getElementById('topicsContainer') || rowItems[0].closest('.mfs-hub-unit') || rowItems[0];
+        if (host && host.parentNode) host.parentNode.insertBefore(standaloneRowBar, host);
+      }
+    } else {
+      var grid = document.querySelector('.basics-module-grid');
+      if (grid && grid.parentNode) {
+        var basicsBar = document.createElement('div');
+        basicsBar.className = 'mfs-mastery-standalone-bar';
+        basicsBar.innerHTML = '<span style="font-weight:700; font-size:0.9rem; color:var(--navy-dark,#0f172a);"><i class="fa-solid fa-list-check" style="color:var(--accent,#0284c7); margin-right:6px;"></i> Track Your Digital Basics Progress</span>';
+        basicsBar.appendChild(widget);
+        grid.parentNode.insertBefore(basicsBar, grid);
+      }
+    }
+
+    function updateMasteryBar() {
+      var done = 0;
+      items.forEach(function(item) {
+        var chk = item.querySelector('.mfs-topic-done-chk, .mfs-mastery-check');
+        if (chk && chk.checked) done++;
+      });
+      var lbl = document.getElementById('mfsMasteryLabel');
+      var fill = document.getElementById('mfsMasteryFill');
+      if (lbl) lbl.textContent = done + ' / ' + items.length + ' Mastered';
+      if (fill && items.length > 0) fill.style.width = Math.round((done / items.length) * 100) + '%';
+    }
+
+    items.forEach(function(item, idx) {
+      var isCard = cardItems.length > 0;
+      var titleEl = isCard ? item.querySelector('h3') : item.querySelector('.topic-title');
+      if (!titleEl || item.querySelector('.mfs-topic-done-chk, .mfs-mastery-check')) return;
+
+      var key = (titleEl.textContent || ('item_' + idx)).trim().toLowerCase().replace(/\s+/g, '_');
+      var chk = document.createElement('input');
+      chk.type = 'checkbox';
+      chk.className = 'mfs-topic-done-chk';
+      chk.title = 'Mark topic as revised';
+      chk.setAttribute('aria-label', 'Mark topic as revised');
+      chk.checked = !!saved[key];
+      chk.addEventListener('click', function(ev) { ev.stopPropagation(); });
+      chk.addEventListener('change', function() {
+        saved[key] = chk.checked;
+        try { localStorage.setItem(STORAGE_KEY, JSON.stringify(saved)); } catch (e) {}
+        updateMasteryBar();
+      });
+
+      titleEl.style.display = 'flex';
+      titleEl.style.alignItems = isCard ? 'flex-start' : 'center';
+      titleEl.style.gap = '6px';
+      if (isCard) chk.style.marginTop = '3px';
+      titleEl.insertBefore(chk, titleEl.firstChild);
+    });
+
+    updateMasteryBar();
   }
 
   // ==========================================================================
@@ -558,6 +654,7 @@
       applyFocusMode(true, false);
     }
     initHubUnitAccordions();
+    initHubMasteryTracker();
     initTouchDropdowns();
     // Inject compact Global Search icon button ONLY on legacy pages missing #mfsNavSearchBtn
     var navActions = document.querySelector('.mfs-nav-actions');

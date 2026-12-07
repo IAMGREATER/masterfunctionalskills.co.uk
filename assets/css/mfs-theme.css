@@ -4478,3 +4478,53 @@ body.focus-mode *::after {
 .mfs-hub-unit .topic-row .topic-meta-tags {
   display: none !important;
 }
+
+/* Subject Hub Mastery Tick Boxes & Progress Bar */
+.mfs-mastery-widget {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--text-secondary, #334155);
+  margin-left: auto;
+}
+.mfs-mastery-track {
+  width: 120px;
+  height: 9px;
+  background: #e2e8f0;
+  border-radius: 999px;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+.mfs-mastery-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #0284c7, #16a34a);
+  width: 0%;
+  transition: width 0.25s ease;
+}
+.mfs-topic-done-chk {
+  width: 18px;
+  height: 18px;
+  accent-color: #16a34a;
+  cursor: pointer;
+  flex-shrink: 0;
+  margin-right: 6px;
+}
+.mfs-mastery-standalone-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  background: var(--bg-card, #ffffff);
+  border: 1.5px solid var(--border, #e2e8f0);
+  border-radius: 12px;
+  padding: 12px 18px;
+  margin-bottom: 16px;
+}
+@media (max-width: 720px) {
+  .mfs-mastery-widget {
+    margin-left: 0;
+  }
+}

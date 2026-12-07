@@ -1,0 +1,137 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:04.355
+Hello, I'm Sonya, from Master Functional Skills.
+
+2
+00:00:04.355 --> 00:00:14.625
+Shift digits left or right, keep leading zeros, and read scales accurately.
+
+3
+00:00:14.625 --> 00:00:18.960
+Let us see why 'just add a zero' can fail on decimals.
+
+4
+00:00:18.960 --> 00:00:27.490
+Trap: writing 2.6 × 100 = 2.600 leaves the value unchanged!
+
+5
+00:00:27.490 --> 00:00:44.865
+Multiply moves digits LEFT: 2.6 × 100 = 260; 0.45 × 1,000 = 450.
+
+6
+00:00:44.865 --> 00:00:56.920
+Divide moves digits RIGHT: 3,200 ÷ 1,000 = 3.2; 27 ÷ 1,000 = 0.027.
+
+7
+00:00:56.920 --> 00:01:07.005
+Multiply by 10 / 100 / 1,000 shifts 1, 2, or 3 columns left.
+
+8
+00:01:07.005 --> 00:01:17.185
+2.6 -> shift 2 left -> fill gap with zero -> 260.
+
+9
+00:01:17.185 --> 00:01:26.735
+Divide by 10 / 100 / 1,000 shifts 1, 2, or 3 columns right.
+
+10
+00:01:26.735 --> 00:01:37.400
+27 ÷ 1,000 shifts 3 right: always write the leading zero -> 0.027.
+
+11
+00:01:37.400 --> 00:01:48.705
+Model 1: convert 1.25 litres to millilitres (1 L = 1,000 ml).
+
+12
+00:01:48.705 --> 00:01:55.365
+Litres -> millilitres: multiply by 1,000.
+
+13
+00:01:55.365 --> 00:02:05.735
+1.25 -> 12.5 -> 125 -> 1,250.
+
+14
+00:02:05.735 --> 00:02:11.945
+Final Answer: 1,250 ml.
+
+15
+00:02:11.945 --> 00:02:20.735
+Model 2: fuel gauge from 0 to 400 L with 8 equal spaces.
+
+16
+00:02:20.735 --> 00:02:29.820
+(a) One space = 400 ÷ 8 = 50 litres.
+
+17
+00:02:29.820 --> 00:02:37.640
+(b) 5th tick = 5 × 50 = 250 litres.
+
+18
+00:02:37.640 --> 00:02:42.765
+Work out 45 ÷ 1,000.
+
+19
+00:02:42.765 --> 00:02:50.605
+Pause the video now, and have a go.
+
+20
+00:02:50.605 --> 00:02:55.785
+Step 1: shift digits 3 places RIGHT.
+
+21
+00:02:55.785 --> 00:03:03.080
+45 -> 4.5 -> 0.45 -> 0.045.
+
+22
+00:03:03.080 --> 00:03:09.760
+Answer: 0.045.
+
+23
+00:03:09.760 --> 00:03:13.080
+Three common mistakes to watch out for.
+
+24
+00:03:13.080 --> 00:03:17.880
+Mistake 1: moving only one place instead of two.
+
+25
+00:03:17.880 --> 00:03:28.080
+4.6 × 100 = 460 (2 places left).
+
+26
+00:03:28.080 --> 00:03:33.265
+Mistake 2: counting lines instead of gaps.
+
+27
+00:03:33.265 --> 00:03:42.170
+Count spaces between lines: 50 ÷ 5 = 10 ml per tick.
+
+28
+00:03:42.170 --> 00:03:46.665
+Mistake 3: digits shifted the wrong way.
+
+29
+00:03:46.665 --> 00:03:53.320
+Check: × makes answers bigger, ÷ makes answers smaller.
+
+30
+00:03:53.320 --> 00:03:55.295
+So, remember:
+
+31
+00:03:55.295 --> 00:04:02.335
+Multiply = shift LEFT (bigger); Divide = shift RIGHT (smaller).
+
+32
+00:04:02.335 --> 00:04:09.090
+Include the leading zero on decimals below 1.
+
+33
+00:04:09.090 --> 00:04:14.575
+Count spaces, not lines, on every scale.
+
+34
+00:04:14.575 --> 00:04:20.240
+Try the worksheet on masterfunctionalskills.co.uk!

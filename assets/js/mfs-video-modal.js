@@ -71,6 +71,20 @@
       tutor: 'Tutor Subi',
       poster: 'assets/img/posters/lists-tally-charts-and-line-graphs-poster.jpg'
     },
+    'multiplying-dividing-10-100-1000': {
+      ytId: 'FjfHnx6M__A',
+      title: "Multiplying & Dividing by 10, 100, 1,000 \u2022 Masterclass Walkthrough",
+      series: 'Open Awards, Edexcel & City & Guilds Maths Level 1',
+      tutor: 'Tutor Sonya',
+      poster: 'assets/img/posters/multiplying-dividing-10-100-1000-sonya-poster.jpg'
+    },
+    'square-numbers': {
+      ytId: '_ZiEICir0YE',
+      title: "Square Numbers \u2022 Masterclass Walkthrough",
+      series: 'Open Awards, Edexcel & City & Guilds Maths Level 1',
+      tutor: 'Tutor Emma',
+      poster: 'assets/img/posters/square-numbers-emma-poster.jpg'
+    },
     'everyday-scales-thermometers-and-timetables': {
       ytId: '8hIgzw9Q2xQ',
       title: "Scales, Thermometers & Timetables \u2022 Masterclass Walkthrough",
@@ -1889,6 +1903,24 @@
       localVideo: 'assets/video/sonya-e3-lists-tallies-tables-and-charts-walkthrough.mp4',
       poster: 'assets/img/posters/e3-lists-tallies-tables-and-charts-poster.jpg',
       title: 'E3 Maths: Lists, Tally Charts, Tables & Bar Charts (Foundation Lesson)',
+      series: 'Entry 3 Maths Foundation'
+    },
+    'e3-grid-references': {
+      ytId: 'UYaMB7gR5xo',
+      poster: 'assets/img/posters/e3-grid-references-sonya-poster.jpg',
+      title: 'E3 Maths: Grid References on Maps (Foundation Lesson)',
+      series: 'Entry 3 Maths Foundation'
+    },
+    'e3-perimeter': {
+      ytId: 'SxjL3uMf1Gc',
+      poster: 'assets/img/posters/e3-perimeter-emma-poster.jpg',
+      title: 'E3 Maths: Perimeter Around Flat Shapes (Foundation Lesson)',
+      series: 'Entry 3 Maths Foundation'
+    },
+    'e3-venn-and-carroll-diagrams': {
+      ytId: 'dyq7igf2ZbI',
+      poster: 'assets/img/posters/e3-venn-and-carroll-diagrams-sonya-poster.jpg',
+      title: 'E3 Maths: Venn & Carroll Diagrams (Foundation Lesson)',
       series: 'Entry 3 Maths Foundation'
     },
     'e3-english-reading-everyday-texts': {

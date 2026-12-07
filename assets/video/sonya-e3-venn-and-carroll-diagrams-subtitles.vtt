@@ -1,0 +1,121 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:04.355
+Hello, I'm Sonya, from Master Functional Skills.
+
+2
+00:00:04.355 --> 00:00:14.850
+Sort groups with Venn circles, overlaps, and Yes/No Carroll tables.
+
+3
+00:00:14.850 --> 00:00:19.400
+Let us see how Venn and Carroll diagrams work.
+
+4
+00:00:19.400 --> 00:00:31.975
+Venn diagram: 4 dog only, 2 BOTH in overlap, 3 cat only, 1 neither.
+
+5
+00:00:31.975 --> 00:00:41.600
+Carroll table: 5 + 7 + 3 + 5 = 20 workers — one box per person.
+
+6
+00:00:41.600 --> 00:00:48.735
+Rule 1: Fill the 'both' overlap FIRST.
+
+7
+00:00:48.735 --> 00:00:54.640
+Rule 2: Subtract the middle number from each group (6, 2 = 4).
+
+8
+00:00:54.640 --> 00:01:03.600
+Rule 3: Match Yes/No rows and columns; add all 4 boxes to check.
+
+9
+00:01:03.600 --> 00:01:14.320
+10 people: 6 dog, 5 cat, 2 both. Find dog only, cat only, neither.
+
+10
+00:01:14.320 --> 00:01:21.535
+1) Write 2 in the middle overlap.
+
+11
+00:01:21.535 --> 00:01:31.130
+2) Dog only: 6, 2 = 4 (and 3 with a cat only).
+
+12
+00:01:31.130 --> 00:01:41.520
+3) Inside total is 9 -> 10, 9 = 1 outside (neither).
+
+13
+00:01:41.520 --> 00:01:49.320
+Final Answer: 4 dog only, 2 both, 3 cat only, 1 neither (total = 10).
+
+14
+00:01:49.320 --> 00:01:58.330
+12 friends: 7 like tea, 6 coffee, 3 both. How many like tea ONLY?
+
+15
+00:01:58.330 --> 00:02:06.170
+Pause the video now, and have a go.
+
+16
+00:02:06.170 --> 00:02:10.915
+1) Middle overlap = 3 (like both).
+
+17
+00:02:10.915 --> 00:02:18.100
+2) Tea only: 7, 3 = 4.
+
+18
+00:02:18.100 --> 00:02:24.760
+Answer: 4 friends like tea only.
+
+19
+00:02:24.760 --> 00:02:28.080
+Three common mistakes to watch out for.
+
+20
+00:02:28.080 --> 00:02:32.055
+Mistake 1: forgetting to subtract the middle number.
+
+21
+00:02:32.055 --> 00:02:41.475
+Subtract 2 from each circle so 4 + 2 + 3 = 9.
+
+22
+00:02:41.475 --> 00:02:45.770
+Mistake 2: leaving out the 'neither' number outside.
+
+23
+00:02:45.770 --> 00:02:52.225
+10, 9 = 1 neither goes outside the circles.
+
+24
+00:02:52.225 --> 00:02:57.315
+Mistake 3: putting one item in more than one Carroll box.
+
+25
+00:02:57.315 --> 00:03:05.960
+1 item = 1 box only; sum all 4 boxes to check.
+
+26
+00:03:05.960 --> 00:03:07.935
+So, remember:
+
+27
+00:03:07.935 --> 00:03:13.870
+Fill Venn overlap FIRST, then subtract for each 'only' group.
+
+28
+00:03:13.870 --> 00:03:19.845
+Check total and write 'neither' outside the circles.
+
+29
+00:03:19.845 --> 00:03:26.325
+Use Yes/No rows and columns: one box per item.
+
+30
+00:03:26.325 --> 00:03:32.840
+Try the Venn & Carroll worksheet on masterfunctionalskills.co.uk!

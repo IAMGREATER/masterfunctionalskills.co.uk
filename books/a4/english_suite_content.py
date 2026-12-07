@@ -126,10 +126,10 @@ MOCK_ENGLISH_L2_PAPERS = [{'paper_num': 1,
             'time': '35 Minutes',
             'words': '250&ndash;300 words',
             'scenario': 'You are an administrative coordinator at a community health clinic in an urban borough. The Regional Health Board '
-                        'has announced a &pound;5,000 community investment grant to fund grassroots facility improvements. Write a formal '
+                        'has announced a £5,000 community investment grant to fund grassroots facility improvements. Write a formal '
                         'proposal letter to the Board Director, Dr Angela Simmons, proposing how your clinic would utilise this funding.',
             'bullets': ['Explain specific accessibility and physical access barriers currently experienced by patients at your clinic.',
-                        'Detail two distinct initiatives the &pound;5,000 grant would finance and how each will be implemented.',
+                        'Detail two distinct initiatives the £5,000 grant would finance and how each will be implemented.',
                         'Outline how the clinical team will evaluate the success of the improvements over the next twelve months.']},
   'task2': {'title': 'Task 2: Informative &amp; Persuasive Article &bull; Electric Urban Travel',
             'marks': 15,

@@ -532,7 +532,7 @@ ENGLISH_L2_MOCKS = [
         "text_b": (
             "<h3>Text B: Independent Business Forum &bull; Editorial &amp; Case Study</h3>"
             "<p><b>Punitive Charges Threaten the Survival of Independent Trades</b><br>"
-            "<i>By Marcus Thorne, Secretary of the Regional Federation of Independent Trades &bull; 22 May 2024</i></p>"
+            "<i>By Graham Fletcher, Secretary of the Regional Federation of Independent Trades &bull; 22 May 2024</i></p>"
             "<p>No sensible business owner disputes the desirability of cleaner air, but municipal policymakers have introduced "
             "Clean Air Zones with reckless disregard for economic reality. Small, independent family firms are currently being squeezed by rising interest rates, "
             "skyrocketing business insurance premiums, and extortionate commercial fuel bills. Imposing a mandatory daily charge of &pound;12.50 to &pound;50.00 "
@@ -547,7 +547,7 @@ ENGLISH_L2_MOCKS = [
         "reading_q1_5": [
             {"q": "Q1. In Text A, identify two numerical statistics demonstrating the health impact of air pollution.", "marks": 2, "lines": 28},
             {"q": "Q2. Explain in your own words what the author of Text A means by the phrase <i>'luxury for the privileged'</i>.", "marks": 2, "lines": 28},
-            {"q": "Q3. From Text B, identify one verified fact and two subjective opinions expressed regarding commercial vans.", "marks": 3, "lines": 34},
+            {"q": "Q3. From Text B, identify one verified fact and one subjective opinion expressed regarding commercial vans.", "marks": 2, "lines": 28},
             {"q": "Q4. In Text B, identify two distinct economic challenges currently facing small business owners, other than clean air charges.", "marks": 2, "lines": 28},
             {"q": "Q5. State one language technique used by the author of Text B to influence the reader's emotions, and quote an example.", "marks": 2, "lines": 28}
         ],
@@ -566,7 +566,7 @@ ENGLISH_L2_MOCKS = [
                     "&bull; Explain the community's concerns regarding the sudden introduction of daily charging fees.<br>"
                     "&bull; Acknowledge the documented public health benefits of reducing roadside emissions.<br>"
                     "&bull; Propose practical compromise measures, such as a 12-month grace period, vehicle upgrade subsidies, and commercial charging hubs.<br>"
-                    "Use formal register, professional layout (addresses, date, salutation), and sophisticated paragraph transitions.",
+                    "Use formal register, professional layout (addresses, date, salutation), and clear paragraph transitions. <b>Target length: 250&ndash;300 words.</b>",
             "marks": 21
         },
         "writing_t2": {
@@ -576,7 +576,7 @@ ENGLISH_L2_MOCKS = [
                     "&bull; Detail the environmental and financial benefits of switching to public transport, cycling, or car sharing.<br>"
                     "&bull; Outline the incentives provided by the company (e.g. cycle-to-work loan schemes, discounted railcards, EV pool cars).<br>"
                     "&bull; Encourage staff to take part in an upcoming 'Zero-Emission Commute Challenge'.<br>"
-                    "Use an engaging title, clear subheadings, bullet points, and an encouraging yet professional tone.",
+                    "Use an engaging title, clear subheadings, bullet points, and an encouraging yet professional tone. <b>Target length: 200&ndash;250 words.</b>",
             "marks": 15
         }
     },
@@ -619,7 +619,7 @@ ENGLISH_L2_MOCKS = [
         "reading_q1_5": [
             {"q": "Q1. In Text A, identify two statistical benefits associated with the adoption of hybrid working.", "marks": 2, "lines": 28},
             {"q": "Q2. Explain the meaning of the phrase <i>'Autonomy is not abandonment'</i> as used in Text A.", "marks": 2, "lines": 28},
-            {"q": "Q3. From Text B, identify one factual finding regarding remote staff and two opinions expressed regarding corporate motivation.", "marks": 3, "lines": 34},
+            {"q": "Q3. From Text B, identify one factual finding regarding remote staff and one opinion expressed regarding home boundaries.", "marks": 2, "lines": 28},
             {"q": "Q4. According to Text B, which group of workers suffers disproportionately from remote working and why?", "marks": 2, "lines": 28},
             {"q": "Q5. Identify two negative vocabulary choices used in Text B to describe the modern digital work culture.", "marks": 2, "lines": 28}
         ],
@@ -636,7 +636,7 @@ ENGLISH_L2_MOCKS = [
                     "&bull; Evaluate the strengths and potential pitfalls of current flexible and remote working practices.<br>"
                     "&bull; Address concerns regarding employee isolation, communication overload, and work-life balance.<br>"
                     "&bull; Recommend specific, enforceable policy guidelines (e.g. core office collaboration days, a 'Right to Disconnect' protocol, and mentorship buddies).<br>"
-                    "Format your report with a professional title, executive summary, numbered section headings, and actionable conclusions.",
+                    "Format your report with a professional title, executive summary, numbered section headings, and actionable conclusions. <b>Target length: 250&ndash;300 words.</b>",
             "marks": 21
         },
         "writing_t2": {
@@ -646,7 +646,7 @@ ENGLISH_L2_MOCKS = [
                     "&bull; Share realistic insights into the day-to-day pressures facing staff working in modern high-pressure roles.<br>"
                     "&bull; Argue passionately for the introduction of dedicated monthly wellbeing hours and protected lunch periods.<br>"
                     "&bull; Call upon everyone to support one another and maintain open, compassionate communication.<br>"
-                    "Use rhetorical techniques (rule of three, emotive language, direct address) and an inspiring, collegial tone.",
+                    "Use rhetorical techniques (rule of three, emotive language, direct address) and an inspiring, collegial tone. <b>Target length: 200&ndash;250 words.</b>",
             "marks": 15
         }
     },
@@ -690,7 +690,7 @@ ENGLISH_L2_MOCKS = [
             {"q": "Q1. In Text A, identify two financial advantages of undertaking a Degree Apprenticeship compared to a standard degree.", "marks": 2, "lines": 28},
             {"q": "Q2. Explain what is meant by the phrase <i>'premier social mobility vehicle'</i> in Text A.", "marks": 2, "lines": 28},
             {"q": "Q3. From Text B, identify two lifetime benefits of university study cited by Professor Mansoor.", "marks": 2, "lines": 28},
-            {"q": "Q4. Identify one fact and two opinions presented in Text B regarding student loan debt.", "marks": 3, "lines": 34},
+            {"q": "Q4. Identify one fact and one opinion presented in Text B regarding student loan debt.", "marks": 2, "lines": 28},
             {"q": "Q5. What contrast is drawn in Text A between lecture hall learning and live industrial experience?", "marks": 2, "lines": 28}
         ],
         "reading_q6_9": [
@@ -706,7 +706,7 @@ ENGLISH_L2_MOCKS = [
                     "&bull; Analyse the financial considerations of both pathways (tuition fees, debt, training wages, and long-term earnings).<br>"
                     "&bull; Discuss the lifestyle and skill-development differences between academic campus life and workplace apprenticeship training.<br>"
                     "&bull; Provide a practical 4-step checklist to help readers evaluate which route best aligns with their personal strengths and career ambitions.<br>"
-                    "Include a compelling headline, engaging subheadings, balanced paragraphs, and an authoritative yet accessible register.",
+                    "Include a compelling headline, engaging subheadings, balanced paragraphs, and an authoritative yet accessible register. <b>Target length: 250&ndash;300 words.</b>",
             "marks": 21
         },
         "writing_t2": {
@@ -716,7 +716,7 @@ ENGLISH_L2_MOCKS = [
                     "&bull; Explain the urgent need for local businesses to invest in high-quality apprenticeships to close local skills gaps.<br>"
                     "&bull; Highlight how hosting apprentices boosts staff retention, productivity, and innovation.<br>"
                     "&bull; Urge the Chamber to establish a regional SME Apprentice Mentorship Network.<br>"
-                    "Use professional email formatting (Subject line, clear greeting, sign-off) and a persuasive, respectful tone.",
+                    "Use professional email formatting (Subject line, clear greeting, sign-off) and a persuasive, respectful tone. <b>Target length: 200&ndash;250 words.</b>",
             "marks": 15
         }
     },
@@ -757,14 +757,14 @@ ENGLISH_L2_MOCKS = [
             "Research across automated workplaces demonstrates that staff become passive button-pushers, hesitant to challenge automated outputs even when software generates glaring 'hallucinations' or factual errors. "
             "As one union shop steward cautioned: <i>'When we outsource thinking to machine code, we surrender the human judgement that protects our society from catastrophic blunders.'</i></p>"
             "<p>Furthermore, the relentless automation of entry-level tasks eliminates the traditional stepping stones by which young workers acquire foundational expertise. "
-            "Without stringent statutory regulation, mandatory algorithmic transparency audits, and guaranteed human-in-the-loop oversight, we risk sleepwalking into a fragmented, "
+            "Without stringent public regulation, mandatory algorithmic transparency audits, and guaranteed human-in-the-loop oversight, we risk sleepwalking into a fragmented, "
             "depersonalised economy dominated by unaccountable tech monopolies.</p>"
         ),
         "reading_q1_5": [
             {"q": "Q1. In Text A, identify two concrete tasks that automated AI software can handle to save worker time.", "marks": 2, "lines": 28},
             {"q": "Q2. Explain what is meant by the phrase <i>'augment human capabilities rather than replace staff'</i> in Text A.", "marks": 2, "lines": 28},
             {"q": "Q3. From Text B, identify two risks associated with training algorithms on historical workplace data.", "marks": 2, "lines": 28},
-            {"q": "Q4. In Text B, identify one verified fact and two opinions regarding algorithmic recruitment tools.", "marks": 3, "lines": 34},
+            {"q": "Q4. In Text B, identify one verified fact and one opinion regarding algorithmic recruitment tools.", "marks": 2, "lines": 28},
             {"q": "Q5. State the meaning of the word <i>'atrophy'</i> as used in the second paragraph of Text B.", "marks": 2, "lines": 28}
         ],
         "reading_q6_9": [
@@ -780,7 +780,7 @@ ENGLISH_L2_MOCKS = [
                     "&bull; Outline the primary productivity and service enhancements that AI tools offer to British businesses.<br>"
                     "&bull; Address serious ethical concerns, including algorithmic bias, deskilling of staff, and data privacy.<br>"
                     "&bull; Recommend three specific regulatory safeguards (such as mandatory staff upskilling, transparent algorithmic auditing, and human sign-off on automated decisions).<br>"
-                    "Structure your submission with a formal title, executive overview, numbered points, and authoritative academic register.",
+                    "Structure your submission with a formal title, executive overview, numbered points, and authoritative register. <b>Target length: 250&ndash;300 words.</b>",
             "marks": 21
         },
         "writing_t2": {
@@ -790,7 +790,7 @@ ENGLISH_L2_MOCKS = [
                     "&bull; Explain how to use the new AI software safely and efficiently for routine administrative tasks.<br>"
                     "&bull; Warn colleagues against critical pitfalls: never upload sensitive personal data (GDPR) and always verify factual accuracy.<br>"
                     "&bull; Review a specific workplace task, demonstrating how combining AI output with human editing produces superior results.<br>"
-                    "Use clear subheadings, 'Do and Don't' bullet checklists, and an encouraging, accessible tone.",
+                    "Use clear subheadings, 'Do and Don't' bullet checklists, and an encouraging, accessible tone. <b>Target length: 200&ndash;250 words.</b>",
             "marks": 15
         }
     },
@@ -821,7 +821,7 @@ ENGLISH_L2_MOCKS = [
             "<p><b>Fiscal Realism: Why Municipalities Cannot Afford Uncontrolled Leisure Subsidies</b><br>"
             "<i>By Victoria Hemming, Local Taxpayer Spokesperson &bull; 19 March 2025</i></p>"
             "<p>While everyone supports healthy recreation in principle, local taxpayers are entitled to demand financial accountability from cash-strapped local councils. "
-            "Across our region, municipal authorities face crippling statutory budget shortfalls in adult social care, child protection, and special educational needs provision. "
+            "Across our region, municipal authorities face crippling annual budget shortfalls in adult social care, child protection, and special educational needs provision. "
             "In this dire fiscal climate, spending &pound;4.2 million of borrowed public funds on a municipal sports complex—which requires an ongoing &pound;380,000 annual operational subsidy—is "
             "an act of profound fiscal irresponsibility.</p>"
             "<p>The reality is that municipal leisure centres are notorious financial black holes. Council run facilities frequently suffer from bureaucratic mismanagement, "
@@ -830,13 +830,13 @@ ENGLISH_L2_MOCKS = [
             "charging as little as &pound;15 per month without dipping into public coffers.</p>"
             "<p>If sports facilities are genuinely valued by local residents, they should be managed by independent sports trusts or commercial operators under self-sustaining models. "
             "Council taxes have increased by 28% over the past four years; struggling families cannot afford to foot the bill for council vanity projects while potholes go unrepaired "
-            "and elderly care services are slashed. Let us prioritise mandatory statutory duties before subsidising discretionary leisure ventures.</p>"
+            "and elderly care services are slashed. Let us prioritise mandatory essential duties before subsidising discretionary leisure ventures.</p>"
         ),
         "reading_q1_5": [
             {"q": "Q1. In Text A, what return on investment is achieved for every &pound;1 invested in community sports infrastructure?", "marks": 2, "lines": 28},
             {"q": "Q2. Identify two distinct community groups that benefit from the Redgrave sports pavilion in Text A.", "marks": 2, "lines": 28},
-            {"q": "Q3. From Text B, identify two statutory services that the author argues are being compromised by leisure spending.", "marks": 2, "lines": 28},
-            {"q": "Q4. Identify one fact and two subjective opinions expressed in Text B regarding council-run sports facilities.", "marks": 3, "lines": 34},
+            {"q": "Q3. From Text B, identify two essential council services that the author argues are being compromised by leisure spending.", "marks": 2, "lines": 28},
+            {"q": "Q4. Identify one fact and one subjective opinion expressed in Text B regarding council-run sports facilities.", "marks": 2, "lines": 28},
             {"q": "Q5. Explain what the author of Text B means by the term <i>'vanity projects'</i>.", "marks": 2, "lines": 28}
         ],
         "reading_q6_9": [
@@ -852,7 +852,7 @@ ENGLISH_L2_MOCKS = [
                     "&bull; Detail the current dilapidated condition of the sports pavilion and the community impact if it closes.<br>"
                     "&bull; Present compelling evidence of how a refurbished hub will improve public health, youth engagement, and social inclusion.<br>"
                     "&bull; Set out a clear, costed plan showing how the grant funding will be spent and how the facility will achieve long-term financial sustainability.<br>"
-                    "Use formal business letter structure (addresses, date, subject line, salutation), authoritative evidence, and a compelling persuasive register.",
+                    "Use formal business letter structure (addresses, date, subject line, salutation), authoritative evidence, and a compelling persuasive register. <b>Target length: 250&ndash;300 words.</b>",
             "marks": 21
         },
         "writing_t2": {
@@ -862,7 +862,7 @@ ENGLISH_L2_MOCKS = [
                     "&bull; Celebrate the positive impact that volunteer-run sport has had on local youngsters.<br>"
                     "&bull; Outline the specific volunteer roles available (e.g. coaching, refereeing, event catering, equipment maintenance) and business sponsorship packages.<br>"
                     "&bull; Issue an impassioned call to action inviting readers to attend an upcoming launch meeting.<br>"
-                    "Include a captivating headline, motivational subheadings, bullet points, and an enthusiastic, community-spirited tone.",
+                    "Include a captivating headline, motivational subheadings, bullet points, and an enthusiastic, community-spirited tone. <b>Target length: 200&ndash;250 words.</b>",
             "marks": 15
         }
     }
@@ -950,7 +950,7 @@ DIGITAL_SKILLS_UNITS = [
         ),
         "steps": [
             "Decide on the exact topic and key terms you need before you start typing.",
-            "Use quotation marks around key phrases (e.g. <code>&quot;statutory sick pay&quot;</code>) to eliminate irrelevant results.",
+            "Use quotation marks around key phrases (e.g. <code>&quot;apprenticeship minimum wage rates&quot;</code>) to eliminate irrelevant results.",
             "Add domain filters like <code>site:.gov.uk</code> or verified clinical domains to find official, trustworthy information.",
             "Skip the first few results marked 'Sponsored' or 'Ad'—these are paid commercial adverts, not official guidance.",
             "Compare information across at least two independent, reliable websites before quoting facts in your work."
@@ -1219,7 +1219,7 @@ DIGITAL_SKILLS_UNITS = [
             "&bull; <b>Official education and council portals use verified <code>.ac.uk</code> or <code>.gov.uk</code> domains</b>.<br>"
             "<i>Watch out for copycat websites:</i> If you search Google for services like 'renew driving licence' or 'apply for a UK passport', the top sponsored results are often private commercial companies. "
             "These websites look very official, but they charge you £30 to £80 in extra 'administration fees' just to forward your form to the government! "
-            "<i>Golden Rule:</i> Always check that the web address ends in <code>.gov.uk</code> where government services are free or charged only at the legal statutory fee.</p>"
+            "<i>Golden Rule:</i> Always check that the web address ends in <code>.gov.uk</code> where government services are free or charged only at the official standard fee.</p>"
             "<p><b>Completing Online Forms &amp; Uploading Documents:</b><br>"
             "&bull; <b>Mandatory Fields (marked with a red asterisk <code>*</code>):</b> These boxes MUST be filled in before you can submit the form.<br>"
             "&bull; <b>Data Validation:</b> Online forms check that your entries match expected rules. For example, if you enter an invalid postcode or leave out digits from your telephone number, the box will highlight in red with an error message explaining what to correct.<br>"
@@ -1327,7 +1327,7 @@ DIGITAL_SKILLS_MOCKS = [
             "Task 1 (Virtual Meeting Setup & Etiquette): Schedule a virtual induction session on Microsoft Teams for 30 apprentices. Configure meeting options (Presenter vs Attendee roles, lobby bypass), compose the meeting invitation with a clear agenda, and write 3 video call etiquette rules for attendees.",
             "Task 2 (Digital Presentation Design): Design a 4-slide Apprentice Digital Safety presentation following the 6x6 rule. Outline slide titles, bullet points for Slide 2 (Password Security & 2FA), and explain two design choices made to ensure visual accessibility.",
             "Task 3 (Cybersecurity Incident Triage): Review an incident where an apprentice clicked a suspicious link in an email claiming to offer an 'Apprentice Travel Grant'. Identify 4 red flags of phishing, outline the immediate steps to isolate the computer, and complete an incident triage log.",
-            "Task 4 (Data Protection & Subject Access): Outline the procedure for handling a Subject Access Request (SAR) under UK GDPR from an apprentice requesting their training records, specifying the statutory response deadline (1 calendar month) and verification steps."
+            "Task 4 (Data Protection & Subject Access): Outline the procedure for handling a Subject Access Request (SAR) under UK GDPR from an apprentice requesting their training records, specifying the legal response deadline (1 calendar month) and verification steps."
         ]
     },
     {
@@ -1696,20 +1696,19 @@ BKSB_MODES = [
         ]
     },
 
-    # Mode 14: Compound Measures: Density, Mass & Volume
+    # Mode 14: Compound Measures: Density, Mass, Volume & Speed-Distance-Time
     {
         "mode": 14,
-        "title": "Density, Mass, Volume & Pressure Formulas",
+        "title": "Density, Mass, Volume & Speed-Distance-Time",
         "strand": "Measures & Rates",
         "badge": "M14",
         "kw": "laboratory scale weighing chemical sample",
         "diagnosis": (
-            "Learners confuse the formula triangle relationships for Density = Mass / Volume and Pressure = Force / Area. "
-            "When asked to calculate mass, learners divide instead of multiplying."
+            "Learners confuse the formula triangles for Density = Mass / Volume and Speed = Distance / Time. "
+            "When asked to find mass or distance, learners mistakenly divide instead of multiplying."
         ),
         "golden_rule": (
-            "Rule: Remember the triangle: Mass on top, Density and Volume on the bottom (M = D &times; V). "
-            "Force on top, Pressure and Area on the bottom (F = P &times; A)!"
+            "Rule: Mass sits on top of the triangle (Mass = Density &times; Volume), and Distance sits on top of the triangle (Distance = Speed &times; Time)!"
         ),
         "model_fix": (
             "<b>Faulty Student Attempt:</b> A block of concrete has volume 0.5 m&sup3; and density 2,400 kg/m&sup3;. Student calculates Mass = 2400 &divide; 0.5 = 4800.<br>"
@@ -1717,7 +1716,7 @@ BKSB_MODES = [
         ),
         "drills": [
             "A metal casting has mass 4.2 kg and volume 0.0006 m&sup3;. Calculate the density in kg/m&sup3;.",
-            "A hydraulic press applies a force of 6,000 N over a piston area of 0.25 m&sup2;. Calculate the pressure in N/m&sup2;.",
+            "A courier van travels at an average speed of 48 mph for 2 hours 45 minutes. Calculate the total distance travelled in miles.",
             "Oak timber has a density of 750 kg/m&sup3;. A timber beam measures 4 m by 0.2 m by 0.15 m. Calculate the weight of the beam in kg."
         ]
     },
@@ -2092,7 +2091,7 @@ ENGLISH_L2_MOCKS.append({
         "headline": "Bridging the Digital Divide: Safeguarding Accessibility for Vulnerable Patients",
         "paragraphs": [
             "While metropolitan health boards celebrate digital innovation, community surveys conducted across 1,800 elderly and low-income households reveal substantial apprehension regarding online healthcare migration. Over 28% of patients aged 70 and above report lacking compatible touchscreen devices or reliable broadband connectivity capable of streaming video consultations without buffering.",
-            "Advocacy director Marcus Thorne warns against coercive digital pathways: 'When GP surgeries and hospital outpatient clinics mandate online booking portals and smartphone questionnaires, they inadvertently construct formidable barriers against society's most frail individuals. A patient in acute pain should never be reduced to wrestling with forgotten passwords or algorithmic error messages.'",
+            "Advocacy director David Osei warns against coercive digital pathways: 'When GP surgeries and hospital outpatient clinics mandate online booking portals and smartphone questionnaires, they inadvertently construct formidable barriers against society's most frail individuals. A patient in acute pain should never be reduced to wrestling with forgotten passwords or algorithmic error messages.'",
             "The report stresses that high-quality patient care requires hybrid optionality. Healthcare trusts must maintain dedicated telephone helplines and staffed walk-in clinics alongside virtual services. Digital inclusion coordinators should be stationed within GP practices to assist patients with video application setup, ensuring clinical efficiency does not compromise compassionate patient-centred healthcare."
         ]
     },
@@ -2112,13 +2111,13 @@ ENGLISH_L2_MOCKS.append({
     "writing_t1": {
         "type": "Formal Briefing Memo to Hospital Management Board",
         "scenario": "Your Community Healthcare Trust is reviewing its outpatient clinic strategy to decide the future balance between virtual video appointments and face-to-face clinical sessions.",
-        "task": "Write a formal briefing memo to the Hospital Management Board. In your memo, you must:<br>&bull; Evaluate the clinical and logistical benefits of expanding video appointments for routine follow-ups.<br>&bull; Detail the risks of excluding elderly, disabled, or low-income patients without digital access.<br>&bull; Recommend a balanced hybrid model, including digital support coordinators and preserved face-to-face appointments.<br>Use formal executive layout (To, From, Date, Subject, Numbered Sections), professional register, and balanced argumentation.",
+        "task": "Write a formal briefing memo to the Hospital Management Board. In your memo, you must:<br>&bull; Evaluate the clinical and logistical benefits of expanding video appointments for routine follow-ups.<br>&bull; Detail the risks of excluding elderly, disabled, or low-income patients without digital access.<br>&bull; Recommend a balanced hybrid model, including digital support coordinators and preserved face-to-face appointments.<br>Use formal executive layout (To, From, Date, Subject, Numbered Sections), professional register, and balanced argumentation. <b>Target length: 250&ndash;300 words.</b>",
         "marks": 21
     },
     "writing_t2": {
         "type": "Persuasive Opinion Article for Local Newspaper",
         "scenario": "Your local community is debating whether the regional medical centre should reduce in-person reception desks in favour of digital self-service check-in tablets and online appointment triage.",
-        "task": "Write a persuasive opinion article for your regional newspaper. In your article, you must:<br>&bull; Express your viewpoint on the balance between modern technological efficiency and human care.<br>&bull; Highlight the experiences of vulnerable community members who struggle with digital-only systems.<br>&bull; Propose actionable solutions to ensure no patient is left behind.<br>Deploy an engaging headline, emotive language, rhetorical questions, and an inspiring call to action.",
+        "task": "Write a persuasive opinion article for your regional newspaper. In your article, you must:<br>&bull; Express your viewpoint on the balance between modern technological efficiency and human care.<br>&bull; Highlight the experiences of vulnerable community members who struggle with digital-only systems.<br>&bull; Propose actionable solutions to ensure no patient is left behind.<br>Deploy an engaging headline, emotive language, rhetorical questions, and an inspiring call to action. <b>Target length: 200&ndash;250 words.</b>",
         "marks": 15
     }
 })

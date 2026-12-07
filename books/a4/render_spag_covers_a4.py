@@ -103,7 +103,6 @@ SPAG_COVERS = [
         "pills": ["Spelling Patterns", "Sentence Punctuation", "Simple Grammar", "Full Answer Key"],
         "footer_spec": "FUNCTIONAL SKILLS CURRICULUM &bull; ENTRY 3",
         "footer_ed": "INDEPENDENT STUDY GUIDE",
-        "photo_path": PHOTO_E3_PATH,
         "back_callout_title": "PAIR WITH OUR ENTRY 3 GUIDE",
         "back_callout_text": "Use alongside the <b>Master Functional Skills English Entry 3 Core Guide</b> to practise forms, notes, and short emails.",
         "bg_css": "radial-gradient(circle at 80% 20%, #9a3412 0%, #7c2d12 50%, #431407 100%)",

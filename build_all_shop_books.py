@@ -25,14 +25,14 @@ BOOKS_IMG_DIR = os.path.join(PROJECT_DIR, "assets", "img", "books")
 os.makedirs(BOOKS_IMG_DIR, exist_ok=True)
 
 TEXTURE_WRITING = "/home/subi/Nextcloud/NVMe469GB/Work/Pearson Writing Guide/Cover Mockups/cover_writing_hands.jpg"
-TEXTURE_E3_READING = os.path.join(PROJECT_DIR, "assets", "img", "book_photos", "reading_thematic", "mc6_comparing_texts.jpg")
-TEXTURE_READING = os.path.join(PROJECT_DIR, "assets", "img", "book_photos", "reading_thematic", "mc2_scanning_text.jpg")
+TEXTURE_E3_READING = TEXTURE_WRITING
+TEXTURE_READING = os.path.join(PROJECT_DIR, "assets", "img", "book_photos", "classroom_studying_adults", "library_books.jpg")
 TEXTURE_MATHS_E3 = os.path.join(BOOKS_IMG_DIR, "cover_maths_e3_calculations.png")
 TEXTURE_MATHS_L1 = os.path.join(BOOKS_IMG_DIR, "cover_maths_l1_calculations.png")
 TEXTURE_MATHS_L2 = os.path.join(BOOKS_IMG_DIR, "cover_maths_l2_calculations.png")
-TEXTURE_DIGITAL = os.path.join(PROJECT_DIR, "assets", "img", "book_photos", "digital_thematic", "d1_hardware_workspace.jpg")
-TEXTURE_BKSB = os.path.join(PROJECT_DIR, "assets", "img", "book_photos", "bksb_remediation", "bksb_01.jpg")
-TEXTURE_SLC = os.path.join(PROJECT_DIR, "assets", "img", "book_photos", "digital_thematic", "d15_mock3_apprentice_training.jpg")
+TEXTURE_DIGITAL = os.path.join(BOOKS_IMG_DIR, "cover_digital_tech_clean.png")
+TEXTURE_BKSB = os.path.join(BOOKS_IMG_DIR, "cover_bksb_clean.png")
+TEXTURE_SLC = os.path.join(BOOKS_IMG_DIR, "cover_slc_speaking.jpg")
 
 def get_book_texture(book):
     book_id = book.get("id", "").lower()
@@ -786,30 +786,53 @@ def build_cover_html(book):
     ])
 
     texture_img = get_book_texture(book)
+    bid = book["id"].lower()
+    if "maths_e3" in bid:
+        pat_img = f'<image href="file://{texture_img}" x="0" y="6" width="1000" height="220" preserveAspectRatio="xMidYMin slice"/>'
+    elif "bksb" in bid:
+        pat_img = f'<image href="file://{texture_img}" x="0" y="-45" width="1000" height="286" preserveAspectRatio="xMidYMid slice"/>'
+    elif "digital" in bid:
+        pat_img = f'<image href="file://{texture_img}" x="0" y="-25" width="1000" height="246" preserveAspectRatio="xMidYMid slice"/>'
+    elif "slc" in bid:
+        pat_img = f'<image href="file://{texture_img}" x="0" y="-36" width="1000" height="268" preserveAspectRatio="xMidYMid slice"/>'
+    else:
+        pat_img = f'<image href="file://{texture_img}" x="0" y="-60" width="1000" height="316" preserveAspectRatio="xMidYMid slice"/>'
+
     if is_white:
         knockout_html = f'''
         <div class="knockout-container" style="filter: drop-shadow(0 10px 20px rgba(0, 0, 0, 0.12));">
-          <svg class="knockout-svg" viewBox="0 0 1000 170" preserveAspectRatio="none">
+          <svg class="knockout-svg" viewBox="0 0 1000 196" preserveAspectRatio="none">
             <defs>
-              <pattern id="kw_pat_{book['id']}" patternUnits="userSpaceOnUse" width="1000" height="170">
-                <image href="file://{texture_img}" x="0" y="-85" width="1000" height="340" preserveAspectRatio="xMidYMid slice"/>
+              <pattern id="kw_pat_{book['id']}" patternUnits="userSpaceOnUse" width="1000" height="196">
+                {pat_img}
               </pattern>
             </defs>
-            <text x="0" y="152" font-family="'Oswald', sans-serif" font-weight="700" font-size="200" textLength="1000" lengthAdjust="spacingAndGlyphs" fill="none" stroke="#000000" stroke-width="3" stroke-linejoin="round">{book["knockout_word"]}</text>
-            <text x="0" y="152" font-family="'Oswald', sans-serif" font-weight="700" font-size="200" textLength="1000" lengthAdjust="spacingAndGlyphs" fill="url(#kw_pat_{book['id']})">{book["knockout_word"]}</text>
+            <text x="0" y="170" font-family="'Oswald', sans-serif" font-weight="700" font-size="192" textLength="1000" lengthAdjust="spacingAndGlyphs" fill="none" stroke="#000000" stroke-width="3" stroke-linejoin="round">{book["knockout_word"]}</text>
+            <text x="0" y="170" font-family="'Oswald', sans-serif" font-weight="700" font-size="192" textLength="1000" lengthAdjust="spacingAndGlyphs" fill="url(#kw_pat_{book['id']})">{book["knockout_word"]}</text>
           </svg>
         </div>
         '''
     else:
+        stroke_attr = ""
+        shadow_css = "filter: drop-shadow(0 14px 28px rgba(0, 0, 0, 0.6));"
+        if book["id"] == "digital_skills":
+            stroke_attr = ' stroke="#00e5ff" stroke-width="2.6" stroke-linejoin="round"'
+            shadow_css = "filter: drop-shadow(0 0 18px rgba(0, 229, 255, 0.55));"
+        elif book["id"] == "bksb_remediation":
+            stroke_attr = ' stroke="#93c5fd" stroke-width="2.0" stroke-linejoin="round"'
+            shadow_css = "filter: drop-shadow(0 10px 24px rgba(0, 0, 0, 0.55));"
+        elif book["id"] == "slc_mastery":
+            stroke_attr = ' stroke="#fbbf24" stroke-width="2.0" stroke-linejoin="round"'
+            shadow_css = "filter: drop-shadow(0 8px 20px rgba(0, 0, 0, 0.55));"
         knockout_html = f'''
-        <div class="knockout-container" style="filter: drop-shadow(0 14px 28px rgba(0, 0, 0, 0.6));">
-          <svg class="knockout-svg" viewBox="0 0 1000 170" preserveAspectRatio="none">
+        <div class="knockout-container" style="{shadow_css}">
+          <svg class="knockout-svg" viewBox="0 0 1000 196" preserveAspectRatio="none">
             <defs>
-              <pattern id="kw_pat_{book['id']}" patternUnits="userSpaceOnUse" width="1000" height="170">
-                <image href="file://{texture_img}" x="0" y="-85" width="1000" height="340" preserveAspectRatio="xMidYMid slice"/>
+              <pattern id="kw_pat_{book['id']}" patternUnits="userSpaceOnUse" width="1000" height="196">
+                {pat_img}
               </pattern>
             </defs>
-            <text x="0" y="152" font-family="'Oswald', sans-serif" font-weight="700" font-size="205" textLength="1000" lengthAdjust="spacingAndGlyphs" fill="url(#kw_pat_{book['id']})">{book["knockout_word"]}</text>
+            <text x="0" y="170" font-family="'Oswald', sans-serif" font-weight="700" font-size="192" textLength="1000" lengthAdjust="spacingAndGlyphs" fill="url(#kw_pat_{book['id']})"{stroke_attr}>{book["knockout_word"]}</text>
           </svg>
         </div>
         '''

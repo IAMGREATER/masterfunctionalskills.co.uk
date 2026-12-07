@@ -228,12 +228,12 @@ def resolve_reading_photo(rel_path):
 
 def reading_hero_image(rel_path, caption="", height_mm=70):
     uri = resolve_reading_photo(rel_path)
-    obj_pos = TOP_ALIGNED_PHOTOS.get(rel_path, "center 22%")
+    obj_pos = TOP_ALIGNED_PHOTOS.get(rel_path, "center 10%")
     return K.split_hero_card(
         uri,
         caption=caption,
         height_mm=max(float(height_mm or 70), 60.0),
-        pos=obj_pos,
+        pos="center 10%" if obj_pos.startswith("center 2") else obj_pos,
         kicker="READING IN CONTEXT",
         margin="1.0mm 0 1.8mm 0",
     )
@@ -250,9 +250,9 @@ def reading_float_photo_card(rel_path, caption="", width_mm=82, height_mm=46, si
         f"<div style='float:{side};width:{width_mm}mm;margin:{margin};"
         f"border:1.5px solid var(--primary);border-radius:6px;overflow:hidden;"
         f"background:#fff;box-shadow:0 1.5px 4px rgba(0,0,0,0.08);'>"
-        f"<div style='width:100%;aspect-ratio:16/9;overflow:hidden;background:#0f172a;'>"
+        f"<div style='width:100%;aspect-ratio:16/10;overflow:hidden;background:#0f172a;'>"
         f"<img src='{uri}' alt='' style='width:100%;height:100%;"
-        f"object-fit:cover;object-position:center 25%;display:block;'/>"
+        f"object-fit:cover;object-position:center 10%;display:block;'/>"
         f"</div>"
         f"{cap_html}"
         f"</div>"

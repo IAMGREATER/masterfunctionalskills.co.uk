@@ -39,7 +39,7 @@ MOCK_ENGLISH_L2_PHOTOS = bpm.get_book_photos("Mock_Pack_English_L2")
 BKSB_PHOTOS = bpm.get_book_photos("BKSB_Remediation_Workbook")
 
 
-def specialist_hero_image(photo_path, caption="", height_mm=58, obj_pos="center 15%"):
+def specialist_hero_image(photo_path, caption="", height_mm=58, obj_pos="center 10%"):
     if not photo_path:
         return ""
     req_h = float(height_mm or 58)
@@ -48,7 +48,7 @@ def specialist_hero_image(photo_path, caption="", height_mm=58, obj_pos="center 
         Path(photo_path).resolve(),
         caption=caption,
         height_mm=h,
-        pos=obj_pos or "center 20%",
+        pos=obj_pos or "center 10%",
         kicker="WORKPLACE & EXAM CONTEXT",
         margin="0.8mm 0 1.4mm 0",
     )
@@ -74,14 +74,14 @@ def bksb_toc_p1(title, subtitle, level_badge, groups, footer):
     """Standard uncluttered 1-column Table of Contents (Part 1, page 2)."""
     return K.standard_toc_page(
         book_title=title,
-        level_kicker="Master Functional Skills &bull; Diagnostic Remediation",
+        level_kicker="Master Functional Skills &bull; Skills Gap Practice",
         subtitle=subtitle,
         sections=groups,
         footer_book=footer,
         page_no=2,
         cols=1,
         part_label="Part 1 of 2",
-        footer_note="Continued on Page 3 &bull; Lead Tutor: Abdul",
+        footer_note="Continued on Page 3 &bull; Lead Tutor: Subi",
     )
 
 
@@ -89,14 +89,14 @@ def bksb_toc_p2(title, subtitle, level_badge, groups, footer):
     """Standard uncluttered 1-column Table of Contents (Part 2, page 3)."""
     return K.standard_toc_page(
         book_title=title,
-        level_kicker="Master Functional Skills &bull; Diagnostic Remediation",
+        level_kicker="Master Functional Skills &bull; Skills Gap Practice",
         subtitle=subtitle,
         sections=groups,
         footer_book=footer,
         page_no=3,
         cols=1,
         part_label="Part 2 of 2",
-        footer_note="Gap-Fixing Course Begins on Page 4 &bull; Lead Tutor: Abdul",
+        footer_note="Skills Gap Course Begins on Page 4 &bull; Lead Tutor: Subi",
     )
 
 
@@ -155,7 +155,7 @@ def get_cartoon(keywords, exclude=None):
 
 
 def cartoon_tip(cartoon_path, name, text):
-    clean_name = "Abdul" if "abdul" in str(name).lower() else name
+    clean_name = "Subi" if ("abdul" in str(name).lower() or "priya" in str(name).lower()) else name
     return K.tutor_tip(f"{clean_name} &bull; Lead Tutor", text, kicker="EXAMINER &amp; TUTOR TIP")
 
 K.cartoon_tip = cartoon_tip
@@ -196,7 +196,7 @@ def build_mock_maths_l2():
     # p2: Inside Cover & Examination Blueprint
     pages.append(K.inside_cover(
         "Functional Skills Mathematics &bull; Level 2",
-        "Official 8-Mock Examination Pack &bull; Complete Papers, Step-by-Step Mark Schemes &amp; Step-by-Step Mark Schemes",
+        "Official 8-Mock Examination Pack &bull; Complete Papers, Exam Workshops &amp; Step-by-Step Mark Schemes",
         "Maths Level 2",
         [
             ("1", "Level 2 Essential Formulae: Geometry &amp; 3D Solids", "3"),
@@ -247,7 +247,7 @@ def build_mock_maths_l2():
             "</table>",
             title="Measures, Rates &amp; Statistics Matrix"
         )
-        + K.cartoon_tip(get_cartoon("abdul tutor explaining"), "Abdul",
+        + K.cartoon_tip(get_cartoon("subi tutor explaining"), "Subi",
                         "Time Trap Alert! 2 hours 15 minutes is 2.25 hours, NOT 2.15 hours! Always convert minutes to decimal hours by dividing by 60 before using speed formulas.")
         + K.fill_notes("Key Conversion Facts (e.g. 1 m&sup3; = 1,000 litres, 1 gallon = 4.55 litres)", 28)
     )
@@ -290,11 +290,173 @@ def build_mock_maths_l2():
                       f"<td style='border-bottom:1px solid #e2e8f0;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td></tr>"
                       for i in range(1, 9))
             + "</table>",
-            title="Pearson Edexcel Level 2 Pass Benchmark: 38–42 Marks (approx. 60–65%)"
+            title="Pearson Edexcel Level 2 Typical Pass Score: 38–42 Marks (approx. 60–65%)"
         )
         + K.fill_notes("Target Topics for Post-Mock Revision &amp; 1-to-1 Tutoring", 24)
     )
     pages.append(K.page(p6_body, header=(BOOK, "Score Tracker"), footer=BOOK, page_no=6))
+
+    # Helper: 33 proportional inline SVGs & clean tables matched strictly to Maths L2 questions
+    def _svg_wrap(vw, vh, inner, cap=""):
+        cap_h = f"<div style='font-size:8pt;color:#475569;margin-top:0.5mm;'>{cap}</div>" if cap else ""
+        return (
+            f"<div style='text-align:center;margin:1mm 0 0.5mm 0;'>"
+            f"<svg viewBox='0 0 {vw} {vh}' style='height:23mm;width:auto;max-width:100%;background:#fff;border:1px solid #cbd5e1;border-radius:4px;padding:1mm;'>{inner}</svg>"
+            f"{cap_h}</div>"
+        )
+
+    def _svg_rect(w_lbl, h_lbl, cut_lbl=""):
+        inner = (
+            f"<rect x='30' y='14' width='150' height='68' fill='#eff6ff' stroke='#1d4ed8' stroke-width='2'/>"
+            f"<text x='105' y='95' font-size='11' font-weight='700' fill='#0f172a' text-anchor='middle'>{w_lbl}</text>"
+            f"<text x='190' y='52' font-size='11' font-weight='700' fill='#0f172a'>{h_lbl}</text>"
+        )
+        if cut_lbl:
+            inner += (
+                f"<rect x='46' y='28' width='48' height='30' fill='#fee2e2' stroke='#dc2626' stroke-width='1.5' stroke-dasharray='3,2'/>"
+                f"<text x='70' y='47' font-size='8.5' font-weight='700' fill='#991b1b' text-anchor='middle'>{cut_lbl}</text>"
+            )
+        return _svg_wrap(245, 102, inner, "Diagram not drawn to scale")
+
+    def _svg_lshape(t_lbl, l_lbl, r_lbl, b_lbl):
+        inner = (
+            f"<polygon points='45,12 115,12 115,48 195,48 195,86 45,86' fill='#ecfdf5' stroke='#047857' stroke-width='2'/>"
+            f"<text x='80' y='10' font-size='9.5' font-weight='700' fill='#0f172a' text-anchor='middle'>{t_lbl}</text>"
+            f"<text x='40' y='53' font-size='9.5' font-weight='700' fill='#0f172a' text-anchor='end'>{l_lbl}</text>"
+            f"<text x='201' y='71' font-size='9.5' font-weight='700' fill='#0f172a'>{r_lbl}</text>"
+            f"<text x='120' y='99' font-size='9.5' font-weight='700' fill='#0f172a' text-anchor='middle'>{b_lbl}</text>"
+        )
+        return _svg_wrap(245, 104, inner, "Diagram not drawn to scale")
+
+    def _svg_circle(lbl, is_radius=True):
+        if is_radius:
+            line = "<line x1='105' y1='48' x2='145' y2='48' stroke='#dc2626' stroke-width='2'/><circle cx='105' cy='48' r='2.5' fill='#0f172a'/>"
+            txt = f"<text x='125' y='43' font-size='10' font-weight='700' fill='#dc2626' text-anchor='middle'>{lbl}</text>"
+        else:
+            line = "<line x1='65' y1='48' x2='145' y2='48' stroke='#dc2626' stroke-width='2' stroke-dasharray='4,2'/><circle cx='105' cy='48' r='2.5' fill='#0f172a'/>"
+            txt = f"<text x='105' y='42' font-size='10' font-weight='700' fill='#dc2626' text-anchor='middle'>{lbl}</text>"
+        return _svg_wrap(210, 96, f"<circle cx='105' cy='48' r='39' fill='#eff6ff' stroke='#1d4ed8' stroke-width='2'/>{line}{txt}", "Diagram not drawn to scale")
+
+    def _svg_semi(d_lbl):
+        inner = (
+            f"<path d='M 40,74 A 65,58 0 0,1 170,74 Z' fill='#fef3c7' stroke='#b45309' stroke-width='2'/>"
+            f"<text x='105' y='89' font-size='10.5' font-weight='700' fill='#0f172a' text-anchor='middle'>{d_lbl}</text>"
+        )
+        return _svg_wrap(210, 96, inner, "Semicircular plan (not to scale)")
+
+    def _svg_cuboid(l_lbl, w_lbl, h_lbl):
+        inner = (
+            f"<polygon points='38,34 150,34 150,82 38,82' fill='#dbeafe' stroke='#1e40af' stroke-width='1.8'/>"
+            f"<polygon points='38,34 64,16 176,16 150,34' fill='#bfdbfe' stroke='#1e40af' stroke-width='1.8'/>"
+            f"<polygon points='150,34 176,16 176,64 150,82' fill='#93c5fd' stroke='#1e40af' stroke-width='1.8'/>"
+            f"<text x='94' y='96' font-size='10' font-weight='700' fill='#0f172a' text-anchor='middle'>{l_lbl}</text>"
+            f"<text x='182' y='44' font-size='10' font-weight='700' fill='#0f172a'>{h_lbl}</text>"
+            f"<text x='169' y='78' font-size='9.5' font-weight='700' fill='#0f172a'>{w_lbl}</text>"
+        )
+        return _svg_wrap(225, 102, inner, "3D Cuboid (not drawn to scale)")
+
+    def _svg_cyl(r_lbl, h_lbl, horizontal=False):
+        if horizontal:
+            inner = (
+                f"<rect x='46' y='24' width='118' height='50' fill='#e0f2fe' stroke='#0369a1' stroke-width='1.8'/>"
+                f"<ellipse cx='46' cy='49' rx='11' ry='25' fill='#bae6fd' stroke='#0369a1' stroke-width='1.8'/>"
+                f"<ellipse cx='164' cy='49' rx='11' ry='25' fill='#bae6fd' stroke='#0369a1' stroke-width='1.8'/>"
+                f"<text x='105' y='89' font-size='10' font-weight='700' fill='#0f172a' text-anchor='middle'>{h_lbl}</text>"
+                f"<text x='180' y='52' font-size='10' font-weight='700' fill='#dc2626'>{r_lbl}</text>"
+            )
+            return _svg_wrap(235, 96, inner, "Cylinder (not drawn to scale)")
+        inner = (
+            f"<rect x='68' y='24' width='74' height='56' fill='#e0f2fe' stroke='#0369a1' stroke-width='1.8'/>"
+            f"<ellipse cx='105' cy='80' rx='37' ry='9' fill='#bae6fd' stroke='#0369a1' stroke-width='1.8'/>"
+            f"<ellipse cx='105' cy='24' rx='37' ry='9' fill='#f0f9ff' stroke='#0369a1' stroke-width='1.8'/>"
+            f"<line x1='105' y1='24' x2='142' y2='24' stroke='#dc2626' stroke-width='1.8'/>"
+            f"<text x='124' y='13' font-size='9.5' font-weight='700' fill='#dc2626' text-anchor='middle'>{r_lbl}</text>"
+            f"<text x='149' y='56' font-size='10' font-weight='700' fill='#0f172a'>{h_lbl}</text>"
+        )
+        return _svg_wrap(225, 96, inner, "Cylinder (not drawn to scale)")
+
+    def _svg_trap(a_lbl, b_lbl, h_lbl):
+        inner = (
+            f"<polygon points='62,22 148,22 178,76 32,76' fill='#fef3c7' stroke='#b45309' stroke-width='2'/>"
+            f"<line x1='62' y1='22' x2='62' y2='76' stroke='#dc2626' stroke-width='1.5' stroke-dasharray='3,2'/>"
+            f"<text x='105' y='16' font-size='10' font-weight='700' fill='#0f172a' text-anchor='middle'>{a_lbl}</text>"
+            f"<text x='105' y='92' font-size='10' font-weight='700' fill='#0f172a' text-anchor='middle'>{b_lbl}</text>"
+            f"<text x='66' y='54' font-size='9.5' font-weight='700' fill='#dc2626'>{h_lbl}</text>"
+        )
+        return _svg_wrap(215, 98, inner, "Trapezium (not drawn to scale)")
+
+    def _svg_prism(b_lbl, h_lbl, l_lbl):
+        inner = (
+            f"<polygon points='35,76 95,76 65,24' fill='#dbeafe' stroke='#1e40af' stroke-width='1.8'/>"
+            f"<polygon points='65,24 145,14 175,66 95,76' fill='#bfdbfe' stroke='#1e40af' stroke-width='1.8'/>"
+            f"<line x1='65' y1='24' x2='65' y2='76' stroke='#dc2626' stroke-width='1.4' stroke-dasharray='3,2'/>"
+            f"<text x='65' y='92' font-size='10' font-weight='700' fill='#0f172a' text-anchor='middle'>{b_lbl}</text>"
+            f"<text x='69' y='58' font-size='9.5' font-weight='700' fill='#dc2626'>{h_lbl}</text>"
+            f"<text x='145' y='86' font-size='10' font-weight='700' fill='#0f172a'>{l_lbl}</text>"
+        )
+        return _svg_wrap(225, 98, inner, "Triangular prism (not to scale)")
+
+    def _mini_tbl(headers, rows):
+        th = "".join(f"<th style='padding:2px 5px;border:1px solid #cbd5e1;background:#eff6ff;font-size:8.5pt;'>{h}</th>" for h in headers)
+        tr = "".join("<tr>" + "".join(f"<td style='padding:2px 5px;border:1px solid #cbd5e1;text-align:center;font-size:8.5pt;'>{c}</td>" for c in r) + "</tr>" for r in rows)
+        return f"<table style='width:100%;border-collapse:collapse;margin:1.2mm 0;'><tr>{th}</tr>{tr}</table>"
+
+    MATHS_MOCK_VISUALS = {
+        (1, 2): _svg_lshape("10 m", "12 m", "5 m", "18 m (outer)"),
+        (1, 6): _svg_semi("d = 7.0 m"),
+        (1, 8): _svg_cuboid("3.2 m", "2.4 m", "1.8 m"),
+        (1, 14): _svg_trap("a = 5.6 m", "b = 8.4 m", "h = 3.2 m"),
+        (2, 2): _svg_rect("22.5 m", "22.5 m"),
+        (2, 6): _svg_circle("r = 6.0 m", is_radius=True),
+        (2, 8): _svg_cyl("r = 1.2 m", "L = 6.5 m", horizontal=True),
+        (2, 14): _svg_cuboid("2.4 m", "1.5 m", "1.2 m"),
+        (3, 2): _svg_lshape("14 m", "16 m", "6 m", "24 m"),
+        (3, 6): _svg_circle("d = 0.80 m", is_radius=False),
+        (3, 8): _svg_cuboid("16.5 m", "8.4 m", "0.45 m"),
+        (3, 14): _svg_prism("8.0 m", "h = 2.5 m", "L = 14.0 m"),
+        (4, 2): _svg_rect("14.5 m", "8.5 m"),
+        (4, 6): _svg_circle("d = 2.4 m", is_radius=False),
+        (4, 8): _svg_cyl("r = 0.25 m", "h = 1.6 m"),
+        (4, 12): _mini_tbl(["Patient Group", "Positive", "Negative", "Total"], [["Vaccinated", "30", "90", "120"], ["Unvaccinated", "20", "60", "80"], ["Total", "50", "150", "200"]]),
+        (4, 14): _svg_semi("d = 12.0 m"),
+        (5, 2): _svg_rect("15.0 m", "9.5 m"),
+        (5, 6): _svg_circle("d = 1.8 m", is_radius=False),
+        (5, 8): _svg_cyl("r = 2.0 m", "h = 0.85 m"),
+        (5, 14): _svg_lshape("12.0 m", "5.0 m", "3.5 m", "Terrace Deck"),
+        (6, 2): _svg_rect("18.5 m", "6.0 m"),
+        (6, 6): _svg_circle("d = 4.0 m", is_radius=False),
+        (6, 8): _svg_cyl("r = 0.60 m", "h = 1.75 m"),
+        (6, 14): _svg_cyl("d = 1.6 m", "h = 2.5 m"),
+        (7, 2): _svg_circle("d = 28 m", is_radius=False),
+        (7, 7): _svg_rect("24.5 m", "16.0 m", "Pit 8×2.5m"),
+        (7, 10): _svg_cyl("r = 1.1 m", "h = 2.4 m"),
+        (7, 14): _svg_trap("a = 6.0 m", "b = 9.0 m", "h = 4.0 m"),
+        (8, 2): _svg_circle("r = 3.5 m", is_radius=True),
+        (8, 7): _svg_rect("32.0 m", "14.5 m", "Skylight 2×6m"),
+        (8, 10): _svg_cyl("d = 0.90 m", "h = 1.8 m"),
+        (8, 14): _svg_cuboid("3.5 m", "3.5 m", "0.8 m"),
+    }
+
+    def _inject_visuals(q_list, paper_idx, start_q):
+        out = []
+        for idx, q_item in enumerate(q_list):
+            q_copy = dict(q_item)
+            vis = MATHS_MOCK_VISUALS.get((paper_idx, start_q + idx))
+            if vis:
+                q_copy["q"] = f"{q_copy['q']}{vis}"
+            out.append(q_copy)
+        return out
+
+    SEC_A_CHECKS = {
+        1: "Paper 1 Check: (1) Check 5% rebate arithmetic in Q1. (2) Confirm L-shape edges total 60 m in Q2. (3) Show inverse check for 15% discount in Q4.",
+        2: "Paper 2 Check: (1) Re-check haulage totals in Q1. (2) Confirm common denominator 8 for weights in Q3. (3) Verify inverse check for 20% VAT in Q4.",
+        3: "Paper 3 Check: (1) Verify timber + steel invoice sum in Q1. (2) Check common denominator 12 in Q3. (3) Show inverse check for 25% discount in Q4.",
+        4: "Paper 4 Check: (1) Check rectangle perimeter 2(L+W) in Q2. (2) Verify fraction division (invert and multiply) in Q3. (3) Show radius = d &divide; 2 in Q6.",
+        5: "Paper 5 Check: (1) Verify decimal alignment in Q1. (2) Convert mixed numbers to improper fractions before multiplying in Q3. (3) Check inverse for 15% discount in Q4.",
+        6: "Paper 6 Check: (1) Confirm inverter + kit totals in Q1. (2) Check 5<sup>1</sup>/<sub>2</sub> &divide; 1<sup>3</sup>/<sub>8</sub> inversion in Q3. (3) Verify 15% eco-grant inverse in Q4.",
+        7: "Paper 7 Check: (1) Confirm oil + filter cost per van in Q1. (2) Square radius r = 14 m first in Q2. (3) Check common denominator 8 for Q3 fractions.",
+        8: "Paper 8 Check: (1) Verify panel + bracket invoice sum in Q1. (2) Check common denominator 15 in Q3. (3) Confirm 0.65 multiplier and inverse check in Q4.",
+    }
 
     # pp7–p70: 8 Complete Official Exam Papers (8 pages per paper = 64 pages)
     p_curr = 7
@@ -314,7 +476,7 @@ def build_mock_maths_l2():
                 "Show all intermediate calculation steps to secure method and process marks.</p>",
                 title="Section A Candidate Instructions"
             )
-            + K.practice_stack(sec_a[0], start=q_num)
+            + K.practice_stack(_inject_visuals(sec_a[0], p_idx, q_num), start=q_num)
         )
         q_num += len(sec_a[0])
         pages.append(K.page(p1_b, header=(BOOK, f"Paper {p_idx} &bull; Sec A"), footer=BOOK, page_no=p_curr))
@@ -324,7 +486,7 @@ def build_mock_maths_l2():
         q_end = q_num + len(sec_a[1]) - 1
         p2_b = (
             K.page_title(f"Mock Paper {p_idx} &bull; Section A (Questions {q_num} &amp; {q_end})", kicker=f"Paper {p_idx}: {theme}", badge=f"P{p_idx}.A")
-            + K.practice_stack(sec_a[1], start=q_num)
+            + K.practice_stack(_inject_visuals(sec_a[1], p_idx, q_num), start=q_num)
         )
         q_num += len(sec_a[1])
         pages.append(K.page(p2_b, header=(BOOK, f"Paper {p_idx} &bull; Sec A"), footer=BOOK, page_no=p_curr))
@@ -335,9 +497,9 @@ def build_mock_maths_l2():
         sa_lbl = f"Question {q_num}" if len(sec_a[2]) == 1 else f"Questions {q_num} &amp; {q_end}"
         p3_b = (
             K.page_title(f"Mock Paper {p_idx} &bull; Section A ({sa_lbl} &bull; Synthesis)", kicker=f"Paper {p_idx}: {theme}", badge=f"P{p_idx}.A")
-            + K.practice_stack(sec_a[2], start=q_num)
-            + K.rule_box("Section A Verification Protocol",
-                         "<p>Before time expires: (1) Re-check decimal alignment in Q1. (2) Confirm fraction is simplified to lowest terms in Q3. (3) Ensure inverse check is written for Q4.</p>")
+            + K.practice_stack(_inject_visuals(sec_a[2], p_idx, q_num), start=q_num)
+            + K.rule_box(f"Paper {p_idx} Section A Verification Checklist",
+                         f"<p>{SEC_A_CHECKS[p_idx]}</p>")
             + K.box_html(
                 f"<div style='display:flex; justify-content:space-between; font-weight:bold; font-size:11.5pt;'>"
                 f"<span>Section A Score: ______ / 16</span>"
@@ -359,7 +521,7 @@ def build_mock_maths_l2():
                 "Show formula substitutions clearly. Process marks are awarded for valid mathematical strategies.</p>",
                 title="Section B Candidate Instructions"
             )
-            + K.practice_stack(sec_b[0], start=q_num)
+            + K.practice_stack(_inject_visuals(sec_b[0], p_idx, q_num), start=q_num)
         )
         q_num += len(sec_b[0])
         pages.append(K.page(p4_b, header=(BOOK, f"Paper {p_idx} &bull; Sec B"), footer=BOOK, page_no=p_curr))
@@ -369,7 +531,7 @@ def build_mock_maths_l2():
         q_end = q_num + len(sec_b[1]) - 1
         p5_b = (
             K.page_title(f"Mock Paper {p_idx} &bull; Section B (Questions {q_num} &amp; {q_end})", kicker=f"Paper {p_idx}: {theme}", badge=f"P{p_idx}.B")
-            + K.practice_stack(sec_b[1], start=q_num)
+            + K.practice_stack(_inject_visuals(sec_b[1], p_idx, q_num), start=q_num)
         )
         q_num += len(sec_b[1])
         pages.append(K.page(p5_b, header=(BOOK, f"Paper {p_idx} &bull; Sec B"), footer=BOOK, page_no=p_curr))
@@ -380,7 +542,7 @@ def build_mock_maths_l2():
         p6_b = (
             K.page_title(f"Mock Paper {p_idx} &bull; Section B (Questions {q_num} &amp; {q_end})", kicker=f"Paper {p_idx}: {theme}", badge=f"P{p_idx}.B")
             + K.hero_image(P(kw2), f"Commercial &amp; Operational Planning: {theme}", 48)
-            + K.practice_stack(sec_b[2], start=q_num)
+            + K.practice_stack(_inject_visuals(sec_b[2], p_idx, q_num), start=q_num)
         )
         q_num += len(sec_b[2])
         pages.append(K.page(p6_b, header=(BOOK, f"Paper {p_idx} &bull; Sec B"), footer=BOOK, page_no=p_curr))
@@ -390,7 +552,7 @@ def build_mock_maths_l2():
         q_end = q_num + len(sec_b[3]) - 1
         p7_b = (
             K.page_title(f"Mock Paper {p_idx} &bull; Section B (Questions {q_num} &amp; {q_end})", kicker=f"Paper {p_idx}: {theme}", badge=f"P{p_idx}.B")
-            + K.practice_stack(sec_b[3], start=q_num)
+            + K.practice_stack(_inject_visuals(sec_b[3], p_idx, q_num), start=q_num)
         )
         q_num += len(sec_b[3])
         pages.append(K.page(p7_b, header=(BOOK, f"Paper {p_idx} &bull; Sec B"), footer=BOOK, page_no=p_curr))
@@ -401,7 +563,7 @@ def build_mock_maths_l2():
         sb_last_lbl = f"Question {q_num}" if len(sec_b[4]) == 1 else f"Questions {q_num} &amp; {q_end}"
         p8_b = (
             K.page_title(f"Mock Paper {p_idx} &bull; Section B ({sb_last_lbl} &bull; Synthesis)", kicker=f"Paper {p_idx}: {theme}", badge=f"P{p_idx}.B")
-            + K.practice_stack(sec_b[4], start=q_num)
+            + K.practice_stack(_inject_visuals(sec_b[4], p_idx, q_num), start=q_num)
             + K.box_html(
                 f"<div style='display:flex; justify-content:space-between; font-weight:bold; font-size:11.5pt;'>"
                 f"<span>Paper {p_idx} Total Marks: ______ / 64</span>"
@@ -420,7 +582,7 @@ def build_mock_maths_l2():
          "Mastering the single-step multiplier division for pre-tax and pre-discount pricing.",
          "finance currency money calculator accounting",
          "A supplier quotes &pound;864.00 inclusive of 20% VAT. A junior trainee mistakenly calculates 20% of &pound;864 (&pound;172.80) and subtracts it to get &pound;691.20.<br>"
-         "<b>Examiner Analysis:</b> This is a catastrophic zero-mark error. The VAT was added to the ORIGINAL price, not the final price.<br>"
+         "<b>Examiner Analysis:</b> This is a costly zero-mark error. The VAT was added to the ORIGINAL price, not the final price.<br>"
          "<b>Correct Method:</b> Multiplier = 1.00 + 0.20 = 1.20. Original net price = &pound;864.00 &divide; 1.20 = <b>&pound;720.00</b>. True VAT = &pound;144.00.",
          "Practice Drill: A commercial vehicle was sold for &pound;14,950 after a 15% promotional markdown. Calculate the original list price before discount.",
          "Show your multi-step working and state the multiplier used."),
@@ -428,7 +590,7 @@ def build_mock_maths_l2():
          "Eliminating decimal time errors and compound unit traps.",
          "warehouse forklift logistics delivery van",
          "Converting 2 hours 45 minutes into decimal hours.<br>"
-         "<b>Trap:</b> Entering 2.45 into your calculator loses all subsequent accuracy marks.<br>"
+         "<b>Trap:</b> Entering 2.45 into your calculator loses accuracy marks.<br>"
          "<b>Method:</b> 45 minutes &divide; 60 = 0.75 hours. Therefore, time = <b>2.75 hours</b>.<br>"
          "For speed: Speed = Distance &divide; Time = 110 miles &divide; 2.75 hours = <b>40 mph</b>.",
          "Practice Drill: A delivery van travels 162 miles at an average speed of 54 mph. The driver leaves depot at 09:40 and takes a 25-minute break. Calculate arrival time.",
@@ -446,9 +608,10 @@ def build_mock_maths_l2():
         ("Grouped Frequency &amp; Estimated Mean Calculations", "ws4",
          "Securing full 4-mark process sequences from data tables.",
          "commercial business finance cash register",
-         "To find estimated mean: (1) Find midpoints of each interval. (2) Multiply each midpoint by its frequency (fx). (3) Sum the fx column (&Sigma;fx). (4) Divide by total frequency (&Sigma;f).<br>"
-         "<b>Crucial Trap:</b> Never divide by the number of rows or intervals (e.g. dividing by 4 or 5 scores zero marks).",
-         "Practice Drill: The table shows package weights in kg: [0-4kg: 8], [5-9kg: 15], [10-14kg: 22], [15-19kg: 5]. Calculate the estimated mean weight.",
+         "To find estimated mean: (1) Find midpoints of each interval. (2) Multiply each midpoint by its frequency (fx). (3) Sum the fx column (&Sigma;fx). (4) Divide by total frequency (&Sigma;f)."
+         + _mini_tbl(["Weight (kg)", "0&ndash;4", "5&ndash;9", "10&ndash;14", "15&ndash;19"], [["Frequency (f)", "8", "15", "22", "5"]])
+         + "<b>Crucial Trap:</b> Never divide by the number of rows or intervals (dividing by 4 scores zero marks).",
+         "Practice Drill: Using the grouped frequency table above (50 packages total), calculate the estimated mean weight in kilograms.",
          "Your Working Grid &bull; Estimated Mean Table"),
         ("Scatter Diagrams, Trend Lines &amp; Correlation Reasoning", "ws5",
          "Accurate interpolation and distinguishing cause from association.",
@@ -509,11 +672,11 @@ def build_mock_maths_l2():
             "<tr><td style='padding:8px; border-bottom:1px solid #e2e8f0; text-align:left;'>Standard Series 1</td><td>9</td><td>29</td><td><b>38</b></td><td>59.4%</td></tr>"
             "<tr><td style='padding:8px; border-bottom:1px solid #e2e8f0; text-align:left;'>Standard Series 2</td><td>10</td><td>29</td><td><b>39</b></td><td>60.9%</td></tr>"
             "<tr><td style='padding:8px; border-bottom:1px solid #e2e8f0; text-align:left;'>Higher Difficulty Series 3</td><td>9</td><td>28</td><td><b>37</b></td><td>57.8%</td></tr>"
-            "<tr><td style='padding:8px; border-bottom:1px solid #e2e8f0; text-align:left;'>Target Mastery Benchmark</td><td>12</td><td>36</td><td><b>48</b></td><td>75.0%</td></tr>"
+            "<tr><td style='padding:8px; border-bottom:1px solid #e2e8f0; text-align:left;'>Strong Pass Target</td><td>12</td><td>36</td><td><b>48</b></td><td>75.0%</td></tr>"
             "</table>",
             title="Pearson Edexcel Functional Skills Mathematics Level 2 Scaling"
         )
-        + K.cartoon_tip(get_cartoon("priya tutor writing notes"), "Priya",
+        + K.cartoon_tip(get_cartoon("subi tutor writing notes"), "Subi",
                         "Aim for a minimum score of 42 marks across your practice mocks. This provides a safe 4-mark buffer above the highest official pass threshold!")
         + K.fill_notes("Personal Revision Strategy &amp; Final Mock Target", 22)
     )
@@ -556,7 +719,7 @@ def build_mock_maths_l2():
             "<p style='font-size:16pt; font-weight:bold; border-bottom:2px solid var(--accent); display:inline-block; min-width:300px; padding-bottom:3px; margin:4px 0;'>&nbsp;</p>"
             "<p style='margin:4px 0;'>has completed all Official-Style Mock Examinations and demonstrated competence across all Pearson Edexcel Functional Skills Mathematics Level 2 standards.</p>"
             "<table style='width:100%; margin-top:12px; font-size:10.5pt; border-collapse:collapse;'>"
-            "<tr><td style='text-align:left;'><b>Lead Tutor:</b> Abdul</td><td style='text-align:right;'><b>Date Verified:</b> _______________</td></tr>"
+            "<tr><td style='text-align:left;'><b>Lead Tutor:</b> Subi</td><td style='text-align:right;'><b>Date Verified:</b> _______________</td></tr>"
             "<tr><td style='text-align:left;'><b>Average Mock Score:</b> ______ / 64</td><td style='text-align:right;'><b>Exam Centre:</b> Master Functional Skills</td></tr>"
             "</table>"
             "</div>",
@@ -616,7 +779,7 @@ def build_mock_maths_l2():
             ("Advanced Exam Problem-Solving Workshops", ws_rows),
             ("Reference Directory: Mark Schemes, Glossary &amp; Index", [
                 ("REF.1", "Step-by-Step Mock Exam Worked Solutions &amp; Marking Guides", str(ref_start_page)),
-                ("REF.2", "Statutory Level 2 Formulae, Glossary &amp; Topic Index", str(ref_start_page + max(1, len(ref_page_list) - 2))),
+                ("REF.2", "Official Level 2 Formulae, Glossary &amp; Topic Index", str(ref_start_page + max(1, len(ref_page_list) - 2))),
                 ("GB", "Official Grade Boundaries &amp; Pass Scaling", str(gb_start_page)),
                 ("MEM", "Candidate Formula &amp; Conversion Quick-Reference", str(mem_start_page)),
                 ("CERT", "Examination Readiness Verification Certificate", str(cert_start_page)),
@@ -626,10 +789,15 @@ def build_mock_maths_l2():
         cols=1,
     )
 
-    # Inside Back Cover & Back Cover
+    # Keep duplex even page count before back cover
+    if (len(pages) + 1) % 2 != 0:
+        pages.append(K.page(
+            K.page_title("Additional Working &amp; Revision Notes", kicker="Learner Study Space", badge="NT")
+            + K.fill_lines("Extra Formulae, Mock Reflection &amp; Tutor Targets", gap_mm=8.5, min_mm=210),
+            header=(BOOK, "Notes"), footer=BOOK, page_no=p_curr
+        ))
     pages.append(K.back_cover(back_cov))
     pdf_path = DOWNLOADS / "MasterFunctionalSkills_Mock_Pack_Maths_L2.pdf"
-    print(f"Total Pages Assembled: {len(pages)}")
     res = K.render_pdf(pages, pdf_path, theme=cover_theme, entry3=False, title="Master Functional Skills - Mock Pack Maths Level 2")
     print(f"Rendered: {res['pdf']} ({len(pages)} pages) | Overflows: {res.get('overflow', [])}")
     return pdf_path
@@ -725,7 +893,7 @@ def build_mock_english_l2():
             "</table>",
             title="Pearson Edexcel Format Blueprint Matrix"
         )
-        + K.cartoon_tip(get_cartoon("abdul tutor explaining"), "Abdul",
+        + K.cartoon_tip(get_cartoon("subi tutor explaining"), "Subi",
                         "Salutation Trap! If you start with 'Dear Sir or Madam' or 'Dear Hiring Manager', you MUST sign off with 'Yours faithfully'. If you name the recipient ('Dear Mr Taylor'), you MUST sign off with 'Yours sincerely'!")
         + K.fill_notes("Target Writing Formats &amp; Vocabulary To Practice", 22)
     )
@@ -733,7 +901,7 @@ def build_mock_english_l2():
 
     # p5: SPaG Marking Rubric
     p5_body = (
-        K.page_title("SPaG Marking Marking Guide &amp; Band Descriptors", kicker="Spelling, Punctuation &amp; Grammar Standards", badge="SP")
+        K.page_title("SPaG Marking Guide &amp; Band Descriptors", kicker="Spelling, Punctuation &amp; Grammar Standards", badge="SP")
         + K.hero_image(P("writing hand fountain pen signature notes document"), "Accuracy in spelling, punctuation, and syntax secures up to 42% of total writing marks.", 50)
         + K.box_html(
             "<div style='display:grid; grid-template-columns:1fr 1fr; gap:12px; font-size:11pt;'>"
@@ -757,17 +925,17 @@ def build_mock_english_l2():
         K.page_title("English Level 2 Mock Diagnostic Tracker", kicker="Reading &amp; Writing Exam Readiness Progress", badge="ET")
         + K.box_html(
             "<table style='width:100%; border-collapse:collapse; font-size:11.5pt; text-align:center;'>"
-            "<tr style='background:#f1f5f9;'><th style='padding:6px; text-align:left;'>Examination</th><th>Reading (/35)</th><th>Writing (/36)</th><th>Combined (/71)</th><th>% Score</th><th>Outcome</th><th>Date</th></tr>"
+            "<tr style='background:#f1f5f9;'><th style='padding:6px; text-align:left;'>Examination</th><th>Reading (/30)</th><th>Writing (/36)</th><th>Combined (/66)</th><th>% Score</th><th>Outcome</th><th>Date</th></tr>"
             + "".join(f"<tr><td style='padding:6px; border-bottom:1px solid #e2e8f0; text-align:left;'><b>English Mock {i}</b></td>"
-                      f"<td style='border-bottom:1px solid #e2e8f0;'>&nbsp;&nbsp;&nbsp;&nbsp;/35</td>"
+                      f"<td style='border-bottom:1px solid #e2e8f0;'>&nbsp;&nbsp;&nbsp;&nbsp;/30</td>"
                       f"<td style='border-bottom:1px solid #e2e8f0;'>&nbsp;&nbsp;&nbsp;&nbsp;/36</td>"
-                      f"<td style='border-bottom:1px solid #e2e8f0;'><b>&nbsp;&nbsp;&nbsp;&nbsp;/71</b></td>"
+                      f"<td style='border-bottom:1px solid #e2e8f0;'><b>&nbsp;&nbsp;&nbsp;&nbsp;/66</b></td>"
                       f"<td style='border-bottom:1px solid #e2e8f0;'>&nbsp;&nbsp;&nbsp;&nbsp;%</td>"
                       f"<td style='border-bottom:1px solid #e2e8f0;'>[ &nbsp; ] Secure</td>"
                       f"<td style='border-bottom:1px solid #e2e8f0;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td></tr>"
                       for i in range(1, 7))
             + "</table>",
-            title="Level 2 Pass Threshold Guide: Reading (~21–22/35) &amp; Writing (~22–24/36)"
+            title="Level 2 Pass Guide: Reading (~18–20/30) &amp; Writing (~22–24/36)"
         )
         + K.fill_notes("SPaG Weakness Fixes &amp; Comparative Reading Goals for Tutor Review", 28)
     )
@@ -816,7 +984,7 @@ def build_mock_english_l2():
             K.page_title(f"Mock Paper {p_idx} &bull; Reading Text A", kicker=f"Paper {p_idx}: {m_title} &bull; 3-Text Insert", badge=f"P{p_idx}.A")
             + K.hero_image(P(kw1), f"Contextual Source Text: {m_title}", 40)
             + K.box_html(
-                f"<div style='font-size:10.4pt; line-height:1.48; text-align:justify;'>{body_a}</div>",
+                f"<div style='font-size:10.4pt; line-height:1.48; text-align:left;'>{body_a}</div>",
                 title=f"Source Text A &bull; {src_a}"
             )
         )
@@ -829,7 +997,7 @@ def build_mock_english_l2():
             K.page_title(f"Mock Paper {p_idx} &bull; Reading Text B", kicker=f"Paper {p_idx}: {m_title} &bull; 3-Text Insert", badge=f"P{p_idx}.B")
             + K.hero_image(P(kw2), f"Comparative Source Text: {m_title}", 40)
             + K.box_html(
-                f"<div style='font-size:10.4pt; line-height:1.48; text-align:justify;'>{body_b}</div>",
+                f"<div style='font-size:10.4pt; line-height:1.48; text-align:left;'>{body_b}</div>",
                 title=f"Source Text B &bull; {src_b}"
             )
         )
@@ -837,11 +1005,11 @@ def build_mock_english_l2():
         p_curr += 1
 
         # Page 3 of Mock: Standalone Reading Insert Text C
-        src_c, body_c = format_text_source(text_c, "Regulatory &amp; Policy Source Text C")
+        src_c, body_c = format_text_source(text_c, "Official Policy Source Text C")
         p3_txt_c = (
             K.page_title(f"Mock Paper {p_idx} &bull; Reading Text C", kicker=f"Paper {p_idx}: {m_title} &bull; Standalone Source Document", badge=f"P{p_idx}.C")
             + K.box_html(
-                f"<div style='background:#f8fafc; padding:3.5mm; border:1.5px solid var(--soft); border-radius:6px; font-size:10.6pt; line-height:1.5; text-align:justify;'>{body_c}</div>",
+                f"<div style='background:#f8fafc; padding:3.5mm; border:1.5px solid var(--soft); border-radius:6px; font-size:10.6pt; line-height:1.5; text-align:left;'>{body_c}</div>",
                 title=f"Source Text C &bull; {src_c}"
             )
             + K.tip_pair(
@@ -853,32 +1021,32 @@ def build_mock_english_l2():
         pages.append(K.page(p3_txt_c, header=(BOOK, f"Paper {p_idx} &bull; Text C"), footer=BOOK, page_no=p_curr))
         p_curr += 1
 
-        # Page 4 of Mock: Reading Questions (Q1 to Q5 = 11 Marks)
+        # Page 4 of Mock: Reading Questions (Q1 to Q5 = 10 Marks)
         p4_rq1 = (
-            K.page_title(f"Mock Paper {p_idx} &bull; Reading Questions (Q1&ndash;Q5)", kicker="Paper 1: Reading Section A &bull; Retrieval &amp; Language Analysis", badge=f"P{p_idx}.R1")
+            K.page_title(f"Mock Paper {p_idx} &bull; Reading Questions (Q1&ndash;Q5)", kicker=f"Paper {p_idx}: Reading Section A &bull; Retrieval &amp; Language Analysis", badge=f"P{p_idx}.R1")
             + _render_rq_cards(q1_5, 1)
             + K.fill_notes("Your Notes &amp; Text A/B Key Quotes", 16)
         )
         pages.append(K.page(p4_rq1, header=(BOOK, f"Paper {p_idx} &bull; Reading Q1-5"), footer=BOOK, page_no=p_curr))
         p_curr += 1
 
-        # Page 5 of Mock: Reading Questions (Q6 to Q9 = 9 Marks)
+        # Page 5 of Mock: Reading Questions (Q6 to Q9 = 10 Marks)
         p5_rq2 = (
-            K.page_title(f"Mock Paper {p_idx} &bull; Reading Questions (Q6&ndash;Q9)", kicker="Paper 1: Reading Section B &bull; Text C Governance &amp; Craft", badge=f"P{p_idx}.R2")
+            K.page_title(f"Mock Paper {p_idx} &bull; Reading Questions (Q6&ndash;Q9)", kicker=f"Paper {p_idx}: Reading Section B &bull; Text C &amp; Language Craft", badge=f"P{p_idx}.R2")
             + _render_rq_cards(q6_9, 6)
             + K.fill_notes("Your Notes &amp; Cross-Text Links", 22)
         )
         pages.append(K.page(p5_rq2, header=(BOOK, f"Paper {p_idx} &bull; Reading Q6-9"), footer=BOOK, page_no=p_curr))
         p_curr += 1
 
-        # Page 6 of Mock: Reading Questions (Q10 11m Comparison + Q11 4m Synthesis = 15 Marks)
+        # Page 6 of Mock: Reading Questions (Q10 6m Comparison + Q11 4m Synthesis = 10 Marks)
         p6_rq3 = (
-            K.page_title(f"Mock Paper {p_idx} &bull; Reading Questions (Q10&ndash;Q11)", kicker="Paper 1: Extended Comparison (11m) &amp; 3-Text Synthesis (4m)", badge=f"P{p_idx}.R3")
+            K.page_title(f"Mock Paper {p_idx} &bull; Reading Questions (Q10&ndash;Q11)", kicker=f"Paper {p_idx}: Extended Comparison (6m) &amp; 3-Text Synthesis (4m)", badge=f"P{p_idx}.R3")
             + _render_rq_cards(q10_11, 10)
             + K.box_html(
                 f"<div style='display:flex; justify-content:space-between; font-weight:bold; font-size:10.5pt;'>"
-                f"<span>Reading Total Marks: ______ / 35</span>"
-                f"<span>Recommended Time: 75 mins &bull; Time Used: ______ mins</span>"
+                f"<span>Reading Total Marks: ______ / 30</span>"
+                f"<span>Recommended Time: 60 mins &bull; Time Used: ______ mins</span>"
                 f"</div>",
                 title="Reading Paper Candidate Sign-Off"
             )
@@ -891,7 +1059,7 @@ def build_mock_english_l2():
             K.page_title(f"Mock Paper {p_idx} &bull; Writing Task 1", kicker=f"Paper 2: Writing &bull; {w_t1['type']}", badge=f"P{p_idx}.W1")
             + K.box_html(
                 f"<div style='font-size:11pt; line-height:1.45;'>"
-                f"<p style='margin:0 0 6px 0;'><b>Format:</b> {w_t1['type']} &emsp;|&emsp; <b>Target Marks:</b> {w_t1['marks']} Marks</p>"
+                f"<p style='margin:0 0 6px 0;'><b>Format:</b> {w_t1['type']} &emsp;|&emsp; <b>Target Marks:</b> {w_t1['marks']} Marks &emsp;|&emsp; <b>Paper Time:</b> 60 mins total</p>"
                 f"<p style='margin:0 0 6px 0;'><b>Context Brief:</b> {w_t1['scenario']}</p>"
                 f"<p style='margin:0;'><b>Task Prompt:</b> {w_t1['task']}</p>"
                 f"</div>",
@@ -927,7 +1095,7 @@ def build_mock_english_l2():
             K.page_title(f"Mock Paper {p_idx} &bull; Writing Task 2", kicker=f"Paper 2: Writing &bull; {w_t2['type']}", badge=f"P{p_idx}.W2")
             + K.box_html(
                 f"<div style='font-size:11pt; line-height:1.45;'>"
-                f"<p style='margin:0 0 6px 0;'><b>Format:</b> {w_t2['type']} &emsp;|&emsp; <b>Target Marks:</b> {w_t2['marks']} Marks</p>"
+                f"<p style='margin:0 0 6px 0;'><b>Format:</b> {w_t2['type']} &emsp;|&emsp; <b>Target Marks:</b> {w_t2['marks']} Marks &emsp;|&emsp; <b>Length:</b> 200&ndash;250 words</p>"
                 f"<p style='margin:0 0 6px 0;'><b>Context Brief:</b> {w_t2['scenario']}</p>"
                 f"<p style='margin:0;'><b>Task Prompt:</b> {w_t2['task']}</p>"
                 f"</div>",
@@ -984,7 +1152,7 @@ def build_mock_english_l2():
          "Persuasive commercial proposals: community need, cost-benefit analysis, and deliverable milestones.",
          "business handshake deal partnership contract desk",
          "<b>Structural Anatomy:</b> Clear project title, organisational background, statement of demonstrated need, project deliverables with timeline milestones, budget breakdown table, and legacy sustainability plan.<br><br>"
-         "<b>Band 4 Persuasive Strategy:</b> Weave qualitative community impact with quantitative fiscal metrics. Highlight statutory compliance (e.g. Equality Act, Health &amp; Safety).",
+         "<b>Band 4 Persuasive Strategy:</b> Weave real community impact with clear budget figures. Highlight legal compliance (e.g. Equality Act, Health &amp; Safety).",
          "Format 3 Band 4 Checklist &amp; Layout Model",
          "<b>Checklist:</b> [ ] Compelling proposal title &bull; [ ] Demonstrated need with census/local data &bull; [ ] Phased delivery milestones &bull; [ ] Itemised budget table &bull; [ ] Volunteer legacy.<br><br>"
          "<b>Model Extract:</b> <i>'This capital grant will directly unlock 350 weekly youth mentoring hours across three high-deprivation wards, yielding a projected 24% reduction in local antisocial incidents...'</i>"),
@@ -1052,10 +1220,10 @@ def build_mock_english_l2():
         ("Formal Letters &amp; Reports: Governance &amp; Executive Register", "ws1",
          "Mastering formal conventions, professional layout, and executive decision-making tone.",
          "business executive meeting board room presentation",
-         "<b>Structural Anatomy:</b> A formal report requires a numbered hierarchical structure: 1. Executive Summary, 2. Current Context &amp; Findings, 3. Risk Assessment, 4. Strategic Recommendations.<br>"
-         "<b>Register Rule:</b> Maintain passive voice where appropriate to project institutional objectivity: write <i>'An investigation was conducted'</i> rather than <i>'I checked'</i>.<br>"
-         "<b>Common Pitfall:</b> Mixing informal colloquialisms or omitting the recommendations section.",
-         "Mastery Drill: Convert three informal observations into formal executive report statements with passive phrasing."),
+         "<b>Structural Anatomy:</b> A formal report requires a numbered structure: 1. Executive Summary, 2. Findings, 3. Risk Check, 4. Recommendations.<br>"
+         "<b>Register Rule:</b> Write objectively: <i>'An inspection was carried out'</i> rather than <i>'I checked'</i>.<br>"
+         "<b>Source Extract to Rewrite:</b> <i>(1) We checked the vans and sorted the leaks out. (2) Lots of drivers think the rota isn't fair. (3) I think we should fix this fast.</i>",
+         "Mastery Drill: Rewrite all three informal sentences above into formal report statements using calm passive phrasing."),
         ("Persuasive Articles &amp; Editorials: Rhetorical Architecture", "ws2",
          "Deploying AFOREST rhetorical devices to captivate and convince diverse audiences.",
          "journalism newspaper press writer article",
@@ -1087,24 +1255,24 @@ def build_mock_english_l2():
         ("Critical Reading: Detecting Bias, Tone &amp; Implicit Meaning", "ws6",
          "Uncovering hidden agendas, rhetorical slants, and subtext in source texts.",
          "adult student library books reading magnifying glass",
-         "<b>Detecting Bias:</b> Look for what is OMITTED as well as what is included. Examine loaded adjectives, unbalanced source selection, and vested interests.<br>"
-         "<b>Analysing Subtext:</b> Examine figurative idioms: <i>'The board kicked the can down the road'</i> implies procrastination and evasion.<br>"
-         "<b>Tone Spectrum:</b> Distinguish between condescending, satirical, impassioned, and impartial stances.",
-         "Mastery Drill: Analyse an excerpt from an advertisement claiming 95% satisfaction; identify two linguistic indicators of commercial bias."),
+         "<b>Detecting Bias:</b> Look for what is omitted alongside loaded adjectives and one-sided figures.<br>"
+         "<b>Source Extract (Promotional Flyer):</b> <i>&lsquo;Join Apex Fitness today! A massive 95% of sampled weekend members rated us five stars—unlike overpriced rival gyms still trapped in the Dark Ages with broken treadmills!&rsquo;</i><br>"
+         "<b>Question Focus:</b> Notice missing sample size and emotional attack on rivals.",
+         "Mastery Drill: Identify two specific signs of commercial bias in the Apex Fitness extract above and explain how each tries to sway readers."),
         ("Comparative Synthesis: Seamlessly Integrating Two Source Texts", "ws7",
          "Structuring high-scoring comparative paragraphs across Text A and Text B.",
          "collaborative team working office desk documents",
-         "<b>The Comparative Formula:</b> Point &rarr; Evidence from Text A &rarr; Comparative Connective &rarr; Evidence from Text B &rarr; Evaluative Synthesis.<br>"
-         "<b>Connective Repertoire:</b> 'Similarly', 'In sharp contrast', 'While Text A highlights...', 'Text B corroborates this by...'.<br>"
-         "<b>Pitfall:</b> Writing about Text A for a page, then Text B for a page without comparing.",
-         "Mastery Drill: Draft a comparative synthesis paragraph contrasting the benefits and drawbacks of remote work cited in two source extracts."),
+         "<b>The Comparative Formula:</b> Point &rarr; Quote Text A &rarr; Linker (<i>'In contrast'</i>) &rarr; Quote Text B.<br>"
+         "<b>Extract A:</b> <i>&lsquo;Cutting out 90-minute daily commutes saved staff 32% more rest and reduced sick leave.&rsquo;</i><br>"
+         "<b>Extract B:</b> <i>&lsquo;64% of permanent home workers report chronic isolation and lost desk-side mentoring.&rsquo;</i>",
+         "Mastery Drill: Write a comparative paragraph contrasting Extract A and Extract B using two short integrated quotes and a contrast connective."),
         ("Structural Architecture: Paragraph Cohesion &amp; Discourse Markers", "ws8",
          "Connecting complex ideas smoothly across multi-page written assignments.",
          "architect blueprint drafting pen planning",
-         "<b>Discourse Markers:</b> Use sophisticated transitions to guide the reader: 'Furthermore', 'Consequently', 'Notwithstanding', 'In summary'.<br>"
-         "<b>Topic Sentences:</b> The first sentence of every paragraph must state its central theme clearly.<br>"
-         "<b>Sentence Variety:</b> Alternate simple sentences for impact with complex compound sentences for nuanced reasoning.",
-         "Mastery Drill: Connect three disjointed points into a fluent, cohesive 120-word paragraph using advanced discourse markers.")
+         "<b>Discourse Markers:</b> Connect ideas smoothly using transitions (<i>'Furthermore', 'However', 'Consequently', 'In summary'</i>).<br>"
+         "<b>Source Notes to Join:</b> <i>(1) Rooftop solar panels cut daytime electricity costs by 40%. (2) Battery storage was omitted from Phase 1. (3) Evening peak tariffs remain expensive during winter.</i><br>"
+         "<b>Sentence Variety:</b> Blend crisp topic sentences with balanced linked points.",
+         "Mastery Drill: Join all three source notes above into one fluent, cohesive paragraph using at least three clear discourse markers.")
     ]
 
     mc_start_page = p_curr
@@ -1124,9 +1292,9 @@ def build_mock_english_l2():
     ref_blocks = []
     for m_idx in range(1, 7):
         for title_str, sol_html in emp.ENGLISH_L2_READING_EXT[m_idx]["sols"]:
-            ref_blocks.extend(split_tall_ref_block(title_str, sol_html, max_chars=900))
+            ref_blocks.extend(split_tall_ref_block(title_str, sol_html, max_chars=750))
         for title_str, sol_html in ssr.ENGLISH_L2_MOCK_SOLUTIONS[m_idx][1:]:
-            ref_blocks.extend(split_tall_ref_block(title_str, sol_html, max_chars=900))
+            ref_blocks.extend(split_tall_ref_block(title_str, sol_html, max_chars=750))
 
     append_split_glossary_and_index(
         ref_blocks,
@@ -1146,16 +1314,16 @@ def build_mock_english_l2():
         K.page_title("Official Grade Boundaries &amp; Scaling", kicker="Pearson Edexcel Standards", badge="GB")
         + K.box_html(
             "<table style='width:100%; border-collapse:collapse; font-size:11.5pt; text-align:center;'>"
-            "<tr style='background:#f1f5f9;'><th style='padding:8px; text-align:left;'>Examination Series</th><th>Reading (/35)</th><th>Writing (/36)</th><th>Pass Boundary (/71)</th><th>Pass %</th></tr>"
-            "<tr><td style='padding:8px; border-bottom:1px solid #e2e8f0; text-align:left;'>Standard Series 1</td><td>21</td><td>23</td><td><b>44</b></td><td>62.0%</td></tr>"
-            "<tr><td style='padding:8px; border-bottom:1px solid #e2e8f0; text-align:left;'>Standard Series 2</td><td>22</td><td>23</td><td><b>45</b></td><td>63.4%</td></tr>"
-            "<tr><td style='padding:8px; border-bottom:1px solid #e2e8f0; text-align:left;'>Higher Difficulty Series 3</td><td>20</td><td>23</td><td><b>43</b></td><td>60.6%</td></tr>"
-            "<tr><td style='padding:8px; border-bottom:1px solid #e2e8f0; text-align:left;'>Target Mastery Benchmark</td><td>28</td><td>29</td><td><b>57</b></td><td>80.3%</td></tr>"
+            "<tr style='background:#f1f5f9;'><th style='padding:8px; text-align:left;'>Examination Series</th><th>Reading (/30)</th><th>Writing (/36)</th><th>Pass Boundary (/66)</th><th>Pass %</th></tr>"
+            "<tr><td style='padding:8px; border-bottom:1px solid #e2e8f0; text-align:left;'>Standard Series 1</td><td>19</td><td>23</td><td><b>42</b></td><td>63.6%</td></tr>"
+            "<tr><td style='padding:8px; border-bottom:1px solid #e2e8f0; text-align:left;'>Standard Series 2</td><td>19</td><td>24</td><td><b>43</b></td><td>65.2%</td></tr>"
+            "<tr><td style='padding:8px; border-bottom:1px solid #e2e8f0; text-align:left;'>Higher Difficulty Series 3</td><td>18</td><td>22</td><td><b>40</b></td><td>60.6%</td></tr>"
+            "<tr><td style='padding:8px; border-bottom:1px solid #e2e8f0; text-align:left;'>Target High Score</td><td>24</td><td>29</td><td><b>53</b></td><td>80.3%</td></tr>"
             "</table>",
             title="Pearson Edexcel Functional Skills English Level 2 Scaling"
         )
-        + K.cartoon_tip(get_cartoon("priya tutor writing notes"), "Priya",
-                        "Target at least 24/35 in Reading and 24/36 in Writing. This safely clears the pass threshold with a strong margin across both papers!")
+        + K.cartoon_tip(get_cartoon("subi tutor writing notes"), "Subi",
+                        "Target at least 21/30 in Reading and 24/36 in Writing. This safely clears the pass threshold with a strong margin across both papers!")
         + K.fill_notes("Personal English Revision Strategy &amp; Final Mock Target", 45)
     )
     pages.append(K.page(gb_body, header=(BOOK, "Grade Boundaries"), footer=BOOK, page_no=p_curr))
@@ -1170,12 +1338,12 @@ def build_mock_english_l2():
             "<table style='width:100%; border-collapse:collapse; font-size:10.3pt; line-height:1.45;'>"
             "<tr style='background:#f1f5f9;'><th style='padding:6px; text-align:left;'>Examination Section</th><th style='padding:6px; text-align:left;'>Marks Available</th><th style='padding:6px; text-align:left;'>Recommended Time</th><th style='padding:6px; text-align:left;'>Pacing &amp; Strategy Rule</th></tr>"
             "<tr><td style='padding:6px; border-bottom:1px solid #e2e8f0;'><b>Reading &bull; 3-Text Active Read</b></td><td style='padding:6px; border-bottom:1px solid #e2e8f0;'>&mdash;</td><td style='padding:6px; border-bottom:1px solid #e2e8f0;'>15 minutes</td><td style='padding:6px; border-bottom:1px solid #e2e8f0;'>Read Text A, Text B, and Text C actively and underline key evidence.</td></tr>"
-            "<tr><td style='padding:6px; border-bottom:1px solid #e2e8f0;'><b>Reading &bull; Q1&ndash;Q11 Analysis</b></td><td style='padding:6px; border-bottom:1px solid #e2e8f0;'>35 marks (75m total)</td><td style='padding:6px; border-bottom:1px solid #e2e8f0;'>60 minutes</td><td style='padding:6px; border-bottom:1px solid #e2e8f0;'>Spend 35m on Q1&ndash;Q9 (20m) and 25m on Q10 Comparison (11m) + Q11 Synthesis (4m).</td></tr>"
+            "<tr><td style='padding:6px; border-bottom:1px solid #e2e8f0;'><b>Reading &bull; Q1&ndash;Q11 Analysis</b></td><td style='padding:6px; border-bottom:1px solid #e2e8f0;'>30 marks (60m total)</td><td style='padding:6px; border-bottom:1px solid #e2e8f0;'>45 minutes</td><td style='padding:6px; border-bottom:1px solid #e2e8f0;'>Spend 25m on Q1&ndash;Q9 (20m) and 20m on Q10 Comparison (6m) + Q11 Synthesis (4m).</td></tr>"
             "<tr><td style='padding:6px; border-bottom:1px solid #e2e8f0;'><b>Writing &bull; Task 1 (Formal Report/Letter)</b></td><td style='padding:6px; border-bottom:1px solid #e2e8f0;'>21 marks</td><td style='padding:6px; border-bottom:1px solid #e2e8f0;'>33 minutes</td><td style='padding:6px; border-bottom:1px solid #e2e8f0;'>Spend 5m planning, 23m drafting, 5m proofreading format &amp; SPaG.</td></tr>"
             "<tr><td style='padding:6px; border-bottom:1px solid #e2e8f0;'><b>Writing &bull; Task 2 (Public Article/Speech)</b></td><td style='padding:6px; border-bottom:1px solid #e2e8f0;'>15 marks (60m total)</td><td style='padding:6px; border-bottom:1px solid #e2e8f0;'>22 minutes</td><td style='padding:6px; border-bottom:1px solid #e2e8f0;'>Spend 3m planning, 15m drafting, 4m proofreading sentence boundaries.</td></tr>"
             "<tr><td style='padding:6px; border-bottom:1px solid #e2e8f0;'><b>Final Proofreading &amp; Audit</b></td><td style='padding:6px; border-bottom:1px solid #e2e8f0;'>&mdash;</td><td style='padding:6px; border-bottom:1px solid #e2e8f0;'>5 minutes (Wr.)</td><td style='padding:6px; border-bottom:1px solid #e2e8f0;'>Verify punctuation, homophones, apostrophes, and comparative links.</td></tr>"
             "</table>",
-            title="Pearson Edexcel Level 2 Time Management Blueprint (75m Reading + 60m Writing = 135 Mins Total)"
+            title="Pearson Edexcel Level 2 Time Management Blueprint (60m Reading + 60m Writing = 120 Mins Total)"
         )
         + K.rule_box("Exam Hall Golden Pacing Principles",
                      "<p style='margin:0;'>1. Never leave early! Spend remaining minutes reviewing Task 1 and Task 2 for missing punctuation.<br>2. Aim for 250&ndash;300 words on Task 1 and 200&ndash;250 words on Task 2.<br>3. Always weave direct quotations smoothly into your comparative reading answers.</p>")
@@ -1194,8 +1362,8 @@ def build_mock_english_l2():
             "<p style='font-size:16pt; font-weight:bold; border-bottom:2px solid var(--accent); display:inline-block; min-width:300px; padding-bottom:3px; margin:4px 0;'>&nbsp;</p>"
             "<p style='margin:4px 0;'>for completing all six comparative Reading Papers and twelve extended Writing compositions across the Functional Skills English Level 2 assessment portfolio.</p>"
             "<table style='width:100%; margin-top:12px; font-size:10.5pt; border-collapse:collapse;'>"
-            "<tr><td style='text-align:left;'><b>English Lead Tutor:</b> Abdul</td><td style='text-align:right;'><b>Portfolio Sign-Off Date:</b> _______________</td></tr>"
-            "<tr><td style='text-align:left;'><b>Reading Avg /35 &amp; Writing Avg /36:</b> ______ / ______</td><td style='text-align:right;'><b>Approved Centre:</b> Master Functional Skills</td></tr>"
+            "<tr><td style='text-align:left;'><b>English Lead Tutor:</b> Subi</td><td style='text-align:right;'><b>Portfolio Sign-Off Date:</b> _______________</td></tr>"
+            "<tr><td style='text-align:left;'><b>Reading Avg /30 &amp; Writing Avg /36:</b> ______ / ______</td><td style='text-align:right;'><b>Approved Centre:</b> Master Functional Skills</td></tr>"
             "</table>"
             "</div>",
             title="Master Functional Skills &bull; English Level 2 Portfolio Endorsement"
@@ -1212,11 +1380,11 @@ def build_mock_english_l2():
             + K.box_html(
                 "<p>Ensure you are fully prepared before sitting your Pearson Edexcel Functional Skills English Level 2 examination:</p>"
                 + K.bullets([
-                    "<b>Paper 1 Reading (75 mins, 35 marks):</b> Skim Text A, Text B, and Text C first, underline key evidence phrases, and weave short quotes into comparative answers (Q10&ndash;Q11).",
+                    "<b>Paper 1 Reading (60 mins, 30 marks):</b> Skim Text A, Text B, and Text C first, underline key evidence phrases, and weave short quotes into comparative answers (Q10&ndash;Q11).",
                     "<b>Paper 2 Writing (60 mins, 36 marks):</b> Plan audience, purpose, and format conventions (letters, reports, emails, articles, speeches) before drafting.",
                     "<b>Composition &amp; Effect (58%):</b> Address every bullet point in the prompt using paragraph cohesion, discourse markers, and appropriate register.",
                     "<b>SPaG Accuracy (42%):</b> Reserve the final 8&ndash;10 minutes strictly for checking full stops, commas, apostrophes, and homophones.",
-                    "<b>Word Count Target:</b> Aim for 250&ndash;350 words on Task 1 and 200&ndash;250 words on Task 2 with clear paragraph breaks."
+                    "<b>Word Count Target:</b> Aim for 250&ndash;300 words on Task 1 and 200&ndash;250 words on Task 2 with clear paragraph breaks."
                 ]),
                 title="Pearson Edexcel Functional Skills English Level 2 Protocol"
             )
@@ -1253,10 +1421,10 @@ def build_mock_english_l2():
                 ("FM.4", "Mock Score Tracker", "6"),
             ]),
             ("Complete Official-Style Mock Examinations (10 Pages Each)", eng_mock_rows),
-            ("Writing Writing Layout Templates Masterclass", wf_rows[:4]),
+            ("Writing Layout Templates Masterclass", wf_rows[:4]),
         ],
         [
-            ("Writing Writing Layout Templates (Continued)", wf_rows[4:]),
+            ("Writing Layout Templates (Continued)", wf_rows[4:]),
             ("Advanced Reading &amp; Writing Masterclasses", mc_rows),
             ("Reference Directory: Mark Schemes &amp; Example Answers", [
                 ("REF.1", "Reading Mark Schemes &amp; Full Band 4 Writing Models", str(ref_start_page)),
@@ -1270,7 +1438,13 @@ def build_mock_english_l2():
         cols=2,
     )
 
-    # Inside Back Cover & Back Cover
+    # Keep duplex even page count before back cover
+    if (len(pages) + 1) % 2 != 0:
+        pages.append(K.page(
+            K.page_title("Additional Planning &amp; Revision Notes", kicker="Learner Study Space", badge="NT")
+            + K.fill_lines("Extra Essay Plans, Vocabulary &amp; Tutor Targets", gap_mm=8.5, min_mm=210),
+            header=(BOOK, "Notes"), footer=BOOK, page_no=p_curr
+        ))
     pages.append(K.back_cover(back_cov))
     pdf_path = DOWNLOADS / "MasterFunctionalSkills_Mock_Pack_English_L2.pdf"
     print(f"Total Pages Assembled: {len(pages)}")
@@ -1295,18 +1469,18 @@ def build_digital_skills_handbook():
     used_photos = set()
 
     DIGITAL_PHOTOS_MAP = {
-        "hardware_os": ("dfs-basics/basics_windows_desktop_map.png", "Modern workplace computing: Windows desktop navigation, taskbar, File Explorer, and accessibility tools.", 48, "center center"),
+        "hardware_os": ("digital_thematic/d1_hardware_workspace.jpg", "Modern workplace computing: Windows desktop navigation, taskbar, File Explorer, and accessibility tools.", 46, "center center"),
         "blueprint": ("digital_thematic/d2_blueprint_edsq.jpg", "Digital Skills qualifications prepare adult learners for accredited workplace competence.", 55, "center center"),
-        # Units 1 to 10 (genuine Digital Skills / LibreOffice / browser screenshots where applicable)
-        "u1": ("dfs/l1-file-explorer-hierarchy.png", "Skill Area 1: Structured folder hierarchies, file naming conventions, and cloud storage in File Explorer.", 36, "center center"),
-        "u2": ("dfs-basics/browser_search.png", "Skill Area 1: Advanced search operators (quotes, site:.gov.uk), source evaluation, and fact-checking.", 36, "top center"),
-        "u3": ("dfs-basics/writer_layout.png", "Skill Area 2: Typographic hierarchy, page setup margins, styles, and professional document formatting.", 36, "top center"),
-        "u4": ("dfs-basics/calc_sum_formula.png", "Skill Area 2: Dynamic formula modelling (=SUM, =AVERAGE), absolute cell references, and grid formatting.", 36, "top center"),
-        "u5": ("dfs-basics/impress_slide3.png", "Skill Area 2: High-contrast slide layouts, visual hierarchy, embedded multimedia, and accessibility.", 36, "top center"),
-        "u6": ("dfs-basics/email_attach.png", "Skill Area 3: Professional subject lines, secure attachments, and data privacy protocols (CC vs BCC).", 36, "top center"),
+        # Units 1 to 10 (all 27 verified thematic photos restored; UI screenshots embedded cleanly on Practice/Lab/Ref pages)
+        "u1": ("digital_thematic/d3_u1_file_hierarchy.jpg", "Skill Area 1: Structured folder hierarchies, file naming conventions, and cloud storage in File Explorer.", 36, "center center"),
+        "u2": ("digital_thematic/d4_u2_search_verification.jpg", "Skill Area 1: Advanced search operators (quotes, site:.gov.uk), source evaluation, and fact-checking.", 36, "center center"),
+        "u3": ("digital_thematic/d5_u3_word_processing.jpg", "Skill Area 2: Typographic hierarchy, page setup margins, styles, and professional document formatting.", 36, "center center"),
+        "u4": ("digital_thematic/d6_u4_spreadsheet_modeling.jpg", "Skill Area 2: Dynamic formula modelling (=SUM, =AVERAGE), absolute cell references, and grid formatting.", 36, "center center"),
+        "u5": ("digital_thematic/d7_u5_presentation_multimedia.jpg", "Skill Area 2: High-contrast slide layouts, visual hierarchy, embedded multimedia, and accessibility.", 36, "center center"),
+        "u6": ("digital_thematic/d8_u6_email_etiquette.jpg", "Skill Area 3: Professional subject lines, secure attachments, and data privacy protocols (CC vs BCC).", 36, "center center"),
         "u7": ("digital_thematic/d9_u7_video_conferencing.jpg", "Skill Area 3: Video meeting etiquette, screen sharing, active muting, and digital team collaboration.", 36, "center center"),
         "u8": ("digital_thematic/d10_u8_ecommerce_checkout.jpg", "Skill Area 4: E-commerce verification, SSL encryption certificates, and fraud prevention.", 36, "center center"),
-        "u9": ("dfs-basics/online_form.png", "Skill Area 4: Navigating government portals (GOV.UK), mandatory form validation, and online submissions.", 36, "top center"),
+        "u9": ("digital_thematic/d11_u9_public_services.jpg", "Skill Area 4: Navigating government portals (GOV.UK), mandatory form validation, and online submissions.", 36, "center center"),
         "u10": ("digital_thematic/d12_u10_cybersecurity_gdpr.jpg", "Skill Area 5: Multi-factor authentication (MFA), phishing red flags, and UK GDPR data compliance.", 36, "center center"),
         # Mocks 1 to 4
         "mock1": ("digital_thematic/d13_mock1_medical_portal.jpg", "Scenario 1: Healthcare digital administration, confidential patient data management, and booking portals.", 52, "center center"),
@@ -1315,19 +1489,63 @@ def build_digital_skills_handbook():
         "mock4": ("digital_thematic/d16_mock4_library_archive.jpg", "Scenario 4: Digital asset cataloguing, lending audit calculations, and equipment loan tracking.", 52, "center center"),
         # Labs 1 to 6
         "lab1": ("digital_thematic/d17_lab1_cloud_permissions.jpg", "Software Lab 1: Configuring tiered cloud permissions (View, Comment, Edit) and corporate audit logs.", 40, "center center"),
-        "lab2": ("dfs-basics/calc_sort_dialog.png", "Software Lab 2: Input data validation dropdowns, sorting data ranges, and error handling (=IF).", 40, "top center"),
+        "lab2": ("digital_thematic/d18_lab2_data_validation.jpg", "Software Lab 2: Input data validation dropdowns, sorting data ranges, and error handling (=IF).", 40, "center center"),
         "lab3": ("digital_thematic/d19_lab3_business_letters.jpg", "Software Lab 3: Formal business dispute resolution, distribution governance, and calendar meeting invites.", 40, "center center"),
         "lab4": ("digital_thematic/d20_lab4_phishing_triage.jpg", "Software Lab 4: Analysing suspicious email headers, domain spoofing triage, and emergency containment.", 40, "center center"),
-        "lab5": ("dfs-basics/writer_flyer.png", "Software Lab 5: Applying WCAG 2.1 headings, alt-text descriptions, and accessible document layout.", 40, "top center"),
+        "lab5": ("digital_thematic/d21_lab5_doc_accessibility.jpg", "Software Lab 5: Applying WCAG 2.1 headings, alt-text descriptions, and accessible document layout.", 40, "center center"),
         "lab6": ("digital_thematic/d22_lab6_craap_research.jpg", "Software Lab 6: Applying the CRAAP test, cross-verifying citations, and Creative Commons licensing.", 40, "center center"),
         # IT References 1 to 4
-        "it_ref1": ("dfs/l1-file-extensions-explorer.png", "Technical Reference 1: Corporate file extensions, compression formats, and executable security.", 46, "center center"),
-        "it_ref2": ("dfs-basics/calc_filled.png", "Technical Reference 2: Diagnosing and correcting #VALUE!, #REF!, #DIV/0!, and formula syntax errors.", 46, "top center"),
-        "it_ref3": ("digital_thematic/d25_ref3_gdpr_flowchart.jpg", "Technical Reference 3: Statutory 72-hour ICO data breach reporting and forensic containment procedures.", 46, "center center"),
+        "it_ref1": ("digital_thematic/d23_ref1_file_formats.jpg", "Technical Reference 1: Corporate file extensions, compression archives, and executable security.", 46, "center center"),
+        "it_ref2": ("digital_thematic/d24_ref2_spreadsheet_debug.jpg", "Technical Reference 2: Diagnosing and correcting #VALUE!, #REF!, #DIV/0!, and formula syntax errors.", 46, "center center"),
+        "it_ref3": ("digital_thematic/d25_ref3_gdpr_flowchart.jpg", "Technical Reference 3: Official 72-hour ICO data breach reporting and incident containment procedures.", 46, "center center"),
         "it_ref4": ("digital_thematic/d26_ref4_ergonomics_dse.jpg", "Technical Reference 4: 20-20-20 visual rest rule, ergonomic workstation posture, and password security.", 46, "center center"),
         # Certificate
         "cert": ("digital_thematic/d27_cert_achievement.jpg", "Accredited milestone: Mastering national digital standards for lifelong career advancement.", 60, "center center"),
     }
+
+    UNIT_UI_SHOTS = {
+        1: ("dfs/l1-file-explorer-hierarchy.png", "Real File Explorer Hierarchy &amp; Folder View"),
+        2: ("dfs-basics/browser_search.png", "Real Web Browser Search &amp; URL Check"),
+        3: ("dfs-basics/writer_layout.png", "Real Word Processor Layout &amp; Styles"),
+        4: ("dfs-basics/calc_sum_formula.png", "Real Spreadsheet Formula (=SUM) View"),
+        5: ("dfs-basics/impress_slide3.png", "Real Presentation Slide Design Screen"),
+        6: ("dfs-print/email_attach.png", "Real Workplace Email &amp; Attachment View"),
+        9: ("dfs-print/online_form.png", "Real Online Service Form Validation"),
+    }
+    LAB_UI_SHOTS = {
+        1: ("dfs-print/files_organised.png", "Organised Shared Folder &amp; File Structure"),
+        2: ("dfs-basics/calc_sort_dialog.png", "Spreadsheet Sort &amp; Validation Dialog"),
+        5: ("dfs-basics/writer_flyer.png", "Accessible Document &amp; Flyer Layout"),
+    }
+    IT_UI_SHOTS = {
+        1: ("dfs/l1-file-extensions-explorer.png", "File Extensions &amp; Sizes (Bytes to TB) Reference"),
+        2: ("dfs-basics/calc_filled.png", "Completed Spreadsheet Formula Sheet"),
+        4: ("dfs-basics/basics_universal_shortcuts.png", "Universal Keyboard Shortcuts Quick Map"),
+    }
+
+    def ui_shot_box(rel_path, caption, height_mm=66):
+        shot = PROJECT_DIR / "assets" / "img" / rel_path
+        if not shot.exists():
+            return ""
+        uri = shot.resolve().as_uri()
+        return (
+            f"<div style='border:1.5px solid var(--primary); border-radius:6px; overflow:hidden; background:#ffffff; margin:0.6mm 0 1.2mm 0; box-shadow:0 1.5px 4px rgba(0,0,0,0.06);'>"
+            f"<div style='width:100%; height:{height_mm}mm; background:#ffffff; display:flex; align-items:center; justify-content:center; padding:1.2mm;'>"
+            f"<img src='{uri}' alt='' style='max-width:100%; max-height:100%; width:auto; height:auto; object-fit:contain; display:block;'>"
+            f"</div>"
+            f"<div style='background:#f1f5f9; border-top:1px solid #cbd5e1; padding:1.1mm 2.6mm; display:flex; justify-content:space-between; align-items:center; gap:3mm;'>"
+            f"<span style='font-size:6.8pt; font-weight:800; letter-spacing:0.6px; text-transform:uppercase; color:var(--primary);'>Software Screenshot Example</span>"
+            f"<span style='font-size:8.0pt; font-weight:700; color:#0f172a;'>{caption}</span>"
+            f"</div>"
+            f"</div>"
+        )
+
+    DS_UNIT_LEVELS = {
+        1: "Entry 3 &amp; Level 1", 2: "Entry 3 &amp; Level 1", 3: "Entry 3 &amp; Level 1",
+        4: "Level 1", 5: "Level 1", 6: "Entry 3 &amp; Level 1", 7: "Level 1",
+        8: "Entry 3 &amp; Level 1", 9: "Entry 3 &amp; Level 1", 10: "Level 1",
+    }
+    DS_MOCK_LEVELS = {1: "Entry 3 &amp; Level 1", 2: "Entry 3 &amp; Level 1", 3: "Level 1", 4: "Level 1"}
 
     def digital_hero_image(photo_key, caption=None, height_mm=None, obj_pos=None):
         if photo_key not in DIGITAL_PHOTOS_MAP:
@@ -1346,7 +1564,7 @@ def build_digital_skills_handbook():
             h = 60.0
         else:
             h = max(h, 66.0)
-        pos = obj_pos if obj_pos is not None else ("center 22%" if default_pos == "center center" else default_pos)
+        pos = obj_pos if obj_pos is not None else ("center 10%" if default_pos == "center center" else default_pos)
         is_ui_screenshot = rel_path.lower().endswith(".png")
         if is_ui_screenshot:
             uri = photo_file.resolve().as_uri()
@@ -1436,7 +1654,7 @@ def build_digital_skills_handbook():
             page_no=2,
             cols=1,
             part_label="Part 1 of 2",
-            footer_note="Continued on Page 3 &bull; Lead Tutor: Abdul",
+            footer_note="Continued on Page 3 &bull; Lead Tutor: Subi",
         )
 
     def digital_skills_toc_p2(title, subtitle, level_badge, groups, footer):
@@ -1449,7 +1667,7 @@ def build_digital_skills_handbook():
             page_no=3,
             cols=1,
             part_label="Part 2 of 2",
-            footer_note="Foundation Course Begins on Page 4 &bull; Lead Tutor: Abdul",
+            footer_note="Foundation Course Begins on Page 4 &bull; Lead Tutor: Subi",
         )
 
     # -------------------------------------------------------------------------
@@ -1499,7 +1717,7 @@ def build_digital_skills_handbook():
             "</table>",
             title="DfE Digital Skills Diagnostic Matrix"
         )
-        + K.cartoon_tip(get_cartoon("priya tutor writing notes"), "Priya",
+        + K.cartoon_tip(get_cartoon("subi tutor writing notes"), "Subi",
                         "Score yourself honestly from 1 to 5 on each area! Any skill rated 3 or below will receive targeted practice in our units and labs.")
         + K.fill_notes("Priority Digital Skills to Upgrade in this Course", 20)
     )
@@ -1513,7 +1731,7 @@ def build_digital_skills_handbook():
             "<div style='display:grid; grid-template-columns:1fr 1fr; gap:10px; font-size:10.2pt; line-height:1.42;'>"
             "<div><b>Component 1 &bull; Knowledge Test (20%):</b> Online multiple-choice and scenario questions covering cybersecurity, phishing identification, online safety, UK GDPR rules, and basic device settings.</div>"
             "<div><b>Component 2 &bull; Practical Tasks (80%):</b> Hands-on computer-based workplace tasks requiring you to organise folders, build a spreadsheet with formulas, draft an email, or format a document.</div>"
-            "<div><b>Pass Mark Benchmark:</b> Typically 65&ndash;70% across practical scenario tasks at Entry 3 and Level 1 (the two statutory Digital Skills levels).</div>"
+            "<div><b>Pass Mark Guide:</b> Typically 65&ndash;70% across practical scenario tasks at Entry 3 and Level 1 (the two national Digital Skills levels).</div>"
             "<div><b>Supported Software:</b> Standard workplace office software (Microsoft Office 365, LibreOffice, Google Docs/Sheets, or modern web browsers).</div>"
             "</div>",
             title="Digital Skills Qualification Specifications &bull; Plain English Overview"
@@ -1563,9 +1781,11 @@ def build_digital_skills_handbook():
         trap = unit["trap"]
         questions = unit.get("questions", [])
 
+        u_lvl = DS_UNIT_LEVELS.get(u_idx, "Entry 3 &amp; Level 1")
+
         # Page 1 of Unit: Core Theory & Plain English Concepts (zero overflow tuned)
         p1_b = (
-            K.page_title(f"Unit {u_idx} &bull; {u_title}", kicker=f"Digital Skills Skill Area: {u_domain}", badge=badge)
+            K.page_title(f"Unit {u_idx} &bull; {u_title}", kicker=f"{u_lvl} &bull; {u_domain}", badge=badge)
             + digital_hero_image(f"u{u_idx}", height_mm=56)
             + K.box_html(f"<div style='font-size:9.1pt; line-height:1.27;'>{theory}</div>", title="Core Knowledge &amp; Specialist Terms Explained")
             + K.rule_box("Everyday Workplace Context",
@@ -1577,7 +1797,7 @@ def build_digital_skills_handbook():
         # Page 2 of Unit: Step-by-Step Procedure & Workflows
         unit_tip = unit.get("tip", "Save files consistently with clear dates and version numbers.")
         p2_b = (
-            K.page_title(f"Unit {u_idx} &bull; Step-by-Step Workflow", kicker=f"Procedural Mastery &bull; {u_title}", badge=badge)
+            K.page_title(f"Unit {u_idx} &bull; Step-by-Step Workflow", kicker=f"{u_lvl} &bull; Procedural Steps", badge=badge)
             + K.box_html(
                 "<table style='width:100%; border-collapse:collapse; font-size:10.2pt; line-height:1.38;'>"
                 + "".join(f"<tr><td style='padding:6px; border-bottom:1px solid #e2e8f0; width:75px;'><b>Step {s_num}:</b></td>"
@@ -1595,13 +1815,15 @@ def build_digital_skills_handbook():
         p_curr += 1
 
         # Page 3 of Unit: Workplace Hands-On Practice Drill
+        u_shot = ui_shot_box(*UNIT_UI_SHOTS[u_idx], height_mm=68) if u_idx in UNIT_UI_SHOTS else ""
         p3_b = (
-            K.page_title(f"Unit {u_idx} &bull; Applied Workplace Drill", kicker="Real-World Workplace Scenario Task", badge=badge)
+            K.page_title(f"Unit {u_idx} &bull; Applied Workplace Drill", kicker=f"{u_lvl} &bull; Real-World Workplace Scenario Task", badge=badge)
+            + u_shot
             + K.box_html(
                 f"<div style='font-size:10.2pt; line-height:1.42;'>{drill}</div>",
                 title=f"Workplace Simulation Task &bull; Unit {u_idx}"
             )
-            + K.fill_notes("Candidate Action Log &amp; Step-by-Step Solution Notes", min_mm=55)
+            + K.fill_notes("Candidate Action Log &amp; Step-by-Step Solution Notes", min_mm=(34 if u_shot else 55))
             + K.box_html(
                 "<div style='display:flex; justify-content:space-between; font-weight:bold; font-size:10pt;'>"
                 "<span>Drill Completed: [ &nbsp; ] Yes &emsp; [ &nbsp; ] In Progress</span>"
@@ -1625,7 +1847,7 @@ def build_digital_skills_handbook():
             )
 
         p4_b = (
-            K.page_title(f"Unit {u_idx} &bull; Pitfall Audit &amp; Knowledge Check", kicker="Error Remediation &amp; Multiple-Choice Check", badge=badge)
+            K.page_title(f"Unit {u_idx} &bull; Pitfall Audit &amp; Knowledge Check", kicker=f"{u_lvl} &bull; Multiple-Choice Check", badge=badge)
             + K.rule_box("Critical Traps to Avoid &amp; How to Prevent Them",
                          f"<p><b>Trap:</b> {trap}<br>"
                          f"<b>Prevention:</b> Double-check inputs, lock passwords with two-factor authentication, and verify recipient email addresses before sending.</p>")
@@ -1634,7 +1856,7 @@ def build_digital_skills_handbook():
                 f"<p style='margin-top:0;'><b>Unit {u_idx} Knowledge Check Questions:</b></p>"
                 f"{q_html}"
                 f"</div>",
-                title="Statutory Knowledge Verification"
+                title="National Standards Knowledge Check"
             )
             + K.fill_notes("Your Notes &amp; Unit Summary Reflection", 24)
         )
@@ -1649,12 +1871,13 @@ def build_digital_skills_handbook():
         m_title = mock["title"]
         m_scen = mock["scenario"]
         m_tasks = mock["tasks"]
+        m_lvl = DS_MOCK_LEVELS.get(m_idx, "Entry 3 &amp; Level 1")
 
         # Page 1 of Mock: Scenario Overview & Task 1
         p1_b = (
-            K.page_title(f"Mock Exam {m_idx} &bull; Scenario Overview", kicker=f"Practical Exam {m_idx}: {m_title}", badge=f"ME{m_idx}.1")
+            K.page_title(f"Mock Exam {m_idx} &bull; Scenario Overview", kicker=f"{m_lvl} &bull; Practical Exam {m_idx}: {m_title}", badge=f"ME{m_idx}.1")
             + digital_hero_image(f"mock{m_idx}", height_mm=52)
-            + K.box_html(f"<div style='font-size:10.2pt; line-height:1.42;'><p style='margin:0;'><b>Scenario Context:</b> {m_scen}</p></div>", title="Candidate Briefing &bull; 50 Marks &bull; 1 hr 45 mins")
+            + K.box_html(f"<div style='font-size:10.2pt; line-height:1.42;'><p style='margin:0;'><b>Scenario Context:</b> {m_scen}</p></div>", title=f"Candidate Briefing &bull; {m_lvl} &bull; 50 Marks &bull; 1 hr 45 mins")
             + exam_box(f"Task 1 (File Hierarchy &amp; Storage Architecture): {m_tasks[0]}", marks=12)
             + K.fill_notes("Candidate Folder Architecture &amp; File Paths", min_mm=36)
         )
@@ -1662,10 +1885,12 @@ def build_digital_skills_handbook():
         p_curr += 1
 
         # Page 2 of Mock: Task 2 (Spreadsheet Formulas & Data Analysis)
+        m_shot = ui_shot_box("dfs-basics/calc_chart_sheet.png", "Spreadsheet Column Chart &amp; Formula Example (4-Week Sales Totals)", height_mm=66) if m_idx == 2 else ""
         p2_b = (
-            K.page_title(f"Mock Exam {m_idx} &bull; Task 2 (Spreadsheet Modelling)", kicker=f"Practical Exam {m_idx}: {m_title}", badge=f"ME{m_idx}.2")
+            K.page_title(f"Mock Exam {m_idx} &bull; Task 2 (Spreadsheet Modelling)", kicker=f"{m_lvl} &bull; Practical Exam {m_idx}: {m_title}", badge=f"ME{m_idx}.2")
+            + m_shot
             + exam_box(f"Task 2 (Spreadsheet Calculations &amp; Formatting): {m_tasks[1]}", marks=15)
-            + K.fill_notes("Candidate Formula Syntax (=SUM, =AVERAGE, =IF)", min_mm=55)
+            + K.fill_notes("Candidate Formula Syntax (=SUM, =AVERAGE, =IF)", min_mm=(34 if m_shot else 55))
             + K.rule_box("Formula Verification Checklist",
                          "<p>Verify: (1) Absolute cell references ($B$1) are locked where appropriate. (2) Currency formatting applied (&pound;0.00). (3) Gridlines visible for printing.</p>")
         )
@@ -1774,7 +1999,7 @@ def build_digital_skills_handbook():
          "Scenario: An employee in accounts payable receives an urgent email appearing to come from the Managing Director requesting an immediate &pound;8,500 bank transfer to an unknown vendor account.<br><br>"
          "<b>Required Lab Deliverables:</b><br>"
          "1. Identify 4 distinct red flags that indicate this email is a Business Email Compromise (BEC) attack.<br>"
-         "2. Complete a statutory 4-point Cybersecurity Incident Triage Log.<br>"
+         "2. Complete a clear 4-point Cybersecurity Incident Triage Log.<br>"
          "3. Outline the verification protocol required before any unusual financial transfer is authorised."),
 
         ("Lab 5: Corporate Document Processing & Accessibility", "LAB5",
@@ -1832,12 +2057,14 @@ def build_digital_skills_handbook():
         p_curr += 1
 
         # Page 2 of Lab: Hands-On Scenario & Software Lab Task
+        l_shot = ui_shot_box(*LAB_UI_SHOTS[i], height_mm=64) if i in LAB_UI_SHOTS else ""
         p2_lab = (
             K.page_title(f"{badge} &bull; Applied Workplace Hands-On Task", kicker="Advanced Digital Software Lab &bull; Part 2: Hands-On Lab", badge=badge)
+            + l_shot
             + K.box_html(f"<div style='font-size:10.2pt; line-height:1.42;'>{task_html}</div>", title=task_title)
-            + K.fill_notes("Candidate Command Steps &amp; Technical Implementation Log", min_mm=55)
+            + K.fill_notes("Candidate Command Steps &amp; Technical Implementation Log", min_mm=(26 if l_shot else 55))
             + K.box_html(
-                "<div style='display:flex; justify-content:space-between; font-weight:bold; font-size:10pt;'>"
+                "<div style='display:flex; justify-content:space-between; align-items:center; gap:4mm; font-weight:bold; font-size:9.6pt; white-space:nowrap;'>"
                 "<span>Lab Task Completed: [ &nbsp; ] Yes &emsp; [ &nbsp; ] In Progress</span>"
                 "<span>Lead Tutor Verification: ____________________</span>"
                 "</div>",
@@ -1879,7 +2106,7 @@ def build_digital_skills_handbook():
          "Pro-Tip: Always use the Formula Auditing toolbar (Trace Precedents / Trace Dependents) to visualise how formulas link across large workbooks."),
 
         ("Cybersecurity Incident Escalation &amp; GDPR Action Flowchart", "IT.REF3",
-         "Statutory protocols for reporting unauthorised data disclosures and suspected cyber intrusions.",
+         "Official procedures for reporting unauthorised data access and suspected cyber incidents.",
          "cybersecurity lock shield data protection screen",
          "<div style='font-size:10.2pt; line-height:1.45;'>"
          "<p><b>Phase 1 &bull; Immediate Containment (Minutes 0&ndash;15):</b><br>"
@@ -1889,7 +2116,7 @@ def build_digital_skills_handbook():
          "<p><b>Phase 2 &bull; Investigation &amp; Triage (Hours 1&ndash;24):</b><br>"
          "&bull; Identify what data was exposed: Does it contain sensitive personal data (medical notes, bank details)?<br>"
          "&bull; Check login logs to see how far the breach reached.</p>"
-         "<p><b>Phase 3 &bull; Statutory Regulatory Disclosure (Within 72 Hours):</b><br>"
+         "<p><b>Phase 3 &bull; Legal Regulatory Disclosure (Within 72 Hours):</b><br>"
          "&bull; Under UK GDPR, high-risk personal data breaches must be reported to the <b>Information Commissioner's Office (ICO) within 72 hours</b>.<br>"
          "&bull; Notify affected customers or patients without delay if their rights and privacy are at risk.</p>"
          "</div>",
@@ -1916,13 +2143,21 @@ def build_digital_skills_handbook():
 
     it_ref_start_page = p_curr
     for i, (it_title, badge, lead, photo_kw, content_html, box_rule) in enumerate(extra_it_pages, 1):
-        visual_block = gdpr_escalation_flowchart() if badge == "IT.REF3" else digital_hero_image(f"it_ref{i}", height_mm=46)
+        visual_block = (
+            gdpr_escalation_flowchart()
+            if badge == "IT.REF3"
+            else (
+                ui_shot_box(*IT_UI_SHOTS[i], height_mm=56)
+                if i in IT_UI_SHOTS
+                else digital_hero_image(f"it_ref{i}", height_mm=46)
+            )
+        )
         it_body = (
-            K.page_title(it_title, kicker="Statutory Standards &amp; Workplace IT Framework", badge=badge)
+            K.page_title(it_title, kicker="National Standards &amp; Workplace IT Guide", badge=badge)
             + visual_block
             + K.box_html(content_html, title="Workplace Technical Specification &amp; Architecture")
-            + K.rule_box("Core Professional Compliance Mandate", f"<p style='margin:0;'>{box_rule}</p>")
-            + K.fill_notes("Personal Implementation Notes &amp; Enterprise Protocols", 14)
+            + K.rule_box("Core Workplace Data &amp; IT Mandate", f"<p style='margin:0;'>{box_rule}</p>")
+            + K.fill_notes("Personal Implementation Notes &amp; Enterprise Protocols", 12)
         )
         pages.append(K.page(it_body, header=(BOOK, f"{badge} &bull; IT Framework"), footer=BOOK, page_no=p_curr))
         p_curr += 1
@@ -1947,7 +2182,7 @@ def build_digital_skills_handbook():
     )
 
     ref_page_list = K.ref_pages("Solutions &amp; Shortcuts", ref_blocks,
-                                BOOK, start_page=p_curr, subtitle="Complete Practical Workflow Solutions &amp; Statutory Guidance",
+                                BOOK, start_page=p_curr, subtitle="Complete Practical Workflow Solutions &amp; Official Guidance",
                                 cols=2, theme=cover_theme, notes_title="Candidate Error Analysis &amp; Security Checklist")
     pages.extend(ref_page_list)
     p_curr += len(ref_page_list)
@@ -1968,9 +2203,9 @@ def build_digital_skills_handbook():
             "<tr><td style='padding:6px; border-bottom:1px solid #e2e8f0;'>4. Transacting</td><td style='text-align:center;'>Entry 3 / Level 1</td><td style='text-align:center;'>E-Commerce &amp; Form Data</td><td style='text-align:center;'>[ &nbsp; ] Competent</td><td>&nbsp;</td></tr>"
             "<tr><td style='padding:6px;'>5. Being Safe &amp; Responsible</td><td style='text-align:center;'>Entry 3 / Level 1</td><td style='text-align:center;'>Security &amp; GDPR Audit</td><td style='text-align:center;'>[ &nbsp; ] Competent</td><td>&nbsp;</td></tr>"
             "</table>",
-            title="Statutory Digital Competency Verification"
+            title="National Digital Competency Verification"
         )
-        + K.cartoon_tip(get_cartoon("priya tutor writing notes"), "Priya",
+        + K.cartoon_tip(get_cartoon("subi tutor writing notes"), "Subi",
                         "Retain this signed passport in your professional portfolio as evidence of digital literacy for employers and apprenticeship standards.")
         + K.fill_notes("Personal Professional Development Targets", 30)
     )
@@ -1988,7 +2223,7 @@ def build_digital_skills_handbook():
             "<p style='font-size:18pt; font-weight:bold; border-bottom:2px solid var(--accent); display:inline-block; min-width:320px; padding-bottom:4px;'>&nbsp;</p>"
             "<p>has completed the Digital Skills Entry 3 &amp; Level 1 curriculum and successfully passed all 4 mixed real-life job scenario examinations.</p>"
             "<table style='width:100%; margin-top:14px; font-size:10.2pt; border-collapse:collapse;'>"
-            "<tr><td style='text-align:left;'><b>Lead Instructor:</b> Abdul</td><td style='text-align:right;'><b>Date Verified:</b> _______________</td></tr>"
+            "<tr><td style='text-align:left;'><b>Lead Instructor:</b> Subi</td><td style='text-align:right;'><b>Date Verified:</b> _______________</td></tr>"
             "<tr><td style='text-align:left;'><b>Practical Exam Score:</b> ______ / 50</td><td style='text-align:right;'><b>Exam Centre:</b> Master Functional Skills</td></tr>"
             "</table>"
             "</div>",
@@ -2006,10 +2241,10 @@ def build_digital_skills_handbook():
         ("Foundation Knowledge &amp; Qualification Framework", [
             ("FM.1", "Hardware, Operating Systems &amp; Cloud Storage Architecture", "4"),
             ("FM.2", "National Curriculum Diagnostic Skills Audit &amp; Self-Assessment", "5"),
-            ("FM.3", "The 5 Statutory DfE Skill Areas &amp; Examination Blueprint", "6"),
+            ("FM.3", "The 5 Core DfE Skill Areas &amp; Examination Blueprint", "6"),
             ("FM.4", "Learner Competency Milestone Tracker &amp; Target Log", "7"),
         ]),
-        ("10 Practical Curriculum Units &bull; All 5 DfE Statutory Domains (4 Pages Each)", [
+        ("10 Practical Curriculum Units &bull; All 5 DfE Domains (4 Pages Each)", [
             ("Unit 1", "Operating Systems, File Hierarchy &amp; Cloud Storage (Domain 1)", "8"),
             ("Unit 2", "Advanced Search Syntax &amp; Information Verification (Domain 1)", "12"),
             ("Unit 3", "Professional Word Processing &amp; Structured Documents (Domain 2)", "16"),
@@ -2053,7 +2288,7 @@ def build_digital_skills_handbook():
 
     pages[1] = digital_skills_toc_p1(
         "Digital Skills &bull; Digital Skills (E3 &amp; L1)",
-        "Comprehensive National Standards Handbook &bull; The 5 Statutory Skill Areas &amp; Units 1 to 10",
+        "Comprehensive National Standards Handbook &bull; The 5 Core Skill Areas &amp; Units 1 to 10",
         "CONTENTS",
         toc_p1_groups,
         footer=BOOK
@@ -2067,9 +2302,12 @@ def build_digital_skills_handbook():
         footer=BOOK
     )
 
-    # -------------------------------------------------------------------------
-    # PAGE 88: BACK COVER
-    # -------------------------------------------------------------------------
+    if (len(pages) + 1) % 2 != 0:
+        pages.append(K.page(
+            K.page_title("Personal Digital Skills Study Notes", kicker="Learner Revision Space", badge="NT")
+            + K.fill_lines("Key Shortcuts, Software Notes &amp; Tutor Targets", gap_mm=8.5, min_mm=210),
+            header=(BOOK, "Notes"), footer=BOOK, page_no=p_curr
+        ))
     pages.append(K.back_cover(back_cov))
 
     pdf_path = DOWNLOADS / "MasterFunctionalSkills_Digital_Skills_Handbook.pdf"
@@ -2108,26 +2346,26 @@ def build_bksb_remediation_workbook():
     pages.append("")  # Page 2: TOC Part 1 placeholder
     pages.append("")  # Page 3: TOC Part 2 placeholder
 
-    # p4: Methodology
+    # p4: Study Method
     p3_body = (
         K.page_title("The BKSB & OneAdvanced Gap-Fixing Method", kicker="Tutor Step-by-Step Method", badge="MT")
-        + K.hero_image(P("tutor teaching adult student smiling classroom"), "Targeting the exact misconception turns repeated errors into permanent exam mastery.", 46)
+        + K.hero_image(P("tutor teaching adult student smiling classroom"), "Targeting the exact mistake turns repeated errors into lasting exam confidence.", 46)
         + K.box_html(
             "<div style='font-size:11.5pt; line-height:1.6;'>"
-            "<p><b>Step 1 &bull; Spotting the Mistake:</b> Identify the exact mathematical or grammatical trigger flagged by online assessment algorithms.</p>"
-            "<p><b>Phase 2 &bull; Root Cause Deconstruction:</b> Review the golden rule and understand WHY the wrong answer was selected.</p>"
-            "<p><b>Phase 3 &bull; Scaffolding &amp; Worked Method:</b> Study the step-by-step example answer model with Raymond Murphy cartoon advice.</p>"
-            "<p><b>Phase 4 &bull; Independent Retry Drills:</b> Solve 3 targeted drill questions in the workbook without looking at the solutions.</p>"
-            "<p><b>Phase 5 &bull; Verification &amp; Sign-Off:</b> Audit answers against the Stage 2 Mark Scheme and log mastery on your diagnostic tracker.</p>"
+            "<p><b>Step 1 &bull; Spotting the Mistake:</b> Identify the exact maths or grammar point flagged by the online check.</p>"
+            "<p><b>Step 2 &bull; Spotting Why It Went Wrong:</b> Review the golden rule and see why the wrong answer was picked.</p>"
+            "<p><b>Step 3 &bull; Worked Example &amp; Tips:</b> Study the step-by-step worked example alongside Subi's tutor tips.</p>"
+            "<p><b>Step 4 &bull; Independent Retry Drills:</b> Solve 3 targeted drill questions in the workbook without looking at the solutions.</p>"
+            "<p><b>Step 5 &bull; Check &amp; Sign-Off:</b> Check your answers against the Stage 2 solutions and record your score on your tracker.</p>"
             "</div>",
             title="The 5-Step Gap-Fixing Routine"
         )
         + K.tip_pair("Never rush through online tests. 60% of wrong answers on BKSB stem from misreading the question, not lack of mathematical ability.",
-                     "Watch out for decimal time! Entering 2.15 for 2 hours 15 minutes is the single most common failure mode in functional maths.",
+                     "Watch out for decimal time! Entering 2.15 for 2 hours 15 minutes is the single most common mistake in functional maths.",
                      golden_title="Tutor Golden Rule", watch_title="Online Test Trap!")
         + K.fill_notes("My Personal Error Patterns &amp; Focus Areas", 22)
     )
-    pages.append(K.page(p3_body, header=(BOOK, "Methodology"), footer=BOOK, page_no=4))
+    pages.append(K.page(p3_body, header=(BOOK, "How It Works"), footer=BOOK, page_no=4))
 
     # p5: Algorithmic Marking Traps
     p4_body = (
@@ -2144,34 +2382,34 @@ def build_bksb_remediation_workbook():
             "</table></div>",
             title="Why Online Platforms Mark Correct Answers Wrong"
         )
-        + K.cartoon_tip(get_cartoon("abdul tutor explaining"), "Abdul",
+        + K.cartoon_tip(get_cartoon("subi tutor explaining"), "Subi",
                         "Look closely at the answer box! If the &pound; sign is already printed outside the text input box, DO NOT type &pound; inside the box. Typing '&pound;25.00' into a box preceded by '&pound;' causes the system to read '&pound;&pound;25.00' and mark it wrong!")
         + K.fill_notes("Personal Checklist for Online Computer Tests", 22)
     )
     pages.append(K.page(p4_body, header=(BOOK, "Algorithmic Traps"), footer=BOOK, page_no=5))
 
-    # p6: Diagnostic Error Classification
+    # p6: Four Common Mistake Types
     p5_body = (
-        K.page_title("Diagnostic Error Classification", kicker="Root Cause Taxonomy", badge="CL")
-        + K.hero_image(P("adult student thinking puzzled desk study"), "Categorising your mistake is the first step toward permanent mastery.", 50)
+        K.page_title("Four Common Mistake Types", kicker="Why Mistakes Happen", badge="CL")
+        + K.hero_image(P("adult student thinking puzzled desk study"), "Understanding why a mistake happened is the first step toward fixing it for good.", 50)
         + K.box_html(
             "<div style='display:grid; grid-template-columns:1fr 1fr; gap:12px; font-size:11pt;'>"
-            "<div><b>Type A &bull; Misconception (Process):</b> Choosing an incorrect formula or reversing an operation (e.g. multiplying by 0.15 instead of dividing by 0.85 for reverse discount).</div>"
-            "<div><b>Type B &bull; Algorithmic (Format):</b> Correct numerical calculation, but syntax, rounding, or unit formatting triggers an automated red X.</div>"
-            "<div><b>Type C &bull; Reading / Comprehension:</b> Overlooking qualifying conditions in the prompt (e.g. <i>'rounded to 1 decimal place'</i> or <i>'excluding VAT'</i>).</div>"
-            "<div><b>Type D &bull; Arithmetic Slips:</b> Simple addition or subtraction slips under timed pressure.</div>"
+            "<div><b>Type A &bull; Wrong Method:</b> Picking an incorrect rule or flipping an operation (e.g. multiplying by 0.15 instead of dividing by 0.85 for reverse discount).</div>"
+            "<div><b>Type B &bull; Computer Format Slip:</b> Right number, but missing pence zeros, units, or rounding makes the computer mark it wrong.</div>"
+            "<div><b>Type C &bull; Missed Instruction:</b> Overlooking key words in the question (e.g. <i>'rounded to 1 decimal place'</i> or <i>'excluding VAT'</i>).</div>"
+            "<div><b>Type D &bull; Arithmetic Slips:</b> Simple adding, subtracting, or copying slips under timed pressure.</div>"
             "</div>",
-            title="The 4 Failure Root Causes"
+            title="The 4 Reasons Answers Lose Marks"
         )
         + K.rule_box("The Golden Rule of Error Logging",
-                     "<p>For every red X on your screen, determine whether it was Type A, B, C, or D. If Type A, review the worked model fix. If Type B, write down the formatting rule. If Type C, highlight the prompt text.</p>")
-        + K.fill_notes("My Most Frequent Error Category &amp; Corrective Habit", 22)
+                     "<p>For every red X on your screen, label whether it was Type A, B, C, or D. If Type A, study the worked fix. If Type B, note the format rule. If Type C, underline key question words.</p>")
+        + K.fill_notes("My Most Frequent Mistake Type &amp; Fix Habit", 22)
     )
-    pages.append(K.page(p5_body, header=(BOOK, "Error Taxonomy"), footer=BOOK, page_no=6))
+    pages.append(K.page(p5_body, header=(BOOK, "Mistake Types"), footer=BOOK, page_no=6))
 
     # p7: Score Tracker
     p6_body = (
-        K.page_title("Personal Diagnostic Remediation Tracker", kicker="Scores &amp; Remediation Monitoring", badge="TR")
+        K.page_title("Personal Progress Tracker", kicker="Scores &amp; Progress Monitoring", badge="TR")
         + K.box_html(
             "<table style='width:100%; border-collapse:collapse; font-size:9pt; text-align:center; line-height:1.25;'>"
             "<tr style='background:#f1f5f9;'><th style='padding:2.5px; text-align:left;'>Mode</th><th style='text-align:left;'>Topic Focus</th><th>Strand</th><th>Initial BKSB</th><th>Drill 1</th><th>Drill 2</th><th>Drill 3</th><th>Status</th></tr>"
@@ -2185,15 +2423,17 @@ def build_bksb_remediation_workbook():
                       f"<td style='border-bottom:1px solid #e2e8f0;'>Pass</td></tr>"
                       for i in range(1, 25))
             + "</table>",
-            title="The 24 Diagnostic Remediation Milestones"
+            title="The 24 Learning Milestones"
         )
-        + K.fill_notes("Target Remediation Schedule with Tutor Abdul", 14)
+        + K.fill_notes("Target Study Schedule with Tutor Subi", 14)
     )
     pages.append(K.page(p6_body, header=(BOOK, "Score Tracker"), footer=BOOK, page_no=7))
 
-    # pp8–p55: 24 Failure Mode Masterclasses (2 pages per mode = 48 pages)
+    # pp8–p55: 24 Topic Mistake Guides & Retry Drills (2 pages per mode = 48 pages)
     p_curr = 8
+    bksb_mode_pages = {}
     for m_idx, mode in enumerate(ssc.BKSB_MODES, start=1):
+        bksb_mode_pages[m_idx] = p_curr
         m_title = mode["title"]
         m_strand = mode["strand"]
         badge = mode["badge"]
@@ -2203,13 +2443,13 @@ def build_bksb_remediation_workbook():
         fix = mode["model_fix"]
         drills = mode["drills"]
 
-        # Page 1 of Mode: Diagnostic Autopsy & Worked Model Fix
+        # Page 1 of Mode: Common Mistake Guide & Worked Model Fix
         p1_b = (
-            K.page_title(f"Mode {m_idx} &bull; {m_title}", kicker=f"BKSB Diagnostic Autopsy &bull; Strand: {m_strand}", badge=badge)
-            + K.hero_image(P(kw), f"Diagnostic Misconception Analysis: {m_title}", 48)
+            K.page_title(f"Mode {m_idx} &bull; {m_title}", kicker=f"Common Mistake Guide &bull; Strand: {m_strand}", badge=badge)
+            + K.hero_image(P(kw), f"Spot and Fix This Common Mistake: {m_title}", 48)
             + K.box_html(
                 f"<div style='font-size:10.5pt; line-height:1.45;'>{diag}</div>",
-                title="Diagnostic Autopsy &bull; Root Cause Deconstruction"
+                title="Why Learners Lose Marks Here"
             )
             + K.rule_box(f"Golden Rule &bull; Mode {m_idx}", f"<p style='margin:0;'>{rule}</p>")
             + K.box_html(
@@ -2218,7 +2458,7 @@ def build_bksb_remediation_workbook():
             )
             + K.fill_notes("Personal Recovery Notes &amp; Golden Rule Summary", 18)
         )
-        pages.append(K.page(p1_b, header=(BOOK, f"Mode {m_idx} &bull; Autopsy"), footer=BOOK, page_no=p_curr))
+        pages.append(K.page(p1_b, header=(BOOK, f"Mode {m_idx} &bull; Guide"), footer=BOOK, page_no=p_curr))
         p_curr += 1
 
         # Page 2 of Mode: Retry & Master Drills (3 independent drills)
@@ -2239,14 +2479,20 @@ def build_bksb_remediation_workbook():
                 "<text x='130' y='157' font-size='11' font-weight='700' fill='#0f172a' text-anchor='middle'>12 m</text>"
                 "</svg></div>"
             )
+
+        def _drill_space(lbl: str) -> str:
+            if m_idx <= 16:
+                return K.fill_grid(lbl, min_mm=grid_mm)
+            return K.fill_lines(lbl.replace("Working Grid", "Written Answer"), gap_mm=8.0, min_mm=20)
+
         p2_b = (
-            K.page_title(f"Mode {m_idx} &bull; Retry &amp; Master Drills", kicker="Independent Practice Booklets &bull; Stage 1 Verification", badge=f"{badge}.R")
+            K.page_title(f"Mode {m_idx} &bull; Retry &amp; Master Drills", kicker="Independent Practice Booklets &bull; Stage 1 Check", badge=f"{badge}.R")
             + exam_box(f"Drill {m_idx}.1: {drills[0]}{d1_extra}", marks=3)
-            + K.fill_grid(f"Your Working Grid &bull; Drill {m_idx}.1", min_mm=grid_mm)
+            + _drill_space(f"Your Working Grid &bull; Drill {m_idx}.1")
             + exam_box(f"Drill {m_idx}.2: {drills[1]}", marks=3)
-            + K.fill_grid(f"Your Working Grid &bull; Drill {m_idx}.2", min_mm=grid_mm)
+            + _drill_space(f"Your Working Grid &bull; Drill {m_idx}.2")
             + exam_box(f"Drill {m_idx}.3: {drills[2]}", marks=4)
-            + K.fill_grid(f"Your Working Grid &bull; Drill {m_idx}.3", min_mm=grid_mm)
+            + _drill_space(f"Your Working Grid &bull; Drill {m_idx}.3")
             + K.box_html(
                 f"<div style='display:flex; justify-content:space-between; font-weight:bold; font-size:11pt;'>"
                 f"<span>Drills Completed: [ &nbsp; ] All 3 Correct</span>"
@@ -2287,7 +2533,7 @@ def build_bksb_remediation_workbook():
          "<b>Sequence Questions:</b> Re-read the full sequence from start to finish after placing all items to verify logical chronological flow.",
          "Practice Drill: Arrange four stages of an emergency workplace evacuation procedure into chronological sequence."),
         ("Rapid Diagnostic Challenge &bull; Part 1 (Maths Number &amp; Finance)", "ws5",
-         "Timed 10-minute remediation sprint across high-frequency number traps.",
+         "Timed 10-minute quick practice sprint across high-frequency number traps.",
          "business finance money calculator currency desk",
          "<b>Rapid Challenge 1:</b> Work out 15% discount on &pound;460.<br>"
          "<b>Rapid Challenge 2:</b> An invoice is &pound;750 + 20% VAT. Calculate gross payable.<br>"
@@ -2295,7 +2541,7 @@ def build_bksb_remediation_workbook():
          "<b>Rapid Challenge 4:</b> Convert 3 hours 36 minutes to decimal hours.",
          "Your Working Grid &bull; Rapid Sprint 1"),
         ("Rapid Diagnostic Challenge &bull; Part 2 (Maths Measures &amp; Geometry)", "ws6",
-         "Timed 10-minute remediation sprint across compound units and shapes.",
+         "Timed 10-minute quick practice sprint across compound units and shapes.",
          "construction engineer site surveyor measuring tape",
          "<b>Rapid Challenge 1:</b> Calculate area of circle with diameter 8 m (&pi; = 3.14).<br>"
          "<b>Rapid Challenge 2:</b> Van travels 150 miles at 50 mph. Find travel time.<br>"
@@ -2303,7 +2549,7 @@ def build_bksb_remediation_workbook():
          "<b>Rapid Challenge 4:</b> Ladder height 4 m, base 3 m. Calculate ladder length.",
          "Your Working Grid &bull; Rapid Sprint 2"),
         ("Rapid Diagnostic Challenge &bull; Part 3 (English SPaG &amp; Punctuation)", "ws7",
-         "Timed 10-minute remediation sprint across high-frequency grammar traps.",
+         "Timed 10-minute quick practice sprint across high-frequency grammar traps.",
          "writing document contract legal notes fountain pen",
          "<b>Rapid Challenge 1:</b> Fix the comma splice: 'The report was late, the data was accurate.'<br>"
          "<b>Rapid Challenge 2:</b> Insert apostrophe: 'The trainees tools were inspected.'<br>"
@@ -2311,7 +2557,7 @@ def build_bksb_remediation_workbook():
          "<b>Rapid Challenge 4:</b> Eliminate the contraction: 'We couldn't verify the records.'",
          "Your Working Grid &bull; Rapid Sprint 3"),
         ("Rapid Diagnostic Challenge &bull; Part 4 (English Reading &amp; Synthesis)", "ws8",
-         "Timed 10-minute remediation sprint across bias and comparison questions.",
+         "Timed 10-minute quick practice sprint across bias and comparison questions.",
          "student studying books library academic reading",
          "<b>Rapid Challenge 1:</b> Identify one fact and one opinion in a transport press release.<br>"
          "<b>Rapid Challenge 2:</b> Explain the implicit meaning of 'kicking the problem into the long grass'.<br>"
@@ -2322,39 +2568,74 @@ def build_bksb_remediation_workbook():
 
     bksb_ws_start_page = p_curr
     for ws_title, badge, lead, photo_kw, theory_html, drill_title in spec_workshops:
-        ws_body = (
-            K.page_title(ws_title, kicker="Specialist Interface &amp; Rapid Diagnostic Sprint", badge=badge.upper())
-            + K.hero_image(P(photo_kw), lead, 48)
-            + K.box_html(f"<div style='font-size:10.5pt; line-height:1.45;'>{theory_html}</div>", title="Diagnostic Sprint Protocol")
-            + K.box_html(f"<div style='font-size:11pt; font-weight:bold; color:var(--accent);'>{drill_title}</div>", title="Hands-On Response Area")
-            + K.fill_notes("Your Working Lines &bull; Challenge Solution", 55)
+        ws_space = (
+            K.fill_grid("Your Working Grid &bull; Challenge Solution", min_mm=45)
+            if badge in ("ws2", "ws3", "ws5", "ws6")
+            else K.fill_lines("Your Written Response &bull; Challenge Solution", gap_mm=8.5, min_mm=45)
         )
-        pages.append(K.page(ws_body, header=(BOOK, "Diagnostic Sprint"), footer=BOOK, page_no=p_curr))
+        ws_body = (
+            K.page_title(ws_title, kicker="Online Question Format &amp; Rapid Practice Sprint", badge=badge.upper())
+            + K.hero_image(P(photo_kw), lead, 48)
+            + K.box_html(f"<div style='font-size:10.5pt; line-height:1.45;'>{theory_html}</div>", title="Key Steps &amp; Quick Tips")
+            + K.box_html(f"<div style='font-size:11pt; font-weight:bold; color:var(--accent);'>{drill_title}</div>", title="Practice Question")
+            + ws_space
+        )
+        pages.append(K.page(ws_body, header=(BOOK, "Quick Practice"), footer=BOOK, page_no=p_curr))
         p_curr += 1
-    # pp63–p78: 4 Full Sectional Diagnostic Examination Papers (16 pages)
+    # pp63–p78: 4 Full Sectional Practice Papers (16 pages)
     bksb_dp_start_page = p_curr
     for paper in ssc.BKSB_PAPERS:
         p_title = paper["title"]
         badge = paper["badge"]
+        dp_q_num = 1
         for p_page in paper["pages"]:
-            q_html = "".join(
-                f"<div style='margin-bottom:2mm; padding:2mm 3.5mm; background:#f8fafc; border-left:3.5mm solid var(--accent); border-radius:4px;'>"
-                f"<div style='font-size:10pt; line-height:1.35;'>"
-                + ("" if q_item["q"].startswith(("<b>Question", "<b>Task", "<b>Text", "Continue", "Conclude")) else f"<b>Question {q_i+1}:</b> ")
-                + f"{q_item['q']}"
-                + (f" <span style='float:right; font-weight:bold; color:var(--accent);'>[{q_item['marks']} Mark{'s' if q_item['marks'] != 1 else ''}]</span>" if q_item.get("marks", 0) > 0 else "")
-                + f"</div>"
-                + ("<div class='aline' style='height:5.5mm; border-bottom:1px solid #cbd5e1; margin-top:1.5mm;'></div>" if q_item.get("marks", 0) > 0 else "")
-                + f"</div>"
-                for q_i, q_item in enumerate(p_page["questions"])
-            )
+            stim_items = [q for q in p_page["questions"] if q.get("marks", 0) == 0]
+            marked_items = [q for q in p_page["questions"] if q.get("marks", 0) > 0]
+            if badge == "DP4":
+                if marked_items:
+                    t_item = marked_items[0]
+                    content_blocks = (
+                        K.box_html(f"<div style='font-size:10pt; line-height:1.4;'>{t_item['q']}</div>",
+                                   title=f"Writing Task Brief [{t_item['marks']} Marks]")
+                        + K.fill_lines("Planning Box (Audience, Purpose, Layout &amp; Key Points)", gap_mm=7.5, min_mm=26)
+                        + K.fill_lines("Your Written Response (Part 1)", gap_mm=8.0, min_mm=65)
+                    )
+                else:
+                    s_html = "".join(f"<p style='margin:0 0 4px 0; font-size:10pt;'>{q['q']}</p>" for q in stim_items)
+                    content_blocks = (
+                        K.box_html(s_html, title="Continue &amp; Proofread Your Response")
+                        + K.fill_lines("Your Written Response (Continued)", gap_mm=8.0, min_mm=135)
+                    )
+            elif stim_items and not marked_items:
+                s_html = "".join(f"<div style='font-size:9.8pt; line-height:1.38; margin-bottom:4px;'>{q['q']}</div>" for q in stim_items)
+                content_blocks = (
+                    K.box_html(s_html, title="Reading Source Text")
+                    + K.fill_lines("Key Facts, Notes &amp; Evidence Quotes", gap_mm=8.5, min_mm=36)
+                )
+            else:
+                q_stack_items = [
+                    {
+                        "q": re.sub(r"^<b>Question\s+\d+:</b>\s*", "", q_item["q"]),
+                        "marks": q_item.get("marks", 0),
+                    }
+                    for q_item in marked_items
+                ]
+                is_maths_dp = badge in ("DP1", "DP2")
+                content_blocks = K.practice_stack(
+                    q_stack_items,
+                    start=dp_q_num,
+                    grid=is_maths_dp,
+                    fill=True,
+                    answer_label=("Answer:" if is_maths_dp else None),
+                )
+                dp_q_num += len(q_stack_items)
+
             p_body = (
-                K.page_title(f"{p_title} &bull; {p_page['subtitle']}", kicker="Timed Sectional Diagnostic Exam", badge=badge)
-                + K.box_html(f"<div style='font-size:9.5pt; line-height:1.35;'>{p_page['intro']}</div>", title="Examination Instructions &amp; Permitted Equipment")
-                + q_html
-                + K.fill_notes("Your Working Lines &amp; Final Solution", 18)
+                K.page_title(f"{p_title} &bull; {p_page['subtitle']}", kicker="Timed Practice Paper", badge=badge)
+                + K.box_html(f"<div style='font-size:9.5pt; line-height:1.35;'>{p_page['intro']}</div>", title="Instructions &amp; Permitted Equipment")
+                + content_blocks
             )
-            pages.append(K.page(p_body, header=(BOOK, f"{badge} &bull; Timed Diagnostic"), footer=BOOK, page_no=p_curr))
+            pages.append(K.page(p_body, header=(BOOK, f"{badge} &bull; Timed Practice"), footer=BOOK, page_no=p_curr))
             p_curr += 1
 
 
@@ -2369,54 +2650,56 @@ def build_bksb_remediation_workbook():
     for p_num in range(1, 5):
         for title_str, sol_html in ssr.BKSB_PAPERS_SOLUTIONS.get(p_num, []):
             ref_blocks.extend(split_tall_ref_block(title_str, sol_html, max_chars=950))
+    # Solutions for Workshops WS1–WS8
+    for title_str, sol_html in getattr(ssr, "BKSB_WORKSHOP_SOLUTIONS", []):
+        ref_blocks.extend(split_tall_ref_block(title_str, sol_html, max_chars=950))
     # Golden rules
-    ref_blocks.extend(split_tall_ref_block("Master Diagnostic Golden Rules Directory", ssr.BKSB_GOLDEN_RULES, max_chars=950))
+    ref_blocks.extend(split_tall_ref_block("Master Golden Rules Directory", ssr.BKSB_GOLDEN_RULES, max_chars=950))
     append_split_glossary_and_index(
         ref_blocks,
-        ssr.BKSB_GLOSSARY, "Diagnostic &amp; Algorithmic Glossary",
-        ssr.BKSB_INDEX, "Remediation &amp; Misconception Index"
+        ssr.BKSB_GLOSSARY, "Key Terms &amp; Test Format Glossary",
+        ssr.BKSB_INDEX, "Gap-Fixing &amp; Topic Index"
     )
 
     ref_page_list = K.ref_pages("Worked Solutions &amp; Directory", ref_blocks,
-                                BOOK, start_page=p_curr, subtitle="Complete Step-by-Step Worked Models for All 72 Retry Drills",
-                                cols=2, theme=cover_theme, notes_title="Candidate Error Analysis &amp; Golden Rule Checklist")
+                                BOOK, start_page=p_curr, subtitle="Complete Step-by-Step Worked Models for All 72 Retry Drills &amp; Practice Tasks",
+                                cols=2, theme=cover_theme, notes_title="Error Notes &amp; Golden Rule Checklist")
     pages.extend(ref_page_list)
     p_curr += len(ref_page_list)
 
-    # Re-assessment Log & Scaling (pp 83–86)
-    # Page 83: Re-assessment Log
+    # Progress Check Log & Certificate
     rl_start_page = p_curr
     rl_body = (
-        K.page_title("Diagnostic Re-Assessment Log", kicker="Post-Remediation Progression Audit", badge="LG")
+        K.page_title("Progress Check Log", kicker="Learning Progress Review", badge="LG")
         + K.box_html(
             "<table style='width:100%; border-collapse:collapse; font-size:10.5pt; text-align:center; line-height:1.4;'>"
             "<tr style='background:#f1f5f9;'><th style='padding:5px; text-align:left;'>Assessment Milestone</th><th>Initial Working Level</th><th>Post-Workbook Level</th><th>Target Functional Level</th><th>Sign-Off</th></tr>"
-            "<tr><td style='padding:5px; border-bottom:1px solid #e2e8f0; text-align:left;'>BKSB Starting Checks</td><td>Level 1 (42%)</td><td>Level 2 (84%)</td><td>Level 2 Pass</td><td>Abdul</td></tr>"
-            "<tr><td style='padding:5px; border-bottom:1px solid #e2e8f0; text-align:left;'>OneAdvanced Progress Check 1</td><td>Level 1 Borderline</td><td>Level 2 Secure</td><td>Level 2 Pass</td><td>Abdul</td></tr>"
-            "<tr><td style='padding:5px; border-bottom:1px solid #e2e8f0; text-align:left;'>OneAdvanced Progress Check 2</td><td>Level 2 Emerging</td><td>Level 2 High Pass</td><td>Level 2 Pass</td><td>Abdul</td></tr>"
-            "<tr><td style='padding:5px; text-align:left;'>Final Exam Readiness Audit</td><td>Level 2 Secure</td><td>Level 2 Distinction</td><td>Level 2 Pass</td><td>Abdul</td></tr>"
+            "<tr><td style='padding:5px; border-bottom:1px solid #e2e8f0; text-align:left;'>BKSB Starting Checks</td><td>Level 1 (42%)</td><td>Level 2 (84%)</td><td>Level 2 Pass</td><td>Subi</td></tr>"
+            "<tr><td style='padding:5px; border-bottom:1px solid #e2e8f0; text-align:left;'>OneAdvanced Progress Check 1</td><td>Level 1 Borderline</td><td>Level 2 Secure</td><td>Level 2 Pass</td><td>Subi</td></tr>"
+            "<tr><td style='padding:5px; border-bottom:1px solid #e2e8f0; text-align:left;'>OneAdvanced Progress Check 2</td><td>Level 2 Emerging</td><td>Level 2 High Pass</td><td>Level 2 Pass</td><td>Subi</td></tr>"
+            "<tr><td style='padding:5px; text-align:left;'>Final Exam Readiness Audit</td><td>Level 2 Secure</td><td>Level 2 Distinction</td><td>Level 2 Pass</td><td>Subi</td></tr>"
             "</table>",
             title="Your Progress Record"
         )
-        + K.cartoon_tip(get_cartoon("priya tutor writing notes"), "Priya",
-                        "Celebrate your diagnostic progress! Moving from Level 1 Emerging to Level 2 Secure represents complete remediation of core mathematical and literacy misconceptions.")
+        + K.cartoon_tip(get_cartoon("subi tutor writing notes"), "Subi",
+                        "Celebrate your progress! Moving from Level 1 Emerging to Level 2 Secure shows real progress in fixing core maths and English gaps.")
         + K.fill_notes("Personal Reflections &amp; Future Learning Targets", 18)
     )
-    pages.append(K.page(rl_body, header=(BOOK, "Re-Assessment Log"), footer=BOOK, page_no=p_curr))
+    pages.append(K.page(rl_body, header=(BOOK, "Progress Log"), footer=BOOK, page_no=p_curr))
     p_curr += 1
 
-    # Page 84: Official Certificate
+    # Certificate
     cert_start_page = p_curr
     cert_body = (
         K.page_title("Certificate of Completion", kicker="Workbook Sign-Off", badge="CERT")
-        + K.hero_image(P("adult student graduation diploma celebration success"), "Remediating foundational misconceptions ensures permanent exam excellence.", 50)
+        + K.hero_image(P("adult student graduation diploma celebration success"), "Fixing common mistakes builds lasting exam confidence.", 50)
         + K.box_html(
             "<div style='text-align:center; padding:10px; font-size:11.5pt; line-height:1.5;'>"
             "<p style='margin:0 0 4px 0;'>This certifies that</p>"
             "<p style='font-size:16pt; font-weight:bold; border-bottom:2px solid var(--accent); display:inline-block; min-width:300px; padding-bottom:3px; margin:4px 0;'>&nbsp;</p>"
-            "<p style='margin:4px 0;'>has completed all 24 High-Frequency Diagnostic Failure Mode Masterclasses and demonstrated Level 2 mastery on independent retry drills.</p>"
+            "<p style='margin:4px 0;'>has completed all 24 High-Frequency Mistake Guides and demonstrated Level 2 readiness on independent retry drills.</p>"
             "<table style='width:100%; margin-top:12px; font-size:10.5pt; border-collapse:collapse;'>"
-            "<tr><td style='text-align:left;'><b>Lead Tutor:</b> Abdul</td><td style='text-align:right;'><b>Date Verified:</b> _______________</td></tr>"
+            "<tr><td style='text-align:left;'><b>Lead Tutor:</b> Subi</td><td style='text-align:right;'><b>Date Verified:</b> _______________</td></tr>"
             "<tr><td style='text-align:left;'><b>Practice Score:</b> 72 / 72 Drills</td><td style='text-align:right;'><b>Exam Centre:</b> Master Functional Skills</td></tr>"
             "</table>"
             "</div>",
@@ -2427,13 +2710,13 @@ def build_bksb_remediation_workbook():
     pages.append(K.page(cert_body, header=(BOOK, "Mastery Certificate"), footer=BOOK, page_no=p_curr))
     p_curr += 1
 
-    # Populate Pages 2 & 3 with Complete 2-Page Table of Contents (Chapter-Size Fonts)
+    # Populate Pages 2 & 3 with Complete 2-Page Table of Contents (Dynamic Page Numbers)
     bksb_math_modes = [
-        (m["badge"], m["title"], str(8 + i*2))
+        (m["badge"], m["title"], str(bksb_mode_pages[i + 1]))
         for i, m in enumerate(ssc.BKSB_MODES[:16])
     ]
     bksb_eng_modes = [
-        (m["badge"], m["title"], str(8 + (16 + i)*2))
+        (m["badge"], m["title"], str(bksb_mode_pages[16 + i + 1]))
         for i, m in enumerate(ssc.BKSB_MODES[16:])
     ]
     bksb_ws_rows = [
@@ -2446,43 +2729,49 @@ def build_bksb_remediation_workbook():
     ]
 
     toc_p1_groups = [
-        ("Front Matter &amp; Diagnostic Protocol", [
-            ("FM.1", "The BKSB Diagnostic Remediation Methodology &amp; Protocol", "4"),
-            ("FM.2", "Algorithmic Marking Traps &amp; Online Interface Navigation", "5"),
-            ("FM.3", "Diagnostic Error Classification &amp; Root Cause Taxonomy", "6"),
-            ("FM.4", "Personal Diagnostic Remediation Tracker &amp; Schedule", "7"),
+        ("Getting Started &amp; Study Method", [
+            ("FM.1", "The 5-Step Gap-Fixing Routine &amp; Study Guide", "4"),
+            ("FM.2", "Computer Marking Traps &amp; Online Answer Format", "5"),
+            ("FM.3", "Four Common Mistake Types &amp; How to Spot Them", "6"),
+            ("FM.4", "Personal Progress Tracker &amp; Study Schedule", "7"),
         ]),
         ("Mathematics High-Frequency Failure Modes (M01–M16 &bull; 2 Pages Each)", bksb_math_modes),
     ]
 
     toc_p2_groups = [
         ("English SPaG &amp; Reading Failure Modes (E17–E24 &bull; 2 Pages Each)", bksb_eng_modes),
-        ("Specialist Interface &amp; Rapid Diagnostic Sprints (1 Page Each)", bksb_ws_rows),
-        ("Sectional Diagnostic Mocks, Stage 2 Solutions &amp; Sign-Off", bksb_dp_rows + [
-            ("REF.1", "Stage 2 Step-by-Step Worked Models for All 72 Retry Drills", str(ref_start_page)),
-            ("REF.2", "Master Diagnostic Golden Rules, Glossary &amp; Misconception Index", str(ref_start_page + max(1, len(ref_page_list) - 2))),
-            ("LOG", "Diagnostic Re-Assessment Progression Log", str(rl_start_page)),
+        ("Online Format &amp; Quick Practice Sprints (1 Page Each)", bksb_ws_rows),
+        ("Timed Practice Papers, Worked Solutions &amp; Sign-Off", bksb_dp_rows + [
+            ("REF.1", "Stage 2 Step-by-Step Worked Models for All 72 Retry Drills &amp; Sprints", str(ref_start_page)),
+            ("REF.2", "Master Golden Rules, Glossary &amp; Topic Index", str(ref_start_page + max(1, len(ref_page_list) - 2))),
+            ("LOG", "Progress Check Log", str(rl_start_page)),
             ("CERT", "Master Functional Skills Official Certificate of Completion", str(cert_start_page)),
         ]),
     ]
 
     pages[1] = bksb_toc_p1(
-        "BKSB &amp; OneAdvanced &bull; Diagnostic Remediation",
-        "Targeted Diagnostic Workbook &bull; Part 1: Diagnostic Methodology &amp; Mathematics Failure Modes",
+        "BKSB &amp; OneAdvanced &bull; Gap-Fixing Workbook",
+        "Targeted Practice Workbook &bull; Part 1: Study Method &amp; Mathematics Modes",
         "CONTENTS",
         toc_p1_groups,
         footer=BOOK
     )
 
     pages[2] = bksb_toc_p2(
-        "BKSB &amp; OneAdvanced &bull; Diagnostic Remediation",
-        "Part 2: English Literacy Failure Modes, Rapid Sprints, Diagnostic Mocks &amp; Worked Solutions",
+        "BKSB &amp; OneAdvanced &bull; Gap-Fixing Workbook",
+        "Part 2: English Literacy Modes, Rapid Sprints, Practice Papers &amp; Worked Solutions",
         "CONTENTS",
         toc_p2_groups,
         footer=BOOK
     )
 
-    # Inside Back Cover & Back Cover
+    # Keep duplex even page count before back cover
+    if (len(pages) + 1) % 2 != 0:
+        pages.append(K.page(
+            K.page_title("Personal Gap-Fixing Study Notes", kicker="Learner Revision Space", badge="NT")
+            + K.fill_lines("Extra Golden Rules, Tricky Questions &amp; Tutor Targets", gap_mm=8.5, min_mm=210),
+            header=(BOOK, "Notes"), footer=BOOK, page_no=p_curr
+        ))
     pages.append(K.back_cover(back_cov))
     pdf_path = DOWNLOADS / "MasterFunctionalSkills_BKSB_Remediation_Workbook.pdf"
     print(f"Total Pages Assembled: {len(pages)}")
@@ -2517,26 +2806,10 @@ def main():
         generated_pdfs.append(pdf)
 
     print("\n" + "="*70)
-    print("SPECIALIST SUITE BUILD COMPLETE!")
+    print("SPECIALIST SUITE BUILD COMPLETE! Run sync_and_sample.py to sync and create previews.")
     print("="*70)
-    ALT_DOWNLOADS = Path("/home/subi/Projects/masterfunctionalskills.co.uk/assets/downloads")
-    ALT_DOWNLOADS.mkdir(parents=True, exist_ok=True)
-    DOCUMENTS.mkdir(parents=True, exist_ok=True)
     for p in generated_pdfs:
         print(f"  - {p.name}")
-        try:
-            dest_alt = ALT_DOWNLOADS / p.name
-            if p.resolve() != dest_alt.resolve():
-                shutil.copy2(p, dest_alt)
-            doc_name = (
-                "Master Functional Skills BKSB Gap-Fixing Workbook.pdf"
-                if p.name == "MasterFunctionalSkills_BKSB_Remediation_Workbook.pdf"
-                else p.name
-            )
-            shutil.copy2(p, DOCUMENTS / doc_name)
-            print(f"    -> Synced to Projects/ and Documents/{doc_name}")
-        except Exception as e:
-            print(f"    -> Copy error: {e}")
 
 if __name__ == "__main__":
     main()

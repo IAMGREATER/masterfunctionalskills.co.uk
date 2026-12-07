@@ -80,7 +80,7 @@ L2_TOPIC_PHOTOS.update({
     2: "charts_data_screens/fancy_ordering_numbers.jpg",
     3: "kitchen_cooking_recipes/baker_flour_dough.jpg",
     12: "construction_trades/electrician_tools.jpg",
-    15: "maths_thematic/m4_trapezium_carpark.jpg",
+    15: "maths_l2_core_extra/ml2_t16.jpg",
     23: "maths_thematic/m11_grid_map_warehouse.jpg",
     24: "construction_trades/blueprints_plans.jpg",
     25: "home_diy_decorating/architectural_symmetry.jpg",
@@ -149,7 +149,7 @@ def maths_hero_banner(rel_path, caption="", height_mm=58):
         uri,
         caption=caption,
         height_mm=max(float(height_mm or 58), 56.0),
-        pos="center 22%",
+        pos="center 10%",
         kicker="MATHEMATICS IN CONTEXT",
         margin="0 0 2.0mm 0",
     )
@@ -170,7 +170,7 @@ def maths_paired_scenario(rel_path, caption, right_box_html):
         f"<div style='background:#ffffff;border:1.5px solid var(--primary);border-radius:6px;overflow:hidden;"
         f"box-shadow:0 1.5px 4px rgba(0,0,0,0.08);display:flex;flex-direction:column;justify-content:flex-start;'>"
         f"<div style='width:100%;flex:1 1 auto;min-height:42mm;overflow:hidden;background:#0f172a;'>"
-        f"<img src='{uri}' alt='' style='width:100%;height:100%;object-fit:cover;object-position:center 25%;display:block;'/>"
+        f"<img src='{uri}' alt='' style='width:100%;height:100%;object-fit:cover;object-position:center 10%;display:block;'/>"
         f"</div>"
         f"{cap_html}"
         f"</div>"

@@ -51,7 +51,7 @@ VISUAL_MATHS_CSS = r"""
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center 24%;
+  object-position: center 10%;
   display: block;
 }
 .mv-photo-cap {

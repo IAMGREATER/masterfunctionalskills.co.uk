@@ -269,12 +269,12 @@ h3 {{ font-family:'Lexend',sans-serif; font-weight:700; font-size:12pt; margin:0
 .hero {{ position:relative; border-radius:8px; overflow:hidden; background:var(--light);
          border:1.5px solid var(--soft); display:flex; flex-direction:column; }}
 .hero .imgwrap {{ position:relative; flex:1 1 auto; min-height:0; }}
-.hero img {{ position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:var(--pos, center 18%); display:block; }}
+.hero img {{ position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:var(--pos, center 10%); display:block; }}
 .split-hero {{ position:relative; border-radius:7px; overflow:hidden; background:#ffffff;
               border:1.5px solid var(--primary); display:flex; flex-direction:row; align-items:stretch;
               flex:0 0 auto; box-shadow:0 1.5px 4px rgba(0,0,0,0.08); }}
 .split-hero .sh-img {{ flex:0 0 auto; height:100%; overflow:hidden; position:relative; background:#0f172a; }}
-.split-hero .sh-img img {{ width:100%; height:100%; object-fit:cover; object-position:var(--pos, center 22%); display:block; }}
+.split-hero .sh-img img {{ width:100%; height:100%; object-fit:cover; object-position:var(--pos, center 10%); display:block; }}
 .split-hero .sh-cap {{ flex:1 1 auto; min-width:0; display:flex; flex-direction:column; justify-content:center;
                       padding:2.2mm 3.2mm; background:linear-gradient(135deg, #f8fafc 0%, var(--light, #eff6ff) 100%);
                       border-left:1.5px solid var(--soft, #bfdbfe); }}
@@ -295,7 +295,7 @@ h3 {{ font-family:'Lexend',sans-serif; font-weight:700; font-size:12pt; margin:0
 .tile {{ background:#fff; border:1.5px solid var(--soft); border-radius:8px; overflow:hidden;
          display:flex; flex-direction:column; min-height:0; }}
 .tile .imgwrap {{ position:relative; flex:1 1 auto; min-height:38mm; }}
-.tile img {{ position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:var(--pos, center 18%); }}
+.tile img {{ position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:var(--pos, center 10%); }}
 .tile .word {{ font-family:'Lexend',sans-serif; font-weight:800; font-size:12.5pt; color:var(--primary);
                padding:2mm 3.5mm 0 3.5mm; line-height:1.2; }}
 .tile .ex {{ font-size:10pt; line-height:1.35; padding:1mm 3.5mm 3mm 3.5mm; color:var(--ink); }}
@@ -613,9 +613,9 @@ def _img_or_placeholder(path, label: str = "") -> str:
     return f'<div class="ph">{_CAMERA_SVG}<div>{E(label) or "Photo"}</div><small>photo coming soon</small></div>'
 
 
-def split_hero_card(path_or_uri, caption: str = "", height_mm: float = 52, pos: str = "center 22%",
+def split_hero_card(path_or_uri, caption: str = "", height_mm: float = 52, pos: str = "center 10%",
                     kicker: str = "VISUAL CONTEXT", margin: str = "1.0mm 0 1.8mm 0",
-                    fallback_label: str = "Photo", ratio: float = 1.65) -> str:
+                    fallback_label: str = "Photo", ratio: float = 1.60) -> str:
     """Proportional editorial split card: enlarged photo on the left (~60% width) + wrapped caption panel on the right.
     Prevents horizontal letterbox cropping (e.g. 182x42mm slits) and never truncates captions."""
     h = round(float(height_mm or 52), 1)
@@ -628,7 +628,7 @@ def split_hero_card(path_or_uri, caption: str = "", height_mm: float = 52, pos: 
         cap = f'<div class="cap">{caption}</div>' if caption else ""
         return f'<div class="hero" style="height:{h}mm; margin:{margin}; --pos:{pos};"><div class="imgwrap">{media}</div>{cap}</div>'
 
-    img_w = min(118.0, round(h * float(ratio or 1.65), 1))
+    img_w = min(118.0, round(h * float(ratio or 1.60), 1))
     if not caption:
         return (
             f'<div class="split-hero" style="height:{h}mm; margin:{margin}; --pos:{pos}; justify-content:center; background:var(--light, #eff6ff);">'
@@ -643,11 +643,11 @@ def split_hero_card(path_or_uri, caption: str = "", height_mm: float = 52, pos: 
     )
 
 
-def hero_image(path, caption: str = "", height_mm: float | None = 80, fill: bool = False, pos: str = "center center") -> str:
+def hero_image(path, caption: str = "", height_mm: float | None = 80, fill: bool = False, pos: str = "center 10%") -> str:
     """Proportional photo card: uses split 3:2 editorial card when height_mm < 90 to prevent narrow cropping."""
     h = float(height_mm or 70)
     if h < 90:
-        adj_pos = "center 22%" if (not pos or pos == "center center") else pos
+        adj_pos = "center 10%" if (not pos or pos in ("center center", "center 22%")) else pos
         return split_hero_card(path, caption=caption, height_mm=max(h, 46.0), pos=adj_pos, kicker="VISUAL CONTEXT")
     cls = "hero fill" if fill else "hero"
     style = f"min-height:{h}mm;" if fill else f"height:{h}mm;"

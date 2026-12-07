@@ -212,7 +212,7 @@ def writing_float_photo_card(rel_path: str, caption_txt: str, height_mm: int = 4
         f"<div style='float:right;width:{width_mm}mm;margin:0 0 2mm 3.5mm;border:1.5px solid var(--primary);"
         f"border-radius:6px;overflow:hidden;background:#f8fafc;box-shadow:0 1.5px 4px rgba(0,0,0,0.08);'>"
         f"<div style='width:100%;aspect-ratio:16/9;overflow:hidden;background:#0f172a;'>"
-        f"<img src='{abs_p.as_uri()}' style='width:100%;height:100%;object-fit:cover;object-position:center 25%;display:block;'>"
+        f"<img src='{abs_p.as_uri()}' style='width:100%;height:100%;object-fit:cover;object-position:center 10%;display:block;'>"
         f"</div>"
         f"<div style='font-size:7.6pt; /* hf-ok */ font-weight:700;color:var(--primary);text-align:center;"
         f"padding:0.9mm 1.5mm;background:#eff6ff;border-top:1px solid #bfdbfe;line-height:1.25;overflow-wrap:break-word;'>"
@@ -494,8 +494,8 @@ def build_english_l2_core():
                 f"{overview_text_html}"
                 f"</div>"
                 f"<div style='background:#ffffff;border:1.5px solid var(--primary);border-radius:6px;overflow:hidden;box-shadow:0 1.5px 4px rgba(0,0,0,0.08);display:flex;flex-direction:column;'>"
-                f"<div style='width:100%;aspect-ratio:16/9;overflow:hidden;background:#0f172a;'>"
-                f"<img src='{img_uri}' alt='{escape_html(f_short)}' style='width:100%;height:100%;object-fit:cover;object-position:center 25%;display:block;'>"
+                f"<div style='width:100%;aspect-ratio:16/10;overflow:hidden;background:#0f172a;'>"
+                f"<img src='{img_uri}' alt='{escape_html(f_short)}' style='width:100%;height:100%;object-fit:cover;object-position:center 10%;display:block;'>"
                 f"</div>"
                 f"<div style='background:var(--primary);color:#ffffff;font-size:7.8pt; /* hf-ok */ font-weight:700;text-align:center;padding:0.8mm 1.5mm;letter-spacing:0.01em;line-height:1.25;'>"
                 f"Unit {f_idx}: {u_cap}</div>"
@@ -602,8 +602,8 @@ def build_english_l2_core():
                 if img2_path.exists():
                     img2_html = (
                         f"<div style='background:#ffffff;border:1.5px solid var(--primary);border-radius:6px;overflow:hidden;box-shadow:0 1.5px 4px rgba(0,0,0,0.08);display:flex;flex-direction:column;'>"
-                        f"<div style='width:100%;aspect-ratio:16/9;overflow:hidden;background:#0f172a;'>"
-                        f"<img src='{img2_path.as_uri()}' alt='{escape_html(cap2)}' style='width:100%;height:100%;object-fit:cover;object-position:center 25%;display:block;'>"
+                        f"<div style='width:100%;aspect-ratio:16/10;overflow:hidden;background:#0f172a;'>"
+                        f"<img src='{img2_path.as_uri()}' alt='{escape_html(cap2)}' style='width:100%;height:100%;object-fit:cover;object-position:center 10%;display:block;'>"
                         f"</div>"
                         f"<div style='background:#eff6ff;color:var(--primary);font-size:7.8pt; /* hf-ok */ font-weight:700;text-align:center;padding:0.8mm 1.5mm;border-top:1px solid #bfdbfe;line-height:1.25;'>"
                         f"Exam Scenario: {cap2}</div>"
@@ -907,8 +907,8 @@ def build_english_l2_core():
             if sp_path.exists():
                 sp_img_html = (
                     f"<div style='background:#ffffff;border:1.5px solid var(--primary);border-radius:6px;overflow:hidden;box-shadow:0 1.5px 4px rgba(0,0,0,0.08);display:flex;flex-direction:column;'>"
-                    f"<div style='width:100%;aspect-ratio:16/9;overflow:hidden;background:#0f172a;'>"
-                    f"<img src='{sp_path.as_uri()}' alt='{escape_html(sp_cap)}' style='width:100%;height:100%;object-fit:cover;object-position:center 25%;display:block;'>"
+                    f"<div style='width:100%;aspect-ratio:16/10;overflow:hidden;background:#0f172a;'>"
+                    f"<img src='{sp_path.as_uri()}' alt='{escape_html(sp_cap)}' style='width:100%;height:100%;object-fit:cover;object-position:center 10%;display:block;'>"
                     f"</div>"
                     f"<div style='background:#eff6ff;color:var(--primary);font-size:7.8pt; /* hf-ok */ font-weight:700;text-align:center;padding:0.8mm 1.5mm;border-top:1px solid #bfdbfe;line-height:1.25;'>"
                     f"Workplace Application: {sp_cap}</div>"
@@ -1466,8 +1466,8 @@ def build_english_l2_companion():
             if img_p.exists():
                 u_photo_card = (
                     f"<div style='background:#ffffff;border:1.5px solid var(--primary);border-radius:6px;overflow:hidden;box-shadow:0 1.5px 4px rgba(0,0,0,0.08);display:flex;flex-direction:column;'>"
-                    f"<div style='width:100%;aspect-ratio:16/9;overflow:hidden;background:#0f172a;'>"
-                    f"<img src='{img_p.as_uri()}' alt='{escape_html(cap_txt)}' style='width:100%;height:100%;object-fit:cover;object-position:center 25%;display:block;'>"
+                    f"<div style='width:100%;aspect-ratio:16/10;overflow:hidden;background:#0f172a;'>"
+                    f"<img src='{img_p.as_uri()}' alt='{escape_html(cap_txt)}' style='width:100%;height:100%;object-fit:cover;object-position:center 10%;display:block;'>"
                     f"</div>"
                     f"<div style='background:#eff6ff;color:var(--primary);font-size:7.8pt; /* hf-ok */ font-weight:700;text-align:center;padding:0.8mm 1.5mm;border-top:1px solid #bfdbfe;line-height:1.25;'>"
                     f"Task {q_num}: {cap_txt}</div>"
@@ -2141,8 +2141,8 @@ def build_english_l1_core():
                 f"{overview_text_html}"
                 f"</div>"
                 f"<div style='background:#ffffff;border:1.5px solid var(--primary);border-radius:6px;overflow:hidden;box-shadow:0 1.5px 4px rgba(0,0,0,0.08);display:flex;flex-direction:column;'>"
-                f"<div style='width:100%;aspect-ratio:16/9;overflow:hidden;background:#0f172a;'>"
-                f"<img src='{img_uri}' alt='{escape_html(f_short)}' style='width:100%;height:100%;object-fit:cover;object-position:center 25%;display:block;'>"
+                f"<div style='width:100%;aspect-ratio:16/10;overflow:hidden;background:#0f172a;'>"
+                f"<img src='{img_uri}' alt='{escape_html(f_short)}' style='width:100%;height:100%;object-fit:cover;object-position:center 10%;display:block;'>"
                 f"</div>"
                 f"<div style='background:var(--primary);color:#ffffff;font-size:7.8pt; /* hf-ok */ font-weight:700;text-align:center;padding:0.8mm 1.5mm;letter-spacing:0.01em;line-height:1.25;'>"
                 f"Unit {f_idx}: {u_cap}</div>"
@@ -2249,8 +2249,8 @@ def build_english_l1_core():
                 if img2_path.exists():
                     img2_html = (
                         f"<div style='background:#ffffff;border:1.5px solid var(--primary);border-radius:6px;overflow:hidden;box-shadow:0 1.5px 4px rgba(0,0,0,0.08);display:flex;flex-direction:column;'>"
-                        f"<div style='width:100%;aspect-ratio:16/9;overflow:hidden;background:#0f172a;'>"
-                        f"<img src='{img2_path.as_uri()}' alt='{escape_html(cap2)}' style='width:100%;height:100%;object-fit:cover;object-position:center 25%;display:block;'>"
+                        f"<div style='width:100%;aspect-ratio:16/10;overflow:hidden;background:#0f172a;'>"
+                        f"<img src='{img2_path.as_uri()}' alt='{escape_html(cap2)}' style='width:100%;height:100%;object-fit:cover;object-position:center 10%;display:block;'>"
                         f"</div>"
                         f"<div style='background:#eff6ff;color:var(--primary);font-size:7.8pt; /* hf-ok */ font-weight:700;text-align:center;padding:0.8mm 1.5mm;border-top:1px solid #bfdbfe;line-height:1.25;'>"
                         f"Exam Scenario: {cap2}</div>"
@@ -2557,8 +2557,8 @@ def build_english_l1_core():
             if sp_path.exists():
                 sp_img_html = (
                     f"<div style='background:#ffffff;border:1.5px solid var(--primary);border-radius:6px;overflow:hidden;box-shadow:0 1.5px 4px rgba(0,0,0,0.08);display:flex;flex-direction:column;'>"
-                    f"<div style='width:100%;aspect-ratio:16/9;overflow:hidden;background:#0f172a;'>"
-                    f"<img src='{sp_path.as_uri()}' alt='{escape_html(sp_cap)}' style='width:100%;height:100%;object-fit:cover;object-position:center 25%;display:block;'>"
+                    f"<div style='width:100%;aspect-ratio:16/10;overflow:hidden;background:#0f172a;'>"
+                    f"<img src='{sp_path.as_uri()}' alt='{escape_html(sp_cap)}' style='width:100%;height:100%;object-fit:cover;object-position:center 10%;display:block;'>"
                     f"</div>"
                     f"<div style='background:#eff6ff;color:var(--primary);font-size:7.8pt; /* hf-ok */ font-weight:700;text-align:center;padding:0.8mm 1.5mm;border-top:1px solid #bfdbfe;line-height:1.25;'>"
                     f"Everyday Application: {sp_cap}</div>"
@@ -3105,8 +3105,8 @@ def build_english_l1_companion():
             if img_p.exists():
                 u_photo_card = (
                     f"<div style='background:#ffffff;border:1.5px solid var(--primary);border-radius:6px;overflow:hidden;box-shadow:0 1.5px 4px rgba(0,0,0,0.08);display:flex;flex-direction:column;'>"
-                    f"<div style='width:100%;aspect-ratio:16/9;overflow:hidden;background:#0f172a;'>"
-                    f"<img src='{img_p.as_uri()}' alt='{escape_html(cap_txt)}' style='width:100%;height:100%;object-fit:cover;object-position:center 25%;display:block;'>"
+                    f"<div style='width:100%;aspect-ratio:16/10;overflow:hidden;background:#0f172a;'>"
+                    f"<img src='{img_p.as_uri()}' alt='{escape_html(cap_txt)}' style='width:100%;height:100%;object-fit:cover;object-position:center 10%;display:block;'>"
                     f"</div>"
                     f"<div style='background:#eff6ff;color:var(--primary);font-size:7.8pt; /* hf-ok */ font-weight:700;text-align:center;padding:0.8mm 1.5mm;border-top:1px solid #bfdbfe;line-height:1.25;'>"
                     f"Task {q_num}: {cap_txt}</div>"
@@ -3617,14 +3617,14 @@ def build_english_e3_core():
         6: ("e3_thematic/sp6_homophones.jpg", "Site visitors in high-vis gear signing in by Bay 3 and the quiet study library."),
     }
 
-    def e3_task_photo_card(rel_path: str, caption_txt: str, pos: str = "center 25%") -> str:
+    def e3_task_photo_card(rel_path: str, caption_txt: str, pos: str = "center 10%") -> str:
         abs_p = K.PHOTO_DIR / rel_path
         if not abs_p.exists():
             return ""
         return (
             f"<div style='float:right;width:82mm;margin:0 0 2mm 3.5mm;border:1.5px solid var(--primary);"
             f"border-radius:6px;overflow:hidden;background:#f8fafc;box-shadow:0 1.5px 4px rgba(0,0,0,0.08);'>"
-            f"<div style='width:100%;aspect-ratio:16/9;overflow:hidden;background:#0f172a;'>"
+            f"<div style='width:100%;aspect-ratio:16/10;overflow:hidden;background:#0f172a;'>"
             f"<img src='{abs_p.as_uri()}' style='width:100%;height:100%;object-fit:cover;object-position:{pos};display:block;'>"
             f"</div>"
             f"<div style='font-size:7.6pt; /* hf-ok */ font-weight:700;color:var(--primary);text-align:center;"
@@ -3905,7 +3905,7 @@ def build_english_e3_core():
         # Page 1: Learn
         p1_r = (
             K.page_title(f"Reading Unit {r_idx}: {r_title}", kicker="Entry 3 Reading Skills &bull; Syllabus E3.R8–R12", badge=f"R{r_idx}")
-            + K.hero_image(photo_path, photo_cap, 66, fill=True, pos="center center")
+            + K.hero_image(photo_path, photo_cap, 66, fill=True, pos="center 10%")
             + K.rule_box("Reading Skill, Strategy &amp; Key Vocabulary",
                          f"<p style='font-size:10.8pt;line-height:1.42;margin:0 0 1.8mm 0;'>{r_desc}</p>"
                          f"<div style='display:grid;grid-template-columns:1fr 1fr;gap:1.5mm;'>{vocab_html}</div>")
@@ -4133,7 +4133,7 @@ def build_english_e3_core():
         p1_w = (
             e3_w_title_css
             + K.page_title(f"Writing Unit {w_idx}: {w_title}", kicker="Entry 3 Writing &amp; Format Skills &bull; Syllabus E3.W13–W22", badge=f"W{w_idx}")
-            + K.hero_image(photo_path, photo_cap, hero_h, fill=True, pos="center center")
+            + K.hero_image(photo_path, photo_cap, hero_h, fill=True, pos="center 10%")
             + K.rule_box("Core Writing Rule, Syllabus Explanation &amp; Vocabulary",
                          f"<p style='font-size:10.3pt;line-height:1.4;margin:0;'>{w_desc}</p>")
             + K.compare(w_wrong, w_right, bad_label="&#10007; Common Learner Error", good_label="&#10003; Entry 3 Full-Marks Model")
@@ -4245,7 +4245,7 @@ def build_english_e3_core():
         # Page 1: Learn
         p1_s = (
             K.page_title(f"Entry 3 Spelling Drill {s_idx}", kicker=f"{s_title} &bull; Syllabus E3.W17", badge=f"SP{s_idx}")
-            + K.hero_image(photo_path, photo_cap, 64, fill=True, pos="center center")
+            + K.hero_image(photo_path, photo_cap, 64, fill=True, pos="center 10%")
             + K.rule_box("Official Entry 3 Word List &amp; Phonics Rule",
                          f"<p style='font-size:10.5pt;line-height:1.42;margin:0 0 1.8mm 0;'>{s_rule}</p>"
                          f"<div style='margin-top:1mm;'><b style='font-size:9.2pt;color:#475569;'>12 Core Entry 3 Spelling Words:</b><br>{chips_html}</div>")

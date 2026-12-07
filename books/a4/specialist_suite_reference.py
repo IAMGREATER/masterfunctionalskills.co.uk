@@ -114,84 +114,84 @@ MATHS_L2_MOCK_SOLUTIONS = {
          "<b>Q15. Vehicle Lease Comparison [6m]:</b> Alpha = 5 × (£2,500 + 36 × £340) = 5 × £14,740 = £73,700. Beta = 5 × (36 × £415 - 3 × £500) = 5 × £13,440 = £67,200. <b>Option Beta is cheaper by £6,500</b> [P1, M1, P1, M1, A1, B1].")
     ],
     3: [
-        ("Mock 3 &bull; Section A (16 Marks) &amp; Section B (48 Marks) Model Solutions",
-         "<b>Section A Non-Calculator Summary (16 Marks):</b><br>"
-         "&bull; Q1. Materials Invoice [3m]: (45 × £8.40) + (8 × £14.50) + £35.00 = £378.00 + £116.00 + £35.00 = <b>£529.00</b>.<br>"
-         "&bull; Q2. Plot Hoarding [3m]: Perimeter = 24 + 16 + 10 + 6 + 14 + 10 = 80 m. Cost = 80 × £15.50 = <b>£1,240.00</b>.<br>"
-         "&bull; Q3. Mixed Numbers [2m]: 3 1/3 - 1 3/4 = 10/3 - 7/4 = (40 - 21)/12 = <b>19/12 = 1 7/12</b>.<br>"
-         "&bull; Q4. Reverse Discount [3m]: £540.00 ÷ 0.75 = <b>£720.00</b>. Check: 720 × 0.75 = £540.00.<br>"
-         "&bull; Q5. Concrete Mortar Ratio [3m]: Total parts = 1 + 2 + 4 = 7. Sand = (840 ÷ 7) × 2 = <b>240 kg</b>.<br>"
-         "&bull; Q6. Manhole Cover Area [2m]: r = 0.40 m. Area = 3.14 × 0.40² = 3.14 × 0.16 = <b>0.5024 m² (0.50 m²)</b>.<br><br>"
-         "<b>Section B Calculator Highlights (48 Marks):</b><br>"
-         "&bull; Q7. Crew Payroll [5m]: (8 × 40 × £22.50) + (4 × 40 × £12.80) = £7,200 + £2,048 = <b>£9,248.00</b>.<br>"
-         "&bull; Q8. Concrete Slab Volume [5m]: V = 16.5 × 8.4 × 0.45 = 62.37 m³. Cost = 62.37 × £115 = <b>£7,172.55</b>.<br>"
-         "&bull; Q9. Soil Core Mean Depth [5m]: Midpoints 1.45, 2.45, 3.45, 4.45. Σfx = 11.6 + 36.75 + 41.4 + 22.25 = 112.0. Mean = 112.0 ÷ 40 = <b>2.8 m</b>.<br>"
-         "&bull; Q10. Scale Oak Flooring [5m]: 1:100 → 8.5 m × 6.2 m = 52.7 m². Cost = 52.7 × £38.00 = <b>£2,002.60</b>.<br>"
-         "&bull; Q11. Waste Skip Logistics [6m]: 54 ÷ 6.1 = 8.85 → <b>9 skips</b>. Cost = 9 × £240 = <b>£2,160.00</b>.<br>"
-         "&bull; Q12. Tender Profit Margin [5m]: Profit = 85,000 - 66,300 = £18,700. Margin = (18,700 ÷ 85,000) × 100 = <b>22.0%</b>.<br>"
-         "&bull; Q13. Inspection Failure Probability [5m]: P(pass both) = 0.95 × 0.90 = 0.855. P(fail at least one) = 1 - 0.855 = <b>0.145 (14.5%)</b>.<br>"
-         "&bull; Q14. Loft Roof Prism Volume [6m]: V = ½ × 8.0 × 2.5 × 14.0 = <b>140 m³</b>. Air mass = 140 × 1.225 = <b>171.5 kg</b>.<br>"
-         "&bull; Q15. Scaffolding Comparison [6m]: C1 = 3,200 + 12×480 = £8,960. C2 = 1,800 + (12×620×0.90) = £8,496. <b>Contractor 2 saves £464.00</b>.")
+        ("Mock 3 &bull; Section A (Non-Calculator &bull; 16 Marks)",
+         "<b>Q1. Materials Invoice [3m]:</b> 45 &times; &pound;8.40 = &pound;378.00; 8 &times; &pound;14.50 = &pound;116.00. Total = 378 + 116 + 35 = <b>&pound;529.00</b> [M1, M1, A1].<br>"
+         "<b>Q2. Plot Hoarding [3m]:</b> Perimeter = 24 + 16 + 10 + 6 + 14 + 10 = 80 m. Cost = 80 &times; &pound;15.50 = <b>&pound;1,240.00</b> [P1, M1, A1].<br>"
+         "<b>Q3. Mixed Numbers [2m]:</b> 3<sup>1</sup>/<sub>3</sub> &minus; 1<sup>3</sup>/<sub>4</sub> = <sup>10</sup>/<sub>3</sub> &minus; <sup>7</sup>/<sub>4</sub> = <sup>(40 &minus; 21)</sup>/<sub>12</sub> = <sup>19</sup>/<sub>12</sub> = <b>1<sup>7</sup>/<sub>12</sub></b> [M1, A1].<br>"
+         "<b>Q4. Reverse Discount [3m]:</b> &pound;540.00 = 75% (0.75). Original = 540 &divide; 0.75 = <b>&pound;720.00</b>. Check: 720 &times; 0.75 = &pound;540.00 [P1, A1, B1].<br>"
+         "<b>Q5. Concrete Mortar Ratio [3m]:</b> Total parts = 1 + 2 + 4 = 7. 1 part = 840 &divide; 7 = 120 kg. Sand = 2 &times; 120 = <b>240 kg</b> [M1, M1, A1].<br>"
+         "<b>Q6. Manhole Cover Area [2m]:</b> r = 0.40 m. Area = 3.14 &times; 0.40&sup2; = 3.14 &times; 0.16 = <b>0.5024 m&sup2; (0.50 m&sup2;)</b> [M1, A1]."),
+        ("Mock 3 &bull; Section B (Calculator Permitted &bull; Part 1)",
+         "<b>Q7. Crew Payroll [5m]:</b> Masons = 8 &times; 40 &times; &pound;22.50 = &pound;7,200.00; Apprentices = 4 &times; 40 &times; &pound;12.80 = &pound;2,048.00. Total = <b>&pound;9,248.00</b> [P1, M1, P1, M1, A1].<br>"
+         "<b>Q8. Concrete Slab Volume [5m]:</b> V = 16.5 &times; 8.4 &times; 0.45 = 62.37 m&sup3;. Cost = 62.37 &times; &pound;115 = <b>&pound;7,172.55</b> [P1, M1, M1, M1, A1].<br>"
+         "<b>Q9. Soil Core Mean Depth [5m]:</b> Midpoints: 1.45(&times;8)=11.6; 2.45(&times;15)=36.75; 3.45(&times;12)=41.4; 4.45(&times;5)=22.25. &Sigma;fx = 112.0, N = 40. Mean = <b>2.8 m</b> [P1, M1, M1, M1, A1].<br>"
+         "<b>Q10. Scale Oak Flooring [5m]:</b> 1:100 &rarr; 8.5 m &times; 6.2 m = 52.7 m&sup2;. Cost = 52.7 &times; &pound;38.00 = <b>&pound;2,002.60</b> [P1, M1, M1, A1, B1]."),
+        ("Mock 3 &bull; Section B (Calculator Permitted &bull; Part 2 &bull; 48 Marks Total)",
+         "<b>Q11. Waste Skip Logistics [6m]:</b> 54 &divide; 6.1 = 8.85 &rarr; round up to <b>9 skips</b>. Cost = 9 &times; &pound;240 = <b>&pound;2,160.00</b> [P1, M1, M1, A1, B1, B1].<br>"
+         "<b>Q12. Tender Profit Margin [5m]:</b> Profit = 85,000 &minus; 66,300 = &pound;18,700. Margin = (18,700 &divide; 85,000) &times; 100 = <b>22.0%</b> [P1, M1, M1, A1, B1].<br>"
+         "<b>Q13. Inspection Failure Probability [5m]:</b> P(pass both) = 0.95 &times; 0.90 = 0.855. P(fail at least one) = 1 &minus; 0.855 = <b>0.145 (14.5%)</b> [P1, M1, M1, A1, B1].<br>"
+         "<b>Q14. Loft Roof Prism Volume [6m]:</b> Base triangle = &frac12; &times; 8.0 &times; 2.5 = 10 m&sup2;. V = 10 &times; 14.0 = <b>140 m&sup3;</b>. Air mass = 140 &times; 1.225 = <b>171.5 kg</b> [P1, M1, M1, M1, A1, B1].<br>"
+         "<b>Q15. Scaffolding Comparison [6m]:</b> Contractor 1 = 3,200 + (12 &times; 480) = &pound;8,960. Contractor 2 = 1,800 + (12 &times; 620 &times; 0.90) = &pound;8,496. <b>Contractor 2 saves &pound;464.00</b> [P1, M1, P1, M1, A1, B1].")
     ],
     4: [
-        ("Mock 4 &bull; Section A (16 Marks) &amp; Section B (48 Marks) Model Solutions",
-         "<b>Section A Non-Calculator Summary (16 Marks):</b><br>"
-         "&bull; Q1. Clinical Order [3m]: (25 × £16.40) + (18 × £8.50) = £410.00 + £153.00 = <b>£563.00</b>.<br>"
-         "&bull; Q2. Guard Rails Perimeter [3m]: P = 2(14.5 + 8.5) = 46 m. Cost = 46 × £12.00 = <b>£552.00</b>.<br>"
-         "&bull; Q3. Elixir Bottles [2m]: 4 1/2 ÷ 3/8 = 9/2 × 8/3 = 72/6 = <b>12 full bottles</b>.<br>"
-         "&bull; Q4. Reverse Discount [3m]: £720.00 ÷ 0.80 = <b>£900.00</b>. Check: 900 × 0.80 = £720.00.<br>"
-         "&bull; Q5. Saline Ratio [3m]: Total parts = 1 + 9 = 10. Sterilising fluid = 45 ÷ 10 = <b>4.5 litres</b>.<br>"
-         "&bull; Q6. Surgical Light Area [2m]: r = 1.2 m. Area = 3.14 × 1.2² = 3.14 × 1.44 = <b>4.5216 m² (4.52 m²)</b>.<br><br>"
-         "<b>Section B Calculator Highlights (48 Marks):</b><br>"
-         "&bull; Q7. Ward Staffing [5m]: (6 × 11.5 × £18.40) + (4 × 11.5 × £12.20) = £1,269.60 + £561.20 = <b>£1,830.80</b>.<br>"
-         "&bull; Q8. Oxygen Cylinder Capacity [5m]: V = 3.142 × 0.25² × 1.6 = <b>0.3142 m³ = 314.2 litres</b>.<br>"
-         "&bull; Q9. Triage Wait Mean [5m]: Midpoints 14.5, 44.5, 74.5, 104.5. Σfx = 2,375. Mean = 2,375 ÷ 50 = <b>47.5 mins</b> (accept 48.0 mins using continuous midpoints 15, 45, 75, 105).<br>"
-         "&bull; Q10. Dispensary Scale Plan [5m]: 1:50 → 8 m × 6 m = 48 m². Flooring cost = 48 × £42.00 = <b>£2,016.00</b>.<br>"
-         "&bull; Q11. Vaccine Wastage [6m]: Expired = 1,200 - 1,092 = 108. Wastage = (108 ÷ 1,200) × 100 = <b>9.0%</b>.<br>"
-         "&bull; Q12. Screening Probability [5m]: Positive = 30 + 20 = 50 out of 200. P(positive) = 50/200 = <b>0.25 (1/4 or 25%)</b>.<br>"
-         "&bull; Q13. Ambulance Transit [5m]: Time = 24 ÷ 36 = 2/3 hr = 40 mins. Arrival = 14:22 + 40m = <b>15:02</b>.<br>"
-         "&bull; Q14. Semicircle Garden Edging [6m]: Arc = ½ × 3.14 × 12 = 18.84 m. Perimeter = 18.84 + 12 = <b>30.84 m</b> → 31 whole metres. Cost = 31 × £16.50 = <b>£511.50</b>.<br>"
-         "&bull; Q15. PPE Comparison [6m]: A = (500 × £28 × 0.88) + £150 = £12,470. B = (500 ÷ 5 × 4) × £30 = £12,000. <b>Supplier B saves £470.00</b>.")
+        ("Mock 4 &bull; Section A (Non-Calculator &bull; 16 Marks)",
+         "<b>Q1. Clinical Order [3m]:</b> 25 &times; &pound;16.40 = &pound;410.00; 18 &times; &pound;8.50 = &pound;153.00. Total = <b>&pound;563.00</b> [M1, M1, A1].<br>"
+         "<b>Q2. Guard Rails Perimeter [3m]:</b> P = 2(14.5 + 8.5) = 46 m. Cost = 46 &times; &pound;12.00 = <b>&pound;552.00</b> [P1, M1, A1].<br>"
+         "<b>Q3. Elixir Bottles [2m]:</b> 4<sup>1</sup>/<sub>2</sub> &divide; <sup>3</sup>/<sub>8</sub> = <sup>9</sup>/<sub>2</sub> &times; <sup>8</sup>/<sub>3</sub> = <sup>72</sup>/<sub>6</sub> = <b>12 full bottles</b> [M1, A1].<br>"
+         "<b>Q4. Reverse Discount [3m]:</b> &pound;720.00 = 80% (0.80). Original = 720 &divide; 0.80 = <b>&pound;900.00</b>. Check: 900 &times; 0.80 = &pound;720.00 [P1, A1, B1].<br>"
+         "<b>Q5. Saline Ratio [3m]:</b> Total parts = 1 + 9 = 10. Sterilising fluid = 45 &divide; 10 = <b>4.5 litres</b> [M1, M1, A1].<br>"
+         "<b>Q6. Surgical Light Area [2m]:</b> r = 2.4 &divide; 2 = 1.2 m. Area = 3.14 &times; 1.2&sup2; = 3.14 &times; 1.44 = <b>4.5216 m&sup2; (4.52 m&sup2;)</b> [M1, A1]."),
+        ("Mock 4 &bull; Section B (Calculator Permitted &bull; Part 1)",
+         "<b>Q7. Ward Staffing [5m]:</b> Nurses = 6 &times; 11.5 &times; &pound;18.40 = &pound;1,269.60; HCAs = 4 &times; 11.5 &times; &pound;12.20 = &pound;561.20. Total = <b>&pound;1,830.80</b> [P1, M1, P1, M1, A1].<br>"
+         "<b>Q8. Oxygen Cylinder Capacity [5m]:</b> V = 3.142 &times; 0.25&sup2; &times; 1.6 = 0.3142 m&sup3; = <b>314.2 litres</b> [P1, M1, M1, M1, A1].<br>"
+         "<b>Q9. Triage Wait Mean [5m]:</b> Midpoints 14.5, 44.5, 74.5, 104.5. &Sigma;fx = 2,375, N = 50. Mean = <b>47.5 mins</b> (accept 48.0 mins with 15/45/75/105) [P1, M1, M1, M1, A1].<br>"
+         "<b>Q10. Dispensary Scale Plan [5m]:</b> 1:50 &rarr; 8 m &times; 6 m = 48 m&sup2;. Flooring cost = 48 &times; &pound;42.00 = <b>&pound;2,016.00</b> [P1, M1, M1, A1, B1]."),
+        ("Mock 4 &bull; Section B (Calculator Permitted &bull; Part 2 &bull; 48 Marks Total)",
+         "<b>Q11. Vaccine Wastage [6m]:</b> Expired = 1,200 &minus; 1,092 = 108 doses. Wastage = (108 &divide; 1,200) &times; 100 = <b>9.0%</b> [P1, M1, M1, M1, A1, B1].<br>"
+         "<b>Q12. Screening Probability [5m]:</b> Positive total = 30 + 20 = 50 out of 200. P(positive) = <sup>50</sup>/<sub>200</sub> = <b>0.25 (<sup>1</sup>/<sub>4</sub> or 25%)</b> [P1, M1, M1, A1, B1].<br>"
+         "<b>Q13. Ambulance Transit [5m]:</b> Time = 24 &divide; 36 = <sup>2</sup>/<sub>3</sub> hr = 40 mins. Arrival = 14:22 + 40m = <b>15:02</b> [P1, M1, M1, A1, B1].<br>"
+         "<b>Q14. Semicircle Garden Edging [6m]:</b> Curved arc = &frac12; &times; 3.14 &times; 12 = 18.84 m. Full perimeter = 18.84 + 12 = 30.84 m &rarr; 31 m. Cost = 31 &times; &pound;16.50 = <b>&pound;511.50</b> [P1, M1, M1, M1, A1, B1].<br>"
+         "<b>Q15. PPE Comparison [6m]:</b> Supplier A = (500 &times; &pound;28 &times; 0.88) + &pound;150 = &pound;12,470. Supplier B = (500 &divide; 5 &times; 4) &times; &pound;30 = &pound;12,000. <b>Supplier B saves &pound;470.00</b> [P1, M1, P1, M1, A1, B1].")
     ],
     5: [
-        ("Mock 5 &bull; Section A (16 Marks) &amp; Section B (48 Marks) Model Solutions",
-         "<b>Section A Non-Calculator Summary (16 Marks):</b><br>"
-         "&bull; Q1. Hotel Beverage Order [3m]: (35 × £14.80) + (12 × £95.00) = £518.00 + £1,140.00 = <b>£1,658.00</b>.<br>"
-         "&bull; Q2. Ballroom Trim [3m]: Perimeter = 2(15.0 + 9.5) = 49 m. Cost = 49 × £6.50 = <b>£318.50</b>.<br>"
-         "&bull; Q3. Mixed Multiplication [2m]: 2 2/5 × 1 1/4 = 12/5 × 5/4 = 60/20 = <b>3 (or 3.0)</b>.<br>"
-         "&bull; Q4. Reverse Package Discount [3m]: £3,400 ÷ 0.85 = <b>£4,000.00</b>. Check: 4,000 × 0.85 = £3,400.<br>"
-         "&bull; Q5. Cocktail Punch Ratio [3m]: Total parts = 4 + 2 + 1 = 7. Fruit juice = (35 ÷ 7) × 4 = <b>20 litres</b>.<br>"
-         "&bull; Q6. Dining Tabletop Area [2m]: r = 0.9 m. Area = 3.14 × 0.9² = 3.14 × 0.81 = 2.5434 → <b>2.54 m²</b>.<br><br>"
-         "<b>Section B Calculator Highlights (48 Marks):</b><br>"
-         "&bull; Q7. Restaurant Payroll [5m]: (8 × 6.5 × £11.44) + (2 × 7.0 × £15.50) = £594.88 + £217.00 = <b>£811.88</b>.<br>"
-         "&bull; Q8. Fountain Volume [5m]: V = 3.142 × 2.0² × 0.85 = <b>10.68 m³ = 10,682.8 litres</b>.<br>"
-         "&bull; Q9. Guest Satisfaction Mean [5m]: Midpoints 2, 5, 7.5, 9.5. Σfx = 12 + 90 + 180 + 114 = 396. Mean = 396 ÷ 60 = <b>6.6 points</b>.<br>"
-         "&bull; Q10. Marquee Scale Turf [5m]: 1:250 → 30 m × 20 m = 600 m². Cost = 600 × £18.50 = <b>£11,100.00</b>.<br>"
-         "&bull; Q11. Food Cost Percentage [6m]: (£18.20 ÷ £65.00) × 100 = <b>28.0%</b>.<br>"
-         "&bull; Q12. Neither Cancelled [5m]: P(not cancelled) = 0.92. Both active = 0.92 × 0.92 = <b>0.8464 (84.64%)</b>.<br>"
-         "&bull; Q13. Coach Transfer Arrival [5m]: Time = 68 ÷ 40 = 1.7 hrs = 1 hr 42 mins. Arrival = 17:15 + 1h 42m = <b>18:57</b>.<br>"
-         "&bull; Q14. L-Shaped Terrace Decking [6m]: Area = (12×5) + (4×3.5) = 60 + 14 = 74 m². With 10% wastage = 74 × 1.10 = 81.4 m². Cost = 81.4 × £42.00 = <b>£3,418.80</b>.<br>"
-         "&bull; Q15. Laundry Contract [6m]: A = 800×52×0.95×0.95 = £37,544.00. B = (800×52×0.85) + (52×65) = £35,360 + £3,380 = £38,740.00. <b>Contractor A saves £1,196.00</b>.")
+        ("Mock 5 &bull; Section A (Non-Calculator &bull; 16 Marks)",
+         "<b>Q1. Hotel Beverage Order [3m]:</b> 35 &times; &pound;14.80 = &pound;518.00; 12 &times; &pound;95.00 = &pound;1,140.00. Total = <b>&pound;1,658.00</b> [M1, M1, A1].<br>"
+         "<b>Q2. Ballroom Trim [3m]:</b> P = 2(15.0 + 9.5) = 49 m. Cost = 49 &times; &pound;6.50 = <b>&pound;318.50</b> [P1, M1, A1].<br>"
+         "<b>Q3. Mixed Multiplication [2m]:</b> 2<sup>2</sup>/<sub>5</sub> &times; 1<sup>1</sup>/<sub>4</sub> = <sup>12</sup>/<sub>5</sub> &times; <sup>5</sup>/<sub>4</sub> = <sup>60</sup>/<sub>20</sub> = <b>3</b> [M1, A1].<br>"
+         "<b>Q4. Reverse Package Discount [3m]:</b> &pound;3,400 = 85% (0.85). Original = 3,400 &divide; 0.85 = <b>&pound;4,000.00</b>. Check: 4,000 &times; 0.85 = &pound;3,400 [P1, A1, B1].<br>"
+         "<b>Q5. Cocktail Punch Ratio [3m]:</b> Total parts = 4 + 2 + 1 = 7. Fruit juice = (35 &divide; 7) &times; 4 = <b>20 litres</b> [M1, M1, A1].<br>"
+         "<b>Q6. Dining Tabletop Area [2m]:</b> r = 0.9 m. Area = 3.14 &times; 0.9&sup2; = 3.14 &times; 0.81 = <b>2.5434 m&sup2; (2.54 m&sup2;)</b> [M1, A1]."),
+        ("Mock 5 &bull; Section B (Calculator Permitted &bull; Part 1)",
+         "<b>Q7. Restaurant Payroll [5m]:</b> Waitstaff = 8 &times; 6.5 &times; &pound;11.44 = &pound;594.88; Supervisors = 2 &times; 7.0 &times; &pound;15.50 = &pound;217.00. Total = <b>&pound;811.88</b> [P1, M1, P1, M1, A1].<br>"
+         "<b>Q8. Fountain Volume [5m]:</b> V = 3.142 &times; 2.0&sup2; &times; 0.85 = 10.6828 m&sup3; = <b>10,682.8 litres</b> [P1, M1, M1, M1, A1].<br>"
+         "<b>Q9. Guest Satisfaction Mean [5m]:</b> Midpoints 2, 5, 7.5, 9.5. &Sigma;fx = 12 + 90 + 180 + 114 = 396, N = 60. Mean = <b>6.6 points</b> [P1, M1, M1, M1, A1].<br>"
+         "<b>Q10. Marquee Scale Turf [5m]:</b> 1:250 &rarr; 30 m &times; 20 m = 600 m&sup2;. Turf cost = 600 &times; &pound;18.50 = <b>&pound;11,100.00</b> [P1, M1, M1, A1, B1]."),
+        ("Mock 5 &bull; Section B (Calculator Permitted &bull; Part 2 &bull; 48 Marks Total)",
+         "<b>Q11. Food Cost Percentage [6m]:</b> (&pound;18.20 &divide; &pound;65.00) &times; 100 = <b>28.0%</b> [P1, M1, M1, M1, A1, B1].<br>"
+         "<b>Q12. Neither Cancelled Probability [5m]:</b> P(not cancelled) = 1 &minus; 0.08 = 0.92. Both active = 0.92 &times; 0.92 = <b>0.8464 (84.64%)</b> [P1, M1, M1, A1, B1].<br>"
+         "<b>Q13. Coach Transfer Arrival [5m]:</b> Time = 68 &divide; 40 = 1.7 hrs = 1 hr 42 mins. Arrival = 17:15 + 1h 42m = <b>18:57</b> [P1, M1, M1, A1, B1].<br>"
+         "<b>Q14. L-Shaped Terrace Decking [6m]:</b> Area = (12 &times; 5) + (4 &times; 3.5) = 74 m&sup2;. +10% wastage = 81.4 m&sup2;. Cost = 81.4 &times; &pound;42.00 = <b>&pound;3,418.80</b> [P1, M1, M1, M1, A1, B1].<br>"
+         "<b>Q15. Laundry Contract [6m]:</b> Contractor A = 800 &times; 52 &times; 0.95 &times; 0.95 = &pound;37,544.00. Contractor B = (800 &times; 52 &times; 0.85) + (52 &times; 65) = &pound;38,740.00. <b>Contractor A saves &pound;1,196.00</b> [P1, M1, P1, M1, A1, B1].")
     ],
     6: [
-        ("Mock 6 &bull; Section A (16 Marks) &amp; Section B (48 Marks) Model Solutions",
-         "<b>Section A Non-Calculator Summary (16 Marks):</b><br>"
-         "&bull; Q1. Solar Invoice [3m]: (16 × £85.00) + (4 × £65.00) = £1,360 + £260 = <b>£1,620.00</b>.<br>"
-         "&bull; Q2. Array Mesh Skirting [3m]: Perimeter = 2(18.5 + 6.0) = 49 m. Cost = 49 × £8.40 = <b>£411.60</b>.<br>"
-         "&bull; Q3. Mixed Division [2m]: 5 1/2 ÷ 1 3/8 = 11/2 ÷ 11/8 = 11/2 × 8/11 = <b>4</b>.<br>"
-         "&bull; Q4. Reverse Eco-Grant [3m]: £4,250 ÷ 0.85 = <b>£5,000.00</b>. Check: 5,000 × 0.85 = £4,250.<br>"
-         "&bull; Q5. Glycol Mix Ratio [3m]: Total parts = 2 + 5 = 7. Glycol = (35 ÷ 7) × 2 = <b>10 litres</b>.<br>"
-         "&bull; Q6. Wind Rotor Swept Area [2m]: r = 2.0 m. Area = 3.14 × 2.0² = <b>12.56 m²</b>.<br><br>"
-         "<b>Section B Calculator Highlights (48 Marks):</b><br>"
-         "&bull; Q7. Solar Crew Payroll [5m]: (4 × 7.5 × £26.00) + (2 × 7.5 × £18.00) = £780 + £270 = <b>£1,050.00</b>.<br>"
-         "&bull; Q8. Thermal Buffer Tank [5m]: V = 3.142 × 0.60² × 1.75 = 1.9795 m³ = <b>1,979.5 litres</b>.<br>"
-         "&bull; Q9. Daily Solar Generation Mean [5m]: Midpoints 12, 17, 22, 27. Σfx = 120 + 306 + 308 + 216 = 950. Mean = 950 ÷ 50 = <b>19.0 kWh</b>.<br>"
-         "&bull; Q10. Rooftop Solar Capacity [5m]: 1:100 → 12.4 m × 7.5 m = 93 m². Power = 93 × 200 W = 18,600 W = <b>18.6 kW</b>.<br>"
-         "&bull; Q11. Energy Bill Reduction [6m]: Saving = 2,400 - 840 = £1,560. % reduction = (1,560 ÷ 2,400) × 100 = <b>65%</b>.<br>"
-         "&bull; Q12. Inverter Failure Probability [5m]: P(neither fails) = 0.96 × 0.96 = 0.9216. P(at least one fails) = 1 - 0.9216 = <b>0.0784 (7.84%)</b>.<br>"
-         "&bull; Q13. EV Fleet Range &amp; Time [5m]: Driving time = 144 ÷ 48 = <b>3 hours</b>. Energy used = 144 ÷ 3.2 = 45 kWh. Remaining = 65 - 45 = <b>20 kWh</b>.<br>"
-         "&bull; Q14. Cylinder Tank Insulation [6m]: Curved SA = π × d × h = 3.142 × 1.6 × 2.5 = <b>12.568 m²</b>. Cost = 12.568 × £18.00 = <b>£226.22</b>.<br>"
-         "&bull; Q15. Battery Payback Comparison [6m]: Alpha = 8,500 ÷ 1,250 = 6.8 years. Beta = (9,800 - 400) ÷ 1,600 = 5.875 years. Diff = 0.925 yrs = <b>System Beta faster by 11.1 months</b>.")
+        ("Mock 6 &bull; Section A (Non-Calculator &bull; 16 Marks)",
+         "<b>Q1. Solar Invoice [3m]:</b> 16 &times; &pound;85.00 = &pound;1,360.00; 4 &times; &pound;65.00 = &pound;260.00. Total = <b>&pound;1,620.00</b> [M1, M1, A1].<br>"
+         "<b>Q2. Array Mesh Skirting [3m]:</b> P = 2(18.5 + 6.0) = 49 m. Cost = 49 &times; &pound;8.40 = <b>&pound;411.60</b> [P1, M1, A1].<br>"
+         "<b>Q3. Mixed Division [2m]:</b> 5<sup>1</sup>/<sub>2</sub> &divide; 1<sup>3</sup>/<sub>8</sub> = <sup>11</sup>/<sub>2</sub> &divide; <sup>11</sup>/<sub>8</sub> = <sup>11</sup>/<sub>2</sub> &times; <sup>8</sup>/<sub>11</sub> = <b>4</b> [M1, A1].<br>"
+         "<b>Q4. Reverse Eco-Grant [3m]:</b> &pound;4,250 = 85% (0.85). Original = 4,250 &divide; 0.85 = <b>&pound;5,000.00</b>. Check: 5,000 &times; 0.85 = &pound;4,250 [P1, A1, B1].<br>"
+         "<b>Q5. Glycol Mix Ratio [3m]:</b> Total parts = 2 + 5 = 7. Glycol = (35 &divide; 7) &times; 2 = <b>10 litres</b> [M1, M1, A1].<br>"
+         "<b>Q6. Wind Rotor Swept Area [2m]:</b> r = 2.0 m. Area = 3.14 &times; 2.0&sup2; = <b>12.56 m&sup2;</b> [M1, A1]."),
+        ("Mock 6 &bull; Section B (Calculator Permitted &bull; Part 1)",
+         "<b>Q7. Solar Crew Payroll [5m]:</b> Techs = 4 &times; 7.5 &times; &pound;26.00 = &pound;780.00; Apprentices = 2 &times; 7.5 &times; &pound;18.00 = &pound;270.00. Total = <b>&pound;1,050.00</b> [P1, M1, P1, M1, A1].<br>"
+         "<b>Q8. Thermal Buffer Tank [5m]:</b> V = 3.142 &times; 0.60&sup2; &times; 1.75 = 1.9795 m&sup3; = <b>1,979.5 litres</b> [P1, M1, M1, M1, A1].<br>"
+         "<b>Q9. Daily Solar Generation Mean [5m]:</b> Midpoints 12, 17, 22, 27. &Sigma;fx = 120 + 306 + 308 + 216 = 950, N = 50. Mean = <b>19.0 kWh</b> [P1, M1, M1, M1, A1].<br>"
+         "<b>Q10. Rooftop Solar Capacity [5m]:</b> 1:100 &rarr; 12.4 m &times; 7.5 m = 93 m&sup2;. Output = 93 &times; 200 W = 18,600 W = <b>18.6 kW</b> [P1, M1, M1, A1, B1]."),
+        ("Mock 6 &bull; Section B (Calculator Permitted &bull; Part 2 &bull; 48 Marks Total)",
+         "<b>Q11. Energy Bill Reduction [6m]:</b> Annual saving = 2,400 &minus; 840 = &pound;1,560. % reduction = (1,560 &divide; 2,400) &times; 100 = <b>65%</b> [P1, M1, M1, M1, A1, B1].<br>"
+         "<b>Q12. Inverter Failure Probability [5m]:</b> P(neither fails) = 0.96 &times; 0.96 = 0.9216. P(at least one fails) = 1 &minus; 0.9216 = <b>0.0784 (7.84%)</b> [P1, M1, M1, A1, B1].<br>"
+         "<b>Q13. EV Fleet Range &amp; Time [5m]:</b> Time = 144 &divide; 48 = <b>3 hours</b>. Energy used = 144 &divide; 3.2 = 45 kWh. Remaining = 65 &minus; 45 = <b>20 kWh</b> [P1, M1, M1, A1, B1].<br>"
+         "<b>Q14. Cylinder Tank Insulation [6m]:</b> Curved SA = &pi; &times; d &times; h = 3.142 &times; 1.6 &times; 2.5 = <b>12.568 m&sup2;</b>. Cost = 12.568 &times; &pound;18.00 = <b>&pound;226.22</b> [P1, M1, M1, M1, A1, B1].<br>"
+         "<b>Q15. Battery Payback Comparison [6m]:</b> Alpha = 8,500 &divide; 1,250 = 6.8 years. Beta = (9,800 &minus; 400) &divide; 1,600 = 5.875 years. Diff = 0.925 yrs = <b>System Beta faster by 11.1 months</b> [P1, M1, P1, M1, A1, B1].")
     ]
 }
 
@@ -248,30 +248,27 @@ ENGLISH_L2_MOCK_SOLUTIONS = {
          "<b>Q8. Point of Agreement:</b> Both authors agree that cleaner urban air is desirable and that electric transition requires charging infrastructure and financial support.<br>"
          "<b>Q9. Synthesising Solutions:</b> Text A advocates accelerating zero-emission zones backed by retrofit grants and EV subsidies; Text B proposes overnight depot chargers and zero-interest loan guarantees instead of daily fines."),
         ("Mock 1 &bull; Writing Example Answer &bull; Task 1 (Formal Letter to City Council Leader)",
-         "<b>Task 1 Benchmark Example Answer: Formal Letter</b><br>"
-         "<b>42 Oakwood Terrace, Greenfield, GF2 4LP</b> (Top Right)<br>"
-         "<b>Councillor David Sterling, Leader of the Council</b><br>"
-         "City Hall, Market Square, Greenfield, GF1 1AA<br>"
-         "<b>Date:</b> 14 October 2026<br><br>"
+         "<div style='text-align:right;'>42 Oakwood Terrace<br>Greenfield, GF2 4LP<br>14 October 2026</div>"
+         "Councillor David Sterling, Leader of the Council<br>"
+         "City Hall, Market Square<br>Greenfield, GF1 1AA<br><br>"
          "<b>Dear Councillor Sterling,</b><br><br>"
          "<b>Re: Proposed Clean Air Zone Charging Timetable and Support for Independent Traders</b><br><br>"
-         "I am writing as a local resident and small business coordinator regarding the Council's proposal to introduce daily Clean Air Zone (CAZ) charges within six months. While our community strongly supports the public health imperative to cut roadside nitrogen dioxide and protect children from respiratory illness, the current timetable poses severe financial hardship for independent tradespeople.<br><br>"
-         "For local plumbers, electricians, and delivery couriers, upgrading to a compliant vehicle costs upwards of &pound;16,000 to &pound;38,000 at a time of high fuel and insurance costs. Without adequate transition support, many firms will simply decline inner-city contracts, disrupting essential services for vulnerable residents.<br><br>"
-         "To balance public health with local economic survival, I respectfully urge the Council to adopt three practical measures: first, introduce a 12-month grace period before daily penalties take effect; second, expand targeted scrappage and vehicle upgrade grants; and third, install reliable overnight commercial charging hubs on outer industrial estates.<br><br>"
-         "Thank you for considering these constructive proposals. I look forward to your response.<br><br>"
-         "<b>Yours sincerely,</b><br>Abdul Rahman"),
+         "I am writing as a local resident and small business coordinator regarding the Council's proposal to introduce daily Clean Air Zone charges across the town centre within six months. While our community firmly supports cutting harmful vehicle emissions and protecting children's lung health, implementing daily fees without a realistic transition timetable threatens the survival of small independent traders.<br><br>"
+         "Across our district, self-employed plumbers, electricians, and local couriers are already absorbing sharp increases in fuel, insurance, and borrowing costs. Replacing an older commercial van with a compliant diesel or electric vehicle requires between &pound;16,000 and &pound;38,000 of upfront capital, far exceeding current local scrappage support. When small firms cannot afford new vehicles, many turn down inner-city repair contracts, leaving householders and small shops facing long waits for urgent maintenance.<br><br>"
+         "Cleaner urban air and thriving local enterprise do not need to conflict. To help tradespeople modernise smoothly without passing sudden costs onto families, I respectfully urge the Council to introduce three practical compromise measures. First, grant a 12-month transition grace period for registered local sole traders employing fewer than five staff. Second, expand vehicle upgrade subsidies through zero-interest equipment loans managed locally. Third, install dedicated, reliable overnight rapid-charging bays on outer industrial estates so commercial vans can recharge safely before morning shifts.<br><br>"
+         "By combining clear health targets with fair practical backing for independent workers, Greenfield can cut roadside pollution rapidly while keeping local businesses open. Thank you for considering these proposals, and I look forward to your reply.<br><br>"
+         "<b>Yours sincerely,</b><br>Subi"),
         ("Mock 1 &bull; Writing Example Answer &bull; Task 2 (Workplace Information Article)",
-         "<b>Task 2 Benchmark Example Answer: Staff Intranet Article</b><br>"
          "<b>Title: Cleaner Commutes, Healthier Wallets: Join Our Zero-Emission Challenge!</b><br><br>"
-         "Did you know that switching just two car journeys a week to cycling, rail, or car-sharing can cut your annual commuting costs by over &pound;900 while slashing harmful urban emissions?<br><br>"
-         "<b>Why Switch Your Daily Commute?</b><br>"
-         "Active travel boosts cardiovascular fitness and reduces morning stress, while public transport frees up reading time and cuts roadside pollution around our workplace.<br><br>"
-         "<b>Company Incentives Available Now</b><br>"
-         "&bull; <b>Cycle-to-Work Scheme:</b> Save up to 32% on a new commuter bicycle or e-bike through interest-free payroll deductions.<br>"
-         "&bull; <b>Discounted Railcards &amp; Bus Passes:</b> Claim an annual season-ticket loan via HR.<br>"
-         "&bull; <b>EV Pool Fleet:</b> Book zero-emission company cars for client visits at zero personal cost.<br><br>"
-         "<b>Take the Zero-Emission Commute Challenge!</b><br>"
-         "Sign up on the staff intranet before Friday to log your green miles next month and enter our prize draw for sustainable travel vouchers. Every journey counts!")
+         "Did you know that switching just two car journeys a week to cycling, rail, or car-sharing can cut your annual travel costs by over &pound;900 while noticeably improving daily air quality around our workplace?<br><br>"
+         "<b>Why Rethink Your Daily Journey?</b><br>"
+         "Solo driving in rush-hour traffic drains both energy and household budgets through fuel bills, parking fees, and vehicle wear. Walking, cycling, or taking local public transport builds gentle daily fitness, lowers morning stress, and reduces congestion near school gates and site entrances. Better still, car-sharing with a nearby colleague splits petrol bills in half while building stronger team spirit.<br><br>"
+         "<b>Practical Incentives Available Now</b><br>"
+         "&bull; <b>Cycle-to-Work Loan Scheme:</b> Save up to 32% on a commuter bicycle or electric bike through tax-free, interest-free monthly payroll deductions, including helmets and bright lights.<br>"
+         "&bull; <b>Discounted Railcards &amp; Bus Passes:</b> Claim an interest-free annual season-ticket loan via HR to lock in cheaper fares.<br>"
+         "&bull; <b>EV Pool Fleet &amp; Secure Bike Lockers:</b> Book zero-emission company cars free of charge for off-site meetings, and enjoy dry changing showers on site.<br><br>"
+         "<b>Take Part in Our Zero-Emission Commute Challenge!</b><br>"
+         "Sign up on the staff intranet before Friday afternoon to record every green mile next month. Teams logging the highest share of sustainable journeys will win eco-travel vouchers for all members. Let us build a healthier workplace together!")
     ],
     2: [
         ("Mock 2 &bull; Reading Section Model Answers (Q1&ndash;Q9)",
@@ -283,28 +280,26 @@ ENGLISH_L2_MOCK_SOLUTIONS = {
          "<b>Q6. Comparing Language &amp; Evidence:</b> Text A adopts an optimistic, evidence-led tone citing CIPD data (<i>'74%'</i>, <i>'19% increase'</i>) and improved sleep, whereas Text B uses stark emotional language (<i>'psychological fallout'</i>, <i>'coerced'</i>) and union survey data (<i>'64%'</i> isolation) to highlight mental health harm.<br>"
          "<b>Q7. Rhetorical Devices &amp; Testimony (Text B):</b> Emotive triadic headline (<i>'Isolation, Burnout and Blurred Lines'</i>) paired with a trainee engineer's vivid quote (<i>'pixelated webcam grid'</i>) makes the mentoring loss concrete and persuasive.<br>"
          "<b>Q8. Similarity on Employer Responsibility:</b> Both texts agree employers must actively support staff rather than leaving them unsupported—through equipment/mentorship (Text A) or funded team hubs and protected hours (Text B).<br>"
-         "<b>Q9. Recommended Interventions:</b> Provide ergonomic equipment stipends, structured mentorship, a statutory 'Right to Disconnect' outside working hours, and dedicated in-person collaboration hubs."),
+         "<b>Q9. Recommended Interventions:</b> Provide ergonomic equipment stipends, structured mentorship, a formal 'Right to Disconnect' outside working hours, and dedicated in-person collaboration hubs."),
         ("Mock 2 &bull; Writing Example Answer &bull; Task 1 (Formal Workplace Policy Report)",
-         "<b>Task 1 Benchmark Example Answer: Formal Policy Report</b><br>"
-         "<b>To:</b> Board of Directors &emsp;|&emsp; <b>From:</b> Abdul, HR Strategy Lead &emsp;|&emsp; <b>Date:</b> 18 October 2026<br>"
+         "<b>To:</b> Board of Directors &emsp;|&emsp; <b>From:</b> Subi, HR Strategy Lead &emsp;|&emsp; <b>Date:</b> 18 October 2026<br>"
          "<b>Subject:</b> Hybrid Working Policy Review &amp; Employee Wellbeing Framework<br><br>"
          "<b>1. Executive Summary</b><br>"
-         "Following staff consultation, this report evaluates our current hybrid model and proposes enforceable safeguards to curb digital overload and isolation while retaining flexible productivity gains.<br><br>"
-         "<b>2. Strengths &amp; Emerging Pitfalls</b><br>"
-         "Flexible schedules have reduced commuting stress and boosted task completion. However, junior staff report missing informal coaching, and 58% of respondents cite pressure to answer late-evening messages.<br><br>"
-         "<b>3. Policy Recommendations</b><br>"
-         "&bull; <b>Core Collaboration Days:</b> Designate Tuesdays and Thursdays as anchor in-office days for team mentoring.<br>"
-         "&bull; <b>Right to Disconnect Protocol:</b> Prohibit non-emergency emails or Teams messages between 18:00 and 08:30.<br>"
-         "&bull; <b>Mentorship Buddies:</b> Pair all apprentices and new starters with senior workplace mentors.<br><br>"
-         "<b>4. Conclusion</b><br>"
-         "Adopting these measures within 30 days will protect mental wellbeing and sustain high organisational output."),
+         "Following extensive staff consultation across four departments, this report evaluates our current hybrid working model and recommends clear safeguards to prevent digital overload, loneliness, and lost mentoring while preserving flexible productivity gains.<br><br>"
+         "<b>2. Strengths and Emerging Risks</b><br>"
+         "Hybrid schedules have lowered commuting exhaustion, reduced short-term sickness absence by nearly a third, and widened recruitment access for working parents and disabled colleagues. However, staff surveys show worrying strains beneath these headlines. Over half of remote respondents feel pressured to answer messages late at night, turning flexible freedom into exhausting round-the-clock availability. Junior apprentices and recent graduates are particularly vulnerable because solitary working days strip away informal desk-side coaching and everyday peer learning.<br><br>"
+         "<b>3. Clear Policy Recommendations</b><br>"
+         "&bull; <b>Core Collaboration Days:</b> Designate Tuesdays and Thursdays as anchor office days for cross-team projects, training workshops, and regular one-to-one catch-ups, while limiting solitary home working for first-year apprentices.<br>"
+         "&bull; <b>Right to Disconnect Rule:</b> Switch off non-urgent email alerts between 18:30 and 08:00 so home remains a genuine place of rest.<br>"
+         "&bull; <b>Mentorship Buddies &amp; Equipment Kit:</b> Pair every new starter with a named senior buddy and supply ergonomic chairs, monitors, and lighting within two weeks.<br><br>"
+         "<b>4. Conclusion and Implementation</b><br>"
+         "Adopting these balanced, practical measures within 30 days will safeguard colleague mental wellbeing, support emerging apprentices, lower avoidable staff turnover, and sustain reliable, responsive customer service standards across the entire working year."),
         ("Mock 2 &bull; Writing Example Answer &bull; Task 2 (Persuasive Speech to Staff Forum)",
-         "<b>Task 2 Benchmark Example Answer: Staff Forum Speech</b><br>"
          "Good morning colleagues and members of the leadership team.<br><br>"
-         "Let us be honest about the pressures we carry every day: back-to-back video calls, overflowing inboxes, and sandwiches eaten beside a glowing laptop screen. We are dedicated, hardworking, and proud of our service—but dedication should never mean burnout.<br><br>"
-         "That is why I am calling today for two simple, transformative commitments: protected 45-minute screen-free lunch periods and one dedicated monthly wellbeing hour for every team member. Can we expect peak creativity and compassionate customer care when our batteries are permanently running on empty? Of course not!<br><br>"
-         "A healthy workplace is built on mutual respect. When managers model stepping away at lunch, colleagues feel safe to recharge. When we check in on one another with genuine kindness, isolation disappears.<br><br>"
-         "Let us vote today to protect our lunch breaks, support our monthly wellbeing hours, and build a healthier, stronger organisation together. Thank you.")
+         "Let us speak openly about the silent pressure many of us carry every working week: back-to-back video calls, overflowing inboxes, and rushed lunches eaten beside a glowing screen. We take immense pride in serving our clients well, yet genuine commitment should never cost us our mental health or quiet family evenings.<br><br>"
+         "That is why I am asking everyone in this room to back two practical, overdue changes: protected 45-minute screen-free lunch breaks every single day, and one dedicated monthly wellbeing hour for every staff member. Ask yourselves honestly: can any team deliver sharp thinking, creative solutions, and patient customer care when every battery runs permanently on empty? Of course not!<br><br>"
+         "A thriving organisation is built on respect, balance, and everyday kindness. When senior managers step away cleanly at lunch, junior colleagues gain the confidence to rest and recharge without guilt. When we pause each week to listen, check in properly, and share heavy workloads fairly, quiet isolation vanishes and shared pride returns.<br><br>"
+         "Today, we have the chance to choose health over burnout, connection over silence, and lasting energy over exhaustion. Please vote yes to protect our lunch breaks, back our monthly wellbeing hours, and care for one another every day. Thank you.")
     ],
     3: [
         ("Mock 3 &bull; Reading Section Model Answers (Q1&ndash;Q9)",
@@ -318,27 +313,26 @@ ENGLISH_L2_MOCK_SOLUTIONS = {
          "<b>Q8. Shared Concern on Future of Work:</b> Both authors express concern about technological change/automation and the need for workers to stay adaptable and resilient across long careers.<br>"
          "<b>Q9. Career Counsellor Synthesis:</b> Recommend apprenticeships for learners wanting debt-free income and practical workplace mentoring (e.g. engineering/digital), and university for careers legally requiring degrees (medicine/law) or broad academic exploration."),
         ("Mock 3 &bull; Writing Example Answer &bull; Task 1 (Formal Article for Future Pathways)",
-         "<b>Task 1 Benchmark Example Answer: Careers Feature Article</b><br>"
          "<b>Title: Degree Apprenticeship or University Campus? Choosing Your Future Pathway</b><br>"
-         "<b>Byline:</b> Abdul, Vocational Careers Adviser<br><br>"
-         "Deciding what comes after school or a career break has never offered richer choices—or tougher financial questions.<br><br>"
-         "<b>Counting the Cost: Debt vs Day-One Salary</b><br>"
-         "Traditional degrees open regulated professions like medicine and law and yield strong lifetime earnings, yet average tuition and living loans exceed &pound;48,000. Degree apprenticeships charge zero tuition fees and pay a salary from day one, though vacancies are competitive.<br><br>"
+         "<b>Byline:</b> Subi, Vocational Careers Adviser<br><br>"
+         "Deciding what comes after school, college, or a mid-career break has never offered richer educational choices—or raised tougher financial questions for students and families across the UK.<br><br>"
+         "<b>Counting the Real Cost: Debt vs Day-One Salary</b><br>"
+         "University degrees remain essential gateways into regulated professions such as medicine, architecture, and academic research, often delivering strong long-term earnings. Yet average tuition and maintenance loans now top &pound;48,000 before interest. Degree apprenticeships eliminate tuition debt altogether because employers and national levy funds cover every course fee while paying trainees a reliable monthly salary from day one. Although top engineering and digital vacancies attract keen competition, debt-free earning holds undeniable appeal.<br><br>"
          "<b>Campus Independence vs Workplace Mastery</b><br>"
-         "University nurtures broad theoretical inquiry and independent living, while apprenticeships immerse learners in real teams, commercial deadlines, and industry tools.<br><br>"
+         "Full-time campus study offers broad theoretical depth, lively societies, library research skills, and independent living with peers from diverse backgrounds. Apprenticeships instead combine practical four-day teamwork with one protected day of formal college or university study each week, building genuine commercial confidence and workplace resilience alongside accredited qualifications.<br><br>"
          "<b>Your 4-Step Decision Checklist</b><br>"
-         "1. Check whether your target career legally requires a campus degree.<br>"
-         "2. Compare your preference for practical doing versus academic theory.<br>"
-         "3. Audit local employer vacancies on GOV.UK Find an Apprenticeship.<br>"
-         "4. Balance short-term debt aversion against long-term career flexibility."),
+         "1. Check whether your target career legally requires an academic degree or actively welcomes vocational Level 4–6 routes.<br>"
+         "2. Reflect honestly on whether you thrive in fast-paced, hands-on workplaces or extended academic reading and library essays.<br>"
+         "3. Compare live regional employers on GOV.UK Find an Apprenticeship alongside accredited UCAS course syllabuses and modules.<br>"
+         "4. Weigh short-term salary independence and day-one mentoring against long-term sector mobility so your final choice suits both your budget and personal career ambitions."),
         ("Mock 3 &bull; Writing Example Answer &bull; Task 2 (Persuasive Email to Chamber of Commerce)",
-         "<b>Task 2 Benchmark Example Answer: Business Consultation Email</b><br>"
          "<b>To:</b> chairperson@regionalchamber.org.uk &emsp;|&emsp; <b>Subject:</b> Proposal: Regional SME Apprentice Mentorship Network<br><br>"
          "Dear Chairperson,<br><br>"
-         "Across our region, local employers report acute shortages in digital, engineering, and technical roles, yet small and medium-sized enterprises (SMEs) still hesitate to recruit apprentices.<br><br>"
-         "Hosting an apprentice is not a charity exercise—it is a proven growth strategy. Firms that invest in structured apprenticeships report stronger staff retention, fresh technical innovation, and a 91% long-term progression rate into skilled roles. Moreover, Apprenticeship Levy transfers can cover up to 100% of training fees for smaller businesses.<br><br>"
-         "I urge the Chamber of Commerce to establish a Regional SME Apprentice Mentorship Network pairing first-time employers with experienced mentors and streamlined Levy funding guidance. I would welcome ten minutes at your next committee meeting to outline how we can launch this initiative.<br><br>"
-         "Yours sincerely,<br>Abdul, Skills Development Coordinator")
+         "Across our region, local engineering, logistics, and digital firms regularly tell us that skills shortages are holding back new customer orders and business expansion. Yet many small and medium-sized enterprises (SMEs) still hesitate to recruit an apprentice because they worry about off-the-job training paperwork and mentoring time.<br><br>"
+         "Welcoming an apprentice is not an act of charity; it is a proven, practical investment in your future workforce. Businesses that offer structured apprenticeships enjoy stronger long-term staff loyalty, fresher digital skills, and a 91% completion rate into permanent skilled posts. Better still, large employers frequently transfer unused Apprenticeship Levy funds to cover up to 100% of external training costs for smaller local firms, making recruitment genuinely affordable.<br><br>"
+         "That is why I strongly encourage the Chamber of Commerce to launch a Regional SME Apprentice Mentorship Network. By pairing first-time small employers with experienced local mentors and providing one-page guides to funding and college release days, the Chamber can remove needless red tape overnight. Together, we can give local school leavers real careers without heavy debt while building the skilled teams our region desperately needs.<br><br>"
+         "I would welcome ten minutes at your next committee meeting to share a concise launch outline.<br><br>"
+         "Yours sincerely,<br>Subi, Skills Development Coordinator")
     ],
     4: [
         ("Mock 4 &bull; Reading Section Model Answers (Q1&ndash;Q9)",
@@ -350,37 +344,36 @@ ENGLISH_L2_MOCK_SOLUTIONS = {
          "<b>Q6. Comparing Examples &amp; Language:</b> Text A uses positive medical/service examples (<i>'10,000 scans per minute'</i>, <i>'reclaim 6.5 hours'</i>) and empowering diction, whereas Text B uses warning examples (biased recruitment, <i>'hallucinations'</i>) and cautionary metaphors (<i>'sleepwalking'</i>, <i>'corrosive'</i>).<br>"
          "<b>Q7. Emotive &amp; Cautionary Language (Text B):</b> Words such as <i>'insidious deskilling'</i>, <i>'blindly'</i>, <i>'catastrophic blunders'</i>, and <i>'sleepwalking'</i> create urgency and fear of losing human judgement.<br>"
          "<b>Q8. Area of Agreement:</b> Both texts agree human judgement/upskilling remains essential—AI should support human experts (Text A) with human-in-the-loop oversight (Text B).<br>"
-         "<b>Q9. Synthesising Safeguards:</b> Continuous digital upskilling for staff, statutory regulation, transparent algorithmic bias audits, and mandatory human sign-off on automated decisions."),
+         "<b>Q9. Synthesising Safeguards:</b> Continuous digital upskilling for staff, public regulation, transparent algorithmic bias audits, and mandatory human sign-off on automated decisions."),
         ("Mock 4 &bull; Writing Example Answer &bull; Task 1 (Government Consultation Submission)",
-         "<b>Task 1 Benchmark Example Answer: Consultation Submission</b><br>"
          "<b>Submission to:</b> Department for Science, Innovation and Technology<br>"
          "<b>Topic:</b> Artificial Intelligence in the UK Workplace: Opportunities &amp; Governance<br><br>"
          "<b>1. Executive Overview</b><br>"
-         "Generative AI offers transformative productivity gains for UK enterprises, reclaiming administrative hours and accelerating clinical and customer triage. However, rapid deployment without statutory guardrails risks entrenching bias, eroding junior skills, and exposing personal data.<br><br>"
-         "<b>2. Productivity Benefits vs Ethical Risks</b><br>"
-         "While automated drafting frees staff for strategic work, opaque algorithms trained on flawed historical records can discriminate in hiring, while unverified AI 'hallucinations' threaten public trust and UK GDPR compliance.<br><br>"
-         "<b>3. Three Recommended Regulatory Safeguards</b><br>"
-         "1. <b>Mandatory Staff Upskilling:</b> Fund workplace training on prompt verification and data protection.<br>"
-         "2. <b>Algorithmic Transparency Audits:</b> Require annual independent bias testing on recruitment and credit software.<br>"
-         "3. <b>Human Sign-Off Protocol:</b> Mandate human-in-the-loop review before any automated decision affects pay, healthcare, or employment."),
+         "Artificial Intelligence (AI) offers real productivity benefits across British workplaces when paired with clear, enforceable rules. Delegating routine scheduling, form triage, and initial document sorting frees busy employees to focus on complex judgement and direct personal customer care. However, rushing out unregulated tools across key services risks reinforcing hidden bias, deskilling younger workers, and seriously compromising sensitive personal data.<br><br>"
+         "<b>2. Productivity Gains Versus Ethical Risks</b><br>"
+         "Well-designed AI tools help busy teams save up to six administrative hours each week and speed up diagnostic reviews. Yet algorithms trained on outdated recruitment records can quietly reject women, ethnic minorities, and neurodiverse applicants without transparent explanations. Equally concerning, staff who accept automated summaries uncritically lose vital checking skills and miss invented errors, often known as software hallucinations. Furthermore, uploading unredacted client notes into unapproved public models threatens UK GDPR duties.<br><br>"
+         "<b>3. Three Essential Safeguards</b><br>"
+         "1. <b>Mandatory Staff Training:</b> Provide funded, practical workplace training teaching employees how to spot AI errors, verify primary sources, and protect confidential client records before software rollout begins.<br>"
+         "2. <b>Annual Bias Audits:</b> Require all UK employers using AI in recruitment, credit scoring, or workplace monitoring to commission independent yearly fairness testing and publish clear summary reports.<br>"
+         "3. <b>Human Sign-Off Protocol:</b> Guarantee by firm regulation that a trained, accountable human manager always reviews and signs off every automated decision affecting employment, pay, welfare support, or public healthcare access.<br><br>"
+         "Adopting these balanced safeguards now will unlock sustainable workplace efficiency while keeping public trust, equality, and transparent accountability firmly protected across every sector."),
         ("Mock 4 &bull; Writing Example Answer &bull; Task 2 (Informative Staff Guide / Review)",
-         "<b>Task 2 Benchmark Example Answer: Staff Newsletter AI Guide</b><br>"
          "<b>Title: Working Smarter with AI: Your Practical Office Guide</b><br><br>"
-         "Our new AI drafting assistant can turn rough meeting notes into structured summaries in seconds—provided we use it wisely and safely.<br><br>"
-         "<b>How AI Helps Day-to-Day</b><br>"
-         "Use the tool to brainstorm email outlines, summarise long internal reports, and tidy formatting—saving valuable time for complex customer support.<br><br>"
-         "<b>Do and Don't Checklist</b><br>"
-         "&bull; <b>DO</b> verify every statistic, date, and policy claim against primary company records.<br>"
-         "&bull; <b>DO</b> rewrite drafts in our warm, human house style.<br>"
-         "&bull; <b>DON'T</b> ever paste client names, bank details, or medical notes into unapproved public tools (UK GDPR breach!).<br><br>"
-         "<b>Task Review: Drafting a Client Update</b><br>"
-         "In a recent trial, asking AI for an initial 3-bullet structure saved 15 minutes, while human editing caught an outdated fee figure and added empathetic phrasing—proving human judgement plus AI efficiency delivers the finest results.")
+         "Our new internal AI drafting assistant can turn rough meeting notes into structured, readable summaries in seconds—provided we use it safely, wisely, and always apply our own careful human judgement.<br><br>"
+         "<b>How AI Supports Your Daily Work</b><br>"
+         "Use the tool to organise messy brainstorm points, draft clear initial email outlines, and tighten plain English structure. Saving ten minutes on routine admin paperwork gives our whole team valuable extra breathing room for thoughtful customer care and trickier problem-solving.<br><br>"
+         "<b>Golden Do and Don't Checklist</b><br>"
+         "&bull; <b>DO</b> check every figure, date, policy detail, and web reference against verified company documents before pressing send.<br>"
+         "&bull; <b>DO</b> rewrite stiff, repetitive phrases so client replies still sound warm, polite, and genuinely human.<br>"
+         "&bull; <b>DON'T</b> ever type customer names, addresses, medical details, or bank figures into external public AI websites, as doing so seriously breaches UK GDPR data protection rules.<br><br>"
+         "<b>Real Task Review: Weekly Client Update</b><br>"
+         "In last week's team trial, asking the assistant for a clear three-bullet opening cut initial drafting time from 25 minutes to just 8. Crucially, human checking caught an out-of-date delivery fee and added a reassuring closing paragraph—proving human care plus smart software delivers the strongest results.")
     ],
     5: [
         ("Mock 5 &bull; Reading Section Model Answers (Q1&ndash;Q9)",
          "<b>Q1. Return on Investment (Text A):</b> &pound;3.91 in combined social and economic value for every &pound;1 invested (including &pound;1.20 in direct healthcare savings).<br>"
          "<b>Q2. Community Groups Benefiting (Text A):</b> Local teenagers/youths (boxing, football, gymnastics), elderly residents (mobility classes), and neurodivergent children (sensory play) (any two).<br>"
-         "<b>Q3. Statutory Services Compromised (Text B):</b> Adult social care, child protection, and special educational needs provision (any two).<br>"
+         "<b>Q3. Core Services Compromised (Text B):</b> Adult social care, child protection, and special educational needs provision (any two).<br>"
          "<b>Q4. Fact &amp; Opinions (Text B):</b> Fact: Council taxes increased by 28% over four years (or &pound;4.2m capital / &pound;380k subsidy). Opinions: centres are <i>'notorious financial black holes'</i>; <i>'profound fiscal irresponsibility'</i>.<br>"
          "<b>Q5. Meaning of 'Vanity Projects' (Text B):</b> Expensive, showy council schemes built for political prestige rather than essential public need.<br>"
          "<b>Q6. Comparing Language, Stats &amp; Tone:</b> Text A uses an inspiring, civic-minded tone backed by Sport England data (<i>'&pound;3.91'</i> return, <i>'44%'</i> ASB drop), whereas Text B uses sharp, sceptical rhetoric (<i>'financial black holes'</i>, <i>'28%'</i> tax hike) to argue for fiscal restraint.<br>"
@@ -388,28 +381,26 @@ ENGLISH_L2_MOCK_SOLUTIONS = {
          "<b>Q8. Common Goal:</b> Both authors recognise that healthy physical recreation and community wellbeing are valuable in principle.<br>"
          "<b>Q9. Alternative Delivery Models:</b> Text A backs direct municipal/public investment in multi-generational hubs; Text B proposes independent sports trusts or commercial budget operators without ratepayer subsidies."),
         ("Mock 5 &bull; Writing Example Answer &bull; Task 1 (Grant Proposal Letter for Sports Pavilion)",
-         "<b>Task 1 Benchmark Example Answer: Grant Proposal Letter</b><br>"
-         "<b>Redgrave Community Sports Trust, 14 Pavilion Lane, Redgrave, RG4 2AB</b> (Top Right)<br>"
-         "<b>The Grant Assessment Committee, National Lottery Community Fund</b><br>"
-         "100 Wharf Road, London, SE1 7NN &emsp;|&emsp; <b>Date:</b> 28 October 2026<br><br>"
+         "<div style='text-align:right;'>Redgrave Community Sports Trust<br>14 Pavilion Lane<br>Redgrave, RG4 2AB<br>28 October 2026</div>"
+         "The Grant Assessment Committee<br>"
+         "National Lottery Community Fund<br>100 Wharf Road, London, SE1 7NN<br><br>"
          "<b>Dear Members of the Committee,</b><br><br>"
          "<b>Re: Capital Grant Application: Redgrave Community Sports Pavilion Modernisation (&pound;48,500)</b><br><br>"
-         "I am writing on behalf of Redgrave Community Sports Trust to apply for &pound;48,500 to rescue and modernise our local sports pavilion, which currently faces closure due to a leaking roof, failed heating boilers, and inaccessible changing rooms.<br><br>"
-         "Over 350 young people, elderly mobility-class members, and neurodivergent children rely on this hub each week. Local police data shows youth anti-social behaviour fell by 44% following our floodlit pitch opening; losing the pavilion would strip our ward of its sole safe recreational anchor.<br><br>"
-         "The grant will fund roof insulation and heat-pump repairs (&pound;24,000), step-free accessible showers (&pound;14,500), and youth sports equipment (&pound;10,000). Long-term sustainability is secured through evening five-a-side pitch hire, affordable &pound;12 community memberships, and 40 trained adult volunteers.<br><br>"
-         "We enclose our audited accounts and council lease. Thank you for investing in Redgrave's future.<br><br>"
-         "<b>Yours sincerely,</b><br>Abdul Rahman, Chair, Redgrave Community Sports Trust"),
+         "I am writing on behalf of Redgrave Community Sports Trust to apply for a &pound;48,500 capital grant to rescue and modernise our local sports pavilion. Without urgent structural repairs before winter, damp roof leaks, broken heating boilers, and narrow changing doorways will force the building to close permanently within six months.<br><br>"
+         "Over 350 local teenagers, older residents attending gentle morning mobility sessions, and neurodivergent children rely on this hub every single week. Independent police figures confirm that youth anti-social incidents in our ward fell by 44% once our floodlit community pitch opened, while public health partners recognise that affordable local sport prevents obesity and reduces loneliness across all ages. Closing the pavilion would strip Redgrave of its only safe, accessible gathering space.<br><br>"
+         "Your grant will fund three targeted improvements: thermal roof repairs and heat-pump boilers (&pound;24,000), step-free accessible showers and toilets (&pound;14,500), and durable multi-sport youth equipment (&pound;10,000). Once modernised, the facility will remain financially self-sustaining without ongoing council bailouts, funded by evening five-a-side pitch hire, affordable &pound;12 monthly community memberships, daytime clinic room rentals, and 40 dedicated trained local volunteers.<br><br>"
+         "We enclose our audited trust accounts, long-term lease, and builder quotes. Thank you warmly for considering this vital investment in Redgrave's future.<br><br>"
+         "<b>Yours faithfully,</b><br>Subi, Chair, Redgrave Community Sports Trust"),
         ("Mock 5 &bull; Writing Example Answer &bull; Task 2 (Local Gazette Volunteer Appeal)",
-         "<b>Task 2 Benchmark Example Answer: Local Gazette Article</b><br>"
          "<b>Title: Step Onto the Pitch: Help Launch Redgrave's Weekend Youth Sports Academy!</b><br>"
          "<b>Byline:</b> Community Sport Correspondent<br><br>"
-         "Every Saturday morning, something extraordinary happens when young people lace up their trainers on a community pitch: confidence grows, friendships form, and energy turns into pride.<br><br>"
-         "Now, Redgrave Sports Club is launching a brand-new Weekend Youth Sports Academy—and we need local heroes like YOU to bring it to life!<br><br>"
-         "<b>Roles Where You Can Make a Difference</b><br>"
-         "&bull; <b>Assistant Coaches &amp; Referees:</b> Inspire 8–16 year olds (free coaching badges funded!).<br>"
-         "&bull; <b>Matchday Cafe &amp; Kit Stewards:</b> Serve hot drinks and manage bibs and footballs.<br>"
-         "&bull; <b>Local Business Sponsors:</b> Sponsor a team strip (&pound;250) or match balls (&pound;100) with pitch-side banners.<br><br>"
-         "Join our Launch Evening at Redgrave Pavilion this Thursday at 19:00. Come along, bring a neighbour, and help give every local youngster a sporting chance!")
+         "Every Saturday morning, something inspiring happens when local youngsters lace up their trainers on a floodlit pitch: shy beginners find their voice, lifelong friendships grow, and restless energy turns into teamwork and quiet pride.<br><br>"
+         "Volunteer-run sport transforms lives across our neighbourhoods—and now Redgrave Community Sports Club is ready to launch an exciting new Weekend Youth Sports Academy. We have the pitches and young players waiting; all we need now is enthusiastic adults and local businesses like YOU!<br><br>"
+         "<b>How You Can Make a Real Difference</b><br>"
+         "&bull; <b>Assistant Coaches &amp; Referees:</b> Spare two hours on Saturday mornings to encourage 8–16 year olds (free coaching courses funded!).<br>"
+         "&bull; <b>Matchday Cafe &amp; Kit Helpers:</b> Serve hot drinks to parents and keep bibs, cones, and footballs ready.<br>"
+         "&bull; <b>Local Business Sponsors:</b> Back a youth squad with &pound;250 team kits or &pound;100 match-ball bundles with pitch-side banners.<br><br>"
+         "You do not need Olympic medals, formal teaching certificates, or spare weekends every week to inspire a child—only reliability, patience, and heart. Come along to our open Launch Evening at Redgrave Pavilion this Thursday at 19:00, meet the friendly coaching team, bring a neighbour, and help give every local youngster a bright, confident sporting start!")
     ],
     6: [
         ("Mock 6 &bull; Reading Section Model Answers (Q1&ndash;Q9)",
@@ -423,27 +414,26 @@ ENGLISH_L2_MOCK_SOLUTIONS = {
          "<b>Q8. Conveying Urgency (Text B):</b> Stark statistics (<i>'28% of patients aged 70+'</i>) combined with vivid emotive imagery of <i>'a patient in acute pain'</i> struggling with forgotten passwords.<br>"
          "<b>Q9. Fair Telemedicine Steps:</b> Use video appointments strictly for suitable routine follow-ups, keep telephone helplines and face-to-face walk-in clinics open, and station digital inclusion coordinators inside GP practices."),
         ("Mock 6 &bull; Writing Example Answer &bull; Task 1 (Briefing Memo to Hospital Board)",
-         "<b>Task 1 Benchmark Example Answer: Executive Briefing Memo</b><br>"
          "<b>MEMORANDUM</b><br>"
-         "<b>To:</b> Hospital Management Board &emsp;|&emsp; <b>From:</b> Abdul, Outpatient Strategy Manager<br>"
+         "<b>To:</b> Hospital Management Board &emsp;|&emsp; <b>From:</b> Subi, Outpatient Strategy Manager<br>"
          "<b>Date:</b> 30 October 2026 &emsp;|&emsp; <b>Subject:</b> Balanced Hybrid Model for Outpatient Video &amp; Face-to-Face Clinics<br><br>"
-         "<b>1. Purpose</b><br>"
-         "This briefing reviews our outpatient appointment strategy, balancing the efficiency of virtual video clinics against equitable access for digitally excluded patients.<br><br>"
-         "<b>2. Benefits of Virtual Routine Follow-Ups</b><br>"
-         "Encrypted video links safely handle routine post-operative reviews, cutting patient travel burdens and reducing missed appointments from 11.8% to 4.2%.<br><br>"
-         "<b>3. Exclusion Risks</b><br>"
-         "Over 28% of patients aged 70+ lack compatible devices or reliable broadband. Mandating app-only booking risks delaying urgent care for frail, disabled, and low-income residents.<br><br>"
-         "<b>4. Recommendations</b><br>"
-         "&bull; Adopt an 'Opt-In Hybrid' policy preserving phone booking and in-person clinics.<br>"
-         "&bull; Fund Digital Support Coordinators at clinic reception desks to assist patients with video setup."),
+         "<b>1. Purpose and Context</b><br>"
+         "This briefing reviews our outpatient appointment strategy and recommends a balanced hybrid framework that protects digitally excluded patients while retaining the convenience and cost savings of encrypted video consultations.<br><br>"
+         "<b>2. Clinical and Operational Benefits of Video Clinics</b><br>"
+         "Audited outcome data demonstrates that 44% of routine post-operative reviews and stable dermatology check-ups can be handled safely via video. Expanding virtual slots for appropriate pathways reduces average patient waiting times, eliminates tiring multi-hour public transport trips for working carers and disabled patients, and has lowered missed appointments from 11.8% to 4.2%, freeing precious clinic rooms for urgent examinations.<br><br>"
+         "<b>3. Access Risks and Patient Exclusion</b><br>"
+         "However, surveys show that over 28% of patients aged 70 and above lack modern smartphones, fast home broadband, or digital confidence. Moving exclusively to app-based booking or QR self-check-in risks delaying vital care for elderly, low-income, or acutely unwell people who need calm human assistance or hands-on physical assessment.<br><br>"
+         "<b>4. Concrete Recommendations</b><br>"
+         "&bull; <b>Opt-In Hybrid Choice:</b> Guarantee unconditional patient choice between video calls, staffed telephone clinics, and traditional face-to-face hospital appointments, keeping urgent diagnostic and surgical triage strictly in person.<br>"
+         "&bull; <b>Onsite Digital Navigators:</b> Station trained support coordinators in outpatient clinic foyers for at least 15 hours weekly to assist willing patients safely.<br>"
+         "&bull; <b>Protected Telephone Helplines:</b> Retain dedicated toll-free receptionist phone lines across every outpatient department so no vulnerable patient ever feels locked out of timely care."),
         ("Mock 6 &bull; Writing Example Answer &bull; Task 2 (Persuasive Opinion Article)",
-         "<b>Task 2 Benchmark Example Answer: Regional Newspaper Opinion Article</b><br>"
          "<b>Title: Screens Cannot Replace Smiles: Keep Real Receptionists in Our Health Centres!</b><br>"
          "<b>Byline:</b> Local Health &amp; Community Columnist<br><br>"
-         "Walk into a medical clinic today and you may be greeted not by a reassuring human voice, but by a cold glowing touchscreen demanding your postcode and date of birth.<br><br>"
-         "Efficiency matters in a busy health service, and confident smartphone users often appreciate quick digital check-in. Yet what happens to an anxious 80-year-old with trembling hands, poor eyesight, or hearing loss? Should a patient in pain be left battling an unresponsive tablet while nobody looks up to help?<br><br>"
-         "Healthcare is built on human compassion. A trained receptionist spots distress, speaks clearly, and reassures worried families in seconds—something no algorithm can replicate.<br><br>"
-         "Technology must serve patients, never shut them out. Let us demand our medical centre keeps staffed reception desks and dedicated telephone lines open alongside optional tablets. Speak up at next week's patient forum and protect inclusive care for every generation!")
+         "Walk into a local medical clinic today and you may be greeted not by a reassuring human voice, but by a cold glowing touchscreen demanding your postcode, personal symptoms, and date of birth.<br><br>"
+         "Modern technology certainly helps busy clinics run smoothly, and confident smartphone users often appreciate quick digital check-in queues. Yet what happens to an anxious 80-year-old with trembling hands, poor eyesight, or severe hearing loss? What happens to a frightened patient arriving in sudden pain who gets stuck on a frozen password screen while nobody looks up to help? Genuine healthcare is built on human compassion, never algorithms.<br><br>"
+         "A skilled receptionist hears worry in a caller's voice, notices subtle distress immediately, and reassures worried families within seconds—no glowing tablet can replicate that everyday kindness.<br><br>"
+         "Of course we should welcome online booking for residents who choose it, provided technology remains a helpful option rather than a locked barrier. Let us insist that our regional health centre preserves staffed reception desks, toll-free telephone lines, and friendly digital helpers ready beside self-service kiosks. Join next week's open patient forum and demand fair, inclusive care for every generation!")
     ]
 }
 
@@ -541,7 +531,7 @@ DIGITAL_SKILLS_SOLUTIONS = {
          "<b>Task 1 (Virtual Induction):</b> Scheduled MS Teams meeting; configured Presenter role for tutors and Attendee role for apprentices; wrote clear agenda with video call etiquette (mute when not speaking, background blur on).<br>"
          "<b>Task 2 (Presentation Design):</b> Created 4-slide deck following 6x6 rule; Slide 2 bullet points on passphrases and 2FA; applied high contrast navy text on cream and added Alt-Text.<br>"
          "<b>Task 3 (Phishing Triage):</b> Identified 4 red flags: mismatched sender domain, urgent threat of account cancellation, generic greeting, suspicious hyperlink. Disconnected network cable immediately and logged incident.<br>"
-         "<b>Task 4 (GDPR Subject Access Request):</b> Outlined 4 steps: verify apprentice identity, log statutory 1 calendar month deadline, redact third-party data, provide digital copy free of charge."),
+         "<b>Task 4 (GDPR Subject Access Request):</b> Outlined 4 steps: verify apprentice identity, log official 1 calendar month deadline, redact third-party data, provide digital copy free of charge."),
 
         ("Mock 4 &bull; Digital Library Archive &amp; Asset Loan Management Solution",
          "<b>Task 1 (Equipment Loan Spreadsheet):</b> Used locked reference <code>=$H$1*E2</code> to calculate overdue penalty charges; applied Data Validation list (Available, On Loan, Under Repair) to prevent typing errors; formatted totals as Currency (£).<br>"
@@ -666,7 +656,7 @@ BKSB_INDEX = [
     ("M", [("Modes M01–M16 (Maths failure modes)", "8–39"), ("Modes E17–E24 (English failure modes)", "40–55")]),
     ("N", [("Negative numbers, overdrafts & temperatures", "10, 11")]),
     ("P", [("Percentages: reverse & percentage change", "18–21"), ("Persuasive techniques & rhetoric", "50, 51"), ("Place value & significant figures", "8, 9"), ("Proofreading protocols & spelling", "52, 53")]),
-    ("R", [("Ratio sharing & scale drawings", "22–25"), ("Remediation tracking log", "7, 86"), ("Retry Drills (72 authentic questions)", "9–55")]),
+    ("R", [("Ratio sharing & scale drawings", "22–25"), ("Gap-fixing tracking log", "7, 86"), ("Retry Drills (72 authentic questions)", "9–55")]),
     ("S", [("Sectional diagnostic papers (DP1–DP4)", "64–79"), ("Solutions for Modes 1–24 & DP1–DP4", "80–84"), ("Speed, distance & decimal time", "32, 33"), ("Subject-verb agreement", "46, 47"), ("Synthesising direct & indirect evidence", "48, 49")]),
     ("V", [("Volume & capacity of prisms & cylinders", "30, 31")])
 ]
@@ -752,9 +742,9 @@ BKSB_STAGE2_SOLUTIONS = {
          "<b>Drill 13.3:</b> a) 1 + 45/60 = <b>1.75 hours</b>; b) 3 + 12/60 = <b>3.2 hours</b>; c) 40/60 = <b>0.667 hours (2/3 hr)</b>.")
     ],
     14: [
-        ("Mode 14 Solutions (M14): Density, Mass, Volume &amp; Pressure Formulas",
+        ("Mode 14 Solutions (M14): Density, Mass, Volume &amp; Speed-Distance-Time",
          "<b>Drill 14.1:</b> Density = Mass &divide; Volume = 4.2 &divide; 0.0006 = <b>7,000 kg/m&sup3;</b>.<br>"
-         "<b>Drill 14.2:</b> Pressure = Force &divide; Area = 6,000 &divide; 0.25 = <b>24,000 N/m&sup2;</b>.<br>"
+         "<b>Drill 14.2:</b> Time = 2 hours 45 minutes = 2.75 hours. Distance = Speed &times; Time = 48 &times; 2.75 = <b>132 miles</b>.<br>"
          "<b>Drill 14.3:</b> Volume = 4 &times; 0.2 &times; 0.15 = 0.12 m&sup3;. Mass = Density &times; Volume = 750 &times; 0.12 = <b>90 kg</b>.")
     ],
     15: [
@@ -821,45 +811,59 @@ BKSB_STAGE2_SOLUTIONS = {
 
 # Appended Solutions for Mock 7 & 8
 MATHS_L2_MOCK_SOLUTIONS[7] = [
-    ("Mock 7 &bull; Section A (16 Marks) &amp; Section B (48 Marks) Model Solutions",
-     "<b>Section A Non-Calculator Summary (16 Marks):</b><br>"
-     "&bull; Q1 [3m]: Fleet van oil &amp; filter invoice: 16 vans &times; (6 &times; &pound;8.40 + &pound;14.50) = 16 &times; (&pound;50.40 + &pound;14.50) = 16 &times; &pound;64.90 = <b>&pound;1,038.40</b>.<br>"
-     "&bull; Q2 [3m]: Circular skid pan: Radius = 14 m. Area = 3.14 &times; 14&sup2; = 3.14 &times; 196 = <b>615.44 m&sup2;</b>.<br>"
-     "&bull; Q3 [3m]: Fractions: 2 3/8 + 1 1/4 = 19/8 + 10/8 = 29/8 = <b>3 5/8</b>.<br>"
-     "&bull; Q4 [3m]: Reverse discount: &pound;102.00 &divide; 0.85 = <b>&pound;120.00</b>. Check: 120 &times; 0.85 = &pound;102.00.<br>"
-     "&bull; Q5 [4m]: Antifreeze ratio 2:5, total 7 parts of 84 L. 1 part = 12 L. Antifreeze = 2 &times; 12 = <b>24 litres</b>.<br><br>"
-     "<b>Section B Calculator Highlights (48 Marks):</b><br>"
-     "&bull; Q6 [5m]: Diagnostic mechanics payroll: (8 &times; 38.5 &times; &pound;17.20) + (2 &times; 40 &times; &pound;23.50) = &pound;5,297.60 + &pound;1,880.00 = <b>&pound;7,177.60</b>.<br>"
-     "&bull; Q7 [5m]: Workshop paint: Net area = (24.5 &times; 16.0) - (8.0 &times; 2.5) = 392 - 20 = 372 m&sup2;. Two coats = 744 m&sup2;. Tins = 744 &divide; 35 = 21.25 &rarr; 22 tins. Cost = 22 &times; &pound;48.50 = <b>&pound;1,067.00</b>.<br>"
-     "&bull; Q8 [5m]: MOT estimated mean: Midpoints 32, 37, 42, 47. &Sigma;fx = 384 + 925 + 756 + 235 = 2,300. Mean = 2,300 &divide; 60 = <b>38.3 minutes</b>.<br>"
-     "&bull; Q9 [4m]: Recovery truck fuel: 340 &divide; 11.5 = 29.565 gal = 134.52 L &times; &pound;1.54 = <b>&pound;207.16</b>.<br>"
-     "&bull; Q10 [5m]: Cylindrical waste oil tank volume: 3.142 &times; 1.1&sup2; &times; 2.4 = 9.124 m&sup3; = <b>9,124.4 litres</b>.<br>"
-     "&bull; Q11 [5m]: Parts margin: (&pound;16,800 &divide; &pound;48,600) &times; 100 = <b>34.6%</b>.<br>"
-     "&bull; Q12 [5m]: Combined brake reliability: 0.98 &times; 0.97 = <b>0.9506</b>.<br>"
-     "&bull; Q13 [4m]: Tow truck arrival: 68 &divide; 48 = 1.417 hrs = 1 hr 25 mins. Arrival = 14:20 + 1h 25m = <b>15:45</b>.<br>"
-     "&bull; Q14 [5m]: Wash-bay trapezium apron: Area = &frac12;(9.0 + 6.0) &times; 4.0 = 30.0 m&sup2;. Volume = 30.0 &times; 0.15 = <b>4.5 m&sup3;</b>. Cost = 4.5 &times; &pound;120 = <b>&pound;540.00</b>.<br>"
-     "&bull; Q15 [5m]: Tyre supplier: Supplier A = 40 &times; 110 &times; 0.88 = &pound;3,872.00. Supplier B = (40 &times; 105 &times; 0.95) + 60 = &pound;4,050.00. <b>Supplier A is cheaper by &pound;178.00</b>.")
+    ("Mock 7 &bull; Section A (Non-Calculator &bull; 16 Marks)",
+     "<b>Q1. Workshop Overhaul Invoice [3m]:</b> 16 vans &times; (6 &times; &pound;8.40 + &pound;14.50) = 16 &times; &pound;64.90 = <b>&pound;1,038.40</b> [M1, M1, A1].<br>"
+     "<b>Q2. Circular Skid Pan [3m]:</b> r = 28 &divide; 2 = 14 m. Area = 3.14 &times; 14&sup2; = 3.14 &times; 196 = <b>615.44 m&sup2;</b> [P1, M1, A1].<br>"
+     "<b>Q3. Fractional Arithmetic [3m]:</b> 2<sup>3</sup>/<sub>8</sub> + 1<sup>1</sup>/<sub>4</sub> = <sup>19</sup>/<sub>8</sub> + <sup>10</sup>/<sub>8</sub> = <sup>29</sup>/<sub>8</sub> = <b>3<sup>5</sup>/<sub>8</sub></b> [M1, M1, A1].<br>"
+     "<b>Q4. Reverse Fleet Discount [3m]:</b> &pound;102.00 = 85% (0.85). Original = 102 &divide; 0.85 = <b>&pound;120.00</b>. Check: 120 &times; 0.85 = &pound;102.00 [P1, A1, B1].<br>"
+     "<b>Q5. Antifreeze Ratio [4m]:</b> Total parts = 2 + 5 = 7. 1 part = 84 &divide; 7 = 12 L. Antifreeze = 2 &times; 12 = <b>24 litres</b> [P1, M1, M1, A1]."),
+    ("Mock 7 &bull; Section B (Calculator Permitted &bull; Part 1)",
+     "<b>Q6. Diagnostic Mechanics Payroll [5m]:</b> (8 &times; 38.5 &times; &pound;17.20) + (2 &times; 40 &times; &pound;23.50) = &pound;5,297.60 + &pound;1,880.00 = <b>&pound;7,177.60</b> [P1, M1, P1, M1, A1].<br>"
+     "<b>Q7. Workshop Floor Painting [5m]:</b> Net area = (24.5 &times; 16.0) &minus; (8.0 &times; 2.5) = 372 m&sup2;. Two coats = 744 m&sup2;. Tins = 744 &divide; 35 = 21.25 &rarr; 22 tins. Cost = 22 &times; &pound;48.50 = <b>&pound;1,067.00</b> [P1, M1, M1, M1, A1].<br>"
+     "<b>Q8. MOT Estimated Mean [5m]:</b> Midpoints 32, 37, 42, 47. &Sigma;fx = 384 + 925 + 756 + 235 = 2,300, N = 60. Mean = 2,300 &divide; 60 = <b>38.3 minutes</b> [P1, M1, M1, M1, A1].<br>"
+     "<b>Q9. Recovery Truck Fuel [4m]:</b> 340 &divide; 11.5 = 29.565 gal = 134.52 L &times; &pound;1.54 = <b>&pound;207.16</b> [P1, M1, M1, A1].<br>"
+     "<b>Q10. Oil Tank Volume [5m]:</b> V = 3.142 &times; 1.1&sup2; &times; 2.4 = 9.124 m&sup3; = <b>9,124.4 litres</b> [P1, M1, M1, M1, A1]."),
+    ("Mock 7 &bull; Section B (Calculator Permitted &bull; Part 2 &bull; 48 Marks Total)",
+     "<b>Q11. Parts Margin [5m]:</b> Profit = 48,600 &minus; 31,800 = &pound;16,800. Margin = (&pound;16,800 &divide; &pound;48,600) &times; 100 = <b>34.6%</b> [P1, M1, M1, A1, B1].<br>"
+     "<b>Q12. Combined Brake Reliability [5m]:</b> Both pass = 0.98 &times; 0.97 = <b>0.9506 (95.06%)</b> [P1, M1, M1, A1, B1].<br>"
+     "<b>Q13. Tow Truck Arrival [4m]:</b> Time = 68 &divide; 48 = 1.417 hrs = 1 hr 25 mins. Arrival = 14:20 + 1h 25m = <b>15:45</b> [P1, M1, A1, B1].<br>"
+     "<b>Q14. Wash-Bay Concrete Apron [5m]:</b> Area = &frac12;(9.0 + 6.0) &times; 4.0 = 30.0 m&sup2;. Volume = 30.0 &times; 0.15 = <b>4.5 m&sup3;</b>. Cost = 4.5 &times; &pound;120 = <b>&pound;540.00</b> [P1, M1, M1, M1, A1].<br>"
+     "<b>Q15. Tyre Supplier Tender [5m]:</b> Supplier A = 40 &times; 110 &times; 0.88 = &pound;3,872.00. Supplier B = (40 &times; 105 &times; 0.95) + 60 = &pound;4,050.00. <b>Supplier A is cheaper by &pound;178.00</b> [P1, M1, P1, A1, B1].")
 ]
 
 MATHS_L2_MOCK_SOLUTIONS[8] = [
-    ("Mock 8 &bull; Section A (16 Marks) &amp; Section B (48 Marks) Model Solutions",
-     "<b>Section A Non-Calculator Summary (16 Marks):</b><br>"
-     "&bull; Q1 [3m]: Solar equipment: (28 &times; &pound;185) + (4 &times; &pound;420) = &pound;5,180 + &pound;1,680 = <b>&pound;6,860.00</b>.<br>"
-     "&bull; Q2 [3m]: Circular turbine base: Area = 3.14 &times; 3.5&sup2; = 3.14 &times; 12.25 = <b>38.47 m&sup2;</b>.<br>"
-     "&bull; Q3 [3m]: Mixed numbers: 3 1/3 + 2 2/5 = 10/3 + 12/5 = (50 + 36)/15 = 86/15 = <b>5 11/15</b>.<br>"
-     "&bull; Q4 [3m]: Reverse grant: Subsidised 35% &rarr; Multiplier = 0.65. Original = &pound;5,525 &divide; 0.65 = <b>&pound;8,500.00</b>.<br>"
-     "&bull; Q5 [4m]: Solar battery distribution: 3:7, 10 parts of 60 kWh = 6 kWh per part. EV charging = 7 &times; 6 = <b>42 kWh</b>.<br><br>"
-     "<b>Section B Calculator Highlights (48 Marks):</b><br>"
-     "&bull; Q6 [5m]: Green installation payroll: (6 &times; 42 &times; &pound;22.50) + (2 &times; 45 &times; &pound;28.00) = &pound;5,670 + &pound;2,520 = <b>&pound;8,190.00</b>.<br>"
-     "&bull; Q7 [5m]: Roof solar panels: Net area = (32.0 &times; 14.5) - (2 &times; 6.0) = 464 - 12 = 452 m&sup2;. One panel = 1.7 m&sup2;. Panels = 452 &divide; 1.7 = 265.8 &rarr; <b>265 panels</b>.<br>"
-     "&bull; Q8 [5m]: Solar generation mean = <b>24.4 kWh</b>.<br>"
-     "&bull; Q9 [4m]: Electric van energy cost: 145 &divide; 3.8 = 38.16 kWh &times; &pound;0.24 = <b>&pound;9.16</b>.<br>"
-     "&bull; Q10 [5m]: Buffer tank capacity: 3.142 &times; 0.45&sup2; &times; 1.8 = 1.145 m&sup3; = <b>1,145.3 litres</b>.<br>"
-     "&bull; Q11 [5m]: Annual efficiency savings margin: (&pound;5,400 &divide; &pound;16,800) &times; 100 = <b>32.1%</b>.<br>"
-     "&bull; Q12 [5m]: Combined inverter reliability: 0.97 &times; 0.96 = <b>0.9312</b>.<br>"
-     "&bull; Q13 [4m]: Maintenance trip time: 112 &divide; 42 = 2.667 hrs = 2 hrs 40 mins. Arrival = 07:15 + 2h 40m = <b>09:55</b>.<br>"
-     "&bull; Q14 [5m]: Wind mast concrete plinth: Volume = 3.5 &times; 3.5 &times; 0.8 = <b>9.8 m&sup3;</b>. Mass = 9.8 &times; 2,400 = 23,520 kg = <b>23.52 tonnes</b>.<br>"
-     "&bull; Q15 [5m]: Tender decision: Contractor X = (8,200 &times; 0.92) + 150 = &pound;7,694.00. Contractor Y = 8,500 &times; 0.88 = &pound;7,480.00. <b>Contractor Y is cheaper by &pound;214.00</b>.")
+    ("Mock 8 &bull; Section A (Non-Calculator &bull; 16 Marks)",
+     "<b>Q1. Solar Equipment Invoice [3m]:</b> (28 &times; &pound;185) + (4 &times; &pound;420) = &pound;5,180 + &pound;1,680 = <b>&pound;6,860.00</b> [M1, M1, A1].<br>"
+     "<b>Q2. Circular Turbine Base [3m]:</b> r = 3.5 m. Area = 3.14 &times; 3.5&sup2; = 3.14 &times; 12.25 = <b>38.47 m&sup2;</b> (38.465 m&sup2;) [P1, M1, A1].<br>"
+     "<b>Q3. Mixed Numbers [3m]:</b> 3<sup>1</sup>/<sub>3</sub> + 2<sup>2</sup>/<sub>5</sub> = <sup>10</sup>/<sub>3</sub> + <sup>12</sup>/<sub>5</sub> = <sup>(50 + 36)</sup>/<sub>15</sub> = <sup>86</sup>/<sub>15</sub> = <b>5<sup>11</sup>/<sub>15</sub></b> [M1, M1, A1].<br>"
+     "<b>Q4. Reverse Eco-Grant [3m]:</b> Subsidised 35% &rarr; Multiplier = 0.65. Original = &pound;5,525 &divide; 0.65 = <b>&pound;8,500.00</b> [P1, A1, B1].<br>"
+     "<b>Q5. Solar Battery Distribution [4m]:</b> Total parts = 3 + 7 = 10. 1 part = 60 &divide; 10 = 6 kWh. EV charging = 7 &times; 6 = <b>42 kWh</b> [P1, M1, M1, A1]."),
+    ("Mock 8 &bull; Section B (Calculator Permitted &bull; Part 1)",
+     "<b>Q6. Green Installation Payroll [5m]:</b> (6 &times; 42 &times; &pound;22.50) + (2 &times; 45 &times; &pound;28.00) = &pound;5,670 + &pound;2,520 = <b>&pound;8,190.00</b> [P1, M1, P1, M1, A1].<br>"
+     "<b>Q7. Roof Solar Panels [5m]:</b> Net area = (32.0 &times; 14.5) &minus; (2 &times; 6.0) = 452 m&sup2;. Panels = 452 &divide; 1.7 = 265.8 &rarr; <b>265 whole panels</b> [P1, M1, M1, M1, A1].<br>"
+     "<b>Q8. Solar Generation Mean [5m]:</b> &Sigma;fx &divide; 50 = 1,220 &divide; 50 = <b>24.4 kWh</b> [P1, M1, M1, M1, A1].<br>"
+     "<b>Q9. Electric Van Energy Cost [4m]:</b> Energy = 145 &divide; 3.8 = 38.16 kWh. Cost = 38.16 &times; &pound;0.24 = <b>&pound;9.16</b> [P1, M1, M1, A1].<br>"
+     "<b>Q10. Buffer Tank Capacity [5m]:</b> V = 3.142 &times; 0.45&sup2; &times; 1.8 = 1.145 m&sup3; = <b>1,145.3 litres</b> [P1, M1, M1, M1, A1]."),
+    ("Mock 8 &bull; Section B (Calculator Permitted &bull; Part 2 &bull; 48 Marks Total)",
+     "<b>Q11. Efficiency Payback Margin [5m]:</b> Annual return = (&pound;5,400 &divide; &pound;16,800) &times; 100 = <b>32.1%</b> [P1, M1, M1, A1, B1].<br>"
+     "<b>Q12. Combined Inverter Reliability [5m]:</b> P(both operational) = 0.97 &times; 0.96 = <b>0.9312 (93.12%)</b> [P1, M1, M1, A1, B1].<br>"
+     "<b>Q13. Maintenance Trip Arrival [4m]:</b> Time = 112 &divide; 42 = 2.667 hrs = 2 hrs 40 mins. Arrival = 07:15 + 2h 40m = <b>09:55</b> [P1, M1, A1, B1].<br>"
+     "<b>Q14. Wind Mast Concrete Plinth [5m]:</b> Volume = 3.5 &times; 3.5 &times; 0.8 = <b>9.8 m&sup3;</b>. Mass = 9.8 &times; 2,400 = 23,520 kg = <b>23.52 tonnes</b> [P1, M1, M1, M1, A1].<br>"
+     "<b>Q15. Heat Pump Tender [5m]:</b> Contractor X = (8,200 &times; 0.92) + 150 = &pound;7,694.00. Contractor Y = 8,500 &times; 0.88 = &pound;7,480.00. <b>Contractor Y is cheaper by &pound;214.00</b> [P1, M1, P1, A1, B1].")
+]
+
+BKSB_WORKSHOP_SOLUTIONS = [
+    ("Workshop Solutions (WS1&ndash;WS4): Interface &amp; Numeric Input Checks",
+     "<b>WS1 (Multi-Field Pay Check):</b> Enter annual gross salary in field 1 and monthly net pay in field 2 with 2 decimal places (e.g. <code>28500.00</code> / <code>1942.50</code>) without repeating the printed &pound; sign.<br>"
+     "<b>WS2 (Grid Scale Calibration):</b> 4 squares = 50 litres &rarr; 1 square = 50 &divide; 4 = <b>12.5 litres</b>. 7 squares = 7 &times; 12.5 = <b>87.5 litres</b>.<br>"
+     "<b>WS3 (Reverse Check Syntax):</b> Type <code>392 / 14 = 28</code> (or <code>392 / 28 = 14</code>) using slash <code>/</code> for division.<br>"
+     "<b>WS4 (Evacuation Sequence):</b> (1) Sound fire alarm &rarr; (2) Escort visitors via nearest exit &rarr; (3) Close fire doors behind you &rarr; (4) Complete roll call at assembly point."),
+    ("Workshop Solutions (WS5&ndash;WS6): Maths Rapid Sprint Answers",
+     "<b>WS5 (Number &amp; Finance):</b> 1) 15% off &pound;460: 460 &times; 0.85 = <b>&pound;391.00</b> (discount &pound;69.00). 2) Invoice + 20% VAT: 750 &times; 1.20 = <b>&pound;900.00</b>. 3) Share &pound;960 in 3:5: 1 part = &pound;120 &rarr; <b>&pound;360 and &pound;600</b>. 4) 3h 36m = 3 + 36/60 = <b>3.6 hours</b>.<br>"
+     "<b>WS6 (Measures &amp; Geometry):</b> 1) r = 4 m &rarr; Area = 3.14 &times; 16 = <b>50.24 m&sup2;</b>. 2) Time = 150 &divide; 50 = <b>3 hours</b>. 3) V = 3.142 &times; 1&sup2; &times; 3 = 9.426 m&sup3; = <b>9,426 litres</b>. 4) Ladder = &radic;(4&sup2; + 3&sup2;) = &radic;25 = <b>5 m</b>."),
+    ("Workshop Solutions (WS7&ndash;WS8): English SPaG &amp; Reading Sprint Answers",
+     "<b>WS7 (SPaG &amp; Punctuation):</b> 1) <i>'The report was late; however, the data was accurate.'</i> (or use full stop / ', but'). 2) <i>'The trainees&rsquo; tools were inspected.'</i> (or <i>trainee&rsquo;s</i> for one trainee). 3) <i>'They&rsquo;re going to collect their passes.'</i> 4) <i>'We could not verify the records.'</i><br>"
+     "<b>WS8 (Reading &amp; Synthesis):</b> 1) Fact = verifiable bus route delay percentage; Opinion = unfair/unacceptable value judgement. 2) 'Kicking the problem into the long grass' means deliberately delaying a difficult decision. 3) Use comparative link: <i>'Whereas Text A highlights cost savings, Text B warns of service cuts.'</i> 4) Bold headings, bullet points, or callout boxes.")
 ]
 
 # Appended Solutions for BKSB Diagnostic Papers 1 to 4
@@ -898,7 +902,7 @@ BKSB_PAPERS_SOLUTIONS = {
     4: [
         ("Diagnostic Paper 4 Model Solutions (English Writing)",
          "<b>Task 1 Model (Formal Recommendation Report):</b><br>"
-         "Layout: To: Operations Director; From: Abdul, Apprentice Coordinator; Date: 14 October 2026; Subject: Technical Trainee Mentorship Proposal.<br>"
+         "Layout: To: Operations Director; From: Subi, Apprentice Coordinator; Date: 14 October 2026; Subject: Technical Trainee Mentorship Proposal.<br>"
          "Sections: 1. Purpose &amp; Executive Summary, 2. Productivity Benefits, 3. Workload Mitigation, 4. Strategic Recommendations.<br>"
          "Content highlights: Establishes a 2-hour protected Friday morning mentor slot, pairs trainees with senior mentors, and schedules quarterly progress reviews.<br><br>"
          "<b>Task 2 Model (Persuasive Careers Evening Speech):</b><br>"

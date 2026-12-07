@@ -84,12 +84,12 @@ def clean_mod_title(t):
 def spag_practice_banner(rel_path, caption="", height_mm=58):
     """Proportional split SPaG banner with larger photo and full unwrapped caption panel."""
     uri = resolve_spag_photo(rel_path)
-    obj_pos = TOP_ALIGNED_PHOTOS.get(rel_path, "center 22%")
+    obj_pos = TOP_ALIGNED_PHOTOS.get(rel_path, "center 10%")
     return K.split_hero_card(
         uri,
         caption=caption,
         height_mm=max(float(height_mm or 58), 58.0),
-        pos=obj_pos,
+        pos="center 10%" if obj_pos.startswith("center 2") else obj_pos,
         kicker="SPaG IN CONTEXT",
         margin="0 0 1.6mm 0",
     )
@@ -98,12 +98,12 @@ def spag_practice_banner(rel_path, caption="", height_mm=58):
 def spag_float_practice_card(rel_path, caption="", width_mm=60):
     """Enlarged full-width editorial split card (~92x56mm photo) replacing undersized left box."""
     uri = resolve_spag_photo(rel_path)
-    obj_pos = TOP_ALIGNED_PHOTOS.get(rel_path, "center 22%")
+    obj_pos = TOP_ALIGNED_PHOTOS.get(rel_path, "center 10%")
     return K.split_hero_card(
         uri,
         caption=caption,
         height_mm=56.0,
-        pos=obj_pos,
+        pos="center 10%" if obj_pos.startswith("center 2") else obj_pos,
         kicker="SPaG WORKPLACE CONTEXT",
         margin="0 0 1.2mm 0",
     )
@@ -114,11 +114,11 @@ def spag_vocab_grid(tiles_data):
     cards = []
     for rel_path, word_html, ex_sent in tiles_data:
         uri = resolve_spag_photo(rel_path)
-        obj_pos = TOP_ALIGNED_PHOTOS.get(rel_path, "center 25%")
+        obj_pos = "center 10%"
         cards.append(
             f"<div style='border:1.5px solid var(--primary);border-radius:6px;overflow:hidden;"
             f"background:#fff;display:flex;flex-direction:column;box-shadow:0 1.5px 4px rgba(0,0,0,0.08);'>"
-            f"<div style='width:100%;aspect-ratio:16/9;overflow:hidden;background:#0f172a;'>"
+            f"<div style='width:100%;aspect-ratio:16/10;overflow:hidden;background:#0f172a;'>"
             f"<img src='{uri}' alt='' style='width:100%;height:100%;object-fit:cover;"
             f"object-position:{obj_pos};display:block;'/>"
             f"</div>"

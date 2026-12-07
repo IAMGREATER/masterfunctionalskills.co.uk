@@ -1,6 +1,7 @@
 {
   "version": "2026-11-20-v1",
   "byYtId": {
+    "vMBbc8fwplU": "aqa-english-l2-writing",
     "glg4XJU6dVg": "dfs-spreadsheet-formatting-charts-if-logic",
     "C60EI5sFyqU": "dfs-file-hierarchies-search-cloud-backups",
     "Re2-34Nk_JQ": "dfs-accessibility-troubleshooting-software",
@@ -134,6 +135,135 @@
     "iad8Qd7wiVc": "aqa-english-l1-writing"
   },
   "videos": {
+    "aqa-english-l2-writing": {
+      "id": "aqa-english-l2-writing",
+      "ytId": "vMBbc8fwplU",
+      "mode": "mock",
+      "title": "AQA English L2 Writing (March 2023)",
+      "tutor": "Subi",
+      "subject": "english",
+      "chapters": [
+        {
+          "start": 0,
+          "label": "Intro & Goals"
+        },
+        {
+          "start": 16,
+          "label": "Task 1 prompt"
+        },
+        {
+          "start": 38,
+          "label": "Email plan"
+        },
+        {
+          "start": 57,
+          "label": "Model: the opening"
+        },
+        {
+          "start": 74,
+          "label": "Model: agree, then turn"
+        },
+        {
+          "start": 92,
+          "label": "Model: the fix and close"
+        },
+        {
+          "start": 110,
+          "label": "Task 2 prompt"
+        },
+        {
+          "start": 131,
+          "label": "Account plan"
+        },
+        {
+          "start": 151,
+          "label": "Model: headline and hook"
+        },
+        {
+          "start": 169,
+          "label": "Model: the setting"
+        },
+        {
+          "start": 185,
+          "label": "Model: the summit"
+        },
+        {
+          "start": 203,
+          "label": "Model: the ending"
+        },
+        {
+          "start": 220,
+          "label": "Summary"
+        }
+      ],
+      "checks": [
+        {
+          "id": "q1",
+          "stage": "Email",
+          "archetype": "Layout",
+          "question": "How does the model email open?",
+          "options": [
+            "A subject line, then a greeting that names the team",
+            "Dear Sir, then the date",
+            "The writer's address, then the team"
+          ],
+          "correct": 0,
+          "why": "A subject line sets the idea up, then greeting the team by name keeps the tone right for a group you work with."
+        },
+        {
+          "id": "q2",
+          "stage": "Email",
+          "archetype": "Balance",
+          "question": "How does a Level 2 answer stay balanced?",
+          "options": [
+            "Agree first, say \"nevertheless\", then weigh up the other side too",
+            "List only the good points",
+            "Give one sentence for each side and stop"
+          ],
+          "correct": 0,
+          "why": "Concede one point, turn with \"nevertheless\", then treat the other side fairly. That shows both sides were considered."
+        },
+        {
+          "id": "q3",
+          "stage": "Email",
+          "archetype": "Sign-off",
+          "question": "Why does the model end \"Yours faithfully\"?",
+          "options": [
+            "Because it writes to the team by name, not to one named person",
+            "Because it is an email",
+            "Because it is short"
+          ],
+          "correct": 0,
+          "why": "\"Yours faithfully\" pairs with a general reader; \"Yours sincerely\" is for someone you name. Match the close to the greeting."
+        },
+        {
+          "id": "q4",
+          "stage": "Account",
+          "archetype": "Structure",
+          "question": "How is the account built?",
+          "options": [
+            "Headline, magazine-style tag, subheadings, details, then a verdict",
+            "One long block of text",
+            "A list of numbers"
+          ],
+          "correct": 0,
+          "why": "A headline and tag pull the reader in, subheadings guide them through the trip, and the verdict rounds it off."
+        },
+        {
+          "id": "q5",
+          "stage": "Account",
+          "archetype": "Punctuation",
+          "question": "What do semicolons and colons do in the model?",
+          "options": [
+            "They join related ideas and open them up for a higher SPaG band",
+            "They replace full stops everywhere",
+            "They make the writing harder to read"
+          ],
+          "correct": 0,
+          "why": "A semicolon links two close ideas; a colon introduces a list or an explanation. Used sparingly, they tighten the writing."
+        }
+      ]
+    },
     "ncfe-english-l1-writing": {
       "id": "ncfe-english-l1-writing",
       "ytId": "pOghZ_pm0lY",

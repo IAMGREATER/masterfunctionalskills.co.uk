@@ -148,7 +148,13 @@
     "Uh8Y6QRRbbU": "aqa-maths-l2-march-2023-paper-1",
     "6164TDyndKM": "aqa-maths-l2-march-2023-paper-2",
     "lh6fZtvMl98": "aqa-english-l1-march-2023-reading",
-    "IuAZXHT6SXY": "aqa-english-l2-june-2023-reading"
+    "IuAZXHT6SXY": "aqa-english-l2-june-2023-reading",
+    "nNr518cWikk": "cg-maths-l1-sample-1-section-1",
+    "jFScegAPPp8": "cg-maths-l1-sample-1-section-2",
+    "Hoz-kS_0Fs8": "cg-maths-l2-sample-1-section-1",
+    "COWtg1IYnG4": "cg-maths-l2-sample-1-section-2",
+    "T5chaVBC8xA": "cg-english-l1-sample-1-reading",
+    "PvR0NiJoMMk": "cg-english-l2-practice-paper-reading"
   },
   "videos": {
     "aqa-english-l2-writing": {
@@ -20132,6 +20138,856 @@
           ],
           "correct": 0,
           "why": "A comparison names what each writer does and the effect."
+        }
+      ]
+    },
+    "cg-maths-l1-sample-1-section-1": {
+      "id": "cg-maths-l1-sample-1-section-1",
+      "ytId": "nNr518cWikk",
+      "mode": "mock",
+      "title": "City & Guilds Maths Level 1 Sample 1 • Section 1: Non-Calculator",
+      "tutor": "Subi",
+      "subject": "maths",
+      "chapters": [
+        {
+          "start": 0,
+          "label": "Intro"
+        },
+        {
+          "start": 20,
+          "label": "Question 1"
+        },
+        {
+          "start": 44,
+          "label": "Question 2"
+        },
+        {
+          "start": 79,
+          "label": "Question 3"
+        },
+        {
+          "start": 104,
+          "label": "Question 4"
+        },
+        {
+          "start": 138,
+          "label": "Question 5"
+        },
+        {
+          "start": 173,
+          "label": "Question 6"
+        },
+        {
+          "start": 215,
+          "label": "Question 7"
+        },
+        {
+          "start": 247,
+          "label": "Question 8"
+        },
+        {
+          "start": 281,
+          "label": "Question 9"
+        },
+        {
+          "start": 308,
+          "label": "Question 10"
+        },
+        {
+          "start": 335,
+          "label": "Question 11"
+        },
+        {
+          "start": 390,
+          "label": "Question 12"
+        },
+        {
+          "start": 433,
+          "label": "Question 13"
+        },
+        {
+          "start": 461,
+          "label": "Question 14"
+        },
+        {
+          "start": 494,
+          "label": "Summary"
+        }
+      ],
+      "checks": [
+        {
+          "id": "q1",
+          "stage": "BIDMAS",
+          "archetype": "Order",
+          "question": "What is 4 + 3 × 2?",
+          "options": [
+            "10",
+            "14",
+            "12"
+          ],
+          "correct": 0,
+          "why": "Multiply first: 3 × 2 = 6, then 4 + 6 = 10."
+        },
+        {
+          "id": "q2",
+          "stage": "Powers",
+          "archetype": "Indices",
+          "question": "What is 25²?",
+          "options": [
+            "625",
+            "50",
+            "2525"
+          ],
+          "correct": 0,
+          "why": "25² means 25 × 25, which is 625."
+        },
+        {
+          "id": "q3",
+          "stage": "FDP",
+          "archetype": "Convert",
+          "question": "What is 2/5 as a decimal?",
+          "options": [
+            "0.4",
+            "0.25",
+            "0.5"
+          ],
+          "correct": 0,
+          "why": "Turn the denominator into 10: 2/5 = 4/10 = 0.4."
+        },
+        {
+          "id": "q4",
+          "stage": "Directed numbers",
+          "archetype": "Integers",
+          "question": "What is −12 + 13?",
+          "options": [
+            "1",
+            "−1",
+            "25"
+          ],
+          "correct": 0,
+          "why": "Starting at −12 and moving up 13 lands on 1."
+        },
+        {
+          "id": "q5",
+          "stage": "Percentages",
+          "archetype": "Of amount",
+          "question": "What is 60% of 300 grams?",
+          "options": [
+            "180 g",
+            "60 g",
+            "50 g"
+          ],
+          "correct": 0,
+          "why": "10% is 30 g, so 60% is 6 × 30 = 180 g."
+        }
+      ]
+    },
+    "cg-maths-l1-sample-1-section-2": {
+      "id": "cg-maths-l1-sample-1-section-2",
+      "ytId": "jFScegAPPp8",
+      "mode": "mock",
+      "title": "City & Guilds Maths Level 1 Sample 1 • Section 2: Calculator",
+      "tutor": "Sonya",
+      "subject": "maths",
+      "chapters": [
+        {
+          "start": 0,
+          "label": "Intro"
+        },
+        {
+          "start": 22,
+          "label": "Question 1"
+        },
+        {
+          "start": 48,
+          "label": "Question 2"
+        },
+        {
+          "start": 74,
+          "label": "Question 3"
+        },
+        {
+          "start": 104,
+          "label": "Question 4"
+        },
+        {
+          "start": 141,
+          "label": "Question 5"
+        },
+        {
+          "start": 179,
+          "label": "Question 6"
+        },
+        {
+          "start": 218,
+          "label": "Question 7"
+        },
+        {
+          "start": 272,
+          "label": "Question 8a"
+        },
+        {
+          "start": 305,
+          "label": "Question 8b"
+        },
+        {
+          "start": 333,
+          "label": "Question 8c"
+        },
+        {
+          "start": 354,
+          "label": "Question 9"
+        },
+        {
+          "start": 406,
+          "label": "Question 10"
+        },
+        {
+          "start": 467,
+          "label": "Question 11"
+        },
+        {
+          "start": 548,
+          "label": "Question 12"
+        },
+        {
+          "start": 603,
+          "label": "Question 13"
+        },
+        {
+          "start": 681,
+          "label": "Question 14"
+        },
+        {
+          "start": 740,
+          "label": "Question 15"
+        },
+        {
+          "start": 828,
+          "label": "Summary"
+        }
+      ],
+      "checks": [
+        {
+          "id": "q1",
+          "stage": "Place value",
+          "archetype": "Words",
+          "question": "Eight hundred and seven thousand, two hundred and five in figures is:",
+          "options": [
+            "807,205",
+            "87,205",
+            "807,250"
+          ],
+          "correct": 0,
+          "why": "800,000 + 7,000 + 205 = 807,205."
+        },
+        {
+          "id": "q2",
+          "stage": "Rounding",
+          "archetype": "DP",
+          "question": "2,043.666666 rounded to 2 decimal places is:",
+          "options": [
+            "2,043.67",
+            "2,043.66",
+            "2,043.70"
+          ],
+          "correct": 0,
+          "why": "The third decimal is 6, so round the second one up to 67."
+        },
+        {
+          "id": "q3",
+          "stage": "Fractions",
+          "archetype": "Compare",
+          "question": "To find which fraction is biggest, what helps most?",
+          "options": [
+            "Give them a common denominator",
+            "Compare the numerators only",
+            "Add them together"
+          ],
+          "correct": 0,
+          "why": "A common denominator makes the comparison fair."
+        },
+        {
+          "id": "q4",
+          "stage": "3D shape",
+          "archetype": "Nets",
+          "question": "How do you check a net folds into a cube?",
+          "options": [
+            "Make sure six squares join so opposite faces do not overlap",
+            "Count five squares",
+            "Check it has no squares"
+          ],
+          "correct": 0,
+          "why": "A cube net needs six squares arranged to fold without overlap."
+        },
+        {
+          "id": "q5",
+          "stage": "Measures",
+          "archetype": "Volume",
+          "question": "How do you compare the volume of storage boxes?",
+          "options": [
+            "Work out length × width × height for each",
+            "Compare the heights only",
+            "Weigh them"
+          ],
+          "correct": 0,
+          "why": "Volume is length × width × height for each box."
+        }
+      ]
+    },
+    "cg-maths-l2-sample-1-section-1": {
+      "id": "cg-maths-l2-sample-1-section-1",
+      "ytId": "Hoz-kS_0Fs8",
+      "mode": "mock",
+      "title": "City & Guilds Maths Level 2 Sample 1 • Section 1: Non-Calculator",
+      "tutor": "Emma",
+      "subject": "maths",
+      "chapters": [
+        {
+          "start": 0,
+          "label": "Intro"
+        },
+        {
+          "start": 23,
+          "label": "Question 1"
+        },
+        {
+          "start": 55,
+          "label": "Question 2"
+        },
+        {
+          "start": 85,
+          "label": "Question 3"
+        },
+        {
+          "start": 117,
+          "label": "Question 4"
+        },
+        {
+          "start": 150,
+          "label": "Question 5"
+        },
+        {
+          "start": 179,
+          "label": "Question 6"
+        },
+        {
+          "start": 207,
+          "label": "Question 7"
+        },
+        {
+          "start": 230,
+          "label": "Question 8"
+        },
+        {
+          "start": 259,
+          "label": "Question 9"
+        },
+        {
+          "start": 285,
+          "label": "Question 10"
+        },
+        {
+          "start": 336,
+          "label": "Question 11"
+        },
+        {
+          "start": 369,
+          "label": "Question 12"
+        },
+        {
+          "start": 402,
+          "label": "Question 13"
+        },
+        {
+          "start": 447,
+          "label": "Question 14"
+        },
+        {
+          "start": 493,
+          "label": "Question 15"
+        },
+        {
+          "start": 534,
+          "label": "Summary"
+        }
+      ],
+      "checks": [
+        {
+          "id": "q1",
+          "stage": "FDP",
+          "archetype": "Convert",
+          "question": "What is 2/3 as a percentage (2 d.p.)?",
+          "options": [
+            "66.67%",
+            "0.66%",
+            "6.67%"
+          ],
+          "correct": 0,
+          "why": "2 ÷ 3 = 0.6666…, then × 100 = 66.67%."
+        },
+        {
+          "id": "q2",
+          "stage": "Percentages",
+          "archetype": "Of amount",
+          "question": "What is 14% of 200?",
+          "options": [
+            "28",
+            "14",
+            "7"
+          ],
+          "correct": 0,
+          "why": "10% is 20 and 4% is 8, so 20 + 8 = 28."
+        },
+        {
+          "id": "q3",
+          "stage": "Fractions",
+          "archetype": "Simplify",
+          "question": "75 as a fraction of 125 in simplest form is:",
+          "options": [
+            "3/5",
+            "15/25",
+            "5/3"
+          ],
+          "correct": 0,
+          "why": "Divide both by 25 to reach 3/5."
+        },
+        {
+          "id": "q4",
+          "stage": "BIDMAS",
+          "archetype": "Order",
+          "question": "Work out (8 + 2 × 6).",
+          "options": [
+            "20",
+            "60",
+            "16"
+          ],
+          "correct": 0,
+          "why": "Inside the bracket, multiply first: 2 × 6 = 12, then 8 + 12 = 20."
+        },
+        {
+          "id": "q5",
+          "stage": "Algebra",
+          "archetype": "Substitute",
+          "question": "Find 3ab when a = 5 and b = 6.",
+          "options": [
+            "90",
+            "33",
+            "18"
+          ],
+          "correct": 0,
+          "why": "3 × 5 × 6 = 90."
+        }
+      ]
+    },
+    "cg-maths-l2-sample-1-section-2": {
+      "id": "cg-maths-l2-sample-1-section-2",
+      "ytId": "COWtg1IYnG4",
+      "mode": "mock",
+      "title": "City & Guilds Maths Level 2 Sample 1 • Section 2: Calculator",
+      "tutor": "Subi",
+      "subject": "maths",
+      "chapters": [
+        {
+          "start": 0,
+          "label": "Intro"
+        },
+        {
+          "start": 21,
+          "label": "Question 1"
+        },
+        {
+          "start": 52,
+          "label": "Question 2"
+        },
+        {
+          "start": 81,
+          "label": "Question 3"
+        },
+        {
+          "start": 106,
+          "label": "Question 4"
+        },
+        {
+          "start": 146,
+          "label": "Question 5"
+        },
+        {
+          "start": 177,
+          "label": "Question 6"
+        },
+        {
+          "start": 213,
+          "label": "Question 7"
+        },
+        {
+          "start": 261,
+          "label": "Question 8"
+        },
+        {
+          "start": 324,
+          "label": "Question 9"
+        },
+        {
+          "start": 381,
+          "label": "Question 10"
+        },
+        {
+          "start": 453,
+          "label": "Question 11"
+        },
+        {
+          "start": 521,
+          "label": "Question 12"
+        },
+        {
+          "start": 579,
+          "label": "Question 13"
+        },
+        {
+          "start": 645,
+          "label": "Question 14"
+        },
+        {
+          "start": 698,
+          "label": "Question 15"
+        },
+        {
+          "start": 760,
+          "label": "Summary"
+        }
+      ],
+      "checks": [
+        {
+          "id": "q1",
+          "stage": "Coordinates",
+          "archetype": "Plot",
+          "question": "In a four-quadrant grid, which value do you read first?",
+          "options": [
+            "The x value (across)",
+            "The y value (up)",
+            "It does not matter"
+          ],
+          "correct": 0,
+          "why": "Coordinates are always x first, then y."
+        },
+        {
+          "id": "q2",
+          "stage": "Averages",
+          "archetype": "Mode",
+          "question": "How do you find the mode of a set of numbers?",
+          "options": [
+            "The value that appears most often",
+            "The middle value",
+            "The total divided by the count"
+          ],
+          "correct": 0,
+          "why": "Mode is the most frequent value."
+        },
+        {
+          "id": "q3",
+          "stage": "Measures",
+          "archetype": "Formula",
+          "question": "Surface area of a sphere = 4πr². With r = 3, what do you square first?",
+          "options": [
+            "The radius, then multiply by 4π",
+            "4π first",
+            "The surface area"
+          ],
+          "correct": 0,
+          "why": "Follow the formula: square r (9), then multiply by 4π."
+        },
+        {
+          "id": "q4",
+          "stage": "Finance",
+          "archetype": "Tax",
+          "question": "Tax = 0.2 × (y − p). What does (y − p) mean?",
+          "options": [
+            "Income minus the tax-free allowance",
+            "Income plus allowance",
+            "The tax paid"
+          ],
+          "correct": 0,
+          "why": "You pay tax only on the income above the allowance."
+        },
+        {
+          "id": "q5",
+          "stage": "Area",
+          "archetype": "Composite",
+          "question": "How do you find the area of a composite (joined) shape?",
+          "options": [
+            "Split it into simpler shapes and add their areas",
+            "Multiply length by width once",
+            "Add all the sides"
+          ],
+          "correct": 0,
+          "why": "Split into rectangles or triangles, find each area, then add."
+        }
+      ]
+    },
+    "cg-english-l1-sample-1-reading": {
+      "id": "cg-english-l1-sample-1-reading",
+      "ytId": "T5chaVBC8xA",
+      "mode": "mock",
+      "title": "City & Guilds English Level 1 Sample 1 • Reading",
+      "tutor": "Sonya",
+      "subject": "reading",
+      "chapters": [
+        {
+          "start": 0,
+          "label": "Intro"
+        },
+        {
+          "start": 63,
+          "label": "Question 1"
+        },
+        {
+          "start": 101,
+          "label": "Question 2"
+        },
+        {
+          "start": 125,
+          "label": "Question 3"
+        },
+        {
+          "start": 153,
+          "label": "Question 4"
+        },
+        {
+          "start": 182,
+          "label": "Question 5"
+        },
+        {
+          "start": 212,
+          "label": "Question 6"
+        },
+        {
+          "start": 223,
+          "label": "Question 6 & 7"
+        },
+        {
+          "start": 254,
+          "label": "Question 8"
+        },
+        {
+          "start": 320,
+          "label": "Question 9 & 10"
+        },
+        {
+          "start": 366,
+          "label": "Question 11"
+        },
+        {
+          "start": 389,
+          "label": "Question 12 & 13"
+        },
+        {
+          "start": 440,
+          "label": "Question 14"
+        },
+        {
+          "start": 530,
+          "label": "Question 18 & 19"
+        },
+        {
+          "start": 610,
+          "label": "Question 20"
+        },
+        {
+          "start": 664,
+          "label": "Summary"
+        }
+      ],
+      "checks": [
+        {
+          "id": "q1",
+          "stage": "Viewpoint",
+          "archetype": "Identify",
+          "question": "How do you find the writer's overall view on a topic?",
+          "options": [
+            "Look for the words that show approval or disapproval",
+            "Count the paragraphs",
+            "Read only the title"
+          ],
+          "correct": 0,
+          "why": "The writer's view comes through the words they choose."
+        },
+        {
+          "id": "q2",
+          "stage": "Layout",
+          "archetype": "Features",
+          "question": "Which is an organisational (layout) feature?",
+          "options": [
+            "Headings and bullet points",
+            "A full stop",
+            "A verb"
+          ],
+          "correct": 0,
+          "why": "Headings and bullets help a reader find their way around."
+        },
+        {
+          "id": "q3",
+          "stage": "Vocabulary",
+          "archetype": "Meaning",
+          "question": "What does \"coupled\" mean in a sentence?",
+          "options": [
+            "Linked or joined together",
+            "Separated",
+            "Removed"
+          ],
+          "correct": 0,
+          "why": "Coupled means paired or joined with something else."
+        },
+        {
+          "id": "q4",
+          "stage": "Viewpoint",
+          "archetype": "Contrast",
+          "question": "What does a text with the \"opposite viewpoint\" do?",
+          "options": [
+            "Argues the other side of the same topic",
+            "Repeats the same points",
+            "Gives no opinion"
+          ],
+          "correct": 0,
+          "why": "The opposite viewpoint argues against the first text."
+        },
+        {
+          "id": "q5",
+          "stage": "Language",
+          "archetype": "Purpose",
+          "question": "Why does a newsletter use a dramatic two-word phrase?",
+          "options": [
+            "To make the impact sound strong",
+            "To fill space",
+            "To be polite"
+          ],
+          "correct": 0,
+          "why": "A dramatic phrase grabs attention and stresses the effect."
+        }
+      ]
+    },
+    "cg-english-l2-practice-paper-reading": {
+      "id": "cg-english-l2-practice-paper-reading",
+      "ytId": "PvR0NiJoMMk",
+      "mode": "mock",
+      "title": "City & Guilds English Level 2 Practice Paper • Reading",
+      "tutor": "Subi",
+      "subject": "reading",
+      "chapters": [
+        {
+          "start": 0,
+          "label": "Intro"
+        },
+        {
+          "start": 81,
+          "label": "Question 1"
+        },
+        {
+          "start": 165,
+          "label": "Question 2 & 3"
+        },
+        {
+          "start": 234,
+          "label": "Question 4 & 5"
+        },
+        {
+          "start": 304,
+          "label": "Question 6"
+        },
+        {
+          "start": 377,
+          "label": "Question 7 & 8"
+        },
+        {
+          "start": 477,
+          "label": "Question 9"
+        },
+        {
+          "start": 512,
+          "label": "Question 10"
+        },
+        {
+          "start": 561,
+          "label": "Question 11"
+        },
+        {
+          "start": 604,
+          "label": "Question 13"
+        },
+        {
+          "start": 671,
+          "label": "Question 14 & 15"
+        },
+        {
+          "start": 761,
+          "label": "Summary"
+        }
+      ],
+      "checks": [
+        {
+          "id": "q1",
+          "stage": "Fact & opinion",
+          "archetype": "Tell apart",
+          "question": "How do you tell a fact from an opinion?",
+          "options": [
+            "A fact can be checked; an opinion is a feeling",
+            "Opinions are longer",
+            "Facts use capitals"
+          ],
+          "correct": 0,
+          "why": "If you can prove it, it is a fact; if it is a view, an opinion."
+        },
+        {
+          "id": "q2",
+          "stage": "Viewpoint",
+          "archetype": "Bias",
+          "question": "What does \"bias\" mean?",
+          "options": [
+            "A one-sided view that favours one side",
+            "A balanced report",
+            "A list of facts"
+          ],
+          "correct": 0,
+          "why": "Bias leans one way instead of presenting both sides."
+        },
+        {
+          "id": "q3",
+          "stage": "Language",
+          "archetype": "Device",
+          "question": "Which of these is a language device?",
+          "options": [
+            "A rhetorical question",
+            "A full stop",
+            "A page number"
+          ],
+          "correct": 0,
+          "why": "A rhetorical question asks without needing an answer."
+        },
+        {
+          "id": "q4",
+          "stage": "Layout",
+          "archetype": "Structure",
+          "question": "What do subheadings do in a text?",
+          "options": [
+            "Organise it and signpost each part",
+            "Decorate the page",
+            "Repeat the title"
+          ],
+          "correct": 0,
+          "why": "Subheadings break the text into clear sections."
+        },
+        {
+          "id": "q5",
+          "stage": "Compare",
+          "archetype": "Both texts",
+          "question": "When comparing two texts, what must you name for each?",
+          "options": [
+            "The technique and its effect",
+            "Only the author",
+            "Only the length"
+          ],
+          "correct": 0,
+          "why": "A full comparison names the device and its effect."
         }
       ]
     }

@@ -154,7 +154,13 @@
     "Hoz-kS_0Fs8": "cg-maths-l2-sample-1-section-1",
     "COWtg1IYnG4": "cg-maths-l2-sample-1-section-2",
     "T5chaVBC8xA": "cg-english-l1-sample-1-reading",
-    "PvR0NiJoMMk": "cg-english-l2-practice-paper-reading"
+    "PvR0NiJoMMk": "cg-english-l2-practice-paper-reading",
+    "6Uaz1H2Flts": "ncfe-maths-l1-2023-section-a",
+    "OpQuLfuMiiI": "ncfe-maths-l1-2023-section-b",
+    "JmUxbpVPqsY": "ncfe-maths-l2-2023-section-a",
+    "ia_QVKvMwLY": "ncfe-maths-l2-2023-section-b",
+    "KEXFCBjIiGA": "ncfe-english-l1-2023-reading",
+    "wBLgYOCGYbI": "ncfe-english-l2-practice-paper-reading"
   },
   "videos": {
     "aqa-english-l2-writing": {
@@ -20975,6 +20981,864 @@
           ],
           "correct": 0,
           "why": "Subheadings break the text into clear sections."
+        },
+        {
+          "id": "q5",
+          "stage": "Compare",
+          "archetype": "Both texts",
+          "question": "When comparing two texts, what must you name for each?",
+          "options": [
+            "The technique and its effect",
+            "Only the author",
+            "Only the length"
+          ],
+          "correct": 0,
+          "why": "A full comparison names the device and its effect."
+        }
+      ]
+    },
+    "ncfe-maths-l1-2023-section-a": {
+      "id": "ncfe-maths-l1-2023-section-a",
+      "ytId": "6Uaz1H2Flts",
+      "mode": "mock",
+      "title": "NCFE Maths Level 1 2023 • Section A: Non-Calculator",
+      "tutor": "Emma",
+      "subject": "maths",
+      "chapters": [
+        {
+          "start": 0,
+          "label": "Intro"
+        },
+        {
+          "start": 26,
+          "label": "Question 1a"
+        },
+        {
+          "start": 81,
+          "label": "Question 1b"
+        },
+        {
+          "start": 129,
+          "label": "Question 1c"
+        },
+        {
+          "start": 210,
+          "label": "Question 1d"
+        },
+        {
+          "start": 279,
+          "label": "Question 1e"
+        },
+        {
+          "start": 349,
+          "label": "Question 1f"
+        },
+        {
+          "start": 443,
+          "label": "Question 1g"
+        },
+        {
+          "start": 526,
+          "label": "Summary"
+        }
+      ],
+      "checks": [
+        {
+          "id": "q1",
+          "stage": "Fractions",
+          "archetype": "Simplify",
+          "question": "Six of ten volunteer managers are women. What fraction is this in simplest form?",
+          "options": [
+            "3/5",
+            "6/10",
+            "2/5"
+          ],
+          "correct": 0,
+          "why": "6/10 simplifies by dividing top and bottom by 2 to 3/5."
+        },
+        {
+          "id": "q2",
+          "stage": "Percentages",
+          "archetype": "Of amount",
+          "question": "25% of 900 first-year students is:",
+          "options": [
+            "225",
+            "25",
+            "90"
+          ],
+          "correct": 0,
+          "why": "25% is a quarter, so 900 ÷ 4 = 225."
+        },
+        {
+          "id": "q3",
+          "stage": "Measures",
+          "archetype": "Units",
+          "question": "To add 670 g of flour with amounts in kg, what do you do first?",
+          "options": [
+            "Convert to the same unit",
+            "Add them as they are",
+            "Ignore the grams"
+          ],
+          "correct": 0,
+          "why": "Matching units first stops a g/kg mix from giving a wrong total."
+        },
+        {
+          "id": "q4",
+          "stage": "Volume",
+          "archetype": "3D shape",
+          "question": "How do you find the volume of a rectangular cake tin?",
+          "options": [
+            "Length × width × height",
+            "Length + width + height",
+            "Length × width only"
+          ],
+          "correct": 0,
+          "why": "Volume of a cuboid is length × width × height."
+        },
+        {
+          "id": "q5",
+          "stage": "Averages",
+          "archetype": "Mean",
+          "question": "How do you find the mean of the five cake weights?",
+          "options": [
+            "Add them and divide by 5",
+            "Pick the middle one",
+            "Find the most common"
+          ],
+          "correct": 0,
+          "why": "Mean is the total divided by the count."
+        }
+      ]
+    },
+    "ncfe-maths-l1-2023-section-b": {
+      "id": "ncfe-maths-l1-2023-section-b",
+      "ytId": "OpQuLfuMiiI",
+      "mode": "mock",
+      "title": "NCFE Maths Level 1 2023 • Section B: Calculator",
+      "tutor": "Subi",
+      "subject": "maths",
+      "chapters": [
+        {
+          "start": 0,
+          "label": "Intro"
+        },
+        {
+          "start": 20,
+          "label": "Question 2a"
+        },
+        {
+          "start": 75,
+          "label": "Question 2b"
+        },
+        {
+          "start": 105,
+          "label": "Question 2c"
+        },
+        {
+          "start": 129,
+          "label": "Question 2d"
+        },
+        {
+          "start": 195,
+          "label": "Question 2e"
+        },
+        {
+          "start": 225,
+          "label": "Question 2f"
+        },
+        {
+          "start": 243,
+          "label": "Question 2g"
+        },
+        {
+          "start": 262,
+          "label": "Question 2h"
+        },
+        {
+          "start": 297,
+          "label": "Question 3a"
+        },
+        {
+          "start": 352,
+          "label": "Question 3b"
+        },
+        {
+          "start": 386,
+          "label": "Question 3c"
+        },
+        {
+          "start": 405,
+          "label": "Question 3d"
+        },
+        {
+          "start": 438,
+          "label": "Question 3e"
+        },
+        {
+          "start": 469,
+          "label": "Question 3f"
+        },
+        {
+          "start": 507,
+          "label": "Question 3g"
+        },
+        {
+          "start": 521,
+          "label": "Question 3h"
+        },
+        {
+          "start": 560,
+          "label": "Question 4a"
+        },
+        {
+          "start": 591,
+          "label": "Question 4b"
+        },
+        {
+          "start": 643,
+          "label": "Question 4c"
+        },
+        {
+          "start": 685,
+          "label": "Question 4d"
+        },
+        {
+          "start": 732,
+          "label": "Question 4e"
+        },
+        {
+          "start": 769,
+          "label": "Question 4f"
+        },
+        {
+          "start": 836,
+          "label": "Question 4g"
+        },
+        {
+          "start": 858,
+          "label": "Question 4h"
+        },
+        {
+          "start": 870,
+          "label": "Summary"
+        }
+      ],
+      "checks": [
+        {
+          "id": "q1",
+          "stage": "BIDMAS",
+          "archetype": "Order",
+          "question": "What is 3 × 45²?",
+          "options": [
+            "3 × (45 × 45)",
+            "3 × 45 × 2",
+            "(3 × 45)²"
+          ],
+          "correct": 0,
+          "why": "Square first (45 × 45), then multiply by 3."
+        },
+        {
+          "id": "q2",
+          "stage": "Units",
+          "archetype": "Convert",
+          "question": "120 kilometres in metres is:",
+          "options": [
+            "120,000 m",
+            "12,000 m",
+            "1,200 m"
+          ],
+          "correct": 0,
+          "why": "1 km = 1000 m, so 120 km = 120,000 m."
+        },
+        {
+          "id": "q3",
+          "stage": "Money",
+          "archetype": "Convert",
+          "question": "14,774 pence in pounds is:",
+          "options": [
+            "£147.74",
+            "£1,477.40",
+            "£14.77"
+          ],
+          "correct": 0,
+          "why": "Divide pence by 100 to reach pounds."
+        },
+        {
+          "id": "q4",
+          "stage": "Decimals",
+          "archetype": "Order",
+          "question": "To order 3.505, 3.05, 3.5 and 3.055, what helps first?",
+          "options": [
+            "Pad them to the same decimal places",
+            "Sort by the first digit only",
+            "Ignore the decimal point"
+          ],
+          "correct": 0,
+          "why": "Equal decimal places let you compare digit by digit."
+        },
+        {
+          "id": "q5",
+          "stage": "Probability",
+          "archetype": "Chance",
+          "question": "A bag has 8 red, 2 green, 6 yellow and 4 blue lunch boxes. How many in total?",
+          "options": [
+            "20",
+            "18",
+            "16"
+          ],
+          "correct": 0,
+          "why": "Add the colours: 8 + 2 + 6 + 4 = 20 boxes."
+        }
+      ]
+    },
+    "ncfe-maths-l2-2023-section-a": {
+      "id": "ncfe-maths-l2-2023-section-a",
+      "ytId": "JmUxbpVPqsY",
+      "mode": "mock",
+      "title": "NCFE Maths Level 2 2023 • Section A: Non-Calculator",
+      "tutor": "Sonya",
+      "subject": "maths",
+      "chapters": [
+        {
+          "start": 0,
+          "label": "Intro"
+        },
+        {
+          "start": 20,
+          "label": "Question 1a"
+        },
+        {
+          "start": 97,
+          "label": "Question 1b"
+        },
+        {
+          "start": 169,
+          "label": "Question 1c"
+        },
+        {
+          "start": 269,
+          "label": "Question 1d"
+        },
+        {
+          "start": 339,
+          "label": "Question 1e"
+        },
+        {
+          "start": 400,
+          "label": "Question 1f"
+        },
+        {
+          "start": 461,
+          "label": "Summary"
+        }
+      ],
+      "checks": [
+        {
+          "id": "q1",
+          "stage": "Averages",
+          "archetype": "Median",
+          "question": "How do you find the median of the 7 lap times?",
+          "options": [
+            "Put them in order and pick the middle one",
+            "Add them all and divide by 7",
+            "Find the most common"
+          ],
+          "correct": 0,
+          "why": "Median is the middle value once the data is in order."
+        },
+        {
+          "id": "q2",
+          "stage": "Speed",
+          "archetype": "Formula",
+          "question": "How do you work out average speed?",
+          "options": [
+            "Distance divided by time",
+            "Time divided by distance",
+            "Distance plus time"
+          ],
+          "correct": 0,
+          "why": "Speed is distance travelled per unit of time."
+        },
+        {
+          "id": "q3",
+          "stage": "Fractions",
+          "archetype": "Of amount",
+          "question": "2/3 of the sponsorship adverts goes to Company A. How do you find 2/3 of a total?",
+          "options": [
+            "Divide by 3, then multiply by 2",
+            "Multiply by 3",
+            "Divide by 2"
+          ],
+          "correct": 0,
+          "why": "One third first, then double it for two thirds."
+        },
+        {
+          "id": "q4",
+          "stage": "Place value",
+          "archetype": "Words",
+          "question": "1,540,806 in words is:",
+          "options": [
+            "One million, five hundred and forty thousand, eight hundred and six",
+            "One million, fifty-four thousand",
+            "One hundred and fifty-four thousand"
+          ],
+          "correct": 0,
+          "why": "Read it in groups of three: 1,540,806."
+        },
+        {
+          "id": "q5",
+          "stage": "Rounding",
+          "archetype": "DP",
+          "question": "To round a lap time to 2 decimal places, what do you look at?",
+          "options": [
+            "The third decimal place",
+            "The first decimal place",
+            "The whole number"
+          ],
+          "correct": 0,
+          "why": "The third decimal decides whether the second rounds up."
+        }
+      ]
+    },
+    "ncfe-maths-l2-2023-section-b": {
+      "id": "ncfe-maths-l2-2023-section-b",
+      "ytId": "ia_QVKvMwLY",
+      "mode": "mock",
+      "title": "NCFE Maths Level 2 2023 • Section B: Calculator",
+      "tutor": "Emma",
+      "subject": "maths",
+      "chapters": [
+        {
+          "start": 0,
+          "label": "Intro"
+        },
+        {
+          "start": 25,
+          "label": "Question 2a"
+        },
+        {
+          "start": 54,
+          "label": "Question 2b"
+        },
+        {
+          "start": 104,
+          "label": "Question 2c"
+        },
+        {
+          "start": 190,
+          "label": "Question 2d"
+        },
+        {
+          "start": 246,
+          "label": "Question 2e"
+        },
+        {
+          "start": 286,
+          "label": "Question 2f"
+        },
+        {
+          "start": 386,
+          "label": "Question 3a"
+        },
+        {
+          "start": 404,
+          "label": "Question 3b"
+        },
+        {
+          "start": 467,
+          "label": "Question 3c"
+        },
+        {
+          "start": 511,
+          "label": "Question 3d"
+        },
+        {
+          "start": 545,
+          "label": "Question 3e"
+        },
+        {
+          "start": 612,
+          "label": "Question 3f"
+        },
+        {
+          "start": 689,
+          "label": "Question 4a"
+        },
+        {
+          "start": 732,
+          "label": "Question 4b"
+        },
+        {
+          "start": 773,
+          "label": "Question 4c"
+        },
+        {
+          "start": 841,
+          "label": "Question 4d"
+        },
+        {
+          "start": 888,
+          "label": "Question 4e"
+        },
+        {
+          "start": 945,
+          "label": "Question 4f"
+        },
+        {
+          "start": 988,
+          "label": "Question 4g"
+        },
+        {
+          "start": 1029,
+          "label": "Summary"
+        }
+      ],
+      "checks": [
+        {
+          "id": "q1",
+          "stage": "Fractions",
+          "archetype": "Of amount",
+          "question": "81 out of 216 guests is what fraction in simplest form?",
+          "options": [
+            "3/8",
+            "9/24",
+            "27/72"
+          ],
+          "correct": 0,
+          "why": "Divide both by 27 to reach 3/8."
+        },
+        {
+          "id": "q2",
+          "stage": "Formula",
+          "archetype": "Substitute",
+          "question": "Loyalty points L = 300 × (s + r). What do you do first?",
+          "options": [
+            "Add s and r inside the bracket",
+            "Multiply 300 by s",
+            "Divide by 300"
+          ],
+          "correct": 0,
+          "why": "Brackets first: add s and r, then multiply by 300."
+        },
+        {
+          "id": "q3",
+          "stage": "Units",
+          "archetype": "Convert",
+          "question": "60.3 inches to centimetres (1 inch = 2.54 cm) is:",
+          "options": [
+            "60.3 × 2.54",
+            "60.3 ÷ 2.54",
+            "60.3 + 2.54"
+          ],
+          "correct": 0,
+          "why": "Multiply by the conversion factor to change inches to cm."
+        },
+        {
+          "id": "q4",
+          "stage": "Ratio",
+          "archetype": "Share",
+          "question": "Blue, green and yellow paint mix in a ratio. To share a total, what do you do first?",
+          "options": [
+            "Add the ratio parts, then divide",
+            "Multiply the ratio",
+            "Ignore the smallest part"
+          ],
+          "correct": 0,
+          "why": "Add the parts to get the whole, then divide and multiply."
+        },
+        {
+          "id": "q5",
+          "stage": "3D shape",
+          "archetype": "Volume",
+          "question": "A prism with identical triangular ends — how do you find its volume?",
+          "options": [
+            "Area of the triangle × length",
+            "Base × height only",
+            "Perimeter × length"
+          ],
+          "correct": 0,
+          "why": "Prism volume is the end-face area times the length."
+        }
+      ]
+    },
+    "ncfe-english-l1-2023-reading": {
+      "id": "ncfe-english-l1-2023-reading",
+      "ytId": "KEXFCBjIiGA",
+      "mode": "mock",
+      "title": "NCFE English Level 1 2023 • Reading",
+      "tutor": "Subi",
+      "subject": "reading",
+      "chapters": [
+        {
+          "start": 0,
+          "label": "Intro"
+        },
+        {
+          "start": 97,
+          "label": "Question 1"
+        },
+        {
+          "start": 122,
+          "label": "Question 2"
+        },
+        {
+          "start": 152,
+          "label": "Question 3"
+        },
+        {
+          "start": 176,
+          "label": "Question 4"
+        },
+        {
+          "start": 201,
+          "label": "Question 5"
+        },
+        {
+          "start": 221,
+          "label": "Question 6"
+        },
+        {
+          "start": 245,
+          "label": "Question 7"
+        },
+        {
+          "start": 275,
+          "label": "Question 8 & 9"
+        },
+        {
+          "start": 366,
+          "label": "Question 10"
+        },
+        {
+          "start": 385,
+          "label": "Question 11"
+        },
+        {
+          "start": 404,
+          "label": "Question 12"
+        },
+        {
+          "start": 426,
+          "label": "Question 13 & 14"
+        },
+        {
+          "start": 451,
+          "label": "Question 15"
+        },
+        {
+          "start": 473,
+          "label": "Question 16"
+        },
+        {
+          "start": 492,
+          "label": "Question 17"
+        },
+        {
+          "start": 522,
+          "label": "Question 18"
+        },
+        {
+          "start": 545,
+          "label": "Question 19"
+        },
+        {
+          "start": 624,
+          "label": "Summary"
+        }
+      ],
+      "checks": [
+        {
+          "id": "q1",
+          "stage": "Comprehension",
+          "archetype": "Retrieve",
+          "question": "To answer a question that asks for a number from the text, what do you do?",
+          "options": [
+            "Scan the text for the exact figure",
+            "Guess from the title",
+            "Count the paragraphs"
+          ],
+          "correct": 0,
+          "why": "Retrieve the exact detail the question asks for."
+        },
+        {
+          "id": "q2",
+          "stage": "Purpose",
+          "archetype": "Identify",
+          "question": "How do you find the main purpose of a document?",
+          "options": [
+            "Match the overall aim to a verb like inform or persuade",
+            "Read only the first line",
+            "Count the words"
+          ],
+          "correct": 0,
+          "why": "Purpose is the text's overall aim, named with a purpose verb."
+        },
+        {
+          "id": "q3",
+          "stage": "Format",
+          "archetype": "Identify",
+          "question": "An email from a friend to a friend is usually:",
+          "options": [
+            "Informal and friendly",
+            "Formal with 'Yours faithfully'",
+            "A report with headings"
+          ],
+          "correct": 0,
+          "why": "The format and tone match the audience (a friend)."
+        },
+        {
+          "id": "q4",
+          "stage": "Vocabulary",
+          "archetype": "Meaning",
+          "question": "To find what an unfamiliar word means, what helps most?",
+          "options": [
+            "Read the words around it for clues",
+            "Skip it entirely",
+            "Look at the page number"
+          ],
+          "correct": 0,
+          "why": "Context clues in the sentence reveal the meaning."
+        },
+        {
+          "id": "q5",
+          "stage": "Layout",
+          "archetype": "Features",
+          "question": "Which is a layout feature that helps you find information?",
+          "options": [
+            "A heading or bullet list",
+            "A full stop",
+            "A verb"
+          ],
+          "correct": 0,
+          "why": "Headings and bullets signpost the information."
+        }
+      ]
+    },
+    "ncfe-english-l2-practice-paper-reading": {
+      "id": "ncfe-english-l2-practice-paper-reading",
+      "ytId": "wBLgYOCGYbI",
+      "mode": "mock",
+      "title": "NCFE English Level 2 Practice Paper • Reading",
+      "tutor": "Emma",
+      "subject": "reading",
+      "chapters": [
+        {
+          "start": 0,
+          "label": "Intro"
+        },
+        {
+          "start": 101,
+          "label": "Question 1"
+        },
+        {
+          "start": 135,
+          "label": "Question 2"
+        },
+        {
+          "start": 161,
+          "label": "Question 3"
+        },
+        {
+          "start": 180,
+          "label": "Question 4"
+        },
+        {
+          "start": 209,
+          "label": "Question 5 & 6"
+        },
+        {
+          "start": 312,
+          "label": "Question 7 & 8"
+        },
+        {
+          "start": 349,
+          "label": "Question 9 & 10"
+        },
+        {
+          "start": 385,
+          "label": "Question 11"
+        },
+        {
+          "start": 490,
+          "label": "Question 12"
+        },
+        {
+          "start": 518,
+          "label": "Question 13"
+        },
+        {
+          "start": 553,
+          "label": "Question 14"
+        },
+        {
+          "start": 594,
+          "label": "Question 15"
+        },
+        {
+          "start": 630,
+          "label": "Question 16"
+        },
+        {
+          "start": 712,
+          "label": "Question 17"
+        },
+        {
+          "start": 781,
+          "label": "Summary"
+        }
+      ],
+      "checks": [
+        {
+          "id": "q1",
+          "stage": "Fact & opinion",
+          "archetype": "Tell apart",
+          "question": "How do you tell a fact from an opinion?",
+          "options": [
+            "A fact can be checked; an opinion is a feeling",
+            "Opinions are longer",
+            "Facts use capitals"
+          ],
+          "correct": 0,
+          "why": "Check it — if provable it is a fact, otherwise an opinion."
+        },
+        {
+          "id": "q2",
+          "stage": "Viewpoint",
+          "archetype": "Bias",
+          "question": "What does \"bias\" mean?",
+          "options": [
+            "A one-sided view that favours one side",
+            "A balanced report",
+            "A list of facts"
+          ],
+          "correct": 0,
+          "why": "Bias leans one way instead of presenting both sides fairly."
+        },
+        {
+          "id": "q3",
+          "stage": "Format",
+          "archetype": "Identify",
+          "question": "An instructional guide is written to:",
+          "options": [
+            "Tell the reader how to do something step by step",
+            "Entertain with a story",
+            "Sell one product only"
+          ],
+          "correct": 0,
+          "why": "A guide instructs — it explains how to do something."
+        },
+        {
+          "id": "q4",
+          "stage": "Language",
+          "archetype": "Device",
+          "question": "Which of these is a persuasive device?",
+          "options": [
+            "A rhetorical question",
+            "A full stop",
+            "A page number"
+          ],
+          "correct": 0,
+          "why": "A rhetorical question pushes the reader to agree."
         },
         {
           "id": "q5",

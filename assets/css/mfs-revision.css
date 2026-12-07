@@ -201,12 +201,15 @@ p {
   color: #ffffff;
 }
 
-/* 2-Column Responsive Layout: Sidebar slim (210px) on far left, Content expansive on the right */
+/* Single-Column Responsive Layout (Left desktop sidebar removed — expandable TOC pill opens on scroll) */
 .revision-layout {
   display: grid;
-  grid-template-columns: 210px 1fr;
-  gap: 36px;
-  padding: 28px 0 90px;
+  grid-template-columns: 1fr !important;
+  width: 100%;
+  max-width: 100%;
+  margin: 0 auto;
+  gap: 0;
+  padding: 24px 0 84px;
   align-items: start;
 }
 @media (max-width: 1279px), (hover: none) and (pointer: coarse) {
@@ -215,23 +218,11 @@ p {
     gap: 16px;
     padding: 16px 0 60px;
   }
-  .revision-sidebar {
-    display: none;
-    position: static !important;
-    top: auto !important;
-  }
 }
 
-/* Sticky Left Table of Contents (Desktop >= 1280px fine pointer only) */
+/* Collapsible Table of Contents Drawer (hidden by default; opens from floating pill or mobile button) */
 .revision-sidebar {
-  position: sticky;
-  top: 85px;
-  width: 210px;
-  background: var(--bg-card, #ffffff);
-  border: 1px solid var(--border, #e2e8f0);
-  border-radius: 12px;
-  padding: 14px 10px;
-  box-shadow: 0 2px 4px rgba(0,0,0,0.04);
+  display: none;
   box-sizing: border-box;
 }
 .revision-content {
@@ -258,14 +249,15 @@ p {
   flex-direction: column;
   gap: 3px;
 }
-.sidebar-toc-link {
+.sidebar-toc-link,
+.sidebar-toc-list a {
   display: flex;
   align-items: center;
   gap: 8px;
-  padding: 7px 10px;
-  border-radius: 6px;
+  padding: 8px 10px;
+  border-radius: 8px;
   color: #475569;
-  font-size: 0.82rem;
+  font-size: 0.87rem;
   font-weight: 600;
   text-decoration: none;
   transition: all 0.15s ease;
@@ -273,18 +265,21 @@ p {
   overflow: hidden;
   text-overflow: ellipsis;
 }
-.sidebar-toc-link:hover {
+.sidebar-toc-link:hover,
+.sidebar-toc-list a:hover {
   background: var(--accent-light, #eff6ff);
   color: var(--accent, #2563eb);
   padding-left: 12px;
 }
-.sidebar-toc-link.active {
+.sidebar-toc-link.active,
+.sidebar-toc-list a.active {
   background: var(--accent-light, #eff6ff);
   color: var(--accent, #2563eb);
   font-weight: 700;
   border-left: 3px solid var(--accent, #2563eb);
 }
-.sidebar-toc-link i {
+.sidebar-toc-link i,
+.sidebar-toc-list a i {
   font-size: 0.8rem;
   width: 16px;
   text-align: center;
@@ -424,30 +419,11 @@ p {
   }
 }
 
-/* ==========================================================================
-   DESKTOP / LAPTOP SAFETY GUARANTEE
-   Ensures laptops & desktop monitors (width >= 1280px with fine mouse pointer)
-   strictly retain their permanent 2-column layout and sticky left sidebar.
-   ========================================================================== */
+/* Desktop & Tablet single-column layout — expandable TOC opens via floating scroll pill */
 @media (min-width: 1280px) and (hover: hover) and (pointer: fine) {
   .revision-layout {
-    grid-template-columns: 210px 1fr !important;
-    gap: 36px !important;
-  }
-  .revision-sidebar {
-    display: block !important;
-    position: sticky !important;
-    top: 85px !important;
-    right: auto !important;
-    left: auto !important;
-    bottom: auto !important;
-    width: 210px !important;
-    box-shadow: 0 2px 4px rgba(0,0,0,0.04) !important;
-    border: 1px solid var(--border, #e2e8f0) !important;
-    border-radius: 12px !important;
-    z-index: 10 !important;
-    transform: none !important;
-    animation: none !important;
+    grid-template-columns: 1fr !important;
+    gap: 0 !important;
   }
   .mobile-toc-bar {
     display: none !important;
@@ -6266,6 +6242,138 @@ html[data-dyslexia="true"] .mfs-l1-tutor-tip {
     max-height: none !important;
     object-fit: cover !important;
     margin: 0 !important;
+  }
+}
+
+/* ==========================================================================
+   COLLAPSIBLE FLOATING TABLE OF CONTENTS PILL (ON SCROLL, ALL VIEWPORTS)
+   Replaces the old desktop left-column menu that blocked content.
+   ========================================================================== */
+.mfs-floating-toc-pill {
+  position: fixed;
+  bottom: 22px;
+  left: 22px;
+  z-index: 960;
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  background: #0b172d;
+  color: #ffffff;
+  border: 1.5px solid rgba(56, 189, 248, 0.55);
+  border-radius: 9999px;
+  padding: 10px 18px;
+  font-size: 0.88rem;
+  font-weight: 700;
+  font-family: inherit;
+  cursor: pointer;
+  box-shadow: 0 10px 28px rgba(7, 13, 30, 0.25);
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(14px);
+  transition: opacity 0.22s ease, transform 0.22s ease, background 0.18s ease;
+  max-width: calc(100vw - 44px);
+}
+.mfs-floating-toc-pill:hover {
+  background: #0f2547;
+  border-color: #38bdf8;
+}
+.mfs-floating-toc-pill.is-visible {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translateY(0);
+}
+.mfs-floating-toc-pill.is-open {
+  background: #0284c7;
+  border-color: #7dd3fc;
+}
+.mfs-floating-toc-pill .mfs-pill-icon {
+  color: #38bdf8;
+  font-size: 0.92rem;
+}
+.mfs-floating-toc-pill.is-open .mfs-pill-icon {
+  color: #ffffff;
+}
+.mfs-floating-toc-pill .mfs-pill-chevron {
+  font-size: 0.72rem;
+  opacity: 0.85;
+  transition: transform 0.2s ease;
+}
+.mfs-floating-toc-pill.is-open .mfs-pill-chevron {
+  transform: rotate(180deg);
+}
+.mfs-floating-toc-pill .mfs-pill-text {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 220px;
+}
+
+.revision-sidebar.toc-drawer-open {
+  display: block !important;
+  position: fixed !important;
+  bottom: 74px !important;
+  left: 22px !important;
+  top: auto !important;
+  right: auto !important;
+  width: min(320px, calc(100vw - 44px)) !important;
+  max-width: calc(100vw - 44px) !important;
+  max-height: min(62vh, 460px) !important;
+  overflow-y: auto !important;
+  z-index: 959 !important;
+  background: var(--bg-card, #ffffff) !important;
+  border: 1.5px solid #cbd5e1 !important;
+  border-radius: 16px !important;
+  padding: 14px !important;
+  margin: 0 !important;
+  box-shadow: 0 20px 48px rgba(7, 13, 30, 0.24) !important;
+  animation: mfsTocFadeIn 0.18s ease-out !important;
+}
+.revision-sidebar.toc-drawer-open .sidebar-toc-list {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 3px !important;
+}
+.revision-sidebar.toc-drawer-open .sidebar-toc-title {
+  white-space: nowrap;
+  flex-wrap: nowrap;
+  font-size: 0.80rem;
+}
+.revision-sidebar.toc-drawer-open .sidebar-toc-title > span:nth-child(2) {
+  margin-left: auto;
+  font-size: 0.75rem;
+}
+.mfs-toc-close-btn {
+  background: #f1f5f9;
+  color: #475569;
+  border: 1px solid #e2e8f0;
+  border-radius: 999px;
+  width: 26px;
+  height: 26px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.9rem;
+  cursor: pointer;
+  flex-shrink: 0;
+  margin-left: 6px;
+}
+.mfs-toc-close-btn:hover {
+  background: #e2e8f0;
+  color: #0f172a;
+}
+
+@media (max-width: 640px) {
+  .mfs-floating-toc-pill {
+    bottom: 16px;
+    left: 14px;
+    padding: 9px 15px;
+    font-size: 0.84rem;
+    max-width: calc(100vw - 28px);
+  }
+  .revision-sidebar.toc-drawer-open {
+    bottom: 66px !important;
+    left: 14px !important;
+    width: calc(100vw - 28px) !important;
   }
 }
 

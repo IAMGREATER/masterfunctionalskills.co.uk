@@ -214,22 +214,36 @@ function toggleTheme(ev) {
 }
 window.toggleTheme = toggleTheme;
 
-// Mobile TOC Toggle
-function toggleMobileToc() {
-  const sidebar = document.getElementById('sidebarNav');
-  const btn = document.querySelector('.btn-mobile-toc');
-  if (sidebar) {
-    const isCurrentlyOpen = sidebar.style.display === 'block' || sidebar.classList.contains('open-mobile') || sidebar.classList.contains('active');
-    if (isCurrentlyOpen) {
-      sidebar.style.display = 'none';
-      sidebar.classList.remove('open-mobile', 'active');
-      if (btn) btn.classList.remove('active');
-    } else {
-      sidebar.style.display = 'block';
-      sidebar.classList.add('open-mobile', 'active');
-      if (btn) btn.classList.add('active');
+// Floating / Mobile Expandable TOC Toggle (Unified across Desktop, Tablet & Mobile)
+function setTocDrawerOpen(open) {
+  const sidebar = document.getElementById('sidebarNav') || document.querySelector('.revision-sidebar');
+  const mBtn = document.querySelector('.btn-mobile-toc');
+  const pill = document.getElementById('mfsFloatingTocPill');
+  if (!sidebar) return;
+  if (open) {
+    sidebar.style.display = 'block';
+    sidebar.classList.add('toc-drawer-open', 'open-mobile', 'active');
+    if (mBtn) mBtn.classList.add('active');
+    if (pill) {
+      pill.classList.add('is-open');
+      pill.setAttribute('aria-expanded', 'true');
+    }
+  } else {
+    sidebar.style.display = 'none';
+    sidebar.classList.remove('toc-drawer-open', 'open-mobile', 'active');
+    if (mBtn) mBtn.classList.remove('active');
+    if (pill) {
+      pill.classList.remove('is-open');
+      pill.setAttribute('aria-expanded', 'false');
     }
   }
+}
+
+function toggleMobileToc() {
+  const sidebar = document.getElementById('sidebarNav') || document.querySelector('.revision-sidebar');
+  if (!sidebar) return;
+  const isOpen = sidebar.classList.contains('toc-drawer-open') || sidebar.classList.contains('open-mobile') || sidebar.style.display === 'block';
+  setTocDrawerOpen(!isOpen);
 }
 window.toggleMobileToc = toggleMobileToc;
 
@@ -375,12 +389,57 @@ window.addEventListener('DOMContentLoaded', () => {
     }
   });
 
-  // ScrollSpy for Left Sidebar TOC
+  // ScrollSpy + Collapsible Floating TOC Pill (on scroll >= 220px, all viewports)
+  const sidebar = document.getElementById('sidebarNav') || document.querySelector('.revision-sidebar');
   const sections = document.querySelectorAll('section[id], div[id].revision-section');
-  const navLinks = document.querySelectorAll('.sidebar-toc-link');
+  const navLinks = document.querySelectorAll('.sidebar-toc-link, .sidebar-toc-list a[href^="#"]');
 
-  if (sections.length > 0 && navLinks.length > 0) {
-    window.addEventListener('scroll', () => {
+  let pill = document.getElementById('mfsFloatingTocPill');
+  if (sidebar && !pill) {
+    // Ensure sidebar starts closed cleanly
+    sidebar.classList.remove('toc-drawer-open', 'open-mobile', 'active');
+    sidebar.style.display = 'none';
+
+    // Inject close button into sidebar title bar if missing
+    const tocTitle = sidebar.querySelector('.sidebar-toc-title');
+    if (tocTitle && !tocTitle.querySelector('.mfs-toc-close-btn')) {
+      const closeBtn = document.createElement('button');
+      closeBtn.type = 'button';
+      closeBtn.className = 'mfs-toc-close-btn';
+      closeBtn.setAttribute('aria-label', 'Close contents menu');
+      closeBtn.title = 'Close menu';
+      closeBtn.innerHTML = '&times;';
+      closeBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        setTocDrawerOpen(false);
+      });
+      tocTitle.appendChild(closeBtn);
+    }
+
+    pill = document.createElement('button');
+    pill.type = 'button';
+    pill.id = 'mfsFloatingTocPill';
+    pill.className = 'mfs-floating-toc-pill';
+    pill.setAttribute('aria-expanded', 'false');
+    pill.setAttribute('aria-controls', sidebar.id || 'sidebarNav');
+    pill.innerHTML = '<i class="fa-solid fa-list-ul mfs-pill-icon"></i> <span class="mfs-pill-text">Contents</span> <i class="fa-solid fa-chevron-up mfs-pill-chevron"></i>';
+    pill.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const openNow = sidebar.classList.contains('toc-drawer-open');
+      setTocDrawerOpen(!openNow);
+    });
+    document.body.appendChild(pill);
+  }
+
+  function updateScrollTocState() {
+    if (pill) {
+      if (window.scrollY >= 220) {
+        pill.classList.add('is-visible');
+      } else {
+        pill.classList.remove('is-visible');
+      }
+    }
+    if (sections.length > 0 && navLinks.length > 0) {
       let current = '';
       sections.forEach(section => {
         const sectionTop = section.offsetTop - 140;
@@ -388,7 +447,6 @@ window.addEventListener('DOMContentLoaded', () => {
           current = section.getAttribute('id');
         }
       });
-
       if (current) {
         navLinks.forEach(link => {
           link.classList.remove('active');
@@ -397,67 +455,38 @@ window.addEventListener('DOMContentLoaded', () => {
           }
         });
       }
-    });
+    }
   }
 
-  // Mobile / Landscape Table of Contents Interactions
-  // Mobile & Tablet Landscape Table of Contents Interactions
-  const sidebar = document.getElementById('sidebarNav');
+  if (pill || (sections.length > 0 && navLinks.length > 0)) {
+    window.addEventListener('scroll', updateScrollTocState, { passive: true });
+    updateScrollTocState();
+  }
+
   if (sidebar) {
-    // Auto-close floating TOC dropdown when any section link is tapped
-    sidebar.querySelectorAll('.sidebar-toc-link').forEach(link => {
+    // Auto-close expandable TOC menu when any section link is clicked
+    sidebar.querySelectorAll('.sidebar-toc-link, .sidebar-toc-list a').forEach(link => {
       link.addEventListener('click', () => {
-        const btn = document.querySelector('.btn-mobile-toc');
-        const isFloatingDrawer = sidebar.classList.contains('open-mobile') || 
-                                 sidebar.classList.contains('active') || 
-                                 sidebar.style.display === 'block' ||
-                                 (btn && window.getComputedStyle(btn).display !== 'none');
-        if (isFloatingDrawer || window.innerWidth <= 1366 || window.innerHeight <= 900) {
-          sidebar.style.display = 'none';
-          sidebar.classList.remove('open-mobile', 'active');
-          if (btn) btn.classList.remove('active');
-        }
+        setTocDrawerOpen(false);
       });
     });
   }
 
-  // Close floating TOC when tapping outside (supports click & touchstart on iOS/iPadOS/Android)
+  // Close expandable TOC when clicking/tapping outside
   function handleOutsideToc(e) {
-    const s = document.getElementById('sidebarNav');
-    if (!s || (s.style.display !== 'block' && !s.classList.contains('open-mobile') && !s.classList.contains('active'))) return;
-    if (!s.contains(e.target) && !e.target.closest('.btn-mobile-toc')) {
-      s.style.display = 'none';
-      s.classList.remove('open-mobile', 'active');
-      const btn = document.querySelector('.btn-mobile-toc');
-      if (btn) btn.classList.remove('active');
+    const s = document.getElementById('sidebarNav') || document.querySelector('.revision-sidebar');
+    if (!s || (!s.classList.contains('toc-drawer-open') && !s.classList.contains('open-mobile') && s.style.display !== 'block')) return;
+    if (!s.contains(e.target) && !e.target.closest('.btn-mobile-toc') && !e.target.closest('#mfsFloatingTocPill')) {
+      setTocDrawerOpen(false);
     }
   }
   document.addEventListener('click', handleOutsideToc);
   document.addEventListener('touchstart', handleOutsideToc, { passive: true });
 
-  // Close floating TOC on Escape key
+  // Close expandable TOC on Escape key
   document.addEventListener('keydown', (e) => {
     if (e.key === 'Escape') {
-      const s = document.getElementById('sidebarNav');
-      if (s && (s.style.display === 'block' || s.classList.contains('open-mobile') || s.classList.contains('active'))) {
-        s.style.display = 'none';
-        s.classList.remove('open-mobile', 'active');
-        const btn = document.querySelector('.btn-mobile-toc');
-        if (btn) btn.classList.remove('active');
-      }
-    }
-  });
-
-  // Handle window resize / rotation to cleanly restore desktop layout if transitioning to desktop
-  window.addEventListener('resize', () => {
-    const s = document.getElementById('sidebarNav');
-    const btn = document.querySelector('.btn-mobile-toc');
-    if (window.innerWidth >= 1280 && window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
-      if (s) {
-        s.style.display = '';
-        s.classList.remove('open-mobile', 'active');
-      }
-      if (btn) btn.classList.remove('active');
+      setTocDrawerOpen(false);
     }
   });
 

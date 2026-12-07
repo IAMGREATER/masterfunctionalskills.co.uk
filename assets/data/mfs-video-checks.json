@@ -161,7 +161,8 @@
     "ia_QVKvMwLY": "ncfe-maths-l2-2023-section-b",
     "KEXFCBjIiGA": "ncfe-english-l1-2023-reading",
     "wBLgYOCGYbI": "ncfe-english-l2-practice-paper-reading",
-    "eOPP4eqNl0E": "nocn-english-l1-writing"
+    "eOPP4eqNl0E": "nocn-english-l1-writing",
+    "NrKjh3eIpr8": "nocn-english-l2-writing"
   },
   "videos": {
     "aqa-english-l2-writing": {
@@ -21986,6 +21987,139 @@
           ],
           "correct": 0,
           "why": "It moves from who you are, to the course, to the future and a warm close."
+        }
+      ]
+    },
+    "nocn-english-l2-writing": {
+      "id": "nocn-english-l2-writing",
+      "ytId": "NrKjh3eIpr8",
+      "mode": "mock",
+      "title": "NOCN English L2 Writing (Sample Paper 1)",
+      "tutor": "Subi",
+      "subject": "english",
+      "chapters": [
+        {
+          "start": 0,
+          "label": "Intro & Goals"
+        },
+        {
+          "start": 18,
+          "label": "Task 1 prompt"
+        },
+        {
+          "start": 40,
+          "label": "Email plan"
+        },
+        {
+          "start": 69,
+          "label": "Model: the header"
+        },
+        {
+          "start": 91,
+          "label": "Model: purpose and nominee"
+        },
+        {
+          "start": 116,
+          "label": "Model: the impact"
+        },
+        {
+          "start": 139,
+          "label": "Model: the dignity"
+        },
+        {
+          "start": 158,
+          "label": "Model: persuade and close"
+        },
+        {
+          "start": 177,
+          "label": "Task 2 prompt"
+        },
+        {
+          "start": 199,
+          "label": "Article plan"
+        },
+        {
+          "start": 227,
+          "label": "Model: headline and lead"
+        },
+        {
+          "start": 250,
+          "label": "Model: why and preparation"
+        },
+        {
+          "start": 271,
+          "label": "Model: race day and thanks"
+        },
+        {
+          "start": 293,
+          "label": "Summary"
+        }
+      ],
+      "checks": [
+        {
+          "id": "q1",
+          "stage": "Email",
+          "archetype": "Layout",
+          "question": "What does the nomination email open with?",
+          "options": [
+            "A To line, a subject, then Dear Members of the Committee",
+            "Just the first paragraph",
+            "A title and your address"
+          ],
+          "correct": 0,
+          "why": "A formal email opens with the To line and subject, then a named greeting to the group."
+        },
+        {
+          "id": "q2",
+          "stage": "Email",
+          "archetype": "Sign-off",
+          "question": "Why does the model end \"Yours faithfully\"?",
+          "options": [
+            "Because it opens Dear Members, not a named person",
+            "Because it is an email",
+            "Because it is short"
+          ],
+          "correct": 0,
+          "why": "Yours faithfully pairs with a general greeting like Dear Members."
+        },
+        {
+          "id": "q3",
+          "stage": "Email",
+          "archetype": "Evidence",
+          "question": "How does the model prove the nominee's impact?",
+          "options": [
+            "Real numbers: ninety households, Tuesday and Saturday",
+            "Only general praise",
+            "A single sentence"
+          ],
+          "correct": 0,
+          "why": "Specific figures make the contribution believable and persuasive."
+        },
+        {
+          "id": "q4",
+          "stage": "Article",
+          "archetype": "Structure",
+          "question": "What layout does the newsletter article use?",
+          "options": [
+            "Headline, byline, then subheadings",
+            "One long paragraph",
+            "A list of prices"
+          ],
+          "correct": 0,
+          "why": "A headline and byline open it, then subheadings signpost each part."
+        },
+        {
+          "id": "q5",
+          "stage": "Article",
+          "archetype": "Close",
+          "question": "How does the article close?",
+          "options": [
+            "It thanks every donor and names the total raised",
+            "It repeats the headline",
+            "It ends abruptly"
+          ],
+          "correct": 0,
+          "why": "A warm thank-you with the total ties the story together."
         }
       ]
     }

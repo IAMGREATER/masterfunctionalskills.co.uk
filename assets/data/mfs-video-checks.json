@@ -132,7 +132,11 @@
     "8CZk4y8KY14": "open-awards-english-l2-writing-sam",
     "pOghZ_pm0lY": "ncfe-english-l1-writing",
     "toIXrkqfRI8": "ncfe-english-l2-writing",
-    "iad8Qd7wiVc": "aqa-english-l1-writing"
+    "iad8Qd7wiVc": "aqa-english-l1-writing",
+    "71FYfx40UFA": "nocn-maths-l1-sample-1",
+    "Bj_DNDvvL1s": "nocn-maths-l2-sample-1",
+    "katw4IrcmdQ": "nocn-english-l1-reading-sample-1",
+    "e-CPgZ_kCFY": "nocn-english-l2-reading-sample-1"
   },
   "videos": {
     "aqa-english-l2-writing": {
@@ -17796,6 +17800,650 @@
           ],
           "correct": 0,
           "why": "A review needs your reaction, not just facts."
+        }
+      ]
+    },
+    "nocn-maths-l1-sample-1": {
+      "id": "nocn-maths-l1-sample-1",
+      "ytId": "71FYfx40UFA",
+      "mode": "mock",
+      "title": "NOCN Maths Level 1 Sample 1 • Complete Paper (Sample 1)",
+      "tutor": "Subi",
+      "subject": "maths",
+      "chapters": [
+        {
+          "start": 0,
+          "label": "Intro"
+        },
+        {
+          "start": 36,
+          "label": "Question 1"
+        },
+        {
+          "start": 79,
+          "label": "Question 2"
+        },
+        {
+          "start": 117,
+          "label": "Question 3"
+        },
+        {
+          "start": 157,
+          "label": "Question 4"
+        },
+        {
+          "start": 195,
+          "label": "Question 5"
+        },
+        {
+          "start": 252,
+          "label": "Question 6"
+        },
+        {
+          "start": 308,
+          "label": "Part B"
+        },
+        {
+          "start": 329,
+          "label": "Question 7"
+        },
+        {
+          "start": 377,
+          "label": "Question 8"
+        },
+        {
+          "start": 420,
+          "label": "Question 9"
+        },
+        {
+          "start": 470,
+          "label": "Question 10"
+        },
+        {
+          "start": 521,
+          "label": "Question 11"
+        },
+        {
+          "start": 561,
+          "label": "Question 12"
+        },
+        {
+          "start": 620,
+          "label": "Question 13"
+        },
+        {
+          "start": 665,
+          "label": "Question 14"
+        },
+        {
+          "start": 724,
+          "label": "Question 15"
+        },
+        {
+          "start": 766,
+          "label": "Question 16"
+        },
+        {
+          "start": 807,
+          "label": "Question 17"
+        },
+        {
+          "start": 825,
+          "label": "Question 17a"
+        },
+        {
+          "start": 841,
+          "label": "Question 17b"
+        },
+        {
+          "start": 858,
+          "label": "Question 18"
+        },
+        {
+          "start": 898,
+          "label": "Question 19"
+        },
+        {
+          "start": 943,
+          "label": "Summary"
+        }
+      ],
+      "checks": [
+        {
+          "id": "q1",
+          "stage": "Part A",
+          "archetype": "Estimation",
+          "question": "To estimate 39.856 × 7.421, what do you do first?",
+          "options": [
+            "Round each decimal to a whole number",
+            "Multiply exactly as written",
+            "Move the decimal point"
+          ],
+          "correct": 0,
+          "why": "Rounding to whole numbers first keeps the estimate quick and sensible."
+        },
+        {
+          "id": "q2",
+          "stage": "Part A",
+          "archetype": "Averages",
+          "question": "How do you find the mean of a set of numbers?",
+          "options": [
+            "Add them all, then divide by how many there are",
+            "Pick the middle number",
+            "Choose the one that repeats most"
+          ],
+          "correct": 0,
+          "why": "Mean is the total divided by the count, not the middle or most-common value."
+        },
+        {
+          "id": "q3",
+          "stage": "Part A",
+          "archetype": "FDP",
+          "question": "To turn 1/4 into a percentage, which two-step route do you follow?",
+          "options": [
+            "Fraction → decimal → percentage",
+            "Percentage → fraction → decimal",
+            "Fraction → percentage only"
+          ],
+          "correct": 0,
+          "why": "Divide first to get the decimal, then multiply by 100 for the percentage."
+        },
+        {
+          "id": "q4",
+          "stage": "Part B",
+          "archetype": "Units",
+          "question": "When data mixes grams and kilograms, what must you do first?",
+          "options": [
+            "Convert everything to the same unit",
+            "Add them exactly as shown",
+            "Ignore the smaller units"
+          ],
+          "correct": 0,
+          "why": "Matching units first stops a mix of g and kg from giving a wrong total."
+        },
+        {
+          "id": "q5",
+          "stage": "Part B",
+          "archetype": "BIDMAS",
+          "question": "In 29 × (42 ÷ 3) + 16, what do you work out first?",
+          "options": [
+            "The bracket (42 ÷ 3)",
+            "29 × 42",
+            "16 + 29"
+          ],
+          "correct": 0,
+          "why": "BIDMAS says brackets come first, before multiply and add."
+        }
+      ]
+    },
+    "nocn-maths-l2-sample-1": {
+      "id": "nocn-maths-l2-sample-1",
+      "ytId": "Bj_DNDvvL1s",
+      "mode": "mock",
+      "title": "NOCN Maths Level 2 Sample 1 • Complete Paper (Sample 1)",
+      "tutor": "Sonya",
+      "subject": "maths",
+      "chapters": [
+        {
+          "start": 0,
+          "label": "Intro"
+        },
+        {
+          "start": 28,
+          "label": "Question 1"
+        },
+        {
+          "start": 70,
+          "label": "Question 2"
+        },
+        {
+          "start": 105,
+          "label": "Question 3"
+        },
+        {
+          "start": 146,
+          "label": "Question 4"
+        },
+        {
+          "start": 193,
+          "label": "Question 5"
+        },
+        {
+          "start": 230,
+          "label": "Question 6"
+        },
+        {
+          "start": 278,
+          "label": "Question 7"
+        },
+        {
+          "start": 312,
+          "label": "Question 8"
+        },
+        {
+          "start": 347,
+          "label": "Part B"
+        },
+        {
+          "start": 365,
+          "label": "Question 9"
+        },
+        {
+          "start": 416,
+          "label": "Question 10"
+        },
+        {
+          "start": 462,
+          "label": "Question 11"
+        },
+        {
+          "start": 513,
+          "label": "Question 12"
+        },
+        {
+          "start": 568,
+          "label": "Question 13"
+        },
+        {
+          "start": 636,
+          "label": "Question 14"
+        },
+        {
+          "start": 689,
+          "label": "Question 15"
+        },
+        {
+          "start": 747,
+          "label": "Question 16"
+        },
+        {
+          "start": 810,
+          "label": "Question 17"
+        },
+        {
+          "start": 871,
+          "label": "Question 18"
+        },
+        {
+          "start": 922,
+          "label": "Question 19"
+        },
+        {
+          "start": 970,
+          "label": "Question 20"
+        },
+        {
+          "start": 1010,
+          "label": "Question 21"
+        },
+        {
+          "start": 1063,
+          "label": "Summary"
+        }
+      ],
+      "checks": [
+        {
+          "id": "q1",
+          "stage": "Part A",
+          "archetype": "Negatives",
+          "question": "Adding a negative number (2456 + −563) is the same as what?",
+          "options": [
+            "Subtracting 563",
+            "Adding 563",
+            "Multiplying by 563"
+          ],
+          "correct": 0,
+          "why": "Adding a negative steps left, which is the same as subtracting."
+        },
+        {
+          "id": "q2",
+          "stage": "Part A",
+          "archetype": "Averages",
+          "question": "To find the mode when data mixes grams and kilograms, what first?",
+          "options": [
+            "Convert to one unit, then find the most common",
+            "Find the biggest value",
+            "Find the middle value"
+          ],
+          "correct": 0,
+          "why": "Convert first so you can compare like with like, then the mode is the repeat."
+        },
+        {
+          "id": "q3",
+          "stage": "Part A",
+          "archetype": "Measures",
+          "question": "What is the formula for the area of a triangle?",
+          "options": [
+            "Half × base × height",
+            "Base × height",
+            "Base + height"
+          ],
+          "correct": 0,
+          "why": "A triangle is half a rectangle, so it is half of base × height."
+        },
+        {
+          "id": "q4",
+          "stage": "Part B",
+          "archetype": "Fractions",
+          "question": "Three-fifths of a total is £321.45. How do you find the whole?",
+          "options": [
+            "Divide by 3, then multiply by 5",
+            "Multiply by 3",
+            "Divide by 5"
+          ],
+          "correct": 0,
+          "why": "One fifth is £321.45 ÷ 3, so the whole is that answer × 5."
+        },
+        {
+          "id": "q5",
+          "stage": "Part B",
+          "archetype": "BIDMAS",
+          "question": "In 92 × (45 ÷ 5 × 3) + 32, which part do you do first?",
+          "options": [
+            "Inside the brackets",
+            "92 × 45",
+            "The + 32"
+          ],
+          "correct": 0,
+          "why": "Brackets come first, then work left to right through the operations."
+        }
+      ]
+    },
+    "nocn-english-l1-reading-sample-1": {
+      "id": "nocn-english-l1-reading-sample-1",
+      "ytId": "katw4IrcmdQ",
+      "mode": "mock",
+      "title": "NOCN English Level 1 Sample 1 • Reading (Sample 1)",
+      "tutor": "Emma",
+      "subject": "reading",
+      "chapters": [
+        {
+          "start": 0,
+          "label": "Intro"
+        },
+        {
+          "start": 253,
+          "label": "Question 1"
+        },
+        {
+          "start": 291,
+          "label": "Question 2"
+        },
+        {
+          "start": 326,
+          "label": "Question 3"
+        },
+        {
+          "start": 359,
+          "label": "Question 4"
+        },
+        {
+          "start": 396,
+          "label": "Question 5"
+        },
+        {
+          "start": 431,
+          "label": "Question 6"
+        },
+        {
+          "start": 460,
+          "label": "Question 7"
+        },
+        {
+          "start": 491,
+          "label": "Question 8"
+        },
+        {
+          "start": 523,
+          "label": "Question 9"
+        },
+        {
+          "start": 558,
+          "label": "Question 10"
+        },
+        {
+          "start": 585,
+          "label": "Section 3"
+        },
+        {
+          "start": 612,
+          "label": "Question 11"
+        },
+        {
+          "start": 650,
+          "label": "Question 12"
+        },
+        {
+          "start": 686,
+          "label": "Question 13"
+        },
+        {
+          "start": 720,
+          "label": "Question 14"
+        },
+        {
+          "start": 760,
+          "label": "Question 15"
+        },
+        {
+          "start": 789,
+          "label": "Summary"
+        }
+      ],
+      "checks": [
+        {
+          "id": "q1",
+          "stage": "Doc 1",
+          "archetype": "Language",
+          "question": "What does an emotive word do in a text?",
+          "options": [
+            "Makes the reader feel something",
+            "Lists the facts only",
+            "States the price"
+          ],
+          "correct": 0,
+          "why": "Emotive words stir feelings, which is different from stating plain facts."
+        },
+        {
+          "id": "q2",
+          "stage": "Doc 1",
+          "archetype": "Language",
+          "question": "Which of these is a language device?",
+          "options": [
+            "A rhetorical question",
+            "A full stop",
+            "A page number"
+          ],
+          "correct": 0,
+          "why": "A rhetorical question asks without needing an answer and is a device."
+        },
+        {
+          "id": "q3",
+          "stage": "Doc 3",
+          "archetype": "Vocabulary",
+          "question": "In the advert, what does \"accessories\" mean?",
+          "options": [
+            "Extra items that go with something",
+            "The main engine",
+            "A discount"
+          ],
+          "correct": 0,
+          "why": "Accessories are add-on items, like a helmet with a bike."
+        },
+        {
+          "id": "q4",
+          "stage": "Doc 3",
+          "archetype": "Fact & opinion",
+          "question": "Which is the fact rather than an opinion?",
+          "options": [
+            "The bike has two wheels",
+            "The bike is the best",
+            "Everyone should cycle"
+          ],
+          "correct": 0,
+          "why": "A fact can be checked; the other two are personal views."
+        },
+        {
+          "id": "q5",
+          "stage": "All",
+          "archetype": "Compare",
+          "question": "When comparing two documents, what must you name for each?",
+          "options": [
+            "The technique and its effect",
+            "Only the title",
+            "Only the author"
+          ],
+          "correct": 0,
+          "why": "A full comparison names the device used and what it does for the reader."
+        }
+      ]
+    },
+    "nocn-english-l2-reading-sample-1": {
+      "id": "nocn-english-l2-reading-sample-1",
+      "ytId": "e-CPgZ_kCFY",
+      "mode": "mock",
+      "title": "NOCN English Level 2 Sample 1 • Reading (Sample 1)",
+      "tutor": "Sonya",
+      "subject": "reading",
+      "chapters": [
+        {
+          "start": 0,
+          "label": "Intro"
+        },
+        {
+          "start": 228,
+          "label": "Question 1"
+        },
+        {
+          "start": 268,
+          "label": "Question 2"
+        },
+        {
+          "start": 306,
+          "label": "Question 3"
+        },
+        {
+          "start": 331,
+          "label": "Question 4"
+        },
+        {
+          "start": 365,
+          "label": "Question 5"
+        },
+        {
+          "start": 391,
+          "label": "Question 6"
+        },
+        {
+          "start": 420,
+          "label": "Question 7"
+        },
+        {
+          "start": 444,
+          "label": "Question 8"
+        },
+        {
+          "start": 477,
+          "label": "Section 3"
+        },
+        {
+          "start": 508,
+          "label": "Question 9"
+        },
+        {
+          "start": 542,
+          "label": "Question 10"
+        },
+        {
+          "start": 573,
+          "label": "Question 11"
+        },
+        {
+          "start": 601,
+          "label": "Question 12"
+        },
+        {
+          "start": 637,
+          "label": "Question 13"
+        },
+        {
+          "start": 671,
+          "label": "Question 14"
+        },
+        {
+          "start": 707,
+          "label": "Question 15"
+        },
+        {
+          "start": 738,
+          "label": "Summary"
+        }
+      ],
+      "checks": [
+        {
+          "id": "q1",
+          "stage": "Doc 1",
+          "archetype": "Persuasion",
+          "question": "Why does an article quote an expert?",
+          "options": [
+            "To add authority and make it believable",
+            "To fill space",
+            "To avoid opinion"
+          ],
+          "correct": 0,
+          "why": "An expert quote backs the point up and makes the reader trust it."
+        },
+        {
+          "id": "q2",
+          "stage": "Doc 2",
+          "archetype": "Language",
+          "question": "What is the \"rule of three\"?",
+          "options": [
+            "Grouping ideas in threes for impact",
+            "Using three fonts",
+            "Writing three sentences only"
+          ],
+          "correct": 0,
+          "why": "Three linked items build rhythm and emphasis."
+        },
+        {
+          "id": "q3",
+          "stage": "Doc 2",
+          "archetype": "Layout",
+          "question": "What does italics usually do on a webpage?",
+          "options": [
+            "Draws attention to a word or phrase",
+            "Hides the text",
+            "Makes it a link only"
+          ],
+          "correct": 0,
+          "why": "Italics emphasise and guide the reader's eye."
+        },
+        {
+          "id": "q4",
+          "stage": "Doc 2",
+          "archetype": "Viewpoint",
+          "question": "What does \"bias\" mean?",
+          "options": [
+            "A one-sided view that favours one side",
+            "A balanced report",
+            "A list of facts"
+          ],
+          "correct": 0,
+          "why": "Bias leans one way; it is the opposite of balanced."
+        },
+        {
+          "id": "q5",
+          "stage": "Doc 3",
+          "archetype": "Fact & opinion",
+          "question": "How do you tell a fact from an opinion?",
+          "options": [
+            "A fact can be checked; an opinion is a feeling",
+            "Opinions are longer",
+            "Facts use capitals"
+          ],
+          "correct": 0,
+          "why": "Check the statement — if it can be proven it is a fact, if it is a view it is opinion."
         }
       ]
     }

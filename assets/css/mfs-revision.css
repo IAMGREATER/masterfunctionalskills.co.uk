@@ -6651,10 +6651,42 @@ html[data-dyslexia="true"] .mfs-l1-tutor-tip {
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 16px;
 }
+.rw-life-grid--two {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
 @media (max-width: 820px) {
   .rw-life-grid {
     grid-template-columns: 1fr;
   }
+}
+@media (max-width: 720px) {
+  .rw-life-grid--two {
+    grid-template-columns: 1fr;
+  }
+}
+/* Integrated Real-World Context Banner inside Worked Exam Model sections */
+.rw-inline-context {
+  background: var(--bg-card-alt, #f8fafc);
+  border: 1px solid var(--border, #cbd5e1);
+  border-top: 4px solid #0284c7;
+  border-radius: 14px;
+  padding: 18px 20px;
+  margin: 12px 0 22px 0;
+}
+@media (max-width: 640px) {
+  .rw-inline-context {
+    padding: 14px;
+  }
+}
+.rw-inline-context .rw-head {
+  margin-bottom: 8px;
+}
+.rw-inline-context-title {
+  margin: 0 0 12px 0;
+  font-size: 1.08rem;
+  font-weight: 800;
+  color: var(--navy-dark, #0f172a);
 }
 .rw-life-card {
   background: var(--bg-card-alt, #f8fafc);

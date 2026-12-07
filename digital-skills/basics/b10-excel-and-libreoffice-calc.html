@@ -220,6 +220,9 @@
           <span style="font-size:0.86rem; color:#64748b; font-weight:700;">6 Sections</span>
         </div>
         <ul class="sidebar-toc-list" id="tocList">
+          <!-- MFS-RW-PILOT:TOC-START -->
+          <li><a href="#real-world-life" class="sidebar-toc-link">Real-Life Uses</a></li>
+          <!-- MFS-RW-PILOT:TOC-END -->
           <li><a href="#teaching" class="sidebar-toc-link"><i class="fa-solid fa-book-open"></i> Step-by-Step Guide</a></li>
           <li><a href="#cheat-sheet" class="sidebar-toc-link"><i class="fa-solid fa-table-columns"></i> Reference Table</a></li>
           <li><a href="#visuals" class="sidebar-toc-link"><i class="fa-regular fa-image"></i> Visual Screenshots</a></li>
@@ -244,10 +247,81 @@
           <a href="../../video-solution.html?topic=dfs-level-1-sam-walkthrough" target="_blank" rel="noopener" class="btn-paper btn-paper-video" style="padding:8px 14px;"><i class="fa-solid fa-circle-play"></i> Open Walkthrough</a>
         </div>
 
+        <!-- MFS-RW-PILOT:LIFE-START -->
+        <section id="real-world-life" class="revision-section rw-section rw-life-section">
+          <div class="rw-head">
+            <span class="rw-kicker"><i class="fa-solid fa-earth-europe"></i> Real Life • Digital Skills Basics</span>
+          </div>
+          <div class="section-header-row" style="margin-bottom:8px;">
+            <h2 class="section-title"><i class="fa-solid fa-people-group"></i> Where You Use Spreadsheets in Home Budgets &amp; Work</h2>
+          </div>
+          <p class="rw-intro">Whether tracking monthly household groceries in Calc or totallings café/shop sales in Excel, columns, rows and simple <code>=SUM</code> totals save hours.</p>
+          <div class="rw-life-grid rw-life-grid--two">
+            <article class="rw-life-card">
+              <div class="rw-photo-wrap">
+                <img src="../../assets/img/book_photos/bksb_remediation/bksb_15.jpg" alt="Shopkeeper counting UK coins and till notes beside fresh market stock" loading="lazy" />
+              </div>
+              <div class="rw-card-body">
+                <div class="rw-card-tag"><i class="fa-solid fa-camera"></i> Daily Cash &amp; Takings</div>
+                <h3 class="rw-card-title">Rows, Columns &amp; Cell Names</h3>
+                <p class="rw-card-text">Every box has a clear grid address made from its Column letter and Row number (like <code>B4</code>).</p>
+              </div>
+            </article>
+            <article class="rw-life-card">
+              <div class="rw-photo-wrap">
+                <img src="../../assets/img/book_photos/bksb_remediation/bksb_30.jpg" alt="Woman seated at a desk beside books using a calculator and laptop spreadsheet" loading="lazy" />
+              </div>
+              <div class="rw-card-body">
+                <div class="rw-card-tag"><i class="fa-solid fa-camera"></i> Monthly Budgets</div>
+                <h3 class="rw-card-title">Formatting Currency (<code>£</code>) Cleanly</h3>
+                <p class="rw-card-text">Turning <code>4.5</code> into <code>£4.50</code> across a whole price column with one Currency format click.</p>
+              </div>
+            </article>
+          </div>
+        </section>
+<!-- MFS-RW-PILOT:LIFE-END -->
         <section id="teaching" class="revision-section">
           <div class="section-header-row">
             <h2 class="section-title"><i class="fa-solid fa-book-open"></i> Step-by-Step Practical Guide</h2>
           </div>
+          <!-- MFS-RW-PILOT:INLINE-START -->
+          <div class="rw-inline-context">
+            <div class="rw-head">
+              <span class="rw-kicker"><i class="fa-solid fa-book-open-reader"></i> Real-Life Context • Widen Columns &amp; Fix <code>###</code></span>
+            </div>
+            <h3 class="rw-inline-context-title">Why Spreadsheets Show <code>###</code> and How to Fix It in One Click</h3>
+            <div class="rw-story-grid">
+              <div class="rw-story-media">
+                <div class="rw-story-photo-card">
+                  <div class="rw-photo-wrap">
+                    <img src="../../assets/img/book_photos/bksb_remediation/bksb_34.jpg" alt="Man checking calculations in a notebook next to a laptop at a sunny desk" loading="lazy" />
+                  </div>
+                  <div class="rw-story-caption">Seeing <code>###</code> does NOT mean your sum failed — it just means the column needs widening!</div>
+                </div>
+                <div class="rw-prop-card">
+                  <div class="rw-prop-title"><span>EXCEL / CALC BASICS CHEAT CARD</span><span>First 3 Fixes</span></div>
+                <div class="rw-prop-row"><span><code>###</code> Error Display</span><strong>Double-click the border between column letters (e.g. <code>B|C</code>)</strong></div>
+                <div class="rw-prop-row"><span>Adding a Column</span><strong>Use <code>=SUM(C2:C8)</code> instead of adding by hand</strong></div>
+                <div class="rw-prop-row"><span>Numbers Cut Off?</span><strong>Widen column &amp; format prices to 2 decimal places (<code>£</code>)</strong></div>
+                  <div class="rw-prop-row rw-prop-total"><span>Golden Rule:</span><strong>Start EVERY calculation formula with <code>=</code></strong></div>
+                </div>
+              </div>
+              <div class="rw-story-body">
+                <h3>Meet the Quick Fix for Narrow Columns and Auto-Totals</h3>
+                <p class="rw-intro" style="margin-bottom:10px;">Beginners often panic when <code>###</code> fills a money cell — notice how two simple clicks fix both layout and totals cleanly:</p>
+                <ol class="rw-steps">
+                <li><span class="rw-step-num">1</span><span>Move the cursor onto the vertical line between two column letters (<code>C|D</code>) until it turns into a double arrow, then <strong>double-click</strong> to auto-fit.</span></li>
+                <li><span class="rw-step-num">2</span><span>Click the empty total box beneath a column of prices and tap the <strong>Sum (<code>Σ</code>)</strong> button (or type <code>=SUM(...)</code>).</span></li>
+                <li><span class="rw-step-num">3</span><span>Press <strong>Enter</strong> — the formula calculates automatically without touching a handheld calculator.</span></li>
+                </ol>
+                <div class="rw-subi-tip">
+                  <i class="fa-solid fa-circle-check"></i> <strong>Subi&#x27;s Real-Life Tip: Keep <code>£</code> out of your typed numbers! Type just <code>12.50</code> into the cell, then click the Currency format icon — typing <code>£</code> as text can stop <code>=SUM</code> from working!</strong>
+                </div>
+              </div>
+            </div>
+          </div>
+<!-- MFS-RW-PILOT:INLINE-END -->
+          
           <div class="dfs-steps-flow">
             
         <div class="dfs-step-card">

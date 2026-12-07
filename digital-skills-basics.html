@@ -213,6 +213,157 @@
 
   <section id="module-basics" style="padding:52px 0; background:var(--bg-page); border-bottom:1px solid var(--border);">
     <div class="mfs-container">
+      <!-- MFS-RW-HUB:START -->
+      <style>
+        .rw-hub-section {
+          background: var(--bg-card, #ffffff);
+          border: 1px solid var(--border, #cbd5e1);
+          border-radius: 16px;
+          padding: 22px 24px;
+          margin: 18px 0 26px 0;
+          box-shadow: 0 4px 12px rgba(15, 23, 42, 0.04);
+        }
+        @media (max-width: 640px) {
+          .rw-hub-section { padding: 16px; }
+        }
+        .rw-hub-kicker {
+          display: inline-flex;
+          align-items: center;
+          gap: 7px;
+          background: #eff6ff;
+          color: #1e40af;
+          border: 1px solid #bfdbfe;
+          border-radius: 999px;
+          padding: 4px 12px;
+          font-size: 0.8rem;
+          font-weight: 800;
+          margin-bottom: 8px;
+        }
+        .rw-hub-heading {
+          margin: 0 0 6px 0;
+          font-size: 1.35rem;
+          font-weight: 800;
+          color: var(--navy-dark, #0f172a);
+        }
+        .rw-hub-intro {
+          margin: 0 0 16px 0;
+          font-size: 0.96rem;
+          line-height: 1.6;
+          color: #334155;
+          max-width: 74ch;
+        }
+        .rw-hub-grid {
+          display: grid;
+          grid-template-columns: repeat(3, minmax(0, 1fr));
+          gap: 16px;
+        }
+        @media (max-width: 860px) {
+          .rw-hub-grid { grid-template-columns: 1fr; }
+        }
+        .rw-hub-card {
+          display: flex;
+          flex-direction: column;
+          background: var(--bg-card-alt, #f8fafc);
+          border: 1px solid var(--border, #cbd5e1);
+          border-radius: 12px;
+          overflow: hidden;
+          text-decoration: none;
+          color: inherit;
+          transition: transform 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
+        }
+        .rw-hub-card:hover {
+          transform: translateY(-2px);
+          border-color: #0284c7;
+          box-shadow: 0 8px 18px rgba(2, 132, 199, 0.10);
+        }
+        .rw-hub-photo {
+          width: 100%;
+          aspect-ratio: 16 / 10;
+          overflow: hidden;
+          background: #e2e8f0;
+          border-bottom: 1px solid var(--border, #e2e8f0);
+        }
+        .rw-hub-photo img {
+          width: 100%;
+          height: 100%;
+          object-fit: cover;
+          object-position: center 10%;
+          display: block;
+        }
+        .rw-hub-body {
+          padding: 13px 15px 15px;
+          display: flex;
+          flex-direction: column;
+          gap: 6px;
+          flex: 1;
+        }
+        .rw-hub-tag {
+          font-size: 0.76rem;
+          font-weight: 800;
+          color: #0369a1;
+        }
+        .rw-hub-title {
+          margin: 0;
+          font-size: 1rem;
+          font-weight: 800;
+          line-height: 1.35;
+          color: var(--navy-dark, #0f172a);
+        }
+        .rw-hub-text {
+          margin: 0;
+          font-size: 0.9rem;
+          line-height: 1.5;
+          color: #334155;
+        }
+        .rw-hub-cta {
+          margin-top: auto;
+          padding-top: 6px;
+          font-size: 0.85rem;
+          font-weight: 800;
+          color: #0284c7;
+        }
+      </style>
+      <div id="real-world-hub-showcase" class="rw-hub-section">
+        <span class="rw-hub-kicker"><i class="fa-solid fa-earth-europe"></i> Real Life • Digital Skills Basics</span>
+        <h2 class="rw-hub-heading">Everyday Skills You Will Master First</h2>
+        <p class="rw-hub-intro">Every unit starts with real home and workplace tasks — booking appointments calmly, sending job emails, keeping files tidy, and building confidence step by step.</p>
+        <div class="rw-hub-grid">
+          <a href="digital-skills/basics/b06-web-search-browsers-online-forms.html#real-world-life" class="rw-hub-card">
+            <div class="rw-hub-photo">
+              <img src="assets/img/book_photos/digital_thematic/d13_mock1_medical_portal.jpg" alt="Clinic staff member helping an older patient book an appointment on a bright monitor" loading="lazy" />
+            </div>
+            <div class="rw-hub-body">
+              <span class="rw-hub-tag">Booking Appointments</span>
+              <h3 class="rw-hub-title">Official Searches &amp; Online Forms</h3>
+              <p class="rw-hub-text">Spotting trusted links and filling required boxes calmly without losing your work.</p>
+              <span class="rw-hub-cta">Explore Search &amp; Forms &rarr;</span>
+            </div>
+          </a>
+          <a href="digital-skills/basics/b05-universal-app-functions-shortcuts.html#real-world-life" class="rw-hub-card">
+            <div class="rw-hub-photo">
+              <img src="assets/img/book_photos/workplace_office/checklist_clipboard.jpg" alt="Person ticking off completed checklist tasks with a pen on a notepad" loading="lazy" />
+            </div>
+            <div class="rw-hub-body">
+              <span class="rw-hub-tag">Faster Everyday Tasks</span>
+              <h3 class="rw-hub-title">Copy, Paste, Save &amp; Shortcuts</h3>
+              <p class="rw-hub-text">Saving hours with universal Ctrl shortcuts, clear folder trees, and File Explorer search.</p>
+              <span class="rw-hub-cta">Explore Universal Tools &rarr;</span>
+            </div>
+          </a>
+          <a href="digital-skills/basics/b07-email-attachments-and-everyday-help.html#real-world-life" class="rw-hub-card">
+            <div class="rw-hub-photo">
+              <img src="assets/img/book_photos/writing_l1_companion/f08_t1_grocery_delivery.jpg" alt="Woman unpacking fresh home grocery shopping bags onto a clean kitchen worktop" loading="lazy" />
+            </div>
+            <div class="rw-hub-body">
+              <span class="rw-hub-tag">Home &amp; Everyday Help</span>
+              <h3 class="rw-hub-title">Emailing CVs &amp; Order Receipts</h3>
+              <p class="rw-hub-text">Checking <code>To</code> and <code>Subject</code> lines cleanly and attaching the right finished document.</p>
+              <span class="rw-hub-cta">Explore Email &amp; Attachments &rarr;</span>
+            </div>
+          </a>
+        </div>
+      </div>
+<!-- MFS-RW-HUB:END -->
       <div style="margin-bottom:10px;">
         <span style="display:inline-block; background:#e0f2fe; color:#0369a1; font-weight:800; font-size:0.78rem; padding:4px 12px; border-radius:999px; text-transform:uppercase;">Module 1 • Absolute Foundations</span>
         <h2 style="font-size:1.7rem; margin:10px 0 6px;">Laptop Power, Mouse, Keyboard, Login &amp; Passwords</h2>

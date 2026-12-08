@@ -29,6 +29,293 @@
   // Available videos dictionary (slug/topic -> video details)
   // Available videos dictionary (slug/topic -> video details)
   const KNOWN_VIDEOS = {
+    'b01-turning-on-mouse-keyboard': {
+      ytId: 'Kt2JRjS2Kg4',
+      title: "Turning On, Mouse, Touchpad & Keyboard Basics \u2022 Masterclass Walkthrough",
+      series: "Digital Skills Basics",
+      tutor: "Tutor Subi",
+      poster: "assets/img/posters/dfs-b01-turning-on-mouse-keyboard-poster.jpg"
+    },
+    'b02-logging-in-forgotten-passwords': {
+      ytId: 'vNvcU6ZUlSI',
+      title: "Logging In & Forgotten Password Recovery \u2022 Masterclass Walkthrough",
+      series: "Digital Skills Basics",
+      tutor: "Tutor Sonya",
+      poster: "assets/img/posters/dfs-b02-logging-in-forgotten-passwords-poster.jpg"
+    },
+    'b03-windows-desktop-basic-programmes': {
+      ytId: 'oA_lc_5nhHA',
+      title: "Windows Desktop, Taskbar & Basic Programmes \u2022 Masterclass Walkthrough",
+      series: "Digital Skills Basics",
+      tutor: "Tutor Emma",
+      poster: "assets/img/posters/dfs-b03-windows-desktop-basic-programmes-poster.jpg"
+    },
+    'b04-files-folders-and-file-search': {
+      ytId: '0fRH3yEWlY0',
+      title: "Creating Folders, Saving Properly & File Search \u2022 Masterclass Walkthrough",
+      series: "Digital Skills Basics",
+      tutor: "Tutor Sonya",
+      poster: "assets/img/posters/dfs-b04-files-folders-and-file-search-poster.jpg"
+    },
+    'b05-universal-app-functions-shortcuts': {
+      ytId: '03mlhu0INp8',
+      title: "Universal Shortcuts: Copy, Paste, Undo & Saving PDFs \u2022 Masterclass Walkthrough",
+      series: "Digital Skills Basics",
+      tutor: "Tutor Subi",
+      poster: "assets/img/posters/dfs-b05-universal-app-functions-shortcuts-poster.jpg"
+    },
+    'b06-web-search-browsers-online-forms': {
+      ytId: 'm_n4R0tZt1M',
+      title: "Web Browsers, Safe Searching & Online Forms \u2022 Masterclass Walkthrough",
+      series: "Digital Skills Basics",
+      tutor: "Tutor Emma",
+      poster: "assets/img/posters/dfs-b06-web-search-browsers-online-forms-poster.jpg"
+    },
+    'b07-email-attachments-and-everyday-help': {
+      ytId: 'IEAQAsoK3Qk',
+      title: "Everyday Email, Attachments & Video Calls \u2022 Masterclass Walkthrough",
+      series: "Digital Skills Basics",
+      tutor: "Tutor Sonya",
+      poster: "assets/img/posters/dfs-b07-email-attachments-and-everyday-help-poster.jpg"
+    },
+    'b08-word-and-libreoffice-writer': {
+      ytId: 'WGlWq_pvIyU',
+      title: "Word & LibreOffice Writer Practical Guide \u2022 Masterclass Walkthrough",
+      series: "Digital Skills Basics",
+      tutor: "Tutor Subi",
+      poster: "assets/img/posters/dfs-b08-word-and-libreoffice-writer-poster.jpg"
+    },
+    'b09-powerpoint-and-libreoffice-impress': {
+      ytId: 'aJkvSDxfC8I',
+      title: "PowerPoint & LibreOffice Impress Practical Guide \u2022 Masterclass Walkthrough",
+      series: "Digital Skills Basics",
+      tutor: "Tutor Emma",
+      poster: "assets/img/posters/dfs-b09-powerpoint-and-libreoffice-impress-poster.jpg"
+    },
+    'b10-excel-and-libreoffice-calc': {
+      ytId: '1tcGXTaMCsM',
+      title: "Excel & LibreOffice Calc Formulas & Charts Guide \u2022 Masterclass Walkthrough",
+      series: "Digital Skills Basics",
+      tutor: "Tutor Emma",
+      poster: "assets/img/posters/dfs-b10-excel-and-libreoffice-calc-poster.jpg"
+    },
+    'e3-accessibility-display-settings': {
+      ytId: 'QNqavChiZrg',
+      title: "Display and Accessibility Settings \u2022 Masterclass Walkthrough",
+      series: "Digital Skills Entry 3",
+      tutor: "Tutor Sonya",
+      poster: "assets/img/posters/dfs-e3-accessibility-display-settings-poster.jpg"
+    },
+    'e3-combining-images-text': {
+      ytId: 'o7oidzEYCRM',
+      title: "Inserting and Resizing Images \u2022 Masterclass Walkthrough",
+      series: "Digital Skills Entry 3",
+      tutor: "Tutor Emma",
+      poster: "assets/img/posters/dfs-e3-combining-images-text-poster.jpg"
+    },
+    'e3-connecting-wifi-bluetooth': {
+      ytId: 'tQ2t0oGl93g',
+      title: "Connecting to Wi-Fi and Bluetooth Networks \u2022 Masterclass Walkthrough",
+      series: "Digital Skills Entry 3",
+      tutor: "Tutor Subi",
+      poster: "assets/img/posters/dfs-e3-connecting-wifi-bluetooth-poster.jpg"
+    },
+    'e3-device-controls-navigation': {
+      ytId: '_SLlKR6MQ9o',
+      title: "Power, Login and Desktop Navigation \u2022 Masterclass Walkthrough",
+      series: "Digital Skills Entry 3",
+      tutor: "Tutor Sonya",
+      poster: "assets/img/posters/dfs-e3-device-controls-navigation-poster.jpg"
+    },
+    'e3-digital-wellbeing-posture': {
+      ytId: 'jtS3gJmTfMw',
+      title: "Digital Wellbeing, Screen Breaks and Footprints \u2022 Masterclass Walkthrough",
+      series: "Digital Skills Entry 3",
+      tutor: "Tutor Emma",
+      poster: "assets/img/posters/dfs-e3-digital-wellbeing-posture-poster.jpg"
+    },
+    'e3-email-attachments-contacts': {
+      ytId: 'QU3YEBrBjQU',
+      title: "Email Attachments and Contacts List \u2022 Masterclass Walkthrough",
+      series: "Digital Skills Entry 3",
+      tutor: "Tutor Subi",
+      poster: "assets/img/posters/dfs-e3-email-attachments-contacts-poster.jpg"
+    },
+    'e3-email-compose-reply-forward': {
+      ytId: 'GK_Hf3U2sis',
+      title: "Composing, Replying and Forwarding Emails \u2022 Masterclass Walkthrough",
+      series: "Digital Skills Entry 3",
+      tutor: "Tutor Sonya",
+      poster: "assets/img/posters/dfs-e3-email-compose-reply-forward-poster.jpg"
+    },
+    'e3-formatting-aligning-bullets': {
+      ytId: '2uTSL-YfyqQ',
+      title: "Document Formatting and Bullet Lists \u2022 Masterclass Walkthrough",
+      series: "Digital Skills Entry 3",
+      tutor: "Tutor Emma",
+      poster: "assets/img/posters/dfs-e3-formatting-aligning-bullets-poster.jpg"
+    },
+    'e3-hardware-software-devices': {
+      ytId: 'QOQcsCkN3Zo',
+      title: "Hardware, Software and Digital Devices \u2022 Masterclass Walkthrough",
+      series: "Digital Skills Entry 3",
+      tutor: "Tutor Subi",
+      poster: "assets/img/posters/dfs-e3-hardware-software-devices-poster.jpg"
+    },
+    'e3-messaging-video-calls': {
+      ytId: '-byAr8-39zI',
+      title: "Video Calling and Digital Messaging \u2022 Masterclass Walkthrough",
+      series: "Digital Skills Entry 3",
+      tutor: "Tutor Sonya",
+      poster: "assets/img/posters/dfs-e3-messaging-video-calls-poster.jpg"
+    },
+    'e3-online-forms-account-setup': {
+      ytId: 'QzcMhulm7kc',
+      title: "Filling Online Forms and Account Setup \u2022 Masterclass Walkthrough",
+      series: "Digital Skills Entry 3",
+      tutor: "Tutor Emma",
+      poster: "assets/img/posters/dfs-e3-online-forms-account-setup-poster.jpg"
+    },
+    'e3-online-shopping-booking': {
+      ytId: 'QDTSj8ssj4Q',
+      title: "Searching, Buying and Booking Services Online \u2022 Masterclass Walkthrough",
+      series: "Digital Skills Entry 3",
+      tutor: "Tutor Subi",
+      poster: "assets/img/posters/dfs-e3-online-shopping-booking-poster.jpg"
+    },
+    'e3-organising-files-folders': {
+      ytId: 'nJorII9lHV4',
+      title: "Organising Files and Folders \u2022 Masterclass Walkthrough",
+      series: "Digital Skills Entry 3",
+      tutor: "Tutor Sonya",
+      poster: "assets/img/posters/dfs-e3-organising-files-folders-poster.jpg"
+    },
+    'e3-passwords-privacy-scams': {
+      ytId: 'bOEyf4ArK9U',
+      title: "Strong Passwords, Personal Privacy and Scams \u2022 Masterclass Walkthrough",
+      series: "Digital Skills Entry 3",
+      tutor: "Tutor Emma",
+      poster: "assets/img/posters/dfs-e3-passwords-privacy-scams-poster.jpg"
+    },
+    'e3-searching-files-local-cloud': {
+      ytId: 'j2Yd9JDf5NA',
+      title: "Searching Files and Local vs Cloud Storage \u2022 Masterclass Walkthrough",
+      series: "Digital Skills Entry 3",
+      tutor: "Tutor Subi",
+      poster: "assets/img/posters/dfs-e3-searching-files-local-cloud-poster.jpg"
+    },
+    'e3-spellcheck-proofing-saving': {
+      ytId: 'qjha3goU-6o',
+      title: "Spellcheck, Proofreading and Saving Files \u2022 Masterclass Walkthrough",
+      series: "Digital Skills Entry 3",
+      tutor: "Tutor Sonya",
+      poster: "assets/img/posters/dfs-e3-spellcheck-proofing-saving-poster.jpg"
+    },
+    'e3-spreadsheets-simple-data': {
+      ytId: 'VznF64K8Oig',
+      title: "Entering Data into Simple Spreadsheets \u2022 Masterclass Walkthrough",
+      series: "Digital Skills Entry 3",
+      tutor: "Tutor Emma",
+      poster: "assets/img/posters/dfs-e3-spreadsheets-simple-data-poster.jpg"
+    },
+    'e3-word-processing-basics': {
+      ytId: 'vHvvx-FXTmo',
+      title: "Word Processing: Entering Text and Fonts \u2022 Masterclass Walkthrough",
+      series: "Digital Skills Entry 3",
+      tutor: "Tutor Subi",
+      poster: "assets/img/posters/dfs-e3-word-processing-basics-poster.jpg"
+    },
+    'l1-calendar-meeting-scheduling': {
+      ytId: 'hOPNC1ms7qI',
+      title: "Calendar Management & Meeting Scheduling \u2022 Masterclass Walkthrough",
+      series: "Digital Skills Level 1",
+      tutor: "Tutor Emma",
+      poster: "assets/img/posters/dfs-l1-calendar-meeting-scheduling-poster.jpg"
+    },
+    'l1-collaborative-tools-cloud-sharing': {
+      ytId: 'HGulBsQjqxQ',
+      title: "Cloud Sharing, Permissions & Collaboration \u2022 Masterclass Walkthrough",
+      series: "Digital Skills Level 1",
+      tutor: "Tutor Subi",
+      poster: "assets/img/posters/dfs-l1-collaborative-tools-cloud-sharing-poster.jpg"
+    },
+    'l1-combining-software-pdf-export': {
+      ytId: 'laO42uT1Jxw',
+      title: "Integrating Applications & PDF Export \u2022 Masterclass Walkthrough",
+      series: "Digital Skills Level 1",
+      tutor: "Tutor Sonya",
+      poster: "assets/img/posters/dfs-l1-combining-software-pdf-export-poster.jpg"
+    },
+    'l1-copyright-plagiarism-dse': {
+      ytId: 'ZUYFKIJ4Yl4',
+      title: "Copyright, Fair Use, DSE & Ergonomics \u2022 Masterclass Walkthrough",
+      series: "Digital Skills Level 1",
+      tutor: "Tutor Emma",
+      poster: "assets/img/posters/dfs-l1-copyright-plagiarism-dse-poster.jpg"
+    },
+    'l1-cybersecurity-malware-defence': {
+      ytId: 'ULnKQmohkCA',
+      title: "Cybersecurity, Malware & Antivirus Defence \u2022 Masterclass Walkthrough",
+      series: "Digital Skills Level 1",
+      tutor: "Tutor Subi",
+      poster: "assets/img/posters/dfs-l1-cybersecurity-malware-defence-poster.jpg"
+    },
+    'l1-data-visualisation-charts': {
+      ytId: '0fGreTlTKeg',
+      title: "Charts & Data Visualisation \u2022 Masterclass Walkthrough",
+      series: "Digital Skills Level 1",
+      tutor: "Tutor Sonya",
+      poster: "assets/img/posters/dfs-l1-data-visualisation-charts-poster.jpg"
+    },
+    'l1-evaluating-online-services': {
+      ytId: 'em3yWuS736M',
+      title: "Evaluating Online Services & Information \u2022 Masterclass Walkthrough",
+      series: "Digital Skills Level 1",
+      tutor: "Tutor Emma",
+      poster: "assets/img/posters/dfs-l1-evaluating-online-services-poster.jpg"
+    },
+    'l1-file-compression-zipping': {
+      ytId: 'pf_hVP_vzlA',
+      title: "File Compression & Archiving (ZIP) \u2022 Masterclass Walkthrough",
+      series: "Digital Skills Level 1",
+      tutor: "Tutor Subi",
+      poster: "assets/img/posters/dfs-l1-file-compression-zipping-poster.jpg"
+    },
+    'l1-multi-factor-authentication-banking': {
+      ytId: 'yrdq8eEhKJw',
+      title: "Multi-Factor Authentication & Online Banking \u2022 Masterclass Walkthrough",
+      series: "Digital Skills Level 1",
+      tutor: "Tutor Emma",
+      poster: "assets/img/posters/dfs-l1-multi-factor-authentication-banking-poster.jpg"
+    },
+    'l1-network-connections-security': {
+      ytId: 'ef0AThP4xJw',
+      title: "Network Security & Public Wi-Fi Risks \u2022 Masterclass Walkthrough",
+      series: "Digital Skills Level 1",
+      tutor: "Tutor Subi",
+      poster: "assets/img/posters/dfs-l1-network-connections-security-poster.jpg"
+    },
+    'l1-portal-uploads-customer-support': {
+      ytId: 'rs48DUaanWM',
+      title: "Document Uploads & Digital Support Portals \u2022 Masterclass Walkthrough",
+      series: "Digital Skills Level 1",
+      tutor: "Tutor Emma",
+      poster: "assets/img/posters/dfs-l1-portal-uploads-customer-support-poster.jpg"
+    },
+    'l1-presentations-multimedia': {
+      ytId: 'JRe91tIvpKg',
+      title: "Designing Digital Presentations & Slide Design \u2022 Masterclass Walkthrough",
+      series: "Digital Skills Level 1",
+      tutor: "Tutor Subi",
+      poster: "assets/img/posters/dfs-l1-presentations-multimedia-poster.jpg"
+    },
+    'l1-uk-gdpr-data-protection-privacy': {
+      ytId: 'e7ckC6NhGxI',
+      title: "UK GDPR, Privacy & Digital Footprints \u2022 Masterclass Walkthrough",
+      series: "Digital Skills Level 1",
+      tutor: "Tutor Sonya",
+      poster: "assets/img/posters/dfs-l1-uk-gdpr-data-protection-privacy-poster.jpg"
+    },
     'dfs-spreadsheet-formatting-charts-if-logic': {
       ytId: 'glg4XJU6dVg',
       title: "Conditional Formatting, Charts & =IF Logic \u2022 Masterclass Walkthrough",

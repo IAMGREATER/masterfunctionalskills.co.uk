@@ -190,7 +190,7 @@
         </button>
       </div>
     </div>
-    <script src="assets/js/mfs-mobile.js?v=20261208v4" defer></script>
+    <script src="assets/js/mfs-mobile.js?v=20261208v5" defer></script>
   </header>
 
   <section class="mfs-hero-section">
@@ -401,8 +401,8 @@
       </div>
 
       <div id="basicsUnitsDirectory">
-        <div class="mfs-hub-unit" id="basics-module-1" data-unit-cat="devices" data-default-collapsed="0">
-          <button type="button" class="mfs-hub-unit-head" aria-expanded="true">
+        <div class="mfs-hub-unit is-collapsed" id="basics-module-1" data-unit-cat="devices" data-default-collapsed="1">
+          <button type="button" class="mfs-hub-unit-head" aria-expanded="false">
             <span class="mfs-hub-unit-left"><i class="fa-solid fa-laptop"></i><span>Module 1: Laptop Power, Mouse, Keyboard, Login &amp; Passwords</span></span>
             <span class="mfs-hub-unit-right"><span class="mfs-hub-unit-count">3 units</span><i class="fa-solid fa-chevron-down mfs-hub-unit-chev"></i></span>
           </button>
@@ -727,6 +727,7 @@
 
       function expandUnitById(id) {
         if (!id) return;
+        if (id === 'module-basics') id = 'basics-module-1';
         var el = document.getElementById(id);
         if (!el) return;
         var unit = el.classList.contains('mfs-hub-unit') ? el : el.closest('.mfs-hub-unit');

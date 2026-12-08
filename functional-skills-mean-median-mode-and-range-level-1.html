@@ -291,6 +291,9 @@
         <ul class="sidebar-toc-list" id="tocList">
           <li><a href="#video-station" class="toc-link">Video Masterclass</a></li>
           <li><a href="#specification" class="toc-link">Level 1 Topics</a></li>
+          <!-- MFS-RW-PILOT:TOC-START -->
+          <li><a href="#real-world-life" class="toc-link">Real-Life Uses</a></li>
+          <!-- MFS-RW-PILOT:TOC-END -->
           <li><a href="#golden-rules" class="toc-link">Golden Rules</a></li>
           <li><a href="#skill-1" class="toc-link">1. Mean &amp; Range Step-by-Step (...</a></li>
           <li><a href="#worked-exam-models" class="toc-link">Worked Exam Model</a></li>
@@ -487,7 +490,40 @@
     </section>
 
     <!-- GOLDEN RULES -->
-    <section id="golden-rules" class="revision-section">
+    <!-- MFS-RW-PILOT:LIFE-START -->
+        <section id="real-world-life" class="revision-section rw-section rw-life-section">
+          <div class="rw-head">
+            <span class="rw-kicker"><i class="fa-solid fa-earth-europe"></i> Real Life • Maths Level 1</span>
+          </div>
+          <div class="section-header-row" style="margin-bottom:8px;">
+            <h2 class="section-title"><i class="fa-solid fa-people-group"></i> <span>Using Mean Average &amp; Range to Compare Wages, Times &amp; Scores</span></h2>
+          </div>
+          <p class="rw-intro">At Level 1, employers and sports teams look at TWO big summary numbers: <strong>Mean</strong> (<code>typical daily average</code>) and <strong>Range</strong> (<code>how consistent vs wildly spread out scores are</code>).</p>
+          <div class="rw-life-grid rw-life-grid--two">
+            <article class="rw-life-card">
+              <div class="rw-photo-wrap">
+                <img src="assets/img/book_photos/maths_l1_core/ml1_t27.jpg" alt="Supervisor logging daily delivery fleet mileage readings neatly on a clipboard" loading="lazy" />
+              </div>
+              <div class="rw-card-body">
+                <div class="rw-card-tag"><i class="fa-solid fa-camera"></i> Mean Average</div>
+                <h3 class="rw-card-title"><code>Add All Values ÷ How Many Items</code></h3>
+                <p class="rw-card-text">Adding 5 daily shift totals cleanly (<code>e.g. 240 ÷ 5 = 48 miles per day</code>).</p>
+              </div>
+            </article>
+            <article class="rw-life-card">
+              <div class="rw-photo-wrap">
+                <img src="assets/img/book_photos/maths_l2_companion/ml2w_27.jpg" alt="Manager comparing performance spread and bar graphs side by side at an office" loading="lazy" />
+              </div>
+              <div class="rw-card-body">
+                <div class="rw-card-tag"><i class="fa-solid fa-camera"></i> Range = Consistency</div>
+                <h3 class="rw-card-title"><code>Highest Minus Lowest</code> Tests Spread</h3>
+                <p class="rw-card-text">A smaller <strong>Range</strong> (<code>e.g. Range = 4</code> vs <code>Range = 28</code>) shows steadier, more reliable results!</p>
+              </div>
+            </article>
+          </div>
+        </section>
+<!-- MFS-RW-PILOT:LIFE-END -->
+        <section id="golden-rules" class="revision-section">
       <div class="section-header-row">
         <h2 class="section-title"><i class="fa-solid fa-lightbulb"></i> Core Level 1 Golden Rules: Calculating the Mean and Range (Level 1)</h2>
       </div>
@@ -549,7 +585,45 @@
       <div class="section-header-row">
         <h2 class="section-title"><i class="fa-solid fa-graduation-cap"></i> Level 1 Step-by-Step Worked Exam Model</h2>
       </div>
-      <div class="model-example-card" style="margin-bottom:24px;">
+          <!-- MFS-RW-PILOT:INLINE-START -->
+          <div class="rw-inline-context">
+            <div class="rw-head">
+              <span class="rw-kicker"><i class="fa-solid fa-book-open-reader"></i> Real-Life Context • Comparing Two Warehouse Packers Cleanly</span>
+            </div>
+            <h3 class="rw-inline-context-title">Why High Mean Needs Low Range to Compare Two Teams Fairly</h3>
+            <div class="rw-story-grid">
+              <div class="rw-story-media">
+                <div class="rw-story-photo-card">
+                  <div class="rw-photo-wrap">
+                    <img src="assets/img/book_photos/maths_l1_core/ml1_t22.jpg" alt="Supervisor circling weekly dispatch statistics carefully across clipboard sheets" loading="lazy" />
+                  </div>
+                  <div class="rw-story-caption">Two workers average the SAME <code>40 parcels/hr</code> — checking the <strong>Range (<code>High − Low</code>)</strong> reveals who stays steady every day!</div>
+                </div>
+                <div class="rw-prop-card">
+                  <div class="rw-prop-title"><span>LEVEL 1 AVERAGES &amp; RANGE</span><span>Core Pair</span></div>
+                <div class="rw-prop-row"><span><strong>Mean</strong> (Average)</span><strong>Step 1: Sum ALL numbers → Step 2: Divide by item count</strong></div>
+                <div class="rw-prop-row"><span><strong>Range</strong> (Spread)</span><strong><strong>Largest value − Smallest value</strong> (<code>NOT an average!</code>)</strong></div>
+                <div class="rw-prop-row"><span>Reverse Mean Q</span><strong>Mean <code>6</code> across <code>5</code> days → <strong>Total must equal <code>6 × 5 = 30</code></strong>!</strong></div>
+                  <div class="rw-prop-row rw-prop-total"><span>Keep Careful:</span><strong>Count zeros too when dividing (<code>0, 4, 6, 10</code> = <code>20 ÷ 4 = 5</code>!)</strong></div>
+                </div>
+              </div>
+              <div class="rw-story-body">
+                <h3>Meet the Zero-Count Trap in Weekly Totals</h3>
+                <p class="rw-intro" style="margin-bottom:10px;">Notice how accidentally skipping a zero-day shifts a Mean completely:</p>
+                <ol class="rw-steps">
+                <li><span class="rw-step-num">1</span><span><strong>Include every <code>0</code> entry in the item count</strong>: <code>[0, 4, 8]</code> sums to <code>12</code> across <strong>3</strong> days → Mean = <code>12 ÷ 3 =</code> <strong><code>4</code></strong>, NOT <code>12 ÷ 2 = 6</code>!</span></li>
+                <li><span class="rw-step-num">2</span><span>Check <strong>Range</strong> stays <strong>non-negative</strong>: ALWAYS subtract <code>smallest</code> FROM <code>largest</code> even if numbers aren&#x27;t sorted yet (<code>38 − 14 = 24</code>).</span></li>
+                <li><span class="rw-step-num">3</span><span><strong>Reverse Mean puzzle</strong>: if 4 bills mean <code>£25</code>, total is <code>£100</code> (<code>25 × 4</code>) — subtract the 3 known bills to reveal the missing 4th bill cleanly!</span></li>
+                </ol>
+                <div class="rw-subi-tip">
+                  <i class="fa-solid fa-circle-check"></i> <strong>Subi&#x27;s Real-Life Tip: Before accepting any calculated <strong>Mean</strong>, check it sits cleanly <strong>inside your smallest and largest numbers</strong> — a Mean bigger than your maximum score guarantees an arithmetic slip!</strong>
+                </div>
+              </div>
+            </div>
+          </div>
+<!-- MFS-RW-PILOT:INLINE-END -->
+          
+          <div class="model-example-card" style="margin-bottom:24px;">
         <div class="model-card-header">
           <span class="model-badge"><i class="fa-solid fa-graduation-cap"></i> Level 1 Benchmark Exam Model</span>
           <span class="model-marks-pill">4 Marks (Calculator Section)</span>

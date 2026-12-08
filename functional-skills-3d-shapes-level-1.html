@@ -291,6 +291,9 @@
         <ul class="sidebar-toc-list" id="tocList">
           <li><a href="#video-station" class="toc-link">Video Masterclass</a></li>
           <li><a href="#specification" class="toc-link">Level 1 Topics</a></li>
+          <!-- MFS-RW-PILOT:TOC-START -->
+          <li><a href="#real-world-life" class="toc-link">Real-Life Uses</a></li>
+          <!-- MFS-RW-PILOT:TOC-END -->
           <li><a href="#golden-rules" class="toc-link">Golden Rules</a></li>
           <li><a href="#skill-1" class="toc-link">1. Faces, Edges &amp; Vertices Dir...</a></li>
           <li><a href="#worked-exam-models" class="toc-link">Worked Exam Model</a></li>
@@ -490,7 +493,40 @@
     </section>
 
     <!-- GOLDEN RULES -->
-    <section id="golden-rules" class="revision-section">
+    <!-- MFS-RW-PILOT:LIFE-START -->
+        <section id="real-world-life" class="revision-section rw-section rw-life-section">
+          <div class="rw-head">
+            <span class="rw-kicker"><i class="fa-solid fa-earth-europe"></i> Real Life • Maths Level 1</span>
+          </div>
+          <div class="section-header-row" style="margin-bottom:8px;">
+            <h2 class="section-title"><i class="fa-solid fa-people-group"></i> <span>Using Faces, Edges, Vertices &amp; Cross-Sections in Packaging</span></h2>
+          </div>
+          <p class="rw-intro">Packaging designers and delivery teams check 3D properties — <strong>faces</strong> (flat/curved surfaces), <strong>edges</strong> (where two faces meet) and <strong>vertices</strong> (corners) — to pack vans safely.</p>
+          <div class="rw-life-grid rw-life-grid--two">
+            <article class="rw-life-card">
+              <div class="rw-photo-wrap">
+                <img src="assets/img/book_photos/maths_l1_core/ml1_t04.jpg" alt="Warehouse staff stacking neat cuboid distribution cartons safely along high racks" loading="lazy" />
+              </div>
+              <div class="rw-card-body">
+                <div class="rw-card-tag"><i class="fa-solid fa-camera"></i> Cuboids &amp; Prisms</div>
+                <h3 class="rw-card-title">Same Slice Straight Through = A Prism!</h3>
+                <p class="rw-card-text">Whether hexagonal sweet boxes or triangular tent roofs, prisms keep an identical cross-section end-to-end.</p>
+              </div>
+            </article>
+            <article class="rw-life-card">
+              <div class="rw-photo-wrap">
+                <img src="assets/img/book_photos/maths_l1_core/ml1_t05.jpg" alt="Depot worker checking box shapes and packaging labels beside wooden pallets" loading="lazy" />
+              </div>
+              <div class="rw-card-body">
+                <div class="rw-card-tag"><i class="fa-solid fa-camera"></i> Counting Properties</div>
+                <h3 class="rw-card-title">Faces, Edges &amp; Vertices Without Double-Counting</h3>
+                <p class="rw-card-text">Counting systematically top → sides → bottom prevents missing edges around hidden rear corners.</p>
+              </div>
+            </article>
+          </div>
+        </section>
+<!-- MFS-RW-PILOT:LIFE-END -->
+        <section id="golden-rules" class="revision-section">
       <div class="section-header-row">
         <h2 class="section-title"><i class="fa-solid fa-lightbulb"></i> Core Level 1 Golden Rules: Common 3D Shapes — Faces, Edges and Vertices (Level 1)</h2>
       </div>
@@ -552,7 +588,45 @@
       <div class="section-header-row">
         <h2 class="section-title"><i class="fa-solid fa-graduation-cap"></i> Level 1 Step-by-Step Worked Exam Model</h2>
       </div>
-      <div class="model-example-card" style="margin-bottom:24px;">
+          <!-- MFS-RW-PILOT:INLINE-START -->
+          <div class="rw-inline-context">
+            <div class="rw-head">
+              <span class="rw-kicker"><i class="fa-solid fa-book-open-reader"></i> Real-Life Context • Warehouse Crate &amp; Toblerone Prism Packing</span>
+            </div>
+            <h3 class="rw-inline-context-title">Top-Middle-Bottom Counting Rule for Faces, Edges &amp; Vertices</h3>
+            <div class="rw-story-grid">
+              <div class="rw-story-media">
+                <div class="rw-story-photo-card">
+                  <div class="rw-photo-wrap">
+                    <img src="assets/img/book_photos/maths_l1_core/ml1_t20.jpg" alt="Worker holding perforated packaging cardboard trays beside neatly folded cuboids" loading="lazy" />
+                  </div>
+                  <div class="rw-story-caption">Try <code>&#x27;Top ring + Middle uprights + Bottom ring&#x27;</code> on prisms: triangular prism = <code>3 + 3 + 3 = 9 edges</code>, <code>5 faces</code>, <code>6 vertices</code>!</div>
+                </div>
+                <div class="rw-prop-card">
+                  <div class="rw-prop-title"><span>3D SHAPE PROPERTIES</span><span>F / E / V Table</span></div>
+                <div class="rw-prop-row"><span>Cube / Cuboid</span><strong><code>6</code> faces, <code>12</code> edges, <code>8</code> vertices (<code>corners</code>)</strong></div>
+                <div class="rw-prop-row"><span>Triangular Prism</span><strong><code>5</code> faces (<code>2 tri + 3 rect</code>), <code>9</code> edges, <code>6</code> vertices</strong></div>
+                <div class="rw-prop-row"><span>Square Pyramid</span><strong><code>5</code> faces (<code>1 sq + 4 tri</code>), <code>8</code> edges, <code>5</code> vertices</strong></div>
+                  <div class="rw-prop-row rw-prop-total"><span>Vocab Check:</span><strong><code>Vertex</code> = 1 corner; <code>Vertices</code> = plural corners!</strong></div>
+                </div>
+              </div>
+              <div class="rw-story-body">
+                <h3>Meet the Ring-Count Method for Any Prism or Pyramid</h3>
+                <p class="rw-intro" style="margin-bottom:10px;">Notice how breaking a 3D diagram into Top / Sides / Bottom prevents ever losing track of dotted hidden lines:</p>
+                <ol class="rw-steps">
+                <li><span class="rw-step-num">1</span><span><strong>Spot Pyramid vs Prism straight away</strong>: pyramids taper cleanly up to <strong>one point (apex)</strong> using triangles; prisms hold <strong>flat matching ends</strong> linked by rectangles.</span></li>
+                <li><span class="rw-step-num">2</span><span>Count edges using rings: e.g. <strong>square-based pyramid</strong> = <code>4</code> base square edges + <code>4</code> sloping edges up to apex = <strong><code>8</code> edges</strong>.</span></li>
+                <li><span class="rw-step-num">3</span><span>Remember dotted lines on 3D drawings show <strong>hidden back edges</strong> you must still include!</span></li>
+                </ol>
+                <div class="rw-subi-tip">
+                  <i class="fa-solid fa-circle-check"></i> <strong>Subi&#x27;s Real-Life Tip: Even a cereal packet cut cleanly across its width shows a <strong>rectangle</strong> every slice — that makes any box/cuboid a <strong>rectangular prism</strong> too!</strong>
+                </div>
+              </div>
+            </div>
+          </div>
+<!-- MFS-RW-PILOT:INLINE-END -->
+          
+          <div class="model-example-card" style="margin-bottom:24px;">
         <div class="model-card-header">
           <span class="model-badge"><i class="fa-solid fa-graduation-cap"></i> Level 1 Benchmark Exam Model</span>
           <span class="model-marks-pill">3 Marks (Non-Calculator Section)</span>

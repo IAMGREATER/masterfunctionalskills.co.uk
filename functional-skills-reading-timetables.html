@@ -409,6 +409,9 @@
         <ul class="sidebar-toc-list" id="tocList">
           <li><a href="#video-station" class="sidebar-toc-link"><i class="fa-brands fa-youtube"></i> Video Masterclass</a></li>
           <li><a href="#specification" class="sidebar-toc-link active"><i class="fa-solid fa-clipboard-check"></i> Level 1 Topics</a></li>
+          <!-- MFS-RW-PILOT:TOC-START -->
+          <li><a href="#real-world-life" class="sidebar-toc-link">Real-Life Uses</a></li>
+          <!-- MFS-RW-PILOT:TOC-END -->
           <li><a href="#golden-rules" class="sidebar-toc-link"><i class="fa-solid fa-lightbulb"></i> Golden Rules</a></li>
           <li><a href="#skill-1" class="sidebar-toc-link"><i class="fa-solid fa-shapes"></i> 1. Reading the Grid</a></li>
           <li><a href="#skill-2" class="sidebar-toc-link"><i class="fa-solid fa-shapes"></i> 2. Journey Times</a></li>
@@ -520,6 +523,39 @@
           </div>
         </section>
 
+        <!-- MFS-RW-PILOT:LIFE-START -->
+        <section id="real-world-life" class="revision-section rw-section rw-life-section">
+          <div class="rw-head">
+            <span class="rw-kicker"><i class="fa-solid fa-earth-europe"></i> Real Life • Maths Level 1</span>
+          </div>
+          <div class="section-header-row" style="margin-bottom:8px;">
+            <h2 class="section-title"><i class="fa-solid fa-people-group"></i> <span>Reading UK Bus &amp; Train Timetables Without Missing Connections</span></h2>
+          </div>
+          <p class="rw-intro">Planning a morning train to arrive before a <code>10:30</code> job interview means tracking columns <strong>top to bottom (<code>one train&#x27;s journey</code>)</strong>, catching dash (<code>—</code>) skipped stops, and subtracting time cleanly in <strong>hours and 60 minutes</strong>.</p>
+          <div class="rw-life-grid rw-life-grid--two">
+            <article class="rw-life-card">
+              <div class="rw-photo-wrap">
+                <img src="assets/img/book_photos/maths_thematic/m8_bus_train_timetable.jpg" alt="Traveller reading a huge UK station departures screen showing times and platforms" loading="lazy" />
+              </div>
+              <div class="rw-card-body">
+                <div class="rw-card-tag"><i class="fa-solid fa-camera"></i> Station Boards</div>
+                <h3 class="rw-card-title">Columns = One Service; Rows = Same Stop</h3>
+                <p class="rw-card-text">Follow <strong>down one column</strong> to trace a single bus/train from start town to end town.</p>
+              </div>
+            </article>
+            <article class="rw-life-card">
+              <div class="rw-photo-wrap">
+                <img src="assets/img/book_photos/maths_e3_core/me3_s17.jpg" alt="Station staff checking timetable schedules standing right beside an arriving UK train" loading="lazy" />
+              </div>
+              <div class="rw-card-body">
+                <div class="rw-card-tag"><i class="fa-solid fa-camera"></i> Dashes (<code>—</code>) Matter</div>
+                <h3 class="rw-card-title"><code>—</code> Means This Express Train Skips Your Station!</h3>
+                <p class="rw-card-text">Never trace across onto a different column if your chosen service shows a <code>—</code> dash at your stop!</p>
+              </div>
+            </article>
+          </div>
+        </section>
+<!-- MFS-RW-PILOT:LIFE-END -->
         <section id="golden-rules" class="revision-section">
           <div class="section-header-row">
             <h2 class="section-title"><i class="fa-solid fa-lightbulb"></i> Golden Rules for Reading Timetables</h2>
@@ -662,6 +698,44 @@
           <div class="section-header-row">
             <h2 class="section-title"><i class="fa-solid fa-graduation-cap"></i> Step-by-Step Worked Exam Models</h2>
           </div>
+          <!-- MFS-RW-PILOT:INLINE-START -->
+          <div class="rw-inline-context">
+            <div class="rw-head">
+              <span class="rw-kicker"><i class="fa-solid fa-book-open-reader"></i> Real-Life Context • Catching the Latest Train for a <code>10:15</code> Meeting</span>
+            </div>
+            <h3 class="rw-inline-context-title">Work Backwards From Arrival Time + Subtract Using <code>60</code>-Minute Hours!</h3>
+            <div class="rw-story-grid">
+              <div class="rw-story-media">
+                <div class="rw-story-photo-card">
+                  <div class="rw-photo-wrap">
+                    <img src="assets/img/book_photos/maths_l1_comp_extra/ml1w_24.jpg" alt="Commuter checking wristwatch against a crisp UK station clock beside train tracks" loading="lazy" />
+                  </div>
+                  <div class="rw-story-caption">Add <code>walk time</code> BEFORE arrival (<code>10:15 − 10 mins walk = arrive station by 10:05</code>), then scan your <strong>Destination Row</strong> left to right!</div>
+                </div>
+                <div class="rw-prop-card">
+                  <div class="rw-prop-title"><span>TIMETABLE GOLDEN CHECKS</span><span>Zero Missed Trains</span></div>
+                <div class="rw-prop-row"><span>Latest Departure</span><strong>Find arrival stop FIRST → pick latest time <strong>before</strong> deadline!</strong></div>
+                <div class="rw-prop-row"><span>Duration (<code>09:42 → 10:15</code>)</span><strong>Jump via whole hour: <code>+18m</code> to <code>10:00</code> + <code>+15m</code> = <strong><code>33 mins</code></strong></strong></div>
+                <div class="rw-prop-row"><span>Dash (<code>—</code>) Box</span><strong>Train zooms straight past without stopping — pick another!</strong></div>
+                  <div class="rw-prop-row rw-prop-total"><span>Never Use 100!</span><strong><code>1 hour = 60 mins</code> — NEVER subtract <code>10:15 − 09:42 = 0.73</code>!</strong></div>
+                </div>
+              </div>
+              <div class="rw-story-body">
+                <h3>Meet the Whole-Hour Hop for Travel Duration</h3>
+                <p class="rw-intro" style="margin-bottom:10px;">Notice how NEVER stacking times in normal decimal subtraction prevents <code>73-minute</code> mistakes completely:</p>
+                <ol class="rw-steps">
+                <li><span class="rw-step-num">1</span><span><strong>Step to the next clean clock hour FIRST</strong>: <code>08:45</code> → <strong><code>+15 mins</code></strong> lands at <code>09:00</code> → <strong><code>+1 hr 20 mins</code></strong> reaches <code>10:20</code> = <strong><code>1 hr 35 mins</code></strong>!</span></li>
+                <li><span class="rw-step-num">2</span><span><strong>Check top notes (<code>Sat Only</code>, <code>Term Time</code>, <code>Weekdays</code>)</strong> so you don&#x27;t pick a weekday bus for a Saturday trip.</span></li>
+                <li><span class="rw-step-num">3</span><span><strong>Allow connection margins</strong> cleanly (<code>+5</code> or <code>+10 mins walk</code> to platform/venue) when asked which train to board.</span></li>
+                </ol>
+                <div class="rw-subi-tip">
+                  <i class="fa-solid fa-circle-check"></i> <strong>Subi&#x27;s Real-Life Tip: When a timetable says <strong><code>Trains run every 15 mins after 09:10</code></strong>, count <code>09:10, 09:25, 09:40, 09:55...</code> cleanly on paper rather than guessing in your head!</strong>
+                </div>
+              </div>
+            </div>
+          </div>
+<!-- MFS-RW-PILOT:INLINE-END -->
+          
           <p style="margin:0 0 18px; color:#475569; font-size:1.02rem; line-height:1.7;">Model 1 is a straightforward journey time. Model 2 works backwards from an appointment time.</p>
 
         <div class="model-example-card" style="margin-bottom:24px;">

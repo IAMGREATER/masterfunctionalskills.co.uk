@@ -291,6 +291,9 @@
         <ul class="sidebar-toc-list" id="tocList">
           <li><a href="#video-station" class="toc-link">Video Masterclass</a></li>
           <li><a href="#specification" class="toc-link">Level 1 Topics</a></li>
+          <!-- MFS-RW-PILOT:TOC-START -->
+          <li><a href="#real-world-life" class="toc-link">Real-Life Uses</a></li>
+          <!-- MFS-RW-PILOT:TOC-END -->
           <li><a href="#golden-rules" class="toc-link">Golden Rules</a></li>
           <li><a href="#skill-1" class="toc-link">1. Designing Non-Overlapping Equal...</a></li>
           <li><a href="#worked-exam-models" class="toc-link">Worked Exam Model</a></li>
@@ -490,7 +493,40 @@
     </section>
 
     <!-- GOLDEN RULES -->
-    <section id="golden-rules" class="revision-section">
+    <!-- MFS-RW-PILOT:LIFE-START -->
+        <section id="real-world-life" class="revision-section rw-section rw-life-section">
+          <div class="rw-head">
+            <span class="rw-kicker"><i class="fa-solid fa-earth-europe"></i> Real Life • Maths Level 1</span>
+          </div>
+          <div class="section-header-row" style="margin-bottom:8px;">
+            <h2 class="section-title"><i class="fa-solid fa-people-group"></i> <span>Grouping Scores, Waiting Times &amp; Ages Into Clean Class Intervals</span></h2>
+          </div>
+          <p class="rw-intro">Reception desks, call centres and clinics don&#x27;t list every individual minute from <code>0</code> to <code>60</code> separately — they group waiting times cleanly (<code>0–9 mins, 10–19 mins, 20–29 mins</code>) with zero overlap.</p>
+          <div class="rw-life-grid rw-life-grid--two">
+            <article class="rw-life-card">
+              <div class="rw-photo-wrap">
+                <img src="assets/img/book_photos/generated_phase3/site/maths_grouped_mean.jpg" alt="Sports coach holding stopwatch and grouped interval score sheet beside a running track" loading="lazy" />
+              </div>
+              <div class="rw-card-body">
+                <div class="rw-card-tag"><i class="fa-solid fa-camera"></i> Timed Events</div>
+                <h3 class="rw-card-title">No Overlapping Boundaries (<code>0–9</code>, <code>10–19</code>)</h3>
+                <p class="rw-card-text">Make sure boundary numbers (<code>10</code>) never appear in TWO groups (<code>avoid 0–10 AND 10–20</code>!).</p>
+              </div>
+            </article>
+            <article class="rw-life-card">
+              <div class="rw-photo-wrap">
+                <img src="assets/img/book_photos/maths_thematic/m12_venn_sorting_lab.jpg" alt="Presenters pointing at clean grouped sorting zones across a bright screen" loading="lazy" />
+              </div>
+              <div class="rw-card-body">
+                <div class="rw-card-tag"><i class="fa-solid fa-camera"></i> Equal Group Widths</div>
+                <h3 class="rw-card-title">Consistent Steps Keep Data Fair</h3>
+                <p class="rw-card-text">Keeping every group equal size (<code>each spanning 10 units</code>) prevents skewing bar charts.</p>
+              </div>
+            </article>
+          </div>
+        </section>
+<!-- MFS-RW-PILOT:LIFE-END -->
+        <section id="golden-rules" class="revision-section">
       <div class="section-header-row">
         <h2 class="section-title"><i class="fa-solid fa-lightbulb"></i> Core Level 1 Golden Rules: Grouping Discrete Data into Tally & Frequency Tables (Level 1)</h2>
       </div>
@@ -551,7 +587,45 @@
       <div class="section-header-row">
         <h2 class="section-title"><i class="fa-solid fa-graduation-cap"></i> Level 1 Step-by-Step Worked Exam Model</h2>
       </div>
-      <div class="model-example-card" style="margin-bottom:24px;">
+          <!-- MFS-RW-PILOT:INLINE-START -->
+          <div class="rw-inline-context">
+            <div class="rw-head">
+              <span class="rw-kicker"><i class="fa-solid fa-book-open-reader"></i> Real-Life Context • Clinic Queue Waiting-Time Log</span>
+            </div>
+            <h3 class="rw-inline-context-title">Why <code>&#x27;0–10&#x27;</code> and <code>&#x27;10–20&#x27;</code> Breaks Every Data Table — Keep Clean Gaps!</h3>
+            <div class="rw-story-grid">
+              <div class="rw-story-media">
+                <div class="rw-story-photo-card">
+                  <div class="rw-photo-wrap">
+                    <img src="assets/img/book_photos/maths_l1_comp_extra/ml1w_28.jpg" alt="Analyst checking grouped performance charts carefully beside monitors" loading="lazy" />
+                  </div>
+                  <div class="rw-story-caption">If <code>10</code> sits inside BOTH boxes, where does a <code>10-minute</code> wait go? Use non-overlapping discrete bands like <strong><code>0–9 | 10–19 | 20–29</code></strong>!</div>
+                </div>
+                <div class="rw-prop-card">
+                  <div class="rw-prop-title"><span>GROUPED INTERVAL RULES</span><span>Clean Setup</span></div>
+                <div class="rw-prop-row"><span>No Overlaps!</span><strong><code>1–10, 11–20, 21–30</code> — every score fits ONLY 1 row</strong></div>
+                <div class="rw-prop-row"><span>No Gaps Either!</span><strong>Continuous decimals use <code>0 &lt;= t &lt; 10</code>, <code>10 &lt;= t &lt; 20</code></strong></div>
+                <div class="rw-prop-row"><span>Find Most Popular</span><strong>Look for row with <strong>largest Frequency</strong> (<code>Modal class</code>)</strong></div>
+                  <div class="rw-prop-row rw-prop-total"><span>Cross-Check:</span><strong>Sum ALL group Frequencies = exact raw headcount!</strong></div>
+                </div>
+              </div>
+              <div class="rw-story-body">
+                <h3>Meet the Two Golden Tests When Building a Tally &amp; Grouped Table</h3>
+                <p class="rw-intro" style="margin-bottom:10px;">Notice how quickly you earn full design marks on a Level 1 <code>&#x27;design a grouped data sheet&#x27;</code> prompt:</p>
+                <ol class="rw-steps">
+                <li><span class="rw-step-num">1</span><span><strong>Look at smallest and largest numbers first</strong> (<code>min = 3</code>, <code>max = 47</code>) so your groups cover the ENTIRE range cleanly (<code>0–9, 10–19, 20–29, 30–39, 40–49</code>).</span></li>
+                <li><span class="rw-step-num">2</span><span><strong>Keep every interval the EXACT same width</strong> (<code>width = 10</code>, not random widths like <code>0–5</code> then <code>6–30</code>).</span></li>
+                <li><span class="rw-step-num">3</span><span><strong>Check totals cleanly</strong>: add frequencies down the final column to verify zero numbers went missing.</span></li>
+                </ol>
+                <div class="rw-subi-tip">
+                  <i class="fa-solid fa-circle-check"></i> <strong>Subi&#x27;s Real-Life Tip: Remember in grouped data we lose exact individual numbers — you know <code>&#x27;6 people waited 10–19 mins&#x27;</code>, NOT whether those 6 people waited <code>11</code> or <code>18</code> mins!</strong>
+                </div>
+              </div>
+            </div>
+          </div>
+<!-- MFS-RW-PILOT:INLINE-END -->
+          
+          <div class="model-example-card" style="margin-bottom:24px;">
         <div class="model-card-header">
           <span class="model-badge"><i class="fa-solid fa-graduation-cap"></i> Level 1 Benchmark Exam Model</span>
           <span class="model-marks-pill">4 Marks (Non-Calculator Section)</span>

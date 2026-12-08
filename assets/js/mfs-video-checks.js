@@ -523,7 +523,7 @@
           '<button type="button" class="' + btnCls + '" data-vc-jump="' + ch.cueSec + '">' +
           '<i class="fa-solid fa-play"></i> ' + escapeHtml(btnLabel) +
           '</button>' +
-          (ch.cueLabel ? '<span style="font-size:0.78rem; color:#94a3b8;">Chapter: ' + escapeHtml(ch.cueLabel) + '</span>' : '') +
+          (ch.cueLabel ? '<span style="font-size:0.875rem; color:#94a3b8;">Chapter: ' + escapeHtml(ch.cueLabel) + '</span>' : '') +
           '</div>';
       }
       feedbackHtml =
@@ -639,7 +639,7 @@
         '<button type="button" class="mfs-vc-btn-icon" data-vc-prev-q="1" ' + (curIdx === 0 ? 'disabled style="opacity:0.45;cursor:not-allowed;"' : '') + '>' +
         '<i class="fa-solid fa-arrow-left"></i> Previous Question' +
         '</button>' +
-        '<span style="font-size:0.8rem; color:#94a3b8; font-weight:700;">Quick Check ' + (curIdx + 1) + ' of ' + v.checks.length + '</span>' +
+        '<span style="font-size:0.875rem; color:#94a3b8; font-weight:700;">Quick Check ' + (curIdx + 1) + ' of ' + v.checks.length + '</span>' +
         '<button type="button" class="mfs-vc-btn-icon" data-vc-next-q="1" ' + (curIdx >= v.checks.length - 1 ? 'disabled style="opacity:0.45;cursor:not-allowed;"' : '') + '>' +
         'Next Question <i class="fa-solid fa-arrow-right"></i>' +
         '</button>' +

@@ -803,20 +803,20 @@
   .hero-description,
   p.hero-description,
   .lead {
-    font-size: 0.875rem !important;
-    line-height: 1.38 !important;
-    margin-bottom: 8px !important;
+    font-size: 1rem !important;
+    line-height: 1.65 !important;
+    margin-bottom: 12px !important;
   }
 
   ul, ol {
     padding-left: 18px !important;
-    margin-bottom: 8px !important;
-    font-size: 0.875rem !important;
+    margin-bottom: 12px !important;
+    font-size: 1rem !important;
   }
 
   li {
-    margin-bottom: 3px !important;
-    line-height: 1.35 !important;
+    margin-bottom: 6px !important;
+    line-height: 1.58 !important;
   }
 
   /* ------------------------------------------------------------------------
@@ -2087,9 +2087,9 @@
   }
 
   .feature-action-card p {
-    font-size: 0.875rem !important;
-    line-height: 1.35 !important;
-    margin-bottom: 6px !important;
+    font-size: 0.95rem !important;
+    line-height: 1.6 !important;
+    margin-bottom: 10px !important;
   }
 
   /* Revision Cards Deck: Perfectly fitted to smartphone screen */
@@ -5885,15 +5885,15 @@ a[href^="mailto:"] { overflow-wrap: anywhere !important; word-break: break-word 
 
 @media screen and (max-width: 768px) {
   body {
-    font-family: var(--font-body, 'Inter', system-ui, sans-serif);
+    font-family: var(--font-body, 'Lexend', system-ui, sans-serif);
     font-size: 16px;
-    line-height: 1.55;
+    line-height: 1.6;
   }
   body.dyslexia-mode {
-    font-family: 'Lexend', 'Inter', system-ui, sans-serif !important;
+    font-family: 'Lexend', system-ui, sans-serif !important;
   }
   h1, h2, h3, .section-title, .topic-card-title {
-    font-family: var(--font-heading, 'Plus Jakarta Sans', system-ui, sans-serif);
+    font-family: var(--font-heading, 'Lexend', system-ui, sans-serif);
   }
 
   /* Primary tap target floor & hero declutter */
@@ -7149,7 +7149,7 @@ a[href^="mailto:"] { overflow-wrap: anywhere !important; word-break: break-word 
     padding: 5px 12px !important;
     border-radius: 10px !important;
     font-size: 0.875rem !important;
-    line-height: 1.38 !important;
+    line-height: 1.45 !important;
     max-width: 100% !important;
     margin-bottom: 10px !important;
     text-transform: none !important;
@@ -7789,5 +7789,82 @@ html body .revision-content .rw-screenshot-wrap img:not(.tutor-avatar-img):not([
     white-space: normal !important;
     word-break: normal !important;
     overflow-wrap: break-word !important;
+  }
+
+  /* ==========================================================================
+     MOBILE PAST-PAPER HERO, FILTER CARD & FRAMED GROUP SPACING (2026-12)
+     ========================================================================== */
+  .past-papers-hero {
+    padding: 18px 12px 18px !important;
+  }
+  .past-papers-hero .mfs-container {
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+  }
+  .past-papers-breadcrumb {
+    margin-bottom: 10px !important;
+    font-size: 0.875rem !important;
+  }
+  .past-papers-hero .board-hero-logo-badge {
+    padding: 6px 12px !important;
+    margin-bottom: 10px !important;
+    border-radius: 10px !important;
+  }
+  .past-papers-hero .board-hero-logo-badge img {
+    height: 24px !important;
+    max-width: 110px !important;
+  }
+  .past-papers-hero-title {
+    font-size: 1.32rem !important;
+    line-height: 1.3 !important;
+    margin: 0 0 10px 0 !important;
+  }
+  .past-papers-badges-bar {
+    gap: 6px !important;
+    margin-top: 4px !important;
+  }
+  .board-switcher-nav {
+    background: var(--bg-card, #fffdf9) !important;
+    padding: 10px 8px !important;
+  }
+  .mfs-finder-card {
+    padding: 12px 10px !important;
+    border-radius: 14px !important;
+    margin-bottom: 16px !important;
+  }
+  .mfs-finder-card .paper-filter-bar {
+    padding: 0 !important;
+    border: none !important;
+    box-shadow: none !important;
+    background: transparent !important;
+    margin: 0 0 10px 0 !important;
+  }
+  .paper-filter-bar {
+    background: var(--bg-card, #fffdf9) !important;
+    padding: 12px !important;
+    margin: 0 0 12px 0 !important;
+    border-radius: 14px !important;
+    gap: 10px !important;
+  }
+  .paper-filter-chips {
+    margin: 0 0 16px 0 !important;
+    gap: 7px !important;
+    padding: 2px 0 4px !important;
+  }
+  #papersDirectory .paper-group-section {
+    padding: 0 !important;
+    margin-bottom: 18px !important;
+  }
+  #papersDirectory .paper-group-list {
+    padding: 10px 8px !important;
+    gap: 10px !important;
+  }
+  .past-paper-row {
+    padding: 13px 12px !important;
+    gap: 10px !important;
+  }
+  .past-paper-title {
+    font-size: 0.96rem !important;
+    line-height: 1.4 !important;
   }
 }

@@ -340,7 +340,11 @@
               <i class="fa-solid fa-file-pdf"></i> Downloads (PDF)
             </a>
           </li>
-        </ul>
+        
+          <!-- MFS-RW-PILOT:TOC-START -->
+          <li><a href="#real-world-life" class="sidebar-toc-link">Real-Life Uses</a></li>
+          <!-- MFS-RW-PILOT:TOC-END -->
+          </ul>
       </aside>
 
       <!-- RIGHT COLUMN: MAIN LEARNING CONTENT -->
@@ -508,7 +512,40 @@
     
 
     <!-- GOLDEN RULES -->
-    <section id="golden-rules" class="revision-section">
+    <!-- MFS-RW-PILOT:LIFE-START -->
+        <section id="real-world-life" class="revision-section rw-section rw-life-section">
+          <div class="rw-head">
+            <span class="rw-kicker"><i class="fa-solid fa-earth-europe"></i> Real Life • Maths Level 2</span>
+          </div>
+          <div class="section-header-row" style="margin-bottom:8px;">
+            <h2 class="section-title"><i class="fa-solid fa-people-group"></i> <span>Evaluating Complex Multi-Step Formulas, Powers &amp; Brackets cleanly</span></h2>
+          </div>
+          <p class="rw-intro">At Level 2, engineering checks, loan formulas (<code>P(1 + r)²</code>), area/cylinder formulas (<code>πr²h</code>) and nested brackets run strictly by <strong>BIDMAS</strong> — knowing where invisible brackets hide around fraction bars prevents critical errors.</p>
+          <div class="rw-life-grid rw-life-grid--two">
+            <article class="rw-life-card">
+              <div class="rw-photo-wrap">
+                <img src="assets/img/book_photos/mock_maths_l2/mm2_14.jpg" alt="Site electrician wearing yellow hardhat checking power calculations beside meters" loading="lazy" />
+              </div>
+              <div class="rw-card-body">
+                <div class="rw-card-tag"><i class="fa-solid fa-camera"></i> Powers Before Multiply</div>
+                <h3 class="rw-card-title">In <code>3 × 4²</code>, Square <code>4</code> FIRST (<code>3 × 16 = 48</code>)!</h3>
+                <p class="rw-card-text">Only compute <code>(3 × 4)² = 144</code> when explicit parentheses wrap the entire <code>3 × 4</code> product!</p>
+              </div>
+            </article>
+            <article class="rw-life-card">
+              <div class="rw-photo-wrap">
+                <img src="assets/img/book_photos/mock_maths_l2/mm2_18.jpg" alt="Solar technician inspecting controller outputs beside rooftop panels" loading="lazy" />
+              </div>
+              <div class="rw-card-body">
+                <div class="rw-card-tag"><i class="fa-solid fa-camera"></i> Hidden Fraction Brackets</div>
+                <h3 class="rw-card-title">Always Work Full Top (<code>Numerator</code>) Before Dividing!</h3>
+                <p class="rw-card-text">Treat <code>(12 + 8) / (7 − 2)</code> as <strong><code>(12 + 8) ÷ (7 − 2) = 20 ÷ 5 = 4</code></strong> — top AND bottom each have invisible brackets!</p>
+              </div>
+            </article>
+          </div>
+        </section>
+<!-- MFS-RW-PILOT:LIFE-END -->
+        <section id="golden-rules" class="revision-section">
       <div class="section-header-row">
         <h2 class="section-title"><i class="fa-solid fa-lightbulb"></i> Three Non-Negotiable Golden Rules for BIDMAS</h2>
       </div>
@@ -914,6 +951,44 @@
       <div class="section-header-row">
         <h2 class="section-title"><i class="fa-solid fa-graduation-cap"></i> Step-by-Step Exam Worked Models</h2>
       </div>
+          <!-- MFS-RW-PILOT:INLINE-START -->
+          <div class="rw-inline-context">
+            <div class="rw-head">
+              <span class="rw-kicker"><i class="fa-solid fa-book-open-reader"></i> Real-Life Context • Checking Formulas on Basic Calculators</span>
+            </div>
+            <h3 class="rw-inline-context-title">Why Typing <code>&#x27;12 + 8 ÷ 4&#x27;</code> Straight Into a Phone Calculator Traps You!</h3>
+            <div class="rw-story-grid">
+              <div class="rw-story-media">
+                <div class="rw-story-photo-card">
+                  <div class="rw-photo-wrap">
+                    <img src="assets/img/book_photos/spag_l1/spag_l1_37.jpg" alt="Technician checking panel electrical readings carefully in hi-vis gear" loading="lazy" />
+                  </div>
+                  <div class="rw-story-caption">Scientific calculators obey BIDMAS automatically (<code>gives 14</code>), yet basic till apps often evaluate left-to-right (<code>gives 5</code>) unless you press <strong><code>=</code></strong> cleanly at each step!</div>
+                </div>
+                <div class="rw-prop-card">
+                  <div class="rw-prop-title"><span>LEVEL 2 BIDMAS RULES</span><span>Strict Order</span></div>
+                <div class="rw-prop-row"><span><strong>B</strong>rackets <code>(...)</code></span><strong>Innermost <code>(...)</code> AND whole top/bottom of fraction bars</strong></div>
+                <div class="rw-prop-row"><span><strong>I</strong>ndices (<code>²</code>, <code>³</code>, <code>√</code>)</span><strong>Apply squares/cubes/roots strictly to number right beneath (<code>5×2³ = 5×8</code>)</strong></div>
+                <div class="rw-prop-row"><span><strong>DM</strong> then <strong>AS</strong></span><strong>Left-to-right inside <strong><code>÷ ×</code></strong>, then left-to-right inside <strong><code>+ −</code></strong></strong></div>
+                  <div class="rw-prop-row rw-prop-total"><span>Calculator Tip:</span><strong>Compute <code>(top)</code> = write it → <code>(bottom)</code> = write it → divide!</strong></div>
+                </div>
+              </div>
+              <div class="rw-story-body">
+                <h3>Meet the Step-Down Proof Method for Tricky Equations</h3>
+                <p class="rw-intro" style="margin-bottom:10px;">Notice how writing ONE single solved step per line underneath earns clear method marks even if one number slips:</p>
+                <ol class="rw-steps">
+                <li><span class="rw-step-num">1</span><span>Solve <strong>invisible brackets on fraction bars</strong> cleanly first (<code>top total</code>, then <code>bottom total</code>, then <code>top ÷ bottom</code>).</span></li>
+                <li><span class="rw-step-num">2</span><span>Watch <strong>powers (<code>I</code>)</strong> carefully inside formulas like <code>Compound Interest</code> (<code>500 × 1.04²</code>: compute <strong><code>1.04² = 1.0816</code></strong> FIRST, then <code>× 500</code>!).</span></li>
+                <li><span class="rw-step-num">3</span><span>Keep <strong><code>÷</code> and <code>×</code> strictly left-to-right</strong> (<code>24 ÷ 4 × 2</code> = <code>6 × 2 =</code> <strong><code>12</code></strong>, NOT <code>24 ÷ 8 = 3</code>!).</span></li>
+                </ol>
+                <div class="rw-subi-tip">
+                  <i class="fa-solid fa-circle-check"></i> <strong>Subi&#x27;s Real-Life Tip: Even on an exam&#x27;s on-screen calculator, press <strong><code>=</code></strong> right after completing any bracket or numerator sum — never chain huge long formulas into one blind <code>=</code> tap!</strong>
+                </div>
+              </div>
+            </div>
+          </div>
+<!-- MFS-RW-PILOT:INLINE-END -->
+          
 
       <!-- EXAM MODEL 1 -->
       <div class="model-example-card" style="margin-bottom:28px;">

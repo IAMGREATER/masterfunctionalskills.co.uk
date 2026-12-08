@@ -339,7 +339,11 @@
               <i class="fa-solid fa-file-pdf"></i> Downloads (PDF)
             </a>
           </li>
-        </ul>
+        
+          <!-- MFS-RW-PILOT:TOC-START -->
+          <li><a href="#real-world-life" class="sidebar-toc-link">Real-Life Uses</a></li>
+          <!-- MFS-RW-PILOT:TOC-END -->
+          </ul>
       </aside>
 
       <!-- RIGHT COLUMN: MAIN LEARNING CONTENT -->
@@ -536,7 +540,40 @@
           </div>
         </section>
 
-    <section id="golden-rules" class="revision-section">
+    <!-- MFS-RW-PILOT:LIFE-START -->
+        <section id="real-world-life" class="revision-section rw-section rw-life-section">
+          <div class="rw-head">
+            <span class="rw-kicker"><i class="fa-solid fa-earth-europe"></i> Real Life • Maths Level 2</span>
+          </div>
+          <div class="section-header-row" style="margin-bottom:8px;">
+            <h2 class="section-title"><i class="fa-solid fa-people-group"></i> <span>Navigating Ships, Planes &amp; Drones With 3-Figure Bearings</span></h2>
+          </div>
+          <p class="rw-intro">Pilots, coastguards and UK hikers never say <code>&#x27;turn slightly right&#x27;</code> — they give exact <strong>3-figure bearings</strong> (<code>045°</code>, <code>210°</code>) measured strictly <strong>from North, Clockwise, in 3 Digits</strong>.</p>
+          <div class="rw-life-grid rw-life-grid--two">
+            <article class="rw-life-card">
+              <div class="rw-photo-wrap">
+                <img src="assets/img/book_photos/maths_l2_core_extra/ml2_t21.jpg" alt="Navigator turning a brass compass bezel over an OS contour map outdoors" loading="lazy" />
+              </div>
+              <div class="rw-card-body">
+                <div class="rw-card-tag"><i class="fa-solid fa-camera"></i> Three Strict Rules</div>
+                <h3 class="rw-card-title">North → Clockwise → Always 3 Digits (<code>065°</code>)</h3>
+                <p class="rw-card-text">Remember to pad a leading <strong><code>0</code></strong> for angles under <code>100°</code> (<code>say 040°, NEVER 40°</code>)!</p>
+              </div>
+            </article>
+            <article class="rw-life-card">
+              <div class="rw-photo-wrap">
+                <img src="assets/img/book_photos/maps_directions/compass_navigation.jpg" alt="Brass compass resting open beside binoculars and pencil across an expedition route map" loading="lazy" />
+              </div>
+              <div class="rw-card-body">
+                <div class="rw-card-tag"><i class="fa-solid fa-camera"></i> Return Bearings</div>
+                <h3 class="rw-card-title">Reverse Bearing = Add or Subtract <code>180°</code>!</h3>
+                <p class="rw-card-text">Flying <strong>A → B</strong> on <code>070°</code> means flying <strong>back B → A</strong> on <code>070° + 180° =</code> <strong><code>250°</code></strong>!</p>
+              </div>
+            </article>
+          </div>
+        </section>
+<!-- MFS-RW-PILOT:LIFE-END -->
+        <section id="golden-rules" class="revision-section">
       <div class="section-header-row">
         <h2 class="section-title"><i class="fa-solid fa-lightbulb"></i> Golden Rules for Angles, Bearings & Turn Navigation</h2>
       </div>
@@ -729,6 +766,44 @@
       <div class="section-header-row">
         <h2 class="section-title"><i class="fa-solid fa-graduation-cap"></i> Step-by-Step Exam Worked Models</h2>
       </div>
+          <!-- MFS-RW-PILOT:INLINE-START -->
+          <div class="rw-inline-context">
+            <div class="rw-head">
+              <span class="rw-kicker"><i class="fa-solid fa-book-open-reader"></i> Real-Life Context • Coastguard Search &amp; Return Flight Legs</span>
+            </div>
+            <h3 class="rw-inline-context-title">Why <code>&#x27;Bearing of B FROM A&#x27;</code> Means Standing AT Point A First!</h3>
+            <div class="rw-story-grid">
+              <div class="rw-story-media">
+                <div class="rw-story-photo-card">
+                  <div class="rw-photo-wrap">
+                    <img src="assets/img/book_photos/maths_l2_companion/ml2w_22.jpg" alt="Walker pinning a clear North-aligned compass neatly onto map reference lines" loading="lazy" />
+                  </div>
+                  <div class="rw-story-caption">Circle the word <strong><code>FROM</code></strong>: <code>Bearing of Port FROM Lighthouse</code> → draw your vertical <strong><code>N</code> arrow AT Lighthouse</strong> first!</div>
+                </div>
+                <div class="rw-prop-card">
+                  <div class="rw-prop-title"><span>3-FIGURE BEARINGS</span><span>Never Slip Up</span></div>
+                <div class="rw-prop-row"><span>Compass Bearings</span><strong><code>N = 000°</code>, <code>E = 090°</code>, <code>S = 180°</code>, <code>W = 270°</code></strong></div>
+                <div class="rw-prop-row"><span>Measure Over <code>180°</code></span><strong>Measure smaller gap anticlockwise → subtract from <code>360°</code>!</strong></div>
+                <div class="rw-prop-row"><span>Back Bearing (<code>B → A</code>)</span><strong>If <code>&lt; 180°</code> <strong>add <code>180°</code></strong>; if <code>&gt; 180°</code> <strong>subtract <code>180°</code></strong>!</strong></div>
+                  <div class="rw-prop-row rw-prop-total"><span>Parallel Line Rule:</span><strong>Two vertical North lines give <strong>co-interior angles = <code>180°</code></strong>!</strong></div>
+                </div>
+              </div>
+              <div class="rw-story-body">
+                <h3>Meet the <code>&#x27;N + Co-Interior 180°&#x27;</code> Trick for Non-Protractor Bearings</h3>
+                <p class="rw-intro" style="margin-bottom:10px;">Notice how sketching tiny North arrows at BOTH towns finds any return bearing purely by arithmetic:</p>
+                <ol class="rw-steps">
+                <li><span class="rw-step-num">1</span><span>Always read where you stand <strong>FROM</strong> (<code>&quot;from A&quot;</code> = plant protractor <strong><code>0°</code> on A&#x27;s North line</strong>, facing straight up).</span></li>
+                <li><span class="rw-step-num">2</span><span>Rotate <strong>clockwise strictly</strong>: if the target sits to the left (<code>reflex angle &gt; 180°</code>), measure the short left gap and take it from <strong><code>360°</code></strong>.</span></li>
+                <li><span class="rw-step-num">3</span><span>Find the return route (<strong>A from B</strong>) using parallel North lines: <code>interior angle = 180° − bearing</code> → take from <code>360°</code> (same as <code>+180°</code> or <code>−180°</code>!).</span></li>
+                </ol>
+                <div class="rw-subi-tip">
+                  <i class="fa-solid fa-circle-check"></i> <strong>Subi&#x27;s Real-Life Tip: Before writing your final bearing, verify TWO things fast: does it have <strong>3 digits (<code>048°</code> not <code>48°</code>)</strong>, and did you sweep <strong>clockwise from North</strong> (<code>East = 090°</code>, <code>West = 270°</code>)?</strong>
+                </div>
+              </div>
+            </div>
+          </div>
+<!-- MFS-RW-PILOT:INLINE-END -->
+          
       
         <div class="model-example-card" style="margin-bottom:24px;">
           <div class="model-card-header">

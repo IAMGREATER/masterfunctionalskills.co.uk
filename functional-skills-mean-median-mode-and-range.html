@@ -340,7 +340,11 @@
               <i class="fa-solid fa-file-pdf"></i> Downloads (PDF)
             </a>
           </li>
-        </ul>
+        
+          <!-- MFS-RW-PILOT:TOC-START -->
+          <li><a href="#real-world-life" class="sidebar-toc-link">Real-Life Uses</a></li>
+          <!-- MFS-RW-PILOT:TOC-END -->
+          </ul>
       </aside>
 
       <!-- RIGHT COLUMN: MAIN LEARNING CONTENT -->
@@ -520,7 +524,40 @@
     </section>
 
     <!-- GOLDEN RULES -->
-    <section id="golden-rules" class="revision-section">
+    <!-- MFS-RW-PILOT:LIFE-START -->
+        <section id="real-world-life" class="revision-section rw-section rw-life-section">
+          <div class="rw-head">
+            <span class="rw-kicker"><i class="fa-solid fa-earth-europe"></i> Real Life • Maths Level 2</span>
+          </div>
+          <div class="section-header-row" style="margin-bottom:8px;">
+            <h2 class="section-title"><i class="fa-solid fa-people-group"></i> <span>Choosing Mean, Median, Mode &amp; Range Accurately at Level 2</span></h2>
+          </div>
+          <p class="rw-intro">At Level 2, you move beyond basic Mean to weigh <strong>Mean vs Median (middle) vs Mode (most frequent)</strong>, spot <strong>No Mode / Bi-Modal</strong> traps, and solve <strong>reverse-mean missing score</strong> problems.</p>
+          <div class="rw-life-grid rw-life-grid--two">
+            <article class="rw-life-card">
+              <div class="rw-photo-wrap">
+                <img src="assets/img/book_photos/spag_l1/spag_l1_41.jpg" alt="Smiling analytics adviser working with data sets inside a modern office" loading="lazy" />
+              </div>
+              <div class="rw-card-body">
+                <div class="rw-card-tag"><i class="fa-solid fa-camera"></i> Choosing Fair Average</div>
+                <h3 class="rw-card-title"><code>Median</code> Beats <code>Mean</code> When Outliers Skew Data!</h3>
+                <p class="rw-card-text">House prices and wages use <strong>Median</strong> so one £2M mansion doesn&#x27;t drag up an ordinary street!</p>
+              </div>
+            </article>
+            <article class="rw-life-card">
+              <div class="rw-photo-wrap">
+                <img src="assets/img/book_photos/spag_l1/spag_l1_48.jpg" alt="Two colleagues reviewing employee attendance modes and salary bands calmly" loading="lazy" />
+              </div>
+              <div class="rw-card-body">
+                <div class="rw-card-tag"><i class="fa-solid fa-camera"></i> Mode for Categories</div>
+                <h3 class="rw-card-title"><code>Mode</code> Works on Words (<code>Blue</code>, <code>Large</code>) Where Mean Fails!</h3>
+                <p class="rw-card-text">A shoe shop orders stock sizes by <strong>Mode (<code>most popular size 8</code>)</strong>, NOT <code>&#x27;mean shoe size 7.6&#x27;</code>!</p>
+              </div>
+            </article>
+          </div>
+        </section>
+<!-- MFS-RW-PILOT:LIFE-END -->
+        <section id="golden-rules" class="revision-section">
       <div class="section-header-row">
         <h2 class="section-title"><i class="fa-solid fa-lightbulb"></i> Golden Rules for Averages (Mean, Median, Mode) & Range</h2>
       </div>
@@ -744,6 +781,44 @@
       <div class="section-header-row">
         <h2 class="section-title"><i class="fa-solid fa-graduation-cap"></i> Step-by-Step Exam Worked Models</h2>
       </div>
+          <!-- MFS-RW-PILOT:INLINE-START -->
+          <div class="rw-inline-context">
+            <div class="rw-head">
+              <span class="rw-kicker"><i class="fa-solid fa-book-open-reader"></i> Real-Life Context • Solving Reverse Mean &amp; Even-Count Medians</span>
+            </div>
+            <h3 class="rw-inline-context-title">NEVER Find the Median Before Putting All Numbers in Order!</h3>
+            <div class="rw-story-grid">
+              <div class="rw-story-media">
+                <div class="rw-story-photo-card">
+                  <div class="rw-photo-wrap">
+                    <img src="assets/img/book_photos/spag_l1/spag_l1_63.jpg" alt="Colleagues checking ordered score sheets together at a clean desk" loading="lazy" />
+                  </div>
+                  <div class="rw-story-caption"><strong>Median</strong> with an <strong>EVEN</strong> count (<code>say 8 scores</code>) sits cleanly <strong>halfway between the 4th and 5th sorted scores</strong> (<code>add &amp; ÷ 2</code>)!</div>
+                </div>
+                <div class="rw-prop-card">
+                  <div class="rw-prop-title"><span>ALL 3 AVERAGES + RANGE</span><span>Quick Summary</span></div>
+                <div class="rw-prop-row"><span><strong>Mean</strong> (Total ÷ Count)</span><strong>Uses ALL values; affected strongly by outliers (<code>£90k</code> spike)</strong></div>
+                <div class="rw-prop-row"><span><strong>Median</strong> (Middle)</span><strong><strong>SORT FIRST!</strong> If 2 middle numbers, average them (<code>(a+b)÷2</code>)</strong></div>
+                <div class="rw-prop-row"><span><strong>Mode</strong> (Most Common)</span><strong>Can have <strong><code>No Mode</code></strong> (all diff) OR <strong><code>2 Modes</code></strong>, never <code>0</code> unless <code>0</code> appears!</strong></div>
+                  <div class="rw-prop-row rw-prop-total"><span>Reverse Mean:</span><strong>Combine <strong>Total (<code>mean × count</code>)</strong> across groups cleanly before dividing!</strong></div>
+                </div>
+              </div>
+              <div class="rw-story-body">
+                <h3>Meet the <code>&#x27;Combined Group Mean&#x27;</code> Trap (Never Average Two Means!)</h3>
+                <p class="rw-intro" style="margin-bottom:10px;">Notice how <code>&#x27;Boys mean 70 (10 boys), Girls mean 80 (20 girls)&#x27;</code> is NOT <code>75</code> — you MUST rebuild totals first:</p>
+                <ol class="rw-steps">
+                <li><span class="rw-step-num">1</span><span><strong>Rebuild both group totals</strong>: <code>Boys = 10 × 70 = 700</code>; <code>Girls = 20 × 80 = 1,600</code>.</span></li>
+                <li><span class="rw-step-num">2</span><span><strong>Combine totals &amp; headcounts</strong>: <code>2,300 ÷ 30 students =</code> <strong><code>76.7</code> (<code>NOT 75</code>)</strong>!</span></li>
+                <li><span class="rw-step-num">3</span><span><strong>Check Median order</strong>: cross off smallest + largest alternatingly in pairs ONLY after listing all numbers cleanly smallest to largest.</span></li>
+                </ol>
+                <div class="rw-subi-tip">
+                  <i class="fa-solid fa-circle-check"></i> <strong>Subi&#x27;s Real-Life Tip: Even if asked <code>&#x27;Explain why Median is better than Mean here&#x27;</code>, write plainly: <code>&#x27;Because there is an extreme high/low value (outlier) that pulls the Mean up/down unfairly!&#x27;</code></strong>
+                </div>
+              </div>
+            </div>
+          </div>
+<!-- MFS-RW-PILOT:INLINE-END -->
+          
       
         <div class="model-example-card" style="margin-bottom:24px;">
           <div class="model-card-header">

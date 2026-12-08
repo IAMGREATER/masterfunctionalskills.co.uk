@@ -340,7 +340,11 @@
               <i class="fa-solid fa-file-pdf"></i> Downloads (PDF)
             </a>
           </li>
-        </ul>
+        
+          <!-- MFS-RW-PILOT:TOC-START -->
+          <li><a href="#real-world-life" class="sidebar-toc-link">Real-Life Uses</a></li>
+          <!-- MFS-RW-PILOT:TOC-END -->
+          </ul>
       </aside>
 
       <!-- RIGHT COLUMN: MAIN LEARNING CONTENT -->
@@ -509,7 +513,40 @@
     
 
     <!-- GOLDEN RULES -->
-    <section id="golden-rules" class="revision-section">
+    <!-- MFS-RW-PILOT:LIFE-START -->
+        <section id="real-world-life" class="revision-section rw-section rw-life-section">
+          <div class="rw-head">
+            <span class="rw-kicker"><i class="fa-solid fa-earth-europe"></i> Real Life • Maths Level 2</span>
+          </div>
+          <div class="section-header-row" style="margin-bottom:8px;">
+            <h2 class="section-title"><i class="fa-solid fa-people-group"></i> <span>Estimating Complex Calculations (<code>1 s.f.</code>) &amp; Checking Reasonableness</span></h2>
+          </div>
+          <p class="rw-intro">Before trusting any multi-part engineering quote or calculator result (<code>(38.4 × 1.96) ÷ 0.48</code>), rounding every input cleanly to <strong><code>1</code> significant figure (<code>1 s.f.</code>)</strong> catches slipped decimal points immediately.</p>
+          <div class="rw-life-grid rw-life-grid--two">
+            <article class="rw-life-card">
+              <div class="rw-photo-wrap">
+                <img src="assets/img/book_photos/spag_l1/spag_l1_14.jpg" alt="Advisor pointing out clearly estimated quote ranges to a client beside a screen" loading="lazy" />
+              </div>
+              <div class="rw-card-body">
+                <div class="rw-card-tag"><i class="fa-solid fa-camera"></i> <code>1 Sig Fig</code> Rule</div>
+                <h3 class="rw-card-title">Keep ONLY First Non-Zero Digit (<code>0.048 → 0.05</code>)</h3>
+                <p class="rw-card-text">Notice leading <code>0.</code> zeros do NOT count as significant — <code>0.048</code> rounds cleanly to <strong><code>0.05</code></strong>, NOT <code>0.0</code>!</p>
+              </div>
+            </article>
+            <article class="rw-life-card">
+              <div class="rw-photo-wrap">
+                <img src="assets/img/book_photos/spag_l1/spag_l1_35.jpg" alt="Two site managers checking fast material estimates across a warehouse floor" loading="lazy" />
+              </div>
+              <div class="rw-card-body">
+                <div class="rw-card-tag"><i class="fa-solid fa-camera"></i> Division by <code>&lt; 1</code></div>
+                <h3 class="rw-card-title"><code>80 ÷ 0.5 = 160</code> — Rounding Divisor to <code>0.5</code> Stops <code>0</code> Crash!</h3>
+                <p class="rw-card-text">Never round <code>0.48</code> down to <strong><code>0</code></strong> (<code>dividing by zero breaks everything</code>) — <code>0.48</code> rounds neatly to <strong><code>0.5</code></strong>!</p>
+              </div>
+            </article>
+          </div>
+        </section>
+<!-- MFS-RW-PILOT:LIFE-END -->
+        <section id="golden-rules" class="revision-section">
       <div class="section-header-row">
         <h2 class="section-title"><i class="fa-solid fa-lightbulb"></i> Three Non-Negotiable Golden Rules for Rounding &amp; Estimating</h2>
       </div>
@@ -844,6 +881,44 @@
       <div class="section-header-row">
         <h2 class="section-title"><i class="fa-solid fa-graduation-cap"></i> Step-by-Step Exam Worked Models</h2>
       </div>
+          <!-- MFS-RW-PILOT:INLINE-START -->
+          <div class="rw-inline-context">
+            <div class="rw-head">
+              <span class="rw-kicker"><i class="fa-solid fa-book-open-reader"></i> Real-Life Context • Estimating Fuel Bills &amp; Paint Projects Fast</span>
+            </div>
+            <h3 class="rw-inline-context-title">Keep Significant Zeros Intact &amp; Never Estimate With Rounded Answers!</h3>
+            <div class="rw-story-grid">
+              <div class="rw-story-media">
+                <div class="rw-story-photo-card">
+                  <div class="rw-photo-wrap">
+                    <img src="assets/img/book_photos/spag_l2/spag_l2_41.jpg" alt="Engineer checking final rounded printouts calmly across a busy depot floor" loading="lazy" />
+                  </div>
+                  <div class="rw-story-caption">Show BOTH your rounded inputs (<code>e.g. 40 × 20 ÷ 0.5</code>) clearly before computing <code>800 ÷ 0.5 =</code> <strong><code>1,600</code></strong> so markers see an actual estimation!</div>
+                </div>
+                <div class="rw-prop-card">
+                  <div class="rw-prop-title"><span>LEVEL 2 ESTIMATION</span><span><code>1 Sig Fig</code> Rules</span></div>
+                <div class="rw-prop-row"><span>Whole (<code>4,820 → 5,000</code>)</span><strong>Look at 2nd digit (<code>8 &gt;= 5</code>); fill rest with zeros (<code>5,000</code>)</strong></div>
+                <div class="rw-prop-row"><span>Small Dec (<code>0.037 → 0.04</code>)</span><strong>Start counting <strong>at first non-zero (<code>3</code>)</strong>; keep leading <code>0.0</code>!</strong></div>
+                <div class="rw-prop-row"><span>Use Approximation Check</span><strong>Run <code>round inputs → rough check</code> AFTER solving exact calc sums too!</strong></div>
+                  <div class="rw-prop-row rw-prop-total"><span>Never Round Zero:</span><strong><code>0.42</code> → <strong><code>0.4</code></strong> (or <code>0.5</code>); NEVER round to <code>0</code>!</strong></div>
+                </div>
+              </div>
+              <div class="rw-story-body">
+                <h3>Meet the <code>&#x27;First Non-Zero Digit&#x27;</code> Spotlight for Significant Figures</h3>
+                <p class="rw-intro" style="margin-bottom:10px;">Notice how people freeze on small decimals like <code>0.00682</code> to <code>1 s.f.</code> because they start counting at the first <code>0</code>:</p>
+                <ol class="rw-steps">
+                <li><span class="rw-step-num">1</span><span>Scan left-to-right <strong>past leading zeros (<code>0.00...</code>)</strong> until hitting the VERY FIRST <code>1–9</code> digit (<code>6</code>).</span></li>
+                <li><span class="rw-step-num">2</span><span>Look one step right (<code>8 &gt;= 5</code>) → bump <code>6 → 7</code>, drop <code>82</code>, keeping <strong><code>0.007</code></strong> neatly.</span></li>
+                <li><span class="rw-step-num">3</span><span>On <code>&#x27;Check your answer using estimation&#x27;</code> prompts, round original numbers cleanly to <code>1 s.f.</code> FIRST and work cleanly (<code>never divide or copy exact decimal inputs</code>!).</span></li>
+                </ol>
+                <div class="rw-subi-tip">
+                  <i class="fa-solid fa-circle-check"></i> <strong>Subi&#x27;s Real-Life Tip: Even in calculator exams, spending 5 seconds estimating <code>19.8 × 29.4 ≈ 20 × 30 = 600</code> saves accidentally submitting <code>58.2</code> or <code>5,821</code> if your finger slipped a dot!</strong>
+                </div>
+              </div>
+            </div>
+          </div>
+<!-- MFS-RW-PILOT:INLINE-END -->
+          
 
       <!-- EXAM MODEL 1 -->
       <div class="model-example-card" style="margin-bottom:28px;">

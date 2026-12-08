@@ -336,7 +336,11 @@
               <i class="fa-solid fa-file-pdf"></i> Downloads (PDF)
             </a>
           </li>
-        </ul>
+        
+          <!-- MFS-RW-PILOT:TOC-START -->
+          <li><a href="#real-world-life" class="sidebar-toc-link">Real-Life Uses</a></li>
+          <!-- MFS-RW-PILOT:TOC-END -->
+          </ul>
       </aside>
 
       <!-- RIGHT COLUMN: MAIN LEARNING CONTENT -->
@@ -521,7 +525,40 @@
     </section>
 
     <!-- GOLDEN RULES -->
-    <section id="golden-rules" class="revision-section">
+    <!-- MFS-RW-PILOT:LIFE-START -->
+        <section id="real-world-life" class="revision-section rw-section rw-life-section">
+          <div class="rw-head">
+            <span class="rw-kicker"><i class="fa-solid fa-earth-europe"></i> Real Life • Maths Level 2</span>
+          </div>
+          <div class="section-header-row" style="margin-bottom:8px;">
+            <h2 class="section-title"><i class="fa-solid fa-people-group"></i> <span>Estimating the Mean From Grouped Call-Centre, Parcel &amp; Gym Tables</span></h2>
+          </div>
+          <p class="rw-intro">When surveys group raw data (<code>10–19 mins</code>, <code>20–29 mins</code>) we don&#x27;t know exact raw values — so Level 2 estimates the mean cleanly using <strong>class Midpoints</strong> multiplied by <strong>Frequencies</strong>.</p>
+          <div class="rw-life-grid rw-life-grid--two">
+            <article class="rw-life-card">
+              <div class="rw-photo-wrap">
+                <img src="assets/img/book_photos/mock_maths_l2/mm2_02.jpg" alt="Greenhouse manager logging grouped harvest basket counts cleanly onto clipboard" loading="lazy" />
+              </div>
+              <div class="rw-card-body">
+                <div class="rw-card-tag"><i class="fa-solid fa-camera"></i> Two Extra Columns</div>
+                <h3 class="rw-card-title">Add <strong><code>Midpoint (x)</code></strong> + <strong><code>Midpoint × Freq (f × x)</code></strong> Columns!</h3>
+                <p class="rw-card-text">Adding two tidy extra columns right beside any grouped table turns a 5-mark exam sum completely mechanical.</p>
+              </div>
+            </article>
+            <article class="rw-life-card">
+              <div class="rw-photo-wrap">
+                <img src="assets/img/book_photos/maths_l2_core_extra/ml2_t24.jpg" alt="Supervisor recording grouped greenhouse yield counts evenly across tally rows" loading="lazy" />
+              </div>
+              <div class="rw-card-body">
+                <div class="rw-card-tag"><i class="fa-solid fa-camera"></i> Divide By <code>Σf</code> Trap!</div>
+                <h3 class="rw-card-title">ALWAYS Divide by <strong>Total Frequency (<code>People</code>)</strong>, NOT Number of Rows!</h3>
+                <p class="rw-card-text">Dividing total <code>f × x</code> by <strong><code>4</code> rows</strong> instead of <strong><code>50</code> people surveyed</strong> is the single biggest error to avoid!</p>
+              </div>
+            </article>
+          </div>
+        </section>
+<!-- MFS-RW-PILOT:LIFE-END -->
+        <section id="golden-rules" class="revision-section">
       <div class="section-header-row">
         <h2 class="section-title"><i class="fa-solid fa-lightbulb"></i> Golden Rules for Estimating the Mean from Grouped Data</h2>
       </div>
@@ -661,6 +698,44 @@
       <div class="section-header-row">
         <h2 class="section-title"><i class="fa-solid fa-graduation-cap"></i> Step-by-Step Exam Worked Models</h2>
       </div>
+          <!-- MFS-RW-PILOT:INLINE-START -->
+          <div class="rw-inline-context">
+            <div class="rw-head">
+              <span class="rw-kicker"><i class="fa-solid fa-book-open-reader"></i> Real-Life Context • Estimating Average Call Wait Time</span>
+            </div>
+            <h3 class="rw-inline-context-title">Four Clean Steps: Midpoint → Multiply → Add Both Columns → Divide!</h3>
+            <div class="rw-story-grid">
+              <div class="rw-story-media">
+                <div class="rw-story-photo-card">
+                  <div class="rw-photo-wrap">
+                    <img src="assets/img/book_photos/spag_l1/spag_l1_29.jpg" alt="Office colleagues reviewing grouped call-wait duration reports across desks" loading="lazy" />
+                  </div>
+                  <div class="rw-story-caption">Look at why it is called an <strong>estimate</strong>: using the halfway <strong>Midpoint</strong> assumes people inside <code>&#x27;10–20 mins&#x27;</code> waited roughly <code>15 mins</code> on average.</div>
+                </div>
+                <div class="rw-prop-card">
+                  <div class="rw-prop-title"><span>ESTIMATED MEAN TABLE</span><span>4 Clean Steps</span></div>
+                <div class="rw-prop-row"><span>1. Find <strong>Midpoint (<code>x</code>)</strong></span><strong><code>(Lower + Upper) ÷ 2</code> (<code>e.g. 10 to 20 → </code> <strong><code>15</code></strong>)</strong></div>
+                <div class="rw-prop-row"><span>2. Compute <strong><code>f × x</code></strong></span><strong>Multiply Frequency × Midpoint cleanly on EVERY row</strong></div>
+                <div class="rw-prop-row"><span>3. Sum &amp; Divide</span><strong><strong><code>Total (f × x) ÷ Total Frequency (Σf)</code></strong>!</strong></div>
+                  <div class="rw-prop-row rw-prop-total"><span>Sanity Check:</span><strong>Final answer MUST sit cleanly inside your lowest &amp; highest intervals!</strong></div>
+                </div>
+              </div>
+              <div class="rw-story-body">
+                <h3>Meet the Two Sanity Checks That Guarantee Grouped Mean Marks</h3>
+                <p class="rw-intro" style="margin-bottom:10px;">Notice how checking TWO simple questions catches 95% of grouped-table errors straight away:</p>
+                <ol class="rw-steps">
+                <li><span class="rw-step-num">1</span><span><strong>Check midpoint addition</strong>: for discrete boundaries like <code>0–9</code> and <code>10–19</code>, <code>(0 + 9) ÷ 2 = 4.5</code> (<code>NOT 5</code>); for <code>0 &lt;= x &lt; 10</code>, <code>(0 + 10) ÷ 2 = 5</code> — inspect exact inequality/hyphen bounds!</span></li>
+                <li><span class="rw-step-num">2</span><span><strong>Check your denominator</strong>: confirm you divided by <strong>total frequency (<code>Σf</code>, e.g. 40 customers)</strong>, NEVER by <code>5</code> (number of table rows!).</span></li>
+                <li><span class="rw-step-num">3</span><span><strong>Compare final answer against the table</strong>: does <code>23.4 mins</code> sit realistically near the middle rows? Yes!</span></li>
+                </ol>
+                <div class="rw-subi-tip">
+                  <i class="fa-solid fa-circle-check"></i> <strong>Subi&#x27;s Real-Life Tip: Even if a question asks <code>&#x27;Why is your answer only an estimate?&#x27;</code>, write one crisp sentence: <code>&#x27;Because we only know grouped intervals, not the exact individual times/scores!&#x27;</code></strong>
+                </div>
+              </div>
+            </div>
+          </div>
+<!-- MFS-RW-PILOT:INLINE-END -->
+          
       
         <div class="model-example-card" style="margin-bottom:24px;">
           <div class="model-card-header">

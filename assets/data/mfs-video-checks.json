@@ -7689,242 +7689,242 @@
         {
           "id": "c2",
           "stage": "Text A & Question 1",
-          "archetype": "Source Evidence Trap",
+          "archetype": "Finding Key Details",
           "chapterIdx": 2,
           "cueSec": 47,
           "cueLabel": "Text A & Question 1",
-          "question": "In 'Text A & Question 1', what two mistakes commonly cost marks on Reading comprehension questions?",
+          "question": "In Question 1, how many ways fans and teams travel to matches must you pick from Text A?",
           "options": [
-            "Pulling facts from the WRONG source document or outside knowledge, and copying quotes when 'your own words' are asked",
-            "Checking which Document/Text the question names first",
-            "Naming a feature + short quote + context effect"
+            "Only one travel method, plus your own guess",
+            "Two clear ways named in Text A, such as flying, driving by car, or public transport",
+            "All three ways from Text C instead of Text A"
           ],
-          "correct": 0,
-          "why": "Confirm the exact Document/Text letter first, check whether quotes or own words are requested, and always tie features to context."
+          "correct": 1,
+          "why": "Question 1 is worth 2 marks and points strictly to Text A — give two distinct travel methods from Text A (plane, car, or public transport)."
         },
         {
           "id": "c3",
           "stage": "Question 2",
-          "archetype": "Source Evidence Trap",
+          "archetype": "Writer's Attitude",
           "chapterIdx": 3,
           "cueSec": 107,
           "cueLabel": "Question 2",
-          "question": "In 'Question 2', what two mistakes commonly cost marks on Reading comprehension questions?",
+          "question": "In Question 2, what best describes the writer's tone in Text A?",
           "options": [
-            "Pulling facts from the WRONG source document or outside knowledge, and copying quotes when 'your own words' are asked",
-            "Checking which Document/Text the question names first",
-            "Naming a feature + short quote + context effect"
+            "Thoughtful",
+            "Furious and rude",
+            "Playful and silly"
           ],
           "correct": 0,
-          "why": "Confirm the exact Document/Text letter first, check whether quotes or own words are requested, and always tie features to context."
+          "why": "The writer weighs up how sport harms the planet while noticing early steps towards change, which makes the tone thoughtful."
         },
         {
           "id": "c4",
           "stage": "Question 3",
-          "archetype": "Source Evidence Trap",
+          "archetype": "Informal Phrases",
           "chapterIdx": 4,
           "cueSec": 152,
           "cueLabel": "Question 3",
-          "question": "In 'Question 3', what two mistakes commonly cost marks on Reading comprehension questions?",
+          "question": "Question 3 asks for two informal phrases from Text A for 2 marks. Which pair is right?",
           "options": [
-            "Pulling facts from the WRONG source document or outside knowledge, and copying quotes when 'your own words' are asked",
-            "Checking which Document/Text the question names first",
-            "Naming a feature + short quote + context effect"
+            "'carbon footprint' and 'solar panels'",
+            "'United Nations' and 'stadium lighting'",
+            "'slow off the mark' and 'already on the cards'"
           ],
-          "correct": 0,
-          "why": "Confirm the exact Document/Text letter first, check whether quotes or own words are requested, and always tie features to context."
+          "correct": 2,
+          "why": "Both 'slow off the mark' and 'already on the cards' are everyday chatty expressions rather than formal reporting language."
         },
         {
           "id": "c5",
           "stage": "Question 4",
-          "archetype": "Source Evidence Trap",
+          "archetype": "Matching Subheadings",
           "chapterIdx": 5,
           "cueSec": 194,
           "cueLabel": "Question 4",
-          "question": "In 'Question 4', what two mistakes commonly cost marks on Reading comprehension questions?",
+          "question": "In Question 4, how do you match subheadings like 'Venue issues' and 'Problems with transport' to paragraphs 1 to 5?",
           "options": [
-            "Pulling facts from the WRONG source document or outside knowledge, and copying quotes when 'your own words' are asked",
-            "Checking which Document/Text the question names first",
-            "Naming a feature + short quote + context effect"
+            "Put them in the same order they appear in the box",
+            "Check the main topic of each paragraph in Text A — Paragraph 3 is Venue issues and Paragraph 2 is Problems with transport",
+            "Match every subheading by counting how many words it has"
           ],
-          "correct": 0,
-          "why": "Confirm the exact Document/Text letter first, check whether quotes or own words are requested, and always tie features to context."
+          "correct": 1,
+          "why": "The subheadings in the question box are jumbled. Read each paragraph's opening line and main point to match them (1 Defining terms, 2 Transport, 3 Venue issues, 4 Improvements, 5 Helping supporters)."
         },
         {
           "id": "c6",
           "stage": "Text B & Question 5",
-          "archetype": "Source Evidence Trap",
+          "archetype": "Own Words",
           "chapterIdx": 6,
           "cueSec": 244,
           "cueLabel": "Text B & Question 5",
-          "question": "In 'Text B & Question 5', what two mistakes commonly cost marks on Reading comprehension questions?",
+          "question": "Question 5 asks you to explain 'easy wins' and 'a thing of the past' from Text B. How do you earn both marks?",
           "options": [
-            "Pulling facts from the WRONG source document or outside knowledge, and copying quotes when 'your own words' are asked",
-            "Checking which Document/Text the question names first",
-            "Naming a feature + short quote + context effect"
+            "Copy the full sentence from Text B without changing any words",
+            "Reuse the same word for both phrases to save time",
+            "Explain each phrase in your own words — like 'quick simple gains' and 'outdated or no longer used'"
           ],
-          "correct": 0,
-          "why": "Confirm the exact Document/Text letter first, check whether quotes or own words are requested, and always tie features to context."
+          "correct": 2,
+          "why": "For 'explain in your own words' questions, copying the quote scores zero. Give two separate plain-English meanings."
         },
         {
           "id": "c7",
           "stage": "Question 6",
-          "archetype": "Source Evidence Trap",
+          "archetype": "Spotting Opinions",
           "chapterIdx": 7,
           "cueSec": 313,
           "cueLabel": "Question 6",
-          "question": "In 'Question 6', what two mistakes commonly cost marks on Reading comprehension questions?",
+          "question": "In Question 6, which type of clue helps you spot the writer's opinion in Text B?",
           "options": [
-            "Pulling facts from the WRONG source document or outside knowledge, and copying quotes when 'your own words' are asked",
-            "Checking which Document/Text the question names first",
-            "Naming a feature + short quote + context effect"
+            "A personal view or judgement word like 'should' — as in 'Cafeterias should not wrap food in plastic'",
+            "A measured percentage figure from a survey",
+            "A date and place name in the heading"
           ],
           "correct": 0,
-          "why": "Confirm the exact Document/Text letter first, check whether quotes or own words are requested, and always tie features to context."
+          "why": "Facts can be checked, whereas words like 'should' or 'must' signal what the writer believes ought to happen."
         },
         {
           "id": "c8",
           "stage": "Question 7",
-          "archetype": "Source Evidence Trap",
+          "archetype": "Layout Features",
           "chapterIdx": 8,
           "cueSec": 362,
           "cueLabel": "Question 7",
-          "question": "In 'Question 7', what two mistakes commonly cost marks on Reading comprehension questions?",
+          "question": "In Question 7, which page layout feature in Text B helps you jump straight to the 14.5% figure?",
           "options": [
-            "Pulling facts from the WRONG source document or outside knowledge, and copying quotes when 'your own words' are asked",
-            "Checking which Document/Text the question names first",
-            "Naming a feature + short quote + context effect"
+            "The small footnote at the bottom of Text C",
+            "The speech bubble or call-out box",
+            "The main title of Text A"
           ],
-          "correct": 0,
-          "why": "Confirm the exact Document/Text letter first, check whether quotes or own words are requested, and always tie features to context."
+          "correct": 1,
+          "why": "Question 7 asks for the exact layout feature in Text B holding 14.5% — the speech bubble / call-out box."
         },
         {
           "id": "c9",
           "stage": "Question 8",
-          "archetype": "Source Evidence Trap",
+          "archetype": "Two-Part Questions",
           "chapterIdx": 9,
           "cueSec": 407,
           "cueLabel": "Question 8",
-          "question": "In 'Question 8', what two mistakes commonly cost marks on Reading comprehension questions?",
+          "question": "Question 8 has parts 8(a) and 8(b) for 4 marks in total. What must your answer include?",
           "options": [
-            "Pulling facts from the WRONG source document or outside knowledge, and copying quotes when 'your own words' are asked",
-            "Checking which Document/Text the question names first",
-            "Naming a feature + short quote + context effect"
+            "Two problems of driving to work (like an overflowing car park and traffic jams) PLUS two fixes (like bike storage and travel loans)",
+            "Four problems of driving to work, leaving out any fixes",
+            "Your personal opinion on electric cars"
           ],
           "correct": 0,
-          "why": "Confirm the exact Document/Text letter first, check whether quotes or own words are requested, and always tie features to context."
+          "why": "Read both parts carefully: 2 marks come from car problems in 8(a) and 2 marks come from workplace travel fixes in 8(b)."
         },
         {
           "id": "c10",
           "stage": "Text C & Question 9",
-          "archetype": "Source Evidence Trap",
+          "archetype": "Selecting Quotes",
           "chapterIdx": 10,
           "cueSec": 491,
           "cueLabel": "Text C & Question 9",
-          "question": "In 'Text C & Question 9', what two mistakes commonly cost marks on Reading comprehension questions?",
+          "question": "In Question 9, which pair of quotes proves Forest Green Rovers are recognised around the world?",
           "options": [
-            "Pulling facts from the WRONG source document or outside knowledge, and copying quotes when 'your own words' are asked",
-            "Checking which Document/Text the question names first",
-            "Naming a feature + short quote + context effect"
+            "'energy, transport and food' and 'business brain'",
+            "'save money' and 'local fans'",
+            "'world's first carbon-neutral football club' and 'award from the United Nations'"
           ],
-          "correct": 0,
-          "why": "Confirm the exact Document/Text letter first, check whether quotes or own words are requested, and always tie features to context."
+          "correct": 2,
+          "why": "Look for words linked to the whole world or abroad — 'world's first', 'United Nations', or '40% of pre-season shirt sales now come from abroad'."
         },
         {
           "id": "c11",
           "stage": "Question 10",
-          "archetype": "Source Evidence Trap",
+          "archetype": "Language Features",
           "chapterIdx": 11,
           "cueSec": 556,
           "cueLabel": "Question 10",
-          "question": "In 'Question 10', what two mistakes commonly cost marks on Reading comprehension questions?",
+          "question": "Question 10 awards up to 4 marks for language features and examples in Text C. Which answer will NOT score?",
           "options": [
-            "Pulling facts from the WRONG source document or outside knowledge, and copying quotes when 'your own words' are asked",
-            "Checking which Document/Text the question names first",
-            "Naming a feature + short quote + context effect"
+            "Rule of three with the quote 'energy, transport and food'",
+            "Layout features like 'heading' or 'paragraphs'",
+            "A statistic with the quote '80%'"
           ],
-          "correct": 0,
-          "why": "Confirm the exact Document/Text letter first, check whether quotes or own words are requested, and always tie features to context."
+          "correct": 1,
+          "why": "Question 10 tests language features (rule of three, statistics, metaphor, alliteration). Layout features like headings do not earn marks here."
         },
         {
           "id": "c12",
           "stage": "Question 11",
-          "archetype": "Source Evidence Trap",
+          "archetype": "Reading Inference",
           "chapterIdx": 12,
           "cueSec": 613,
           "cueLabel": "Question 11",
-          "question": "In 'Question 11', what two mistakes commonly cost marks on Reading comprehension questions?",
+          "question": "In Question 11, which quote shows the writer had a powerful, lasting reaction after visiting the club?",
           "options": [
-            "Pulling facts from the WRONG source document or outside knowledge, and copying quotes when 'your own words' are asked",
-            "Checking which Document/Text the question names first",
-            "Naming a feature + short quote + context effect"
+            "'inspired him to completely change the way he lives'",
+            "'bought a match programme at the gate'",
+            "'arrived ten minutes before kick-off'"
           ],
           "correct": 0,
-          "why": "Confirm the exact Document/Text letter first, check whether quotes or own words are requested, and always tie features to context."
+          "why": "Changing his whole way of living shows a deep personal impact, matching Option D in the paper."
         },
         {
           "id": "c13",
           "stage": "Question 12",
-          "archetype": "Source Evidence Trap",
+          "archetype": "Word Meanings",
           "chapterIdx": 13,
           "cueSec": 662,
           "cueLabel": "Question 12",
-          "question": "In 'Question 12', what two mistakes commonly cost marks on Reading comprehension questions?",
+          "question": "In Question 12, you must replace 'benchmark' and 'lavish' without changing the sentence meaning. Which pair fits best?",
           "options": [
-            "Pulling facts from the WRONG source document or outside knowledge, and copying quotes when 'your own words' are asked",
-            "Checking which Document/Text the question names first",
-            "Naming a feature + short quote + context effect"
+            "'benchmark' = stadium; 'lavish' = quiet",
+            "'benchmark' = football; 'lavish' = tiny",
+            "'benchmark' = standard or measure; 'lavish' = extravagant or massive"
           ],
-          "correct": 0,
-          "why": "Confirm the exact Document/Text letter first, check whether quotes or own words are requested, and always tie features to context."
+          "correct": 2,
+          "why": "Always test your replacement word back inside the original sentence to check both meaning and grammar still work smoothly."
         },
         {
           "id": "c14",
           "stage": "Question 13",
-          "archetype": "Source Evidence Trap",
+          "archetype": "Comparing Texts (6 Marks)",
           "chapterIdx": 14,
           "cueSec": 719,
           "cueLabel": "Question 13",
-          "question": "In 'Question 13', what two mistakes commonly cost marks on Reading comprehension questions?",
+          "question": "Question 13 is worth 6 marks for comparing Text A and Text C. How do you unlock all 6 marks?",
           "options": [
-            "Pulling facts from the WRONG source document or outside knowledge, and copying quotes when 'your own words' are asked",
-            "Checking which Document/Text the question names first",
-            "Naming a feature + short quote + context effect"
+            "List two shared eco ideas (like renewable energy or public transport) AND back up each one with a quote from BOTH Text A and Text C",
+            "Write everything you remember about Text C on its own",
+            "Give two ideas with quotes from Text A only"
           ],
           "correct": 0,
-          "why": "Confirm the exact Document/Text letter first, check whether quotes or own words are requested, and always tie features to context."
+          "why": "You get 1 mark per shared idea (up to 2 marks) and 1 mark per linked quote from each text (up to 4 marks) = 6 marks."
         },
         {
           "id": "c15",
           "stage": "Question 14",
-          "archetype": "Source Evidence Trap",
+          "archetype": "Comparing Writer's Voice",
           "chapterIdx": 15,
           "cueSec": 818,
           "cueLabel": "Question 14",
-          "question": "In 'Question 14', what two mistakes commonly cost marks on Reading comprehension questions?",
+          "question": "In Question 14, how do both texts give extra personal detail to the reader?",
           "options": [
-            "Pulling facts from the WRONG source document or outside knowledge, and copying quotes when 'your own words' are asked",
-            "Checking which Document/Text the question names first",
-            "Naming a feature + short quote + context effect"
+            "Both are written as formal legal contracts",
+            "Both use first person ('I' or 'we') to share direct detail",
+            "Both avoid using any names or examples"
           ],
-          "correct": 0,
-          "why": "Confirm the exact Document/Text letter first, check whether quotes or own words are requested, and always tie features to context."
+          "correct": 1,
+          "why": "Using first person ('I' / 'we') lets the writers share direct personal views and real details with the reader."
         },
         {
           "id": "c16",
           "stage": "Question 15",
-          "archetype": "Source Evidence Trap",
+          "archetype": "Using All Three Texts",
           "chapterIdx": 16,
           "cueSec": 869,
           "cueLabel": "Question 15",
-          "question": "In 'Question 15', what two mistakes commonly cost marks on Reading comprehension questions?",
+          "question": "Question 15 asks for evidence of financial benefits across the reading pack. Which texts must you quote or refer to?",
           "options": [
-            "Pulling facts from the WRONG source document or outside knowledge, and copying quotes when 'your own words' are asked",
-            "Checking which Document/Text the question names first",
-            "Naming a feature + short quote + context effect"
+            "Only Text C, because it mentions shirt sales",
+            "Text A and Text B only",
+            "All three texts — 1 point from Text A ('saving lots of money'), 1 from Text B ('cost effective'), and 1 from Text C ('financially stable')"
           ],
-          "correct": 0,
-          "why": "Confirm the exact Document/Text letter first, check whether quotes or own words are requested, and always tie features to context."
+          "correct": 2,
+          "why": "Question 15 is worth 3 marks — 1 mark for Text A, 1 mark for Text B, and 1 mark for Text C."
         }
       ]
     },
@@ -8039,66 +8039,66 @@
         {
           "id": "c2",
           "stage": "Task 1: Prompt & Plan",
-          "archetype": "Source Evidence Trap",
+          "archetype": "Task 1: Prompt & Length",
           "chapterIdx": 2,
           "cueSec": 42,
           "cueLabel": "Task 1: Prompt & Plan",
-          "question": "In 'Task 1: Prompt & Plan', what two mistakes commonly cost marks on Reading comprehension questions?",
+          "question": "Task 1 asks for a newsletter article on 'Does age matter?' (voting at 18, driving at 17, leaving home at 16). What target length and bullet points should you hit?",
           "options": [
-            "Pulling facts from the WRONG source document or outside knowledge, and copying quotes when 'your own words' are asked",
-            "Checking which Document/Text the question names first",
-            "Naming a feature + short quote + context effect"
+            "Write 100 words covering only driving laws",
+            "Aim for 250 to 300 words and cover all 3 bullets: your view on age rules, detailed reasons, and changes you want to see",
+            "Write a 500-word formal letter to your local council"
           ],
-          "correct": 0,
-          "why": "Confirm the exact Document/Text letter first, check whether quotes or own words are requested, and always tie features to context."
+          "correct": 1,
+          "why": "Edexcel Level 2 Task 1 expects about 250 to 300 words and rewards covering every bullet point clearly."
         },
         {
           "id": "c3",
           "stage": "Task 1: Article Construction",
-          "archetype": "Format & Audience Trap",
+          "archetype": "Task 1: Article Format",
           "chapterIdx": 3,
           "cueSec": 101,
           "cueLabel": "Task 1: Article Construction",
-          "question": "In 'Task 1: Article Construction', what structural features signal an authentic Article / Leaflet / Review rather than a letter?",
+          "question": "Which layout makes Task 1 read like a real college or workplace newsletter article?",
           "options": [
-            "Engaging Headline/Title, thematic subheadings, lively audience-matched paragraphs, and a strong closing takeaway (NO 'Yours sincerely'!)",
-            "'Dear Reader' and 'Yours faithfully'",
-            "One single 30-line block of text"
+            "A catchy headline, clear subheadings, lively paragraphs for readers, and a strong closing point (no 'Yours sincerely')",
+            "'Dear Sir or Madam' at the top and a postal address on the right",
+            "One long solid paragraph with no title"
           ],
           "correct": 0,
-          "why": "Media/informational formats rely on headlines, subheadings, persuasive/engaging tone, and must never end with letter sign-offs."
+          "why": "Newsletter articles need a bold headline, subheadings, and a clear ending takeaway — never a letter greeting or sign-off."
         },
         {
           "id": "c4",
           "stage": "Task 2: Prompt & Plan",
-          "archetype": "Source Evidence Trap",
+          "archetype": "Task 2: Prompt & Length",
           "chapterIdx": 4,
           "cueSec": 252,
           "cueLabel": "Task 2: Prompt & Plan",
-          "question": "In 'Task 2: Prompt & Plan', what two mistakes commonly cost marks on Reading comprehension questions?",
+          "question": "Task 2 asks for a review of a day out at a theme park. What details from the prompt must you include?",
           "options": [
-            "Pulling facts from the WRONG source document or outside knowledge, and copying quotes when 'your own words' are asked",
-            "Checking which Document/Text the question names first",
-            "Naming a feature + short quote + context effect"
+            "Only the prices of train tickets",
+            "A complaint email asking for a refund",
+            "Describe your day (rides, food and drink, gift shop) and state clearly whether you recommend it and why, in about 200 to 250 words"
           ],
-          "correct": 0,
-          "why": "Confirm the exact Document/Text letter first, check whether quotes or own words are requested, and always tie features to context."
+          "correct": 2,
+          "why": "Cover rides, food and drink, and the gift shop, and finish with a clear recommendation backed up by reasons."
         },
         {
           "id": "c5",
           "stage": "Task 2: Review Construction",
-          "archetype": "Format & Audience Trap",
+          "archetype": "Task 2: Review Features",
           "chapterIdx": 5,
           "cueSec": 304,
           "cueLabel": "Task 2: Review Construction",
-          "question": "In 'Task 2: Review Construction', what structural features signal an authentic Article / Leaflet / Review rather than a letter?",
+          "question": "What helps a theme park review earn top marks for layout and tone?",
           "options": [
-            "Engaging Headline/Title, thematic subheadings, lively audience-matched paragraphs, and a strong closing takeaway (NO 'Yours sincerely'!)",
-            "'Dear Reader' and 'Yours faithfully'",
-            "One single 30-line block of text"
+            "Using only single-word bullet notes",
+            "A clear review title (with optional star rating), balanced comments on what worked and what didn't, and a clear final verdict",
+            "Ending with 'Yours faithfully'"
           ],
-          "correct": 0,
-          "why": "Media/informational formats rely on headlines, subheadings, persuasive/engaging tone, and must never end with letter sign-offs."
+          "correct": 1,
+          "why": "Reviews are written for future visitors: a clear heading, lively balanced detail, and a helpful recommendation work best."
         }
       ]
     },
@@ -8241,242 +8241,242 @@
         {
           "id": "c2",
           "stage": "Text A & Question 1",
-          "archetype": "Source Evidence Trap",
+          "archetype": "Layout & Key Details",
           "chapterIdx": 2,
           "cueSec": 44,
           "cueLabel": "Text A & Question 1",
-          "question": "In 'Text A & Question 1', what two mistakes commonly cost marks on Reading comprehension questions?",
+          "question": "In Question 1, what layout feature in Text A helps you spot 'finance team' and 'hospital' quickly?",
           "options": [
-            "Pulling facts from the WRONG source document or outside knowledge, and copying quotes when 'your own words' are asked",
-            "Checking which Document/Text the question names first",
-            "Naming a feature + short quote + context effect"
+            "A pie chart at the top",
+            "Bold text",
+            "A footnote at the bottom"
           ],
-          "correct": 0,
-          "why": "Confirm the exact Document/Text letter first, check whether quotes or own words are requested, and always tie features to context."
+          "correct": 1,
+          "why": "Question 1(a) checks details about the new job ('finance team' / 'hospital') and 1(b) asks for the feature used — bold text."
         },
         {
           "id": "c3",
           "stage": "Question 2",
-          "archetype": "Source Evidence Trap",
+          "archetype": "Word Meanings",
           "chapterIdx": 3,
           "cueSec": 115,
           "cueLabel": "Question 2",
-          "question": "In 'Question 2', what two mistakes commonly cost marks on Reading comprehension questions?",
+          "question": "In Question 2, you must replace 'salary' and 'especially' from Text A without changing the meaning. Which pair works?",
           "options": [
-            "Pulling facts from the WRONG source document or outside knowledge, and copying quotes when 'your own words' are asked",
-            "Checking which Document/Text the question names first",
-            "Naming a feature + short quote + context effect"
+            "'salary' = wages or pay; 'especially' = mainly or particularly",
+            "'salary' = holiday; 'especially' = never",
+            "'salary' = uniform; 'especially' = rarely"
           ],
           "correct": 0,
-          "why": "Confirm the exact Document/Text letter first, check whether quotes or own words are requested, and always tie features to context."
+          "why": "Put your replacement words back into the quote to check the sentence still means the exact same thing."
         },
         {
           "id": "c4",
           "stage": "Question 3",
-          "archetype": "Source Evidence Trap",
+          "archetype": "Main Purpose",
           "chapterIdx": 4,
           "cueSec": 185,
           "cueLabel": "Question 3",
-          "question": "In 'Question 3', what two mistakes commonly cost marks on Reading comprehension questions?",
+          "question": "In Question 3, what is the main purpose of Text A?",
           "options": [
-            "Pulling facts from the WRONG source document or outside knowledge, and copying quotes when 'your own words' are asked",
-            "Checking which Document/Text the question names first",
-            "Naming a feature + short quote + context effect"
+            "To advertise a job vacancy at a hospital",
+            "To complain about poor pay",
+            "To ask for advice about starting a new job"
           ],
-          "correct": 0,
-          "why": "Confirm the exact Document/Text letter first, check whether quotes or own words are requested, and always tie features to context."
+          "correct": 2,
+          "why": "The writer is about to start a new job and writes to ask readers for practical tips — Option D in the paper."
         },
         {
           "id": "c5",
           "stage": "Text B & Question 4",
-          "archetype": "Source Evidence Trap",
+          "archetype": "Listing Details",
           "chapterIdx": 5,
           "cueSec": 244,
           "cueLabel": "Text B & Question 4",
-          "question": "In 'Text B & Question 4', what two mistakes commonly cost marks on Reading comprehension questions?",
+          "question": "Question 4 asks for three things Text B says to take on your first day. Which set earns all 3 marks?",
           "options": [
-            "Pulling facts from the WRONG source document or outside knowledge, and copying quotes when 'your own words' are asked",
-            "Checking which Document/Text the question names first",
-            "Naming a feature + short quote + context effect"
+            "A laptop, trainers, and lunch vouchers",
+            "Three items named in Text B, such as proof-of-address documents, a bag, a folder, something to write notes with, or a mug",
+            "A passport, a coat, and bus change (guessed without checking Text B)"
           ],
-          "correct": 0,
-          "why": "Confirm the exact Document/Text letter first, check whether quotes or own words are requested, and always tie features to context."
+          "correct": 1,
+          "why": "Always take your 3 answers directly from Text B rather than guessing sensible-sounding everyday items."
         },
         {
           "id": "c6",
           "stage": "Question 5",
-          "archetype": "Source Evidence Trap",
+          "archetype": "Punctuation Purpose",
           "chapterIdx": 6,
           "cueSec": 336,
           "cueLabel": "Question 5",
-          "question": "In 'Question 5', what two mistakes commonly cost marks on Reading comprehension questions?",
+          "question": "In Question 5, why does Text B use an apostrophe in a shortened word like 'don't' or 'you'll'?",
           "options": [
-            "Pulling facts from the WRONG source document or outside knowledge, and copying quotes when 'your own words' are asked",
-            "Checking which Document/Text the question names first",
-            "Naming a feature + short quote + context effect"
+            "To show that one or more letters have been missed out",
+            "To make the word plural",
+            "To mark a direct quotation"
           ],
           "correct": 0,
-          "why": "Confirm the exact Document/Text letter first, check whether quotes or own words are requested, and always tie features to context."
+          "why": "In shortened words (contractions), the apostrophe stands in place of the missing letters."
         },
         {
           "id": "c7",
           "stage": "Question 6",
-          "archetype": "Source Evidence Trap",
+          "archetype": "True Statements",
           "chapterIdx": 7,
           "cueSec": 375,
           "cueLabel": "Question 6",
-          "question": "In 'Question 6', what two mistakes commonly cost marks on Reading comprehension questions?",
+          "question": "Question 6 asks for two true statements from Text B. Which two match the text?",
           "options": [
-            "Pulling facts from the WRONG source document or outside knowledge, and copying quotes when 'your own words' are asked",
-            "Checking which Document/Text the question names first",
-            "Naming a feature + short quote + context effect"
+            "You must never ask questions, and everyone works alone",
+            "You get paid double on day one, and lunch is always free",
+            "You may learn from someone experienced, and you will probably meet lots of new people"
           ],
-          "correct": 0,
-          "why": "Confirm the exact Document/Text letter first, check whether quotes or own words are requested, and always tie features to context."
+          "correct": 2,
+          "why": "Check each option against Text B — those two match Options C and D in the mark scheme."
         },
         {
           "id": "c8",
           "stage": "Question 7",
-          "archetype": "Source Evidence Trap",
+          "archetype": "Language Features",
           "chapterIdx": 8,
           "cueSec": 456,
           "cueLabel": "Question 7",
-          "question": "In 'Question 7', what two mistakes commonly cost marks on Reading comprehension questions?",
+          "question": "In Question 7, which two language features does Text B use to give clear advice to new starters?",
           "options": [
-            "Pulling facts from the WRONG source document or outside knowledge, and copying quotes when 'your own words' are asked",
-            "Checking which Document/Text the question names first",
-            "Naming a feature + short quote + context effect"
+            "Rhyme and slang",
+            "Commands (imperatives) and direct address ('you')",
+            "Statistics and formal legal jargon"
           ],
-          "correct": 0,
-          "why": "Confirm the exact Document/Text letter first, check whether quotes or own words are requested, and always tie features to context."
+          "correct": 1,
+          "why": "Advice guides commonly speak straight to the reader ('you') and give clear action verbs (commands) like 'Bring...', 'Write...'."
         },
         {
           "id": "c9",
           "stage": "Question 8",
-          "archetype": "Source Evidence Trap",
+          "archetype": "Explaining Terms",
           "chapterIdx": 9,
           "cueSec": 508,
           "cueLabel": "Question 8",
-          "question": "In 'Question 8', what two mistakes commonly cost marks on Reading comprehension questions?",
+          "question": "In Question 8, how do you explain 'dress code' and 'line manager' accurately for 2 marks?",
           "options": [
-            "Pulling facts from the WRONG source document or outside knowledge, and copying quotes when 'your own words' are asked",
-            "Checking which Document/Text the question names first",
-            "Naming a feature + short quote + context effect"
+            "'dress code' = rules for clothes to wear; 'line manager' = the boss or supervisor you report to",
+            "'dress code' = your home address; 'line manager' = a new colleague",
+            "'dress code' = a computer password; 'line manager' = the company website"
           ],
           "correct": 0,
-          "why": "Confirm the exact Document/Text letter first, check whether quotes or own words are requested, and always tie features to context."
+          "why": "Define each workplace term in plain English — avoid repeating the exact words without explaining what they mean."
         },
         {
           "id": "c10",
           "stage": "Question 9",
-          "archetype": "Source Evidence Trap",
+          "archetype": "Using Subheadings",
           "chapterIdx": 10,
           "cueSec": 568,
           "cueLabel": "Question 9",
-          "question": "In 'Question 9', what two mistakes commonly cost marks on Reading comprehension questions?",
+          "question": "In Question 9, which exact subheadings in Text B tell you where to find advice on starting well and understanding workplace rules?",
           "options": [
-            "Pulling facts from the WRONG source document or outside knowledge, and copying quotes when 'your own words' are asked",
-            "Checking which Document/Text the question names first",
-            "Naming a feature + short quote + context effect"
+            "'Pay and Holidays' and 'Contact Us'",
+            "'About Our Hospital' and 'FAQs'",
+            "'Get off to the right start' and 'Know your workplace'"
           ],
-          "correct": 0,
-          "why": "Confirm the exact Document/Text letter first, check whether quotes or own words are requested, and always tie features to context."
+          "correct": 2,
+          "why": "Copy the exact subheading wording from Text B — Question 9(a) is 'Get off to the right start' and 9(b) is 'Know your workplace'."
         },
         {
           "id": "c11",
           "stage": "Text C & Question 10",
-          "archetype": "Source Evidence Trap",
+          "archetype": "Reading Carefully",
           "chapterIdx": 11,
           "cueSec": 635,
           "cueLabel": "Text C & Question 10",
-          "question": "In 'Text C & Question 10', what two mistakes commonly cost marks on Reading comprehension questions?",
+          "question": "In Question 10, who gave Chas useful advice when she started her first job?",
           "options": [
-            "Pulling facts from the WRONG source document or outside knowledge, and copying quotes when 'your own words' are asked",
-            "Checking which Document/Text the question names first",
-            "Naming a feature + short quote + context effect"
+            "Her line manager",
+            "Her grandad",
+            "Her college tutor"
           ],
-          "correct": 0,
-          "why": "Confirm the exact Document/Text letter first, check whether quotes or own words are requested, and always tie features to context."
+          "correct": 1,
+          "why": "Text C states that Chas's grandad gave her helpful first-job advice — worth 1 quick mark if read carefully."
         },
         {
           "id": "c12",
           "stage": "Question 11",
-          "archetype": "Source Evidence Trap",
+          "archetype": "Finding Three Actions",
           "chapterIdx": 12,
           "cueSec": 679,
           "cueLabel": "Question 11",
-          "question": "In 'Question 11', what two mistakes commonly cost marks on Reading comprehension questions?",
+          "question": "Question 11 asks for three things Text C says you should do DURING your first day. Which detail would NOT count?",
           "options": [
-            "Pulling facts from the WRONG source document or outside knowledge, and copying quotes when 'your own words' are asked",
-            "Checking which Document/Text the question names first",
-            "Naming a feature + short quote + context effect"
+            "Write everything down, smile, and keep your phone off",
+            "Get to know a fellow worker and ask about promotion",
+            "Pack your bag the night before (that happens BEFORE day one, not during it)"
           ],
-          "correct": 0,
-          "why": "Confirm the exact Document/Text letter first, check whether quotes or own words are requested, and always tie features to context."
+          "correct": 2,
+          "why": "Watch the time word in the question: Question 11 asks what to do DURING your first day, whereas packing your bag is before you arrive."
         },
         {
           "id": "c13",
           "stage": "Question 12",
-          "archetype": "Source Evidence Trap",
+          "archetype": "Spotting Opinions",
           "chapterIdx": 13,
           "cueSec": 737,
           "cueLabel": "Question 12",
-          "question": "In 'Question 12', what two mistakes commonly cost marks on Reading comprehension questions?",
+          "question": "In Question 12, which two statements from Text C are opinions rather than facts?",
           "options": [
-            "Pulling facts from the WRONG source document or outside knowledge, and copying quotes when 'your own words' are asked",
-            "Checking which Document/Text the question names first",
-            "Naming a feature + short quote + context effect"
+            "'There is never enough to do on the first day' and 'Everyone feels sick when they start a new job'",
+            "'I arrived at 9:00 am' and 'My badge had my name on it'",
+            "'The office has three floors' and 'Lunch break lasts 30 minutes'"
           ],
           "correct": 0,
-          "why": "Confirm the exact Document/Text letter first, check whether quotes or own words are requested, and always tie features to context."
+          "why": "Sweeping statements using 'never' or 'everyone' express a personal feeling or opinion, not a provable fact."
         },
         {
           "id": "c14",
           "stage": "Question 13",
-          "archetype": "Source Evidence Trap",
+          "archetype": "Informal Phrases",
           "chapterIdx": 14,
           "cueSec": 799,
           "cueLabel": "Question 13",
-          "question": "In 'Question 13', what two mistakes commonly cost marks on Reading comprehension questions?",
+          "question": "Question 13 asks you to pick two informal phrases from Text C. Which pair fits?",
           "options": [
-            "Pulling facts from the WRONG source document or outside knowledge, and copying quotes when 'your own words' are asked",
-            "Checking which Document/Text the question names first",
-            "Naming a feature + short quote + context effect"
+            "'annual leave' and 'employment contract'",
+            "'Human Resources' and 'induction schedule'",
+            "'It's tough for sure' and 'totally freaked out'"
           ],
-          "correct": 0,
-          "why": "Confirm the exact Document/Text letter first, check whether quotes or own words are requested, and always tie features to context."
+          "correct": 2,
+          "why": "Everyday chatty expressions like 'totally freaked out' and 'It's tough for sure' show an informal tone (Options A and D)."
         },
         {
           "id": "c15",
           "stage": "Question 14",
-          "archetype": "Source Evidence Trap",
+          "archetype": "Quoting Evidence",
           "chapterIdx": 15,
           "cueSec": 837,
           "cueLabel": "Question 14",
-          "question": "In 'Question 14', what two mistakes commonly cost marks on Reading comprehension questions?",
+          "question": "In Question 14, which two quotes from Text C show types of time off from work?",
           "options": [
-            "Pulling facts from the WRONG source document or outside knowledge, and copying quotes when 'your own words' are asked",
-            "Checking which Document/Text the question names first",
-            "Naming a feature + short quote + context effect"
+            "'tea break' and 'overtime'",
+            "'holiday', 'sick leave', or 'time off to study'",
+            "'dress code' and 'pay slip'"
           ],
-          "correct": 0,
-          "why": "Confirm the exact Document/Text letter first, check whether quotes or own words are requested, and always tie features to context."
+          "correct": 1,
+          "why": "Take any two exact time-off phrases straight from Text C: 'holiday', 'sick leave', or 'time off to study'."
         },
         {
           "id": "c16",
           "stage": "Question 15 (Section D)",
-          "archetype": "Cross-Text Comparison Trap",
+          "archetype": "Comparing Two Texts",
           "chapterIdx": 16,
           "cueSec": 879,
           "cueLabel": "Question 15 (Section D)",
-          "question": "In 'Question 15 (Section D)', what guarantees comparison marks instead of writing two disconnected summaries?",
+          "question": "Question 15 (Section D) asks you to compare Text B and Text C on preparing before a new job. How do you earn all 3 marks?",
           "options": [
-            "Link evidence from BOTH texts directly in the same point using comparative connectives ('whereas', 'similarly', 'in contrast')",
-            "Write everything about Text 1 only and leave Text 2 blank",
-            "State 'they are different' without naming ideas or quotes"
+            "Summarise Text C only",
+            "List three facts from Text B without quoting Text C",
+            "Name 1 shared topic (travel, documents, or clothes) AND give 1 matching quote from Text B plus 1 quote from Text C"
           ],
-          "correct": 0,
-          "why": "Examiners cannot award comparison marks unless both named sources are actively contrasted or linked with concrete details."
+          "correct": 2,
+          "why": "Section D comparisons award 1 mark for the shared idea plus 1 mark for a matching quote from each of the two texts (3 marks total)."
         }
       ]
     },
@@ -8781,162 +8781,162 @@
         {
           "id": "c2",
           "stage": "Text 1 & Question 1",
-          "archetype": "Source Evidence Trap",
+          "archetype": "Using Footnotes",
           "chapterIdx": 2,
           "cueSec": 52,
           "cueLabel": "Text 1 & Question 1",
-          "question": "In 'Text 1 & Question 1', what two mistakes commonly cost marks on Reading comprehension questions?",
+          "question": "In Question 1, where in Text 1 do you find the definition of Flow Stores and how to register as a customer?",
           "options": [
-            "Pulling facts from the WRONG source document or outside knowledge, and copying quotes when 'your own words' are asked",
-            "Checking which Document/Text the question names first",
-            "Naming a feature + short quote + context effect"
+            "In the footnotes at the bottom of Text 1 (no checkout tills, card charged as you leave; register on first visit via video phone)",
+            "In the protest leaflet in Text 3",
+            "In the author line of Text 2"
           ],
           "correct": 0,
-          "why": "Confirm the exact Document/Text letter first, check whether quotes or own words are requested, and always tie features to context."
+          "why": "Never skip footnotes in Open Awards texts — Question 1's definition and registration steps come straight from Text 1's footnotes."
         },
         {
           "id": "c3",
           "stage": "Question 2",
-          "archetype": "Source Evidence Trap",
+          "archetype": "Purpose of Text 1",
           "chapterIdx": 3,
           "cueSec": 130,
           "cueLabel": "Question 2",
-          "question": "In 'Question 2', what two mistakes commonly cost marks on Reading comprehension questions?",
+          "question": "In Question 2, why is 'to explain what a Flow Store is' marked wrong on its own?",
           "options": [
-            "Pulling facts from the WRONG source document or outside knowledge, and copying quotes when 'your own words' are asked",
-            "Checking which Document/Text the question names first",
-            "Naming a feature + short quote + context effect"
+            "Because Text 1 is actually a negative review",
+            "Because Text 1's main purpose is to advertise Flow Stores and persuade customers to visit, shown by its welcoming tone and closing invitation",
+            "Because Flow Stores do not exist in Text 1"
           ],
-          "correct": 0,
-          "why": "Confirm the exact Document/Text letter first, check whether quotes or own words are requested, and always tie features to context."
+          "correct": 1,
+          "why": "Text 1 opens like an announcement ('delighted to announce'), stays positive throughout, and ends inviting new customers — its purpose is to promote/advertise."
         },
         {
           "id": "c4",
           "stage": "Text 2 & Question 3",
-          "archetype": "Source Evidence Trap",
+          "archetype": "Fact vs Opinion",
           "chapterIdx": 4,
           "cueSec": 190,
           "cueLabel": "Text 2 & Question 3",
-          "question": "In 'Text 2 & Question 3', what two mistakes commonly cost marks on Reading comprehension questions?",
+          "question": "In Question 3, which pair correctly separates a fact from an opinion in Jay Hawkes's Text 2?",
           "options": [
-            "Pulling facts from the WRONG source document or outside knowledge, and copying quotes when 'your own words' are asked",
-            "Checking which Document/Text the question names first",
-            "Naming a feature + short quote + context effect"
+            "Fact: 'posh boutiques are history' | Opinion: 'your account is charged automatically'",
+            "Fact: 'in a weird way it was my shop' | Opinion: 'no more moving items from shelves to trolley'",
+            "Fact: 'your account is charged automatically' | Opinion: 'posh boutiques are history'"
           ],
-          "correct": 0,
-          "why": "Confirm the exact Document/Text letter first, check whether quotes or own words are requested, and always tie features to context."
+          "correct": 2,
+          "why": "How the till-free system charges your account is a provable fact; calling posh boutiques 'history' is Jay's personal view."
         },
         {
           "id": "c5",
           "stage": "Question 4",
-          "archetype": "Source Evidence Trap",
+          "archetype": "Short Sentences Effect",
           "chapterIdx": 5,
           "cueSec": 249,
           "cueLabel": "Question 4",
-          "question": "In 'Question 4', what two mistakes commonly cost marks on Reading comprehension questions?",
+          "question": "Question 4 asks why Text 2 repeatedly uses short sentences. Which reason fits the mark scheme?",
           "options": [
-            "Pulling facts from the WRONG source document or outside knowledge, and copying quotes when 'your own words' are asked",
-            "Checking which Document/Text the question names first",
-            "Naming a feature + short quote + context effect"
+            "They create a feeling of speed and excitement while keeping lots of facts clear and easy to follow",
+            "They make the text slower and harder to read",
+            "They prove the writer is protesting against shops"
           ],
           "correct": 0,
-          "why": "Confirm the exact Document/Text letter first, check whether quotes or own words are requested, and always tie features to context."
+          "why": "Short punchy sentences speed up the pace, build excitement, and make detailed facts simple to scan."
         },
         {
           "id": "c6",
           "stage": "Text 3 & Question 5",
-          "archetype": "Source Evidence Trap",
+          "archetype": "Main Reason & Evidence",
           "chapterIdx": 6,
           "cueSec": 309,
           "cueLabel": "Text 3 & Question 5",
-          "question": "In 'Text 3 & Question 5', what two mistakes commonly cost marks on Reading comprehension questions?",
+          "question": "In Question 5, what is Text 3's main reason against Flow Stores, and how do you prove you know this?",
           "options": [
-            "Pulling facts from the WRONG source document or outside knowledge, and copying quotes when 'your own words' are asked",
-            "Checking which Document/Text the question names first",
-            "Naming a feature + short quote + context effect"
+            "Prices are too high, shown only in the footnotes",
+            "They will cause redundancies and job losses — shown in the title, the boxed warning, and the second half of the leaflet",
+            "The shops open too late at night"
           ],
-          "correct": 0,
-          "why": "Confirm the exact Document/Text letter first, check whether quotes or own words are requested, and always tie features to context."
+          "correct": 1,
+          "why": "Give both the reason (job losses/redundancies) AND where Text 3 signals it (title, box, or second half) for both marks."
         },
         {
           "id": "c7",
           "stage": "Question 6",
-          "archetype": "Source Evidence Trap",
+          "archetype": "Layout Features & Examples",
           "chapterIdx": 7,
           "cueSec": 377,
           "cueLabel": "Question 6",
-          "question": "In 'Question 6', what two mistakes commonly cost marks on Reading comprehension questions?",
+          "question": "Question 6 asks for two layout features in Text 3 AND what information each helps you find. Which answer scores full marks?",
           "options": [
-            "Pulling facts from the WRONG source document or outside knowledge, and copying quotes when 'your own words' are asked",
-            "Checking which Document/Text the question names first",
-            "Naming a feature + short quote + context effect"
+            "Listing 'headings and bullet points' without naming any facts from Text 3",
+            "Saying 'colour photos' (even though Text 3 is a protest leaflet)",
+            "Naming e.g. 'text box' (highlights the key job-loss warning) and 'bold capitals' (shows when and where the protest march is)"
           ],
-          "correct": 0,
-          "why": "Confirm the exact Document/Text letter first, check whether quotes or own words are requested, and always tie features to context."
+          "correct": 2,
+          "why": "You get 1 mark for naming two features (bullet points, headings, boxes, bold capitals) and 1 mark for linking each to specific info in Text 3."
         },
         {
           "id": "c8",
           "stage": "Cross-Text Q7–Q10",
-          "archetype": "Source Evidence Trap",
+          "archetype": "Comparing Views & Style",
           "chapterIdx": 8,
           "cueSec": 433,
           "cueLabel": "Cross-Text Q7–Q10",
-          "question": "In 'Cross-Text Q7–Q10', what two mistakes commonly cost marks on Reading comprehension questions?",
+          "question": "In Question 7, you must compare BOTH views and how they are put across in Text 1 and Text 3. What earns top marks?",
           "options": [
-            "Pulling facts from the WRONG source document or outside knowledge, and copying quotes when 'your own words' are asked",
-            "Checking which Document/Text the question names first",
-            "Naming a feature + short quote + context effect"
+            "Comparing views (Text 1 is all positive vs Text 3 rejects unmanned shops) AND tone/style (Text 1's friendly language vs Text 3's short sharp shouting phrases and repetition)",
+            "Writing about Text 2 instead of Text 1 and Text 3",
+            "Listing facts from Text 1 followed by facts from Text 3 without comparing them"
           ],
           "correct": 0,
-          "why": "Confirm the exact Document/Text letter first, check whether quotes or own words are requested, and always tie features to context."
+          "why": "Use clear comparison words ('whereas', 'in contrast') and cover BOTH the writers' views AND how their language conveys them."
         },
         {
           "id": "c9",
           "stage": "Question 8",
-          "archetype": "Source Evidence Trap",
+          "archetype": "Audience & Detail",
           "chapterIdx": 9,
           "cueSec": 514,
           "cueLabel": "Question 8",
-          "question": "In 'Question 8', what two mistakes commonly cost marks on Reading comprehension questions?",
+          "question": "Question 8 asks why Text 2 contains more detail about Flow Stores than Texts 1 and 3. What is the key reason?",
           "options": [
-            "Pulling facts from the WRONG source document or outside knowledge, and copying quotes when 'your own words' are asked",
-            "Checking which Document/Text the question names first",
-            "Naming a feature + short quote + context effect"
+            "Text 2 is an advert for staff vacancies",
+            "Readers of Text 2 have not seen a Flow Store before and need clear explanation, whereas Text 1 invites shoppers to try it and Text 3 wants people to march",
+            "Text 2 had extra blank space to fill on the page"
           ],
-          "correct": 0,
-          "why": "Confirm the exact Document/Text letter first, check whether quotes or own words are requested, and always tie features to context."
+          "correct": 1,
+          "why": "Always tie the amount of detail to what the reader needs: Text 2 explains how the new store works; Text 1 promotes and Text 3 protests."
         },
         {
           "id": "c10",
           "stage": "Question 9",
-          "archetype": "Source Evidence Trap",
+          "archetype": "Writing Styles",
           "chapterIdx": 10,
           "cueSec": 569,
           "cueLabel": "Question 9",
-          "question": "In 'Question 9', what two mistakes commonly cost marks on Reading comprehension questions?",
+          "question": "Question 9 asks you to identify the writing styles of Texts 1 and 2 with one quote each. Which match is accurate?",
           "options": [
-            "Pulling facts from the WRONG source document or outside knowledge, and copying quotes when 'your own words' are asked",
-            "Checking which Document/Text the question names first",
-            "Naming a feature + short quote + context effect"
+            "Text 1: humorous ('no checkout tills') | Text 2: formal ('delighted to announce')",
+            "Text 1: protest ('march on Saturday') | Text 2: legal ('data protection')",
+            "Text 1: formal/persuasive ('delighted to announce') | Text 2: informal/humorous ('posh boutiques are history')"
           ],
-          "correct": 0,
-          "why": "Confirm the exact Document/Text letter first, check whether quotes or own words are requested, and always tie features to context."
+          "correct": 2,
+          "why": "State a clear style word for each text (Text 1: formal/persuasive; Text 2: informal/humorous) backed up with one short exact quote."
         },
         {
           "id": "c11",
           "stage": "Question 10",
-          "archetype": "Source Evidence Trap",
+          "archetype": "Spotting Bias Across 3 Texts",
           "chapterIdx": 11,
           "cueSec": 633,
           "cueLabel": "Question 10",
-          "question": "In 'Question 10', what two mistakes commonly cost marks on Reading comprehension questions?",
+          "question": "In Question 10, which text is the least biased, and how do you earn all 3 marks?",
           "options": [
-            "Pulling facts from the WRONG source document or outside knowledge, and copying quotes when 'your own words' are asked",
-            "Checking which Document/Text the question names first",
-            "Naming a feature + short quote + context effect"
+            "Pick Text 2 (a journalist showing both sides) AND compare it against ALL THREE texts (Text 1 is a supermarket advert; Text 3 is a one-sided protest)",
+            "Pick Text 1 and mention Text 1 only",
+            "Pick Text 3 because it uses bold capital letters"
           ],
           "correct": 0,
-          "why": "Confirm the exact Document/Text letter first, check whether quotes or own words are requested, and always tie features to context."
+          "why": "To earn all 3 marks, name Text 2 as least biased and explain why by referring to Text 1, Text 2, AND Text 3."
         }
       ]
     },
@@ -9079,242 +9079,242 @@
         {
           "id": "c2",
           "stage": "Text 1 & Question 1",
-          "archetype": "Source Evidence Trap",
+          "archetype": "Finding Facts",
           "chapterIdx": 2,
           "cueSec": 45,
           "cueLabel": "Text 1 & Question 1",
-          "question": "In 'Text 1 & Question 1', what two mistakes commonly cost marks on Reading comprehension questions?",
+          "question": "In Question 1, is the idea of a cat café new, and how do you know from Text 1?",
           "options": [
-            "Pulling facts from the WRONG source document or outside knowledge, and copying quotes when 'your own words' are asked",
-            "Checking which Document/Text the question names first",
-            "Naming a feature + short quote + context effect"
+            "Yes — the first one opened last month",
+            "No — they started in 1998 in Taiwan and spread to Japan before reaching the UK",
+            "Text 1 does not say when they started"
           ],
-          "correct": 0,
-          "why": "Confirm the exact Document/Text letter first, check whether quotes or own words are requested, and always tie features to context."
+          "correct": 1,
+          "why": "State 'No' clearly and back it up with the 1998 Taiwan / Japan detail from Text 1 for both marks."
         },
         {
           "id": "c3",
           "stage": "Question 2",
-          "archetype": "Source Evidence Trap",
+          "archetype": "Layout Features in Use",
           "chapterIdx": 3,
           "cueSec": 100,
           "cueLabel": "Question 2",
-          "question": "In 'Question 2', what two mistakes commonly cost marks on Reading comprehension questions?",
+          "question": "Question 2 asks for one layout feature in Text 1 and two facts found with it. Which answer works?",
           "options": [
-            "Pulling facts from the WRONG source document or outside knowledge, and copying quotes when 'your own words' are asked",
-            "Checking which Document/Text the question names first",
-            "Naming a feature + short quote + context effect"
+            "Bullet points — showing rules to follow, like 'do not pick up the cats' and 'do not disturb a sleeping cat'",
+            "Saying 'bold text' without giving any facts from Text 1",
+            "Copying the whole paragraph without naming a layout feature"
           ],
           "correct": 0,
-          "why": "Confirm the exact Document/Text letter first, check whether quotes or own words are requested, and always tie features to context."
+          "why": "Always name one clear layout feature (bullet points, subheadings, bold type, or images) AND give two specific pieces of info it points you to."
         },
         {
           "id": "c4",
           "stage": "Question 3",
-          "archetype": "Source Evidence Trap",
+          "archetype": "Persuasive Phrases",
           "chapterIdx": 4,
           "cueSec": 143,
           "cueLabel": "Question 3",
-          "question": "In 'Question 3', what two mistakes commonly cost marks on Reading comprehension questions?",
+          "question": "In Question 3, which two phrases from Text 1 are used to persuade people to visit Fluffy Cat Café?",
           "options": [
-            "Pulling facts from the WRONG source document or outside knowledge, and copying quotes when 'your own words' are asked",
-            "Checking which Document/Text the question names first",
-            "Naming a feature + short quote + context effect"
+            "'opened in 1998' and 'Taiwan'",
+            "'rules to follow' and 'opening times'",
+            "'the best cat café in the UK' and 'why not give Fluffy a try'"
           ],
-          "correct": 0,
-          "why": "Confirm the exact Document/Text letter first, check whether quotes or own words are requested, and always tie features to context."
+          "correct": 2,
+          "why": "Look for superlatives ('best'), direct invitations ('why not give Fluffy a try'), and positive feelings ('very soothing')."
         },
         {
           "id": "c5",
           "stage": "Question 4",
-          "archetype": "Source Evidence Trap",
+          "archetype": "Wordplay",
           "chapterIdx": 5,
           "cueSec": 181,
           "cueLabel": "Question 4",
-          "question": "In 'Question 4', what two mistakes commonly cost marks on Reading comprehension questions?",
+          "question": "Question 4 asks why the writer spells 'purrfect' that way. What is the full 1-mark explanation?",
           "options": [
-            "Pulling facts from the WRONG source document or outside knowledge, and copying quotes when 'your own words' are asked",
-            "Checking which Document/Text the question names first",
-            "Naming a feature + short quote + context effect"
+            "It is a printing typo for 'perfect'",
+            "It blends 'purr' (the sound a happy cat makes) with 'perfect' as a fun pun on how good the café is",
+            "It is the name of the café owner"
           ],
-          "correct": 0,
-          "why": "Confirm the exact Document/Text letter first, check whether quotes or own words are requested, and always tie features to context."
+          "correct": 1,
+          "why": "Explain BOTH parts of the pun: 'purr' (happy cat noise) + 'perfect' (how good the café is)."
         },
         {
           "id": "c6",
           "stage": "Question 5",
-          "archetype": "Source Evidence Trap",
+          "archetype": "Listing Benefits",
           "chapterIdx": 6,
           "cueSec": 215,
           "cueLabel": "Question 5",
-          "question": "In 'Question 5', what two mistakes commonly cost marks on Reading comprehension questions?",
+          "question": "In Question 5, which two benefits for visitors are given in Text 1?",
           "options": [
-            "Pulling facts from the WRONG source document or outside knowledge, and copying quotes when 'your own words' are asked",
-            "Checking which Document/Text the question names first",
-            "Naming a feature + short quote + context effect"
+            "Free coffee refills and free parking",
+            "Makes people feel better/soothes computer workers, and lets people who can't keep cats spend time with them",
+            "Teaches visitors how to train rescue dogs"
           ],
-          "correct": 0,
-          "why": "Confirm the exact Document/Text letter first, check whether quotes or own words are requested, and always tie features to context."
+          "correct": 1,
+          "why": "Pick two clear visitor benefits directly from Text 1 for 2 marks."
         },
         {
           "id": "c7",
           "stage": "Question 6",
-          "archetype": "Source Evidence Trap",
+          "archetype": "Reading Signs & Icons",
           "chapterIdx": 7,
           "cueSec": 247,
           "cueLabel": "Question 6",
-          "question": "In 'Question 6', what two mistakes commonly cost marks on Reading comprehension questions?",
+          "question": "In Question 6, what do the two picture icons in Text 1 mean?",
           "options": [
-            "Pulling facts from the WRONG source document or outside knowledge, and copying quotes when 'your own words' are asked",
-            "Checking which Document/Text the question names first",
-            "Naming a feature + short quote + context effect"
+            "Feed the cats and take lots of photos",
+            "No dogs allowed and quiet zone",
+            "Do not feed the cats, and do not take photos / use flash photography"
           ],
-          "correct": 0,
-          "why": "Confirm the exact Document/Text letter first, check whether quotes or own words are requested, and always tie features to context."
+          "correct": 2,
+          "why": "Look closely at each crossed-out icon in Text 1: one means do not feed the cats, and the other means no (flash) photography."
         },
         {
           "id": "c8",
           "stage": "Text 2 & Question 7",
-          "archetype": "Source Evidence Trap",
+          "archetype": "Fact vs Opinion",
           "chapterIdx": 8,
           "cueSec": 288,
           "cueLabel": "Text 2 & Question 7",
-          "question": "In 'Text 2 & Question 7', what two mistakes commonly cost marks on Reading comprehension questions?",
+          "question": "In Question 7, which pair separates a fact from an opinion in Text 2?",
           "options": [
-            "Pulling facts from the WRONG source document or outside knowledge, and copying quotes when 'your own words' are asked",
-            "Checking which Document/Text the question names first",
-            "Naming a feature + short quote + context effect"
+            "Fact: 'around three million cats need re-homing' | Opinion: 'cat cafés are unsuitable for cats'",
+            "Fact: 'cat cafés are unsuitable for cats' | Opinion: 'a number of cat cafés have been closed down'",
+            "Fact: 'we should make cafés better' | Opinion: 'cats live in homes'"
           ],
           "correct": 0,
-          "why": "Confirm the exact Document/Text letter first, check whether quotes or own words are requested, and always tie features to context."
+          "why": "Numbers and recorded events are facts; value judgements like 'unsuitable' or 'should' are opinions."
         },
         {
           "id": "c9",
           "stage": "Question 8",
-          "archetype": "Source Evidence Trap",
+          "archetype": "Understanding Reasons",
           "chapterIdx": 9,
           "cueSec": 343,
           "cueLabel": "Question 8",
-          "question": "In 'Question 8', what two mistakes commonly cost marks on Reading comprehension questions?",
+          "question": "Question 8 asks why some animal welfare groups oppose cat cafés. Which reason comes from Text 2?",
           "options": [
-            "Pulling facts from the WRONG source document or outside knowledge, and copying quotes when 'your own words' are asked",
-            "Checking which Document/Text the question names first",
-            "Naming a feature + short quote + context effect"
+            "Cats are kept in unnatural conditions, stressed by constant handling, and risk illness or poor care",
+            "Coffee prices in cat cafés are too expensive",
+            "The cafés do not sell enough dog treats"
           ],
           "correct": 0,
-          "why": "Confirm the exact Document/Text letter first, check whether quotes or own words are requested, and always tie features to context."
+          "why": "Stick strictly to reasons inside Text 2 (unnatural environment, stress from handling, disease, or poor care)."
         },
         {
           "id": "c10",
           "stage": "Question 9",
-          "archetype": "Source Evidence Trap",
+          "archetype": "Extracting Two Causes",
           "chapterIdx": 10,
           "cueSec": 382,
           "cueLabel": "Question 9",
-          "question": "In 'Question 9', what two mistakes commonly cost marks on Reading comprehension questions?",
+          "question": "In Question 9, what two reasons caused some cat cafés to be closed down?",
           "options": [
-            "Pulling facts from the WRONG source document or outside knowledge, and copying quotes when 'your own words' are asked",
-            "Checking which Document/Text the question names first",
-            "Naming a feature + short quote + context effect"
+            "Bad weather and high rent",
+            "Lack of parking and noisy music",
+            "Poor hygiene and ill-treatment of cats"
           ],
-          "correct": 0,
-          "why": "Confirm the exact Document/Text letter first, check whether quotes or own words are requested, and always tie features to context."
+          "correct": 2,
+          "why": "Text 2 names two clear reasons for closures: poor hygiene and ill-treatment."
         },
         {
           "id": "c11",
           "stage": "Question 10",
-          "archetype": "Source Evidence Trap",
+          "archetype": "Identifying Action Points",
           "chapterIdx": 11,
           "cueSec": 412,
           "cueLabel": "Question 10",
-          "question": "In 'Question 10', what two mistakes commonly cost marks on Reading comprehension questions?",
+          "question": "According to Text 2 in Question 10, what two actions should the Government take?",
           "options": [
-            "Pulling facts from the WRONG source document or outside knowledge, and copying quotes when 'your own words' are asked",
-            "Checking which Document/Text the question names first",
-            "Naming a feature + short quote + context effect"
+            "Ban all domestic pets and close every café",
+            "Bring in laws/rules to regulate cat cafés and encourage owners to neuter their cats",
+            "Give free café vouchers to pet owners"
           ],
-          "correct": 0,
-          "why": "Confirm the exact Document/Text letter first, check whether quotes or own words are requested, and always tie features to context."
+          "correct": 1,
+          "why": "Look for the action verbs in Text 2's closing paragraphs: introduce laws, regulate cafés, and encourage neutering."
         },
         {
           "id": "c12",
           "stage": "Question 11",
-          "archetype": "Source Evidence Trap",
+          "archetype": "Words in Context",
           "chapterIdx": 12,
           "cueSec": 450,
           "cueLabel": "Question 11",
-          "question": "In 'Question 11', what two mistakes commonly cost marks on Reading comprehension questions?",
+          "question": "In Question 11, what do 're-homing', 'unrelated', and 'breeding' mean in Text 2?",
           "options": [
-            "Pulling facts from the WRONG source document or outside knowledge, and copying quotes when 'your own words' are asked",
-            "Checking which Document/Text the question names first",
-            "Naming a feature + short quote + context effect"
+            "'re-homing' = finding a new home; 'unrelated' = not from the same family; 'breeding' = having kittens",
+            "'re-homing' = building a house; 'unrelated' = very friendly; 'breeding' = eating meals",
+            "'re-homing' = painting rooms; 'unrelated' = identical twins; 'breeding' = sleeping all day"
           ],
           "correct": 0,
-          "why": "Confirm the exact Document/Text letter first, check whether quotes or own words are requested, and always tie features to context."
+          "why": "Check each word inside its sentence in Text 2 so your definitions match the animal-welfare context."
         },
         {
           "id": "c13",
           "stage": "Text 3 & Question 12",
-          "archetype": "Source Evidence Trap",
+          "archetype": "Comparing Two Views",
           "chapterIdx": 13,
           "cueSec": 507,
           "cueLabel": "Text 3 & Question 12",
-          "question": "In 'Text 3 & Question 12', what two mistakes commonly cost marks on Reading comprehension questions?",
+          "question": "In Question 12, how do you earn both marks when comparing Farhat's and Martin's views on the food?",
           "options": [
-            "Pulling facts from the WRONG source document or outside knowledge, and copying quotes when 'your own words' are asked",
-            "Checking which Document/Text the question names first",
-            "Naming a feature + short quote + context effect"
+            "Describe only Farhat's review of Fluffy café",
+            "Describe Farhat AND Martin separately without linking them",
+            "Directly contrast both: Farhat thought Fluffy's food was tasty and fresh, whereas Martin thought Little Kitty Café's food was awful"
           ],
-          "correct": 0,
-          "why": "Confirm the exact Document/Text letter first, check whether quotes or own words are requested, and always tie features to context."
+          "correct": 2,
+          "why": "Describing just one person or listing without comparing scores 1 mark; a direct comparison word like 'whereas' earns both marks."
         },
         {
           "id": "c14",
           "stage": "Question 13",
-          "archetype": "Source Evidence Trap",
+          "archetype": "Punctuation for Effect",
           "chapterIdx": 14,
           "cueSec": 564,
           "cueLabel": "Question 13",
-          "question": "In 'Question 13', what two mistakes commonly cost marks on Reading comprehension questions?",
+          "question": "In Question 13, what punctuation do the forum writers use to emphasise how strongly they feel?",
           "options": [
-            "Pulling facts from the WRONG source document or outside knowledge, and copying quotes when 'your own words' are asked",
-            "Checking which Document/Text the question names first",
-            "Naming a feature + short quote + context effect"
+            "Semicolons (;)",
+            "Exclamation marks (!)",
+            "Brackets ()"
           ],
-          "correct": 0,
-          "why": "Confirm the exact Document/Text letter first, check whether quotes or own words are requested, and always tie features to context."
+          "correct": 1,
+          "why": "Exclamation marks (!) show strong emotion, excitement, or anger on the forum."
         },
         {
           "id": "c15",
           "stage": "Question 14",
-          "archetype": "Source Evidence Trap",
+          "archetype": "Writer's Language",
           "chapterIdx": 15,
           "cueSec": 603,
           "cueLabel": "Question 14",
-          "question": "In 'Question 14', what two mistakes commonly cost marks on Reading comprehension questions?",
+          "question": "Question 14 asks for three ways Helen shows her dissatisfaction in Text 3. Which set scores all 3 marks?",
           "options": [
-            "Pulling facts from the WRONG source document or outside knowledge, and copying quotes when 'your own words' are asked",
-            "Checking which Document/Text the question names first",
-            "Naming a feature + short quote + context effect"
+            "Alphabetical bullet points and formal greetings",
+            "Negative words ('miserable'), repetition ('really, really disappointed'), and direct commands ('Go elsewhere' / 'Don't go there')",
+            "Statistics, footnotes, and subheadings"
           ],
-          "correct": 0,
-          "why": "Confirm the exact Document/Text letter first, check whether quotes or own words are requested, and always tie features to context."
+          "correct": 1,
+          "why": "Helen uses harsh negative words, repetition, strong exaggeration ('terribly'), and direct commands telling readers to avoid the café."
         },
         {
           "id": "c16",
           "stage": "Question 15",
-          "archetype": "Source Evidence Trap",
+          "archetype": "Word Meaning",
           "chapterIdx": 16,
           "cueSec": 644,
           "cueLabel": "Question 15",
-          "question": "In 'Question 15', what two mistakes commonly cost marks on Reading comprehension questions?",
+          "question": "In Question 15, what does Helen mean when she calls the children 'undisciplined'?",
           "options": [
-            "Pulling facts from the WRONG source document or outside knowledge, and copying quotes when 'your own words' are asked",
-            "Checking which Document/Text the question names first",
-            "Naming a feature + short quote + context effect"
+            "They were quiet and polite",
+            "They had no self-control, did not obey rules, and behaved badly",
+            "They were very young babies"
           ],
-          "correct": 0,
-          "why": "Confirm the exact Document/Text letter first, check whether quotes or own words are requested, and always tie features to context."
+          "correct": 1,
+          "why": "Think about the root word 'discipline' (obeying rules / self-control) plus the 'un-' prefix (not) to explain it cleanly."
         }
       ]
     },
@@ -9422,162 +9422,162 @@
         {
           "id": "c2",
           "stage": "Q1: BIDMAS Arithmetic",
-          "archetype": "Reverse Check Trap",
+          "archetype": "Order of Operations",
           "chapterIdx": 2,
           "cueSec": 40,
           "cueLabel": "Q1: BIDMAS Arithmetic",
-          "question": "In 'Q1: BIDMAS Arithmetic', how can you quickly verify a ratio split, reverse percentage, or estimated mean before moving on?",
+          "question": "In Question 1 (non-calculator), which operation must you do BEFORE adding or subtracting?",
           "options": [
-            "Run the inverse step: add ratio parts back to total, multiply original × % multiplier back to new price, or check Mean × Total Frequency = ∑(f × mid)",
-            "Repeat the exact same button presses in the same order",
-            "Round every input to 100 first"
+            "Work left to right ignoring the signs",
+            "Multiply or divide first (giving 103 overall)",
+            "Add the first two numbers before multiplying"
           ],
-          "correct": 0,
-          "why": "An inverse calculation tests your logic in reverse and catches missed parts or calculator typos immediately."
+          "correct": 1,
+          "why": "Always follow BIDMAS: Brackets, Indices, Divide/Multiply, then Add/Subtract — that gives 103."
         },
         {
           "id": "c3",
           "stage": "Q2: Squared Indices",
-          "archetype": "Yes/No Verdict Trap",
+          "archetype": "Squared Numbers",
           "chapterIdx": 3,
           "cueSec": 67,
           "cueLabel": "Q2: Squared Indices",
-          "question": "In 'Q2: Squared Indices', when a multi-mark question asks 'Does she have enough?' or 'Is the manager right?', what MUST your final line state?",
+          "question": "In Question 2, what is the value of 12²?",
           "options": [
-            "Both an explicit Yes/No statement AND the two calculated figures being compared with units",
-            "Only the final difference in pounds",
-            "Only 'Yes' or 'No' with no figures"
+            "144 (12 × 12)",
+            "24 (12 × 2)",
+            "122"
           ],
           "correct": 0,
-          "why": "Interpretation marks require an explicit Yes/No decision linked to your calculated comparison."
+          "why": "Squaring means multiplying a number by itself: 12 × 12 = 144, never 12 × 2."
         },
         {
           "id": "c4",
           "stage": "Q3: Multiplying Decimals by 1000",
-          "archetype": "Rounding Direction Trap",
+          "archetype": "Multiplying by 1000",
           "chapterIdx": 4,
           "cueSec": 84,
           "cueLabel": "Q3: Multiplying Decimals by 1000",
-          "question": "In 'Q3: Multiplying Decimals by 1000', if a real-life resource division gives a decimal (like 9.2 tins or 9.2 boxes), what decides whether to round UP or DOWN?",
+          "question": "In Question 3, what is 5.07 × 1000?",
           "options": [
-            "Round UP when covering an area/seating people (10 needed); round DOWN when capped by a strict cash budget or ribbon length (9 max)",
-            "Always round .2 down to 9",
-            "Always round .2 up regardless of context"
+            "507",
+            "50.70",
+            "5070"
           ],
-          "correct": 0,
-          "why": "Always match rounding direction to physical reality — never leave people stranded or walls unpainted!"
+          "correct": 2,
+          "why": "Multiplying by 1000 shifts every digit 3 places left (5.07 → 50.7 → 507 → 5070)."
         },
         {
           "id": "c5",
           "stage": "Q4: 3D Shape Nets (Pyramid)",
-          "archetype": "Reverse Check Trap",
+          "archetype": "3D Shape Nets",
           "chapterIdx": 5,
           "cueSec": 106,
           "cueLabel": "Q4: 3D Shape Nets (Pyramid)",
-          "question": "In 'Q4: 3D Shape Nets (Pyramid)', how do you perform a genuine Reverse Calculation Check when asked?",
+          "question": "In Question 4, which net folds cleanly into the square-based pyramid?",
           "options": [
-            "Use the opposite operation starting from your answer (÷ to verify ×, + to verify −, or multiply mean × total frequency)",
-            "Write 'Checked on calculator' without numbers",
-            "Re-type the identical forward sum"
+            "Net A (missing a side face)",
+            "Net D (1 square base joined cleanly to 4 triangular faces)",
+            "Net B (two overlapping faces on the same edge)"
           ],
-          "correct": 0,
-          "why": "Check marks strictly require showing an inverse or alternative numerical verification step."
+          "correct": 1,
+          "why": "Picture folding the triangles up from the square base — Net D places all 4 triangles around the 4 sides without overlapping."
         },
         {
           "id": "c6",
           "stage": "Q5: Mental Division",
-          "archetype": "Unit & Capacity Trap",
+          "archetype": "Mental Division",
           "chapterIdx": 6,
           "cueSec": 126,
           "cueLabel": "Q5: Mental Division",
-          "question": "In 'Q5: Mental Division', before writing your final answer on the line, what unit check saves easy marks?",
+          "question": "In Question 5, what is the correct non-calculator division answer?",
           "options": [
-            "Verify every input shared the same unit (cm/m, g/kg, £/p, mins/hours) and include the exact asked unit (e.g. m², litres, £ to 2 d.p.)",
-            "Leave the unit off if the question text mentioned it",
-            "Combine cm and m directly in one multiplication"
+            "9",
+            "19",
+            "7"
           ],
           "correct": 0,
-          "why": "Unit conversion mismatches and dropped money/area/capacity units are the #1 preventable Maths deduction."
+          "why": "Check your division answer backwards by multiplying by the divisor — 9 checks out cleanly."
         },
         {
           "id": "c7",
           "stage": "Q6: Estimating Sums",
-          "archetype": "Unit & Capacity Trap",
+          "archetype": "Estimating Sums",
           "chapterIdx": 7,
           "cueSec": 141,
           "cueLabel": "Q6: Estimating Sums",
-          "question": "In 'Q6: Estimating Sums', what classic Maths trap catches candidates out on area, volume, speed, or scale calculations?",
+          "question": "In Question 6 (estimating), what rule must you follow to earn the mark?",
           "options": [
-            "Mixing incompatible units (cm vs m, mins vs decimal hours, cm³ vs litres) or forgetting to halve diameter into radius before πr²",
-            "Writing the correct unit on the answer line",
-            "Showing clear intermediate steps"
+            "Add the exact decimals and round at the end",
+            "Keep two decimal places in your answer",
+            "Round each number to a clean whole number FIRST (e.g. 23 + 14 = 37 or 25 + 15 = 40) — no decimal answer!"
           ],
-          "correct": 0,
-          "why": "Always unify dimensions BEFORE multiplying (1,000 cm³ = 1 litre; 1 m³ = 1,000 litres; r = d ÷ 2; mins ÷ 60 = hours)."
+          "correct": 2,
+          "why": "Mark scheme explicitly says 'Do not accept decimal answer' — estimate by rounding first before adding."
         },
         {
           "id": "c8",
           "stage": "Q7: Simplified Probability Fraction",
-          "archetype": "Reverse Check Trap",
+          "archetype": "Probability Fraction",
           "chapterIdx": 8,
           "cueSec": 168,
           "cueLabel": "Q7: Simplified Probability Fraction",
-          "question": "In 'Q7: Simplified Probability Fraction', how can you quickly verify a ratio split, reverse percentage, or estimated mean before moving on?",
+          "question": "In Question 7, 10 tickets out of 100 end in the digit 5. How must you write the final probability for both marks?",
           "options": [
-            "Run the inverse step: add ratio parts back to total, multiply original × % multiplier back to new price, or check Mean × Total Frequency = ∑(f × mid)",
-            "Repeat the exact same button presses in the same order",
-            "Round every input to 100 first"
+            "Write 10/100 only",
+            "Simplify 10/100 down to 1/10",
+            "Write 10 tickets without a fraction"
           ],
-          "correct": 0,
-          "why": "An inverse calculation tests your logic in reverse and catches missed parts or calculator typos immediately."
+          "correct": 1,
+          "why": "The question asks for a simplified fraction: 10/100 simplifies to 1/10 (the mark scheme rejects leaving 10/100 unsimplified)."
         },
         {
           "id": "c9",
           "stage": "Q8: Calculating Mean Value",
-          "archetype": "Unit & Capacity Trap",
+          "archetype": "Calculating the Mean",
           "chapterIdx": 9,
           "cueSec": 215,
           "cueLabel": "Q8: Calculating Mean Value",
-          "question": "In 'Q8: Calculating Mean Value', what classic Maths trap catches candidates out on area, volume, speed, or scale calculations?",
+          "question": "In Question 8, you find the mean of 30, 43, 48, and 35. What are the two steps?",
           "options": [
-            "Mixing incompatible units (cm vs m, mins vs decimal hours, cm³ vs litres) or forgetting to halve diameter into radius before πr²",
-            "Writing the correct unit on the answer line",
-            "Showing clear intermediate steps"
+            "Add them (156) and divide by 4 to get 39",
+            "Put them in order and pick the middle value",
+            "Subtract the smallest (30) from the largest (48)"
           ],
           "correct": 0,
-          "why": "Always unify dimensions BEFORE multiplying (1,000 cm³ = 1 litre; 1 m³ = 1,000 litres; r = d ÷ 2; mins ÷ 60 = hours)."
+          "why": "Mean = Total ÷ Count: 30 + 43 + 48 + 35 = 156, then 156 ÷ 4 = 39."
         },
         {
           "id": "c10",
           "stage": "Q9: Drawing a Pie Chart",
-          "archetype": "Unit & Capacity Trap",
+          "archetype": "Pie Chart Segments",
           "chapterIdx": 10,
           "cueSec": 248,
           "cueLabel": "Q9: Drawing a Pie Chart",
-          "question": "In 'Q9: Drawing a Pie Chart', before writing your final answer on the line, what unit check saves easy marks?",
+          "question": "In Question 9, you shade 12 equal pie chart slices for Car, Bus, Cycle, and Walk. Which split is correct?",
           "options": [
-            "Verify every input shared the same unit (cm/m, g/kg, £/p, mins/hours) and include the exact asked unit (e.g. m², litres, £ to 2 d.p.)",
-            "Leave the unit off if the question text mentioned it",
-            "Combine cm and m directly in one multiplication"
+            "Car 4, Bus 3, Cycle 2, Walk 3",
+            "Car 3, Bus 4, Cycle 2, Walk 3",
+            "Car 3, Bus 3, Cycle 3, Walk 3"
           ],
-          "correct": 0,
-          "why": "Unit conversion mismatches and dropped money/area/capacity units are the #1 preventable Maths deduction."
+          "correct": 1,
+          "why": "Count carefully from the table and check all 4 totals add back to 12 slices (3 + 4 + 2 + 3 = 12)."
         },
         {
           "id": "c11",
           "stage": "Q10: Pie Chart Angle Calculation",
-          "archetype": "Yes/No Verdict Trap",
+          "archetype": "Pie Chart Angles",
           "chapterIdx": 11,
           "cueSec": 304,
           "cueLabel": "Q10: Pie Chart Angle Calculation",
-          "question": "In 'Q10: Pie Chart Angle Calculation', when a multi-mark question asks 'Does she have enough?' or 'Is the manager right?', what MUST your final line state?",
+          "question": "In Question 10, Cycle takes 2 out of 12 equal slices of the circle. How many degrees is that?",
           "options": [
-            "Both an explicit Yes/No statement AND the two calculated figures being compared with units",
-            "Only the final difference in pounds",
-            "Only 'Yes' or 'No' with no figures"
+            "30°",
+            "45°",
+            "60° (360° ÷ 12 × 2)"
           ],
-          "correct": 0,
-          "why": "Interpretation marks require an explicit Yes/No decision linked to your calculated comparison."
+          "correct": 2,
+          "why": "A full circle is 360°. One slice is 360° ÷ 12 = 30°, so 2 slices = 60°."
         }
       ]
     },
@@ -9727,258 +9727,258 @@
         {
           "id": "c2",
           "stage": "Q11: Ordering Mixed Numbers",
-          "archetype": "Unit & Capacity Trap",
+          "archetype": "Ordering Mixed Numbers",
           "chapterIdx": 2,
           "cueSec": 34,
           "cueLabel": "Q11: Ordering Mixed Numbers",
-          "question": "In 'Q11: Ordering Mixed Numbers', before writing your final answer on the line, what unit check saves easy marks?",
+          "question": "In Question 11, how can you safely order 1 ½, 1 ¼, 9/10, ¾, and 2/3 from largest to smallest?",
           "options": [
-            "Verify every input shared the same unit (cm/m, g/kg, £/p, mins/hours) and include the exact asked unit (e.g. m², litres, £ to 2 d.p.)",
-            "Leave the unit off if the question text mentioned it",
-            "Combine cm and m directly in one multiplication"
+            "Compare only the bottom numbers of the fractions",
+            "Convert each into a decimal (1.5, 1.25, 0.9, 0.75, 0.67) and order from 1 ½ down to 2/3",
+            "Order them by how many digits are written"
           ],
-          "correct": 0,
-          "why": "Unit conversion mismatches and dropped money/area/capacity units are the #1 preventable Maths deduction."
+          "correct": 1,
+          "why": "Turning mixed numbers and fractions into decimals makes them easy to compare side by side."
         },
         {
           "id": "c3",
           "stage": "Q12: Place Value in Digits",
-          "archetype": "Yes/No Verdict Trap",
+          "archetype": "Place Value",
           "chapterIdx": 3,
           "cueSec": 65,
           "cueLabel": "Q12: Place Value in Digits",
-          "question": "In 'Q12: Place Value in Digits', when a multi-mark question asks 'Does she have enough?' or 'Is the manager right?', what MUST your final line state?",
+          "question": "In Question 12, how do you write 'six hundred and fifty-eight thousand, two hundred and nine' in figures?",
           "options": [
-            "Both an explicit Yes/No statement AND the two calculated figures being compared with units",
-            "Only the final difference in pounds",
-            "Only 'Yes' or 'No' with no figures"
+            "658,209 (keeping the 0 in the tens column)",
+            "658,290",
+            "65,829"
           ],
           "correct": 0,
-          "why": "Interpretation marks require an explicit Yes/No decision linked to your calculated comparison."
+          "why": "Watch the 'two hundred and nine' part — there are 0 tens, so write 209, giving 658,209."
         },
         {
           "id": "c4",
           "stage": "Q13: Minimum Adults Ratio 1:8",
-          "archetype": "Reverse Check Trap",
+          "archetype": "Ratio & Whole People",
           "chapterIdx": 4,
           "cueSec": 85,
           "cueLabel": "Q13: Minimum Adults Ratio 1:8",
-          "question": "In 'Q13: Minimum Adults Ratio 1:8', how can you quickly verify a ratio split, reverse percentage, or estimated mean before moving on?",
+          "question": "In Question 13, 53 children need 1 adult for every 8 children (53 ÷ 8 = 6.625). How many adults must go?",
           "options": [
-            "Run the inverse step: add ratio parts back to total, multiply original × % multiplier back to new price, or check Mean × Total Frequency = ∑(f × mid)",
-            "Repeat the exact same button presses in the same order",
-            "Round every input to 100 first"
+            "Round down to 6 adults",
+            "Write 6.625 adults",
+            "Round UP to 7 adults so every child is covered"
           ],
-          "correct": 0,
-          "why": "An inverse calculation tests your logic in reverse and catches missed parts or calculator typos immediately."
+          "correct": 2,
+          "why": "6 adults only cover 48 children (6 × 8), leaving 5 children short — you must round UP to 7 adults."
         },
         {
           "id": "c5",
           "stage": "Q14: 15% Early-Booking Discount",
-          "archetype": "Reverse Check Trap",
+          "archetype": "Percentage Discount & Rounding",
           "chapterIdx": 5,
           "cueSec": 115,
           "cueLabel": "Q14: 15% Early-Booking Discount",
-          "question": "In 'Q14: 15% Early-Booking Discount', how do you perform a genuine Reverse Calculation Check when asked?",
+          "question": "In Question 14, 53 tickets at £21.95 cost £1163.35 before a 15% early-booking discount. What is the discounted price rounded to the nearest pound?",
           "options": [
-            "Use the opposite operation starting from your answer (÷ to verify ×, + to verify −, or multiply mean × total frequency)",
-            "Write 'Checked on calculator' without numbers",
-            "Re-type the identical forward sum"
+            "£989 (£1163.35 − £174.50 = £988.85 → £989)",
+            "£175 (just the 15% discount)",
+            "£1148 (subtracting £15 instead of 15%)"
           ],
           "correct": 0,
-          "why": "Check marks strictly require showing an inverse or alternative numerical verification step."
+          "why": "Find 15% (£174.50), subtract it from £1163.35 (£988.85), then round to the nearest pound (£989)."
         },
         {
           "id": "c6",
           "stage": "Q15: Tally & Frequency Table",
-          "archetype": "Unit & Capacity Trap",
+          "archetype": "Tally & Frequency Table",
           "chapterIdx": 6,
           "cueSec": 168,
           "cueLabel": "Q15: Tally & Frequency Table",
-          "question": "In 'Q15: Tally & Frequency Table', before writing your final answer on the line, what unit check saves easy marks?",
+          "question": "In Question 15, what should the completed ride frequency table show?",
           "options": [
-            "Verify every input shared the same unit (cm/m, g/kg, £/p, mins/hours) and include the exact asked unit (e.g. m², litres, £ to 2 d.p.)",
-            "Leave the unit off if the question text mentioned it",
-            "Combine cm and m directly in one multiplication"
+            "Log Flume 4, Pirate Ship 6, Roller Coaster 2",
+            "Log Flume 6, Pirate Ship 4, Roller Coaster 2 (Total = 12)",
+            "Log Flume 5, Pirate Ship 5, Roller Coaster 2"
           ],
-          "correct": 0,
-          "why": "Unit conversion mismatches and dropped money/area/capacity units are the #1 preventable Maths deduction."
+          "correct": 1,
+          "why": "Remember a crossed tally bundle counts as 5, then check your counts add up cleanly to 12."
         },
         {
           "id": "c7",
           "stage": "Q16: Working Backwards From 5 pm",
-          "archetype": "Yes/No Verdict Trap",
+          "archetype": "Working Backwards in Time",
           "chapterIdx": 7,
           "cueSec": 192,
           "cueLabel": "Q16: Working Backwards From 5 pm",
-          "question": "In 'Q16: Working Backwards From 5 pm', when a multi-mark question asks 'Does she have enough?' or 'Is the manager right?', what MUST your final line state?",
+          "question": "In Question 16, all journey and visit times add up to 7 hours 55 minutes, and they must be back by 5:00 pm. What is the latest leaving time?",
           "options": [
-            "Both an explicit Yes/No statement AND the two calculated figures being compared with units",
-            "Only the final difference in pounds",
-            "Only 'Yes' or 'No' with no figures"
+            "10:05 am",
+            "8:55 am",
+            "9:05 am (counting back 7 hours to 10:00 am, then 55 minutes to 9:05 am)"
           ],
-          "correct": 0,
-          "why": "Interpretation marks require an explicit Yes/No decision linked to your calculated comparison."
+          "correct": 2,
+          "why": "Count backwards in two clean jumps from 5:00 pm: −7 hours = 10:00 am, −55 minutes = 9:05 am (or earlier to allow for traffic)."
         },
         {
           "id": "c8",
           "stage": "Q17 & Q18: Symmetry Pattern",
-          "archetype": "Rounding Direction Trap",
+          "archetype": "Symmetry Grid",
           "chapterIdx": 8,
           "cueSec": 239,
           "cueLabel": "Q17 & Q18: Symmetry Pattern",
-          "question": "In 'Q17 & Q18: Symmetry Pattern', if a real-life resource division gives a decimal (like 9.2 tins or 9.2 boxes), what decides whether to round UP or DOWN?",
+          "question": "In Questions 17 and 18, what two things must you do on the symmetry grid?",
           "options": [
-            "Round UP when covering an area/seating people (10 needed); round DOWN when capped by a strict cash budget or ribbon length (9 max)",
-            "Always round .2 down to 9",
-            "Always round .2 up regardless of context"
+            "Complete the shaded pattern so it matches across a mirror line AND write down how many lines of symmetry your pattern has",
+            "Draw a 3D cuboid on the grid",
+            "Shade random squares without counting symmetry lines"
           ],
           "correct": 0,
-          "why": "Always match rounding direction to physical reality — never leave people stranded or walls unpainted!"
+          "why": "Question 17 awards 2 marks for completing a symmetrical pattern, and Question 18 awards 1 mark for stating its exact number of lines of symmetry."
         },
         {
           "id": "c9",
           "stage": "Q19: Barbell Weights Each Side",
-          "archetype": "Reverse Check Trap",
+          "archetype": "Adding Barbell Weights",
           "chapterIdx": 9,
           "cueSec": 276,
           "cueLabel": "Q19: Barbell Weights Each Side",
-          "question": "In 'Q19: Barbell Weights Each Side', how do you perform a genuine Reverse Calculation Check when asked?",
+          "question": "In Question 19, a barbell has 20 kg for the bar plus plates of 5 kg, 2.5 kg, and 1.25 kg on EACH side. What is the total weight?",
           "options": [
-            "Use the opposite operation starting from your answer (÷ to verify ×, + to verify −, or multiply mean × total frequency)",
-            "Write 'Checked on calculator' without numbers",
-            "Re-type the identical forward sum"
+            "28.75 kg (adding only one side)",
+            "37.5 kg (20 + 5 + 5 + 2.5 + 2.5 + 1.25 + 1.25)",
+            "17.5 kg (forgetting the 20 kg bar)"
           ],
-          "correct": 0,
-          "why": "Check marks strictly require showing an inverse or alternative numerical verification step."
+          "correct": 1,
+          "why": "Include BOTH sides of the bar (2 × 8.75 = 17.5 kg) AND the 20 kg bar itself: 20 + 17.5 = 37.5 kg."
         },
         {
           "id": "c10",
           "stage": "Q20: Fractions of Calories Table",
-          "archetype": "Reverse Check Trap",
+          "archetype": "Fractions of Calories",
           "chapterIdx": 10,
           "cueSec": 312,
           "cueLabel": "Q20: Fractions of Calories Table",
-          "question": "In 'Q20: Fractions of Calories Table', how can you quickly verify a ratio split, reverse percentage, or estimated mean before moving on?",
+          "question": "In Question 20, out of 1820 calories, ¼ is fat (455) and 1/3 is carbs (~606). Is the remaining protein more than 2/5 of 1820?",
           "options": [
-            "Run the inverse step: add ratio parts back to total, multiply original × % multiplier back to new price, or check Mean × Total Frequency = ∑(f × mid)",
-            "Repeat the exact same button presses in the same order",
-            "Round every input to 100 first"
+            "No — protein is less than 728",
+            "Cannot tell without knowing grams",
+            "Yes — protein is ~759 calories, which is more than 2/5 of 1820 (728)"
           ],
-          "correct": 0,
-          "why": "An inverse calculation tests your logic in reverse and catches missed parts or calculator typos immediately."
+          "correct": 2,
+          "why": "Protein = 1820 − (455 + 606) = 759 calories. Since 2/5 of 1820 = 728, Yes, protein is more than 2/5."
         },
         {
           "id": "c11",
           "stage": "Q21: Negative & Positive Weight Change",
-          "archetype": "Yes/No Verdict Trap",
+          "archetype": "Positive & Negative Change",
           "chapterIdx": 11,
           "cueSec": 366,
           "cueLabel": "Q21: Negative & Positive Weight Change",
-          "question": "In 'Q21: Negative & Positive Weight Change', when a multi-mark question asks 'Does she have enough?' or 'Is the manager right?', what MUST your final line state?",
+          "question": "In Question 21, weight drops by 2, 1.5, 0.5, 2, 2 lbs and rises by 0.5, 0.5, 1 lb. What is the overall weight lost?",
           "options": [
-            "Both an explicit Yes/No statement AND the two calculated figures being compared with units",
-            "Only the final difference in pounds",
-            "Only 'Yes' or 'No' with no figures"
+            "6 lbs (8 lbs lost minus 2 lbs gained)",
+            "10 lbs (adding gains as losses)",
+            "8 lbs (ignoring the weeks with gains)"
           ],
           "correct": 0,
-          "why": "Interpretation marks require an explicit Yes/No decision linked to your calculated comparison."
+          "why": "Add total losses (8 lbs) and subtract total gains (0.5 + 0.5 + 1 = 2 lbs) to get 6 lbs."
         },
         {
           "id": "c12",
           "stage": "Q22: Swimming Lengths Target",
-          "archetype": "Rounding Direction Trap",
+          "archetype": "Swimming Lengths",
           "chapterIdx": 12,
           "cueSec": 402,
           "cueLabel": "Q22: Swimming Lengths Target",
-          "question": "In 'Q22: Swimming Lengths Target', if a real-life resource division gives a decimal (like 9.2 tins or 9.2 boxes), what decides whether to round UP or DOWN?",
+          "question": "In Question 22, 3.5 km is swum in a 25 m pool across 3 visits (3500 ÷ 25 = 140 lengths; 140 ÷ 3 = 46.67). How should you give the answer?",
           "options": [
-            "Round UP when covering an area/seating people (10 needed); round DOWN when capped by a strict cash budget or ribbon length (9 max)",
-            "Always round .2 down to 9",
-            "Always round .2 up regardless of context"
+            "46.67 lengths on every visit",
+            "Whole numbers of lengths that total 140 — such as 47, 47, and 46 lengths",
+            "3.5 lengths per visit"
           ],
-          "correct": 0,
-          "why": "Always match rounding direction to physical reality — never leave people stranded or walls unpainted!"
+          "correct": 1,
+          "why": "First convert 3.5 km to 3500 m, find 140 lengths, then give whole-number visits adding up to 140 (like 47, 47, 46)."
         },
         {
           "id": "c13",
           "stage": "Q23: Decimals to Percentages & Fractions",
-          "archetype": "Yes/No Verdict Trap",
+          "archetype": "Equivalences",
           "chapterIdx": 13,
           "cueSec": 440,
           "cueLabel": "Q23: Decimals to Percentages & Fractions",
-          "question": "In 'Q23: Decimals to Percentages & Fractions', when comparing two options, totals, or a customer's claim, what secures the final communication mark?",
+          "question": "In Question 23, what is 0.6 written as a simplified fraction AND as a percentage?",
           "options": [
-            "An explicit Yes/No verdict sentence PLUS both calculated figures with exact units (£ to 2 d.p., %, mins, etc.)",
-            "Writing a single bare number without stating Yes or No",
-            "Writing 'Yes' without showing both values"
+            "6/10 and 6%",
+            "3/5 and 60% (must include the % sign)",
+            "0.6/1 and 60"
           ],
-          "correct": 0,
-          "why": "Examiners withhold the final mark unless your Yes/No verdict is backed by an explicit numerical comparison."
+          "correct": 1,
+          "why": "Simplify 6/10 to 3/5 (top & bottom ÷ 2), and remember the % sign on 60% (mark scheme refuses 60 without %)."
         },
         {
           "id": "c14",
           "stage": "Q24: Rounding to 2 Decimal Places",
-          "archetype": "Unit & Capacity Trap",
+          "archetype": "Rounding Decimals",
           "chapterIdx": 14,
           "cueSec": 460,
           "cueLabel": "Q24: Rounding to 2 Decimal Places",
-          "question": "In 'Q24: Rounding to 2 Decimal Places', before writing your final answer on the line, what unit check saves easy marks?",
+          "question": "In Question 24, what do you check when rounding a decimal like 326.758 to 2 decimal places?",
           "options": [
-            "Verify every input shared the same unit (cm/m, g/kg, £/p, mins/hours) and include the exact asked unit (e.g. m², litres, £ to 2 d.p.)",
-            "Leave the unit off if the question text mentioned it",
-            "Combine cm and m directly in one multiplication"
+            "Look at the 3rd decimal digit — since 8 is 5 or more, round UP to 326.76",
+            "Chop off everything after 2 digits to leave 326.75",
+            "Round to the nearest whole number (327)"
           ],
           "correct": 0,
-          "why": "Unit conversion mismatches and dropped money/area/capacity units are the #1 preventable Maths deduction."
+          "why": "Check the 3rd decimal place: 5 or above rounds the 2nd decimal digit up by 1, giving 326.76."
         },
         {
           "id": "c15",
           "stage": "Q25: Monthly Finance With 15% Interest",
-          "archetype": "Yes/No Verdict Trap",
+          "archetype": "Simple Interest Finance",
           "chapterIdx": 15,
           "cueSec": 480,
           "cueLabel": "Q25: Monthly Finance With 15% Interest",
-          "question": "In 'Q25: Monthly Finance With 15% Interest', when a multi-mark question asks 'Does she have enough?' or 'Is the manager right?', what MUST your final line state?",
+          "question": "In Question 25, a £149.99 item adds 15% interest (£22.50) and splits across 12 monthly payments (£172.49 ÷ 12 = 14.374...). What is the monthly payment?",
           "options": [
-            "Both an explicit Yes/No statement AND the two calculated figures being compared with units",
-            "Only the final difference in pounds",
-            "Only 'Yes' or 'No' with no figures"
+            "£14.40",
+            "£14.374",
+            "£14.37 (or £14.38) — strictly 2 decimal places for money"
           ],
-          "correct": 0,
-          "why": "Interpretation marks require an explicit Yes/No decision linked to your calculated comparison."
+          "correct": 2,
+          "why": "Money answers must always be rounded to 2 decimal places (£14.37 or £14.38)."
         },
         {
           "id": "c16",
           "stage": "Q26: Cuboid Volume & Heating Time",
-          "archetype": "Unit & Capacity Trap",
+          "archetype": "Cuboid Volume & Litres",
           "chapterIdx": 16,
           "cueSec": 524,
           "cueLabel": "Q26: Cuboid Volume & Heating Time",
-          "question": "In 'Q26: Cuboid Volume & Heating Time', what classic Maths trap catches candidates out on area, volume, speed, or scale calculations?",
+          "question": "In Question 26, a fish tank measures 54.5 cm × 43 cm × 86 cm (201,541 cm³). How do you convert cm³ into litres before dividing by 10 hours?",
           "options": [
-            "Mixing incompatible units (cm vs m, mins vs decimal hours, cm³ vs litres) or forgetting to halve diameter into radius before πr²",
-            "Writing the correct unit on the answer line",
-            "Showing clear intermediate steps"
+            "Divide by 1000 → 201.541 litres, then ÷ 10 ≈ 20.15 hours (about 20 hours 9 minutes)",
+            "Multiply by 1000",
+            "Divide by 100 → 2015.41 litres"
           ],
           "correct": 0,
-          "why": "Always unify dimensions BEFORE multiplying (1,000 cm³ = 1 litre; 1 m³ = 1,000 litres; r = d ÷ 2; mins ÷ 60 = hours)."
+          "why": "Remember 1 litre = 1000 cm³, so divide 201,541 cm³ by 1000 to get 201.541 litres, then divide by 10."
         },
         {
           "id": "c17",
           "stage": "Q27: Maximum Fish Formula & Total Cost",
-          "archetype": "Reverse Check Trap",
+          "archetype": "Word Formula & Cost",
           "chapterIdx": 17,
           "cueSec": 567,
           "cueLabel": "Q27: Maximum Fish Formula & Total Cost",
-          "question": "In 'Q27: Maximum Fish Formula & Total Cost', how do you perform a genuine Reverse Calculation Check when asked?",
+          "question": "In Question 27, the tank base is 86 cm × 43 cm = 3698 cm². Using the formula (Area ÷ 75) × £1.89, what is the total cost of the fish?",
           "options": [
-            "Use the opposite operation starting from your answer (÷ to verify ×, + to verify −, or multiply mean × total frequency)",
-            "Write 'Checked on calculator' without numbers",
-            "Re-type the identical forward sum"
+            "£49.30",
+            "£93.19 (or £92.61 for 49 whole fish) written to 2 decimal places",
+            "£36.98"
           ],
-          "correct": 0,
-          "why": "Check marks strictly require showing an inverse or alternative numerical verification step."
+          "correct": 1,
+          "why": "Follow the word formula step by step: 86 × 43 = 3698, ÷ 75 = 49.306..., × £1.89 = £93.19 (or 49 × £1.89 = £92.61)."
         }
       ]
     },
@@ -10072,130 +10072,130 @@
         {
           "id": "c2",
           "stage": "Q1: Subtract Fractions",
-          "archetype": "Reverse Check Trap",
+          "archetype": "Subtracting Fractions",
           "chapterIdx": 2,
           "cueSec": 32,
           "cueLabel": "Q1: Subtract Fractions",
-          "question": "In 'Q1: Subtract Fractions', how can you quickly verify a ratio split, reverse percentage, or estimated mean before moving on?",
+          "question": "In Question 1, when subtracting two fractions with different bottom numbers, what is the correct result?",
           "options": [
-            "Run the inverse step: add ratio parts back to total, multiply original × % multiplier back to new price, or check Mean × Total Frequency = ∑(f × mid)",
-            "Repeat the exact same button presses in the same order",
-            "Round every input to 100 first"
+            "13/12 or 1 1/12 (after finding a common denominator of 12)",
+            "Subtract the tops and bottoms straight across",
+            "12/13"
           ],
           "correct": 0,
-          "why": "An inverse calculation tests your logic in reverse and catches missed parts or calculator typos immediately."
+          "why": "Convert both fractions to twelfths first before subtracting the top numbers to get 13/12 (1 1/12)."
         },
         {
           "id": "c3",
           "stage": "Q2: Ordering Decimals",
-          "archetype": "Yes/No Verdict Trap",
+          "archetype": "Ordering Decimals",
           "chapterIdx": 3,
           "cueSec": 67,
           "cueLabel": "Q2: Ordering Decimals",
-          "question": "In 'Q2: Ordering Decimals', when a multi-mark question asks 'Does she have enough?' or 'Is the manager right?', what MUST your final line state?",
+          "question": "In Question 2, what is the cleanest non-calculator way to order 0.479, 0.04798, 0.004879, 0.04789, and 0.004709?",
           "options": [
-            "Both an explicit Yes/No statement AND the two calculated figures being compared with units",
-            "Only the final difference in pounds",
-            "Only 'Yes' or 'No' with no figures"
+            "Compare whichever number looks longest",
+            "Compare column by column from tenths rightwards (or pad zeros to 6 places): 0.004709, 0.004879, 0.04789, 0.04798, 0.479",
+            "Put 0.479 first because it has fewest digits"
           ],
-          "correct": 0,
-          "why": "Interpretation marks require an explicit Yes/No decision linked to your calculated comparison."
+          "correct": 1,
+          "why": "Shorter decimals like 0.479 are often larger! Lining up decimal points and padding zeros prevents digit-length mistakes."
         },
         {
           "id": "c4",
           "stage": "Q3: Column Decimal Addition",
-          "archetype": "Rounding Direction Trap",
+          "archetype": "Column Decimal Addition",
           "chapterIdx": 4,
           "cueSec": 134,
           "cueLabel": "Q3: Column Decimal Addition",
-          "question": "In 'Q3: Column Decimal Addition', if a real-life resource division gives a decimal (like 9.2 tins or 9.2 boxes), what decides whether to round UP or DOWN?",
+          "question": "In Question 3, what do you get when you calculate 35.986 + 0.28 carefully?",
           "options": [
-            "Round UP when covering an area/seating people (10 needed); round DOWN when capped by a strict cash budget or ribbon length (9 max)",
-            "Always round .2 down to 9",
-            "Always round .2 up regardless of context"
+            "36.014",
+            "38.786",
+            "36.266 (writing 0.28 as 0.280 aligned under 35.986)"
           ],
-          "correct": 0,
-          "why": "Always match rounding direction to physical reality — never leave people stranded or walls unpainted!"
+          "correct": 2,
+          "why": "Line up the decimal points and pad 0.28 to 0.280 before adding column by column: 35.986 + 0.280 = 36.266."
         },
         {
           "id": "c5",
           "stage": "Q4: Finding the Mode",
-          "archetype": "Reverse Check Trap",
+          "archetype": "Finding the Mode",
           "chapterIdx": 5,
           "cueSec": 173,
           "cueLabel": "Q4: Finding the Mode",
-          "question": "In 'Q4: Finding the Mode', how do you perform a genuine Reverse Calculation Check when asked?",
+          "question": "In Question 4, what is the mode of the data set (10.2)?",
           "options": [
-            "Use the opposite operation starting from your answer (÷ to verify ×, + to verify −, or multiply mean × total frequency)",
-            "Write 'Checked on calculator' without numbers",
-            "Re-type the identical forward sum"
+            "The value that appears most often (10.2)",
+            "The average after adding all values and dividing",
+            "The difference between highest and lowest"
           ],
           "correct": 0,
-          "why": "Check marks strictly require showing an inverse or alternative numerical verification step."
+          "why": "Mode = Most common value. The mark scheme refuses median, mean, or range here."
         },
         {
           "id": "c6",
           "stage": "Q5: Triangle Angle Calculation",
-          "archetype": "Unit & Capacity Trap",
+          "archetype": "Angles in a Triangle",
           "chapterIdx": 6,
           "cueSec": 201,
           "cueLabel": "Q5: Triangle Angle Calculation",
-          "question": "In 'Q5: Triangle Angle Calculation', before writing your final answer on the line, what unit check saves easy marks?",
+          "question": "In Question 5, a right-angled triangle has a 90° angle and a 47° angle. What is the missing angle?",
           "options": [
-            "Verify every input shared the same unit (cm/m, g/kg, £/p, mins/hours) and include the exact asked unit (e.g. m², litres, £ to 2 d.p.)",
-            "Leave the unit off if the question text mentioned it",
-            "Combine cm and m directly in one multiplication"
+            "47°",
+            "43° (180° − 90° − 47°)",
+            "133°"
           ],
-          "correct": 0,
-          "why": "Unit conversion mismatches and dropped money/area/capacity units are the #1 preventable Maths deduction."
+          "correct": 1,
+          "why": "Angles inside any triangle always add up to 180°: 180 − 90 − 47 = 43°."
         },
         {
           "id": "c7",
           "stage": "Q6: Ratio Bar Model & Subtraction",
-          "archetype": "Yes/No Verdict Trap",
+          "archetype": "Ratio & Subtraction",
           "chapterIdx": 7,
           "cueSec": 236,
           "cueLabel": "Q6: Ratio Bar Model & Subtraction",
-          "question": "In 'Q6: Ratio Bar Model & Subtraction', when comparing two options, totals, or a customer's claim, what secures the final communication mark?",
+          "question": "In Question 6, out of 63,000 trees, 3 in 8 must be oak (63,000 ÷ 8 × 3 = 23,625), and 3,623 are already planted. How many more are needed?",
           "options": [
-            "An explicit Yes/No verdict sentence PLUS both calculated figures with exact units (£ to 2 d.p., %, mins, etc.)",
-            "Writing a single bare number without stating Yes or No",
-            "Writing 'Yes' without showing both values"
+            "23,625",
+            "7,875",
+            "20,002 (23,625 − 3,623)"
           ],
-          "correct": 0,
-          "why": "Examiners withhold the final mark unless your Yes/No verdict is backed by an explicit numerical comparison."
+          "correct": 2,
+          "why": "Find 3/8 of 63,000 first (23,625), then remember the final subtraction step: 23,625 − 3,623 = 20,002."
         },
         {
           "id": "c8",
           "stage": "Q7: Direct Proportion (Unitary)",
-          "archetype": "Rounding Direction Trap",
+          "archetype": "Direct Proportion",
           "chapterIdx": 8,
           "cueSec": 299,
           "cueLabel": "Q7: Direct Proportion (Unitary)",
-          "question": "In 'Q7: Direct Proportion (Unitary)', if a real-life resource division gives a decimal (like 9.2 tins or 9.2 boxes), what decides whether to round UP or DOWN?",
+          "question": "In Question 7, if 4 people plant 45 trees, how many whole trees can 5 people plant at the same rate (45 ÷ 4 × 5 = 56.25)?",
           "options": [
-            "Round UP when covering an area/seating people (10 needed); round DOWN when capped by a strict cash budget or ribbon length (9 max)",
-            "Always round .2 down to 9",
-            "Always round .2 up regardless of context"
+            "56 whole trees",
+            "36 trees",
+            "57 trees (rounding up)"
           ],
           "correct": 0,
-          "why": "Always match rounding direction to physical reality — never leave people stranded or walls unpainted!"
+          "why": "Divide by 4 to find 1 person's rate (11.25), multiply by 5 (56.25), and give 56 whole trees."
         },
         {
           "id": "c9",
           "stage": "Q8: Median & Range Comparison",
-          "archetype": "Yes/No Verdict Trap",
+          "archetype": "Median & Range Decisions",
           "chapterIdx": 9,
           "cueSec": 339,
           "cueLabel": "Q8: Median & Range Comparison",
-          "question": "In 'Q8: Median & Range Comparison', when comparing two options, totals, or a customer's claim, what secures the final communication mark?",
+          "question": "In Question 8, Elsa claims both median and range improved from 2017 to 2018. With 2018 median 1278 (higher) and range 622 vs 705 (lower), what are the right verdicts?",
           "options": [
-            "An explicit Yes/No verdict sentence PLUS both calculated figures with exact units (£ to 2 d.p., %, mins, etc.)",
-            "Writing a single bare number without stating Yes or No",
-            "Writing 'Yes' without showing both values"
+            "Yes for median AND No for range",
+            "No for median (1278 is higher than 2017) AND Yes for range (622 is lower, so numbers are more consistent)",
+            "Yes for both without writing any numbers"
           ],
-          "correct": 0,
-          "why": "Examiners withhold the final mark unless your Yes/No verdict is backed by an explicit numerical comparison."
+          "correct": 1,
+          "why": "A lower range (622 < 705) means data is closer together and more consistent. Always give both Yes/No verdicts backed by the exact figures."
         }
       ]
     },
@@ -10331,226 +10331,226 @@
         {
           "id": "c2",
           "stage": "Q9: Surface Area of a Sphere",
-          "archetype": "Unit & Capacity Trap",
+          "archetype": "Sphere Surface Area",
           "chapterIdx": 2,
           "cueSec": 37,
           "cueLabel": "Q9: Surface Area of a Sphere",
-          "question": "In 'Q9: Surface Area of a Sphere', before writing your final answer on the line, what unit check saves easy marks?",
+          "question": "In Question 9, using SA = 4 × 3.14 × r² with radius r = 7.4 cm, what is the surface area rounded to 3 decimal places?",
           "options": [
-            "Verify every input shared the same unit (cm/m, g/kg, £/p, mins/hours) and include the exact asked unit (e.g. m², litres, £ to 2 d.p.)",
-            "Leave the unit off if the question text mentioned it",
-            "Combine cm and m directly in one multiplication"
+            "687.786 cm² (4 × 3.14 × 7.4 × 7.4 = 687.7856 → 687.786)",
+            "185.888 cm² (forgetting to square 7.4)",
+            "92.944 cm² (multiplying by 2 instead of squaring)"
           ],
           "correct": 0,
-          "why": "Unit conversion mismatches and dropped money/area/capacity units are the #1 preventable Maths deduction."
+          "why": "Square the radius first (7.4 × 7.4 = 54.76), multiply by 4 × 3.14 (687.7856), then round to 3 decimal places (687.786)."
         },
         {
           "id": "c3",
           "stage": "Q10: Wages & Shift Table",
-          "archetype": "Yes/No Verdict Trap",
+          "archetype": "Wages & Shift Hours",
           "chapterIdx": 3,
           "cueSec": 93,
           "cueLabel": "Q10: Wages & Shift Table",
-          "question": "In 'Q10: Wages & Shift Table', when a multi-mark question asks 'Does she have enough?' or 'Is the manager right?', what MUST your final line state?",
+          "question": "In Question 10, Tom earns £362.28 across reception (£8.16/hr) and lifeguard shifts (1.45 × £8.16 = £11.83/hr). Roughly how many lifeguard hours would match £362.28?",
           "options": [
-            "Both an explicit Yes/No statement AND the two calculated figures being compared with units",
-            "Only the final difference in pounds",
-            "Only 'Yes' or 'No' with no figures"
+            "44 hours",
+            "About 31 hours (£362.28 ÷ £11.83 ≈ 30.6 → 31)",
+            "27 hours"
           ],
-          "correct": 0,
-          "why": "Interpretation marks require an explicit Yes/No decision linked to your calculated comparison."
+          "correct": 1,
+          "why": "Calculate the lifeguard rate (£8.16 × 1.45 = £11.83), add weekly pay (£220.32 + £141.96 = £362.28), then divide £362.28 ÷ £11.83 ≈ 31."
         },
         {
           "id": "c4",
           "stage": "Q11: Percentage Pay Increase",
-          "archetype": "Rounding Direction Trap",
+          "archetype": "Percentage Increase",
           "chapterIdx": 4,
           "cueSec": 169,
           "cueLabel": "Q11: Percentage Pay Increase",
-          "question": "In 'Q11: Percentage Pay Increase', if a real-life resource division gives a decimal (like 9.2 tins or 9.2 boxes), what decides whether to round UP or DOWN?",
+          "question": "In Question 11, hourly pay rises from £8.16 to £8.82. Which calculation finds the percentage increase?",
           "options": [
-            "Round UP when covering an area/seating people (10 needed); round DOWN when capped by a strict cash budget or ribbon length (9 max)",
-            "Always round .2 down to 9",
-            "Always round .2 up regardless of context"
+            "(8.82 − 8.16) ÷ 8.82 × 100",
+            "8.82 ÷ 8.16 × 100",
+            "(8.82 − 8.16) ÷ 8.16 × 100 = 8.09%"
           ],
-          "correct": 0,
-          "why": "Always match rounding direction to physical reality — never leave people stranded or walls unpainted!"
+          "correct": 2,
+          "why": "Percentage change always divides by the ORIGINAL amount (£8.16), never the new pay rate (£8.82)."
         },
         {
           "id": "c5",
           "stage": "Q12: Cylinder Volume & Median",
-          "archetype": "Unit & Capacity Trap",
+          "archetype": "Cylinder Volume & Formula",
           "chapterIdx": 5,
           "cueSec": 213,
           "cueLabel": "Q12: Cylinder Volume & Median",
-          "question": "In 'Q12: Cylinder Volume & Median', what classic Maths trap catches candidates out on area, volume, speed, or scale calculations?",
+          "question": "In Question 12, pool volume is 2.464 m³ (π × 1.125² × 0.62) and median temperature is 37.72. Using Energy = (2.464 × 37.72) ÷ 0.85 ≈ 109.4 kWh, what is the decision?",
           "options": [
-            "Mixing incompatible units (cm vs m, mins vs decimal hours, cm³ vs litres) or forgetting to halve diameter into radius before πr²",
-            "Writing the correct unit on the answer line",
-            "Showing clear intermediate steps"
+            "No — supported by the volume, median, and energy calculations",
+            "Yes — without showing the median",
+            "109.4 kWh without a Yes/No verdict"
           ],
           "correct": 0,
-          "why": "Always unify dimensions BEFORE multiplying (1,000 cm³ = 1 litre; 1 m³ = 1,000 litres; r = d ÷ 2; mins ÷ 60 = hours)."
+          "why": "Find both the cylinder volume (2.464 m³) and median temperature (37.72), substitute into the formula (~109.4 kWh), and finish with a clear 'No'."
         },
         {
           "id": "c6",
           "stage": "Q13: Ordering Fractions",
-          "archetype": "Reverse Check Trap",
+          "archetype": "Ordering Fractions",
           "chapterIdx": 6,
           "cueSec": 284,
           "cueLabel": "Q13: Ordering Fractions",
-          "question": "In 'Q13: Ordering Fractions', how can you quickly verify a ratio split, reverse percentage, or estimated mean before moving on?",
+          "question": "In Question 13, how do 1/4, 3/5, 5/8, 5/4, and 3/2 order from smallest to largest?",
           "options": [
-            "Run the inverse step: add ratio parts back to total, multiply original × % multiplier back to new price, or check Mean × Total Frequency = ∑(f × mid)",
-            "Repeat the exact same button presses in the same order",
-            "Round every input to 100 first"
+            "1/4, 5/8, 3/5, 5/4, 3/2",
+            "1/4, 3/5, 5/8, 5/4, 3/2 (0.25, 0.60, 0.625, 1.25, 1.50)",
+            "3/2, 5/4, 5/8, 3/5, 1/4"
           ],
-          "correct": 0,
-          "why": "An inverse calculation tests your logic in reverse and catches missed parts or calculator typos immediately."
+          "correct": 1,
+          "why": "Convert each fraction to a decimal: 3/5 = 0.60 and 5/8 = 0.625, so 3/5 comes just before 5/8."
         },
         {
           "id": "c7",
           "stage": "Q14: Combined Probability (Decimal)",
-          "archetype": "Yes/No Verdict Trap",
+          "archetype": "Probability as a Decimal",
           "chapterIdx": 7,
           "cueSec": 317,
           "cueLabel": "Q14: Combined Probability (Decimal)",
-          "question": "In 'Q14: Combined Probability (Decimal)', when a multi-mark question asks 'Does she have enough?' or 'Is the manager right?', what MUST your final line state?",
+          "question": "In Question 14, the combined probability is 67/134 + 47/134 = 114/134 (0.8507). What format does the question demand?",
           "options": [
-            "Both an explicit Yes/No statement AND the two calculated figures being compared with units",
-            "Only the final difference in pounds",
-            "Only 'Yes' or 'No' with no figures"
+            "114/134 as a fraction",
+            "85% as a percentage",
+            "0.85 as a decimal (mark scheme refuses fractions or percentages)"
           ],
-          "correct": 0,
-          "why": "Interpretation marks require an explicit Yes/No decision linked to your calculated comparison."
+          "correct": 2,
+          "why": "Check the question wording: when it asks for a decimal, write 0.85 — never leave it as 114/134 or 85%."
         },
         {
           "id": "c8",
           "stage": "Q15: Triangular Patio Cost Comparison",
-          "archetype": "Rounding Direction Trap",
+          "archetype": "Triangular Patio Cost",
           "chapterIdx": 8,
           "cueSec": 356,
           "cueLabel": "Q15: Triangular Patio Cost Comparison",
-          "question": "In 'Q15: Triangular Patio Cost Comparison', if a real-life resource division gives a decimal (like 9.2 tins or 9.2 boxes), what decides whether to round UP or DOWN?",
+          "question": "In Question 15, the triangular patio area is ½ × 7.2 × 6.7 = 24.12 m². Which option is cheaper: decking boards (£441) or paving stones (~£391.50 / £400)?",
           "options": [
-            "Round UP when covering an area/seating people (10 needed); round DOWN when capped by a strict cash budget or ribbon length (9 max)",
-            "Always round .2 down to 9",
-            "Always round .2 up regardless of context"
+            "Paving stones — cheaper by at least £41",
+            "Decking boards — because the area is 48.24 m²",
+            "Both cost the exact same"
           ],
           "correct": 0,
-          "why": "Always match rounding direction to physical reality — never leave people stranded or walls unpainted!"
+          "why": "Remember the ÷ 2 in triangle area (7.2 × 6.7 ÷ 2 = 24.12 m²), use whole numbers of boards/stones, and state that paving stones are cheaper."
         },
         {
           "id": "c9",
           "stage": "Q16: Circular Pond Wall Bricks",
-          "archetype": "Reverse Check Trap",
+          "archetype": "Bricks Around a Pond",
           "chapterIdx": 9,
           "cueSec": 463,
           "cueLabel": "Q16: Circular Pond Wall Bricks",
-          "question": "In 'Q16: Circular Pond Wall Bricks', how do you perform a genuine Reverse Calculation Check when asked?",
+          "question": "In Question 16, a circular pond (diameter 3 m) has circumference 3.14 × 3 = 9.42 m. With 0.21 m brick lengths (45 bricks per ring) and 6 layers high, how many bricks are needed?",
           "options": [
-            "Use the opposite operation starting from your answer (÷ to verify ×, + to verify −, or multiply mean × total frequency)",
-            "Write 'Checked on calculator' without numbers",
-            "Re-type the identical forward sum"
+            "45 bricks",
+            "270 bricks (45 whole bricks × 6 layers)",
+            "269.16 bricks"
           ],
-          "correct": 0,
-          "why": "Check marks strictly require showing an inverse or alternative numerical verification step."
+          "correct": 1,
+          "why": "Round up bricks per layer to whole bricks first (9.42 ÷ 0.21 = 44.86 → 45 bricks), then multiply by 6 layers = 270."
         },
         {
           "id": "c10",
           "stage": "Q17: Litres to Gallons Treatment Bottles",
-          "archetype": "Unit & Capacity Trap",
+          "archetype": "Litres to Gallons",
           "chapterIdx": 10,
           "cueSec": 513,
           "cueLabel": "Q17: Litres to Gallons Treatment Bottles",
-          "question": "In 'Q17: Litres to Gallons Treatment Bottles', before writing your final answer on the line, what unit check saves easy marks?",
+          "question": "In Question 17, 2750 litres ÷ 4.55 ≈ 604.4 gallons. Each bottle treats 250 gallons (604.4 ÷ 250 = 2.418). How many bottles must you buy?",
           "options": [
-            "Verify every input shared the same unit (cm/m, g/kg, £/p, mins/hours) and include the exact asked unit (e.g. m², litres, £ to 2 d.p.)",
-            "Leave the unit off if the question text mentioned it",
-            "Combine cm and m directly in one multiplication"
+            "2 bottles",
+            "2.42 bottles",
+            "3 whole bottles (rounding UP so all 604.4 gallons are treated)"
           ],
-          "correct": 0,
-          "why": "Unit conversion mismatches and dropped money/area/capacity units are the #1 preventable Maths deduction."
+          "correct": 2,
+          "why": "2 bottles only treat 500 gallons, leaving over 100 gallons untreated — always round UP to 3 whole bottles."
         },
         {
           "id": "c11",
           "stage": "Q18: Isometric Cuboid Drawing",
-          "archetype": "Yes/No Verdict Trap",
+          "archetype": "Isometric 3D Drawing",
           "chapterIdx": 11,
           "cueSec": 555,
           "cueLabel": "Q18: Isometric Cuboid Drawing",
-          "question": "In 'Q18: Isometric Cuboid Drawing', when a multi-mark question asks 'Does she have enough?' or 'Is the manager right?', what MUST your final line state?",
+          "question": "In Question 18, what must your drawing on the isometric dot grid show for both marks?",
           "options": [
-            "Both an explicit Yes/No statement AND the two calculated figures being compared with units",
-            "Only the final difference in pounds",
-            "Only 'Yes' or 'No' with no figures"
+            "A full 3D cuboid showing all three dimensions (e.g. 9 × 5 × 3 or 9 × 6 × 3), not a flat 2D rectangle",
+            "A flat 2D front rectangle only",
+            "A freehand sketch outside the dots"
           ],
           "correct": 0,
-          "why": "Interpretation marks require an explicit Yes/No decision linked to your calculated comparison."
+          "why": "Mark scheme awards 0 marks for a 2D shape — count the dots along all three 3D edges carefully."
         },
         {
           "id": "c12",
           "stage": "Q19: BIDMAS With Indices",
-          "archetype": "Reverse Check Trap",
+          "archetype": "BIDMAS With Indices",
           "chapterIdx": 12,
           "cueSec": 588,
           "cueLabel": "Q19: BIDMAS With Indices",
-          "question": "In 'Q19: BIDMAS With Indices', how can you quickly verify a ratio split, reverse percentage, or estimated mean before moving on?",
+          "question": "In Question 19, following Brackets → Indices → Divide/Multiply → Add/Subtract, what is the value?",
           "options": [
-            "Run the inverse step: add ratio parts back to total, multiply original × % multiplier back to new price, or check Mean × Total Frequency = ∑(f × mid)",
-            "Repeat the exact same button presses in the same order",
-            "Round every input to 100 first"
+            "5",
+            "0.5",
+            "2"
           ],
-          "correct": 0,
-          "why": "An inverse calculation tests your logic in reverse and catches missed parts or calculator typos immediately."
+          "correct": 1,
+          "why": "Work brackets and powers first before dividing/multiplying to get 0.5."
         },
         {
           "id": "c13",
           "stage": "Q20: Grouped Frequency Estimated Mean",
-          "archetype": "Rounding Direction Trap",
+          "archetype": "Estimated Mean (Grouped Table)",
           "chapterIdx": 13,
           "cueSec": 618,
           "cueLabel": "Q20: Grouped Frequency Estimated Mean",
-          "question": "In 'Q20: Grouped Frequency Estimated Mean', when a calculation produces a decimal number of packs, tins, fence panels, or recipe ingredients, how must you round?",
+          "question": "In Question 20, you estimate the mean from grouped race classes (0–4, 5–9, 10–14, 15–19, 20–24). What goes in the Midpoint column?",
           "options": [
-            "Round UP for required materials/capacity (so nothing falls short) and DOWN only for max whole items under a cash/stock limit",
-            "Always round to the nearest whole number even if 14.1 packs leaves an uncovered gap",
-            "Ignore decimals after the point"
+            "4, 9, 14, 19, 24 (top numbers)",
+            "0, 5, 10, 15, 20 (bottom numbers)",
+            "2, 7, 12, 17, 22 — then multiply Midpoint × Frequency (total 295 ÷ 25 = 11.8 → 12)"
           ],
-          "correct": 0,
-          "why": "Real-world context dictates rounding direction: materials & transport round UP; fixed-budget counts round DOWN."
+          "correct": 2,
+          "why": "For grouped frequency tables, always find each class midpoint first, multiply Midpoint × Frequency, add (295), and divide by total frequency (25)."
         },
         {
           "id": "c14",
           "stage": "Q21: Unit Conversion Miles & Kilometres",
-          "archetype": "Unit & Capacity Trap",
+          "archetype": "Converting km and Miles",
           "chapterIdx": 14,
           "cueSec": 681,
           "cueLabel": "Q21: Unit Conversion Miles & Kilometres",
-          "question": "In 'Q21: Unit Conversion Miles & Kilometres', what classic Maths trap catches candidates out on area, volume, speed, or scale calculations?",
+          "question": "In Question 21, how do you convert 35 km into miles using the 5 miles = 8 km rule?",
           "options": [
-            "Mixing incompatible units (cm vs m, mins vs decimal hours, cm³ vs litres) or forgetting to halve diameter into radius before πr²",
-            "Writing the correct unit on the answer line",
-            "Showing clear intermediate steps"
+            "35 ÷ 8 × 5 = 21.875 miles (making 87.275 ≈ 87.3 miles total)",
+            "35 × 8 ÷ 5 = 56 miles",
+            "35 + 8 = 43 miles"
           ],
           "correct": 0,
-          "why": "Always unify dimensions BEFORE multiplying (1,000 cm³ = 1 litre; 1 m³ = 1,000 litres; r = d ÷ 2; mins ÷ 60 = hours)."
+          "why": "Remember miles are larger units than kilometres, so the number of miles is smaller than the number of km (35 ÷ 8 × 5 = 21.875)."
         },
         {
           "id": "c15",
           "stage": "Q22: Marathon Running Pace",
-          "archetype": "Yes/No Verdict Trap",
+          "archetype": "Average Running Pace",
           "chapterIdx": 15,
           "cueSec": 731,
           "cueLabel": "Q22: Marathon Running Pace",
-          "question": "In 'Q22: Marathon Running Pace', when a multi-mark question asks 'Does she have enough?' or 'Is the manager right?', what MUST your final line state?",
+          "question": "In Question 22, a marathon runner covers 26.2 miles in 5.5 hours (330 minutes). How do you calculate pace in minutes per mile?",
           "options": [
-            "Both an explicit Yes/No statement AND the two calculated figures being compared with units",
-            "Only the final difference in pounds",
-            "Only 'Yes' or 'No' with no figures"
+            "26.2 ÷ 5.5 = 4.76",
+            "330 minutes ÷ 26.2 miles = 12.6 minutes per mile",
+            "26.2 × 5.5 = 144.1"
           ],
-          "correct": 0,
-          "why": "Interpretation marks require an explicit Yes/No decision linked to your calculated comparison."
+          "correct": 1,
+          "why": "Convert 5.5 hours to 330 minutes first, then divide minutes by miles (330 ÷ 26.2 = 12.6 mins/mile)."
         }
       ]
     },
@@ -10637,114 +10637,114 @@
         {
           "id": "c2",
           "stage": "Section A: Q1–Q10",
-          "archetype": "Digital Knowledge Trap",
+          "archetype": "Section A Knowledge",
           "chapterIdx": 2,
           "cueSec": 26,
           "cueLabel": "Section A: Q1–Q10",
-          "question": "In 'Section A: Q1–Q10', when answering Part A onscreen knowledge questions, what strategy avoids careless drops?",
+          "question": "In Section A, what is the single-character file search wildcard AND the safest way to email confidential information?",
           "options": [
-            "Read EVERY option carefully for absolutes ('always'/'never') and match security/GDPR rules (MFA, HTTPS, strong passphrases) directly to the scenario",
-            "Pick the first option immediately",
-            "Skip checking whether multiple checkboxes are required"
+            "Wildcard '*' and paste the secret info in the plain email body",
+            "Wildcard '?' (for 1 character) and put the file inside a password-protected attachment",
+            "Wildcard '%' and CC everyone in the team"
           ],
-          "correct": 0,
-          "why": "Part A questions often distinguish MFA, phishing cues, and UK GDPR obligations via subtle wording — check single vs multi-select too."
+          "correct": 1,
+          "why": "'?' stands for 1 unknown character ('*' stands for any length of characters), and confidential data belongs in a password-protected attachment."
         },
         {
           "id": "c3",
           "stage": "Section B: Tasks A–E",
-          "archetype": "Digital Knowledge Trap",
+          "archetype": "Section B Organisation",
           "chapterIdx": 3,
           "cueSec": 207,
           "cueLabel": "Section B: Tasks A–E",
-          "question": "In 'Section B: Tasks A–E', when answering Part A onscreen knowledge questions, what strategy avoids careless drops?",
+          "question": "Before starting Tasks A to E in Section B, what keeps you from losing marks when saving and screenshotting?",
           "options": [
-            "Read EVERY option carefully for absolutes ('always'/'never') and match security/GDPR rules (MFA, HTTPS, strong passphrases) directly to the scenario",
-            "Pick the first option immediately",
-            "Skip checking whether multiple checkboxes are required"
+            "Save all work in SAMS DFS LEVEL 1 with clear filenames and take uncropped screenshots showing full menus/URLs",
+            "Leave every file named 'Document 1' on the Desktop",
+            "Close files without saving after taking screenshots"
           ],
           "correct": 0,
-          "why": "Part A questions often distinguish MFA, phishing cues, and UK GDPR obligations via subtle wording — check single vs multi-select too."
+          "why": "All saved files must sit cleanly in the exam folder with descriptive names and readable proof screenshots."
         },
         {
           "id": "c4",
           "stage": "Task A: Search & Email",
-          "archetype": "Privacy & Email Trap",
+          "archetype": "Task A: Search & Email",
           "chapterIdx": 4,
           "cueSec": 216,
           "cueLabel": "Task A: Search & Email",
-          "question": "In 'Task A: Search & Email', when emailing multiple external contacts or sharing a cloud folder, what protects personal data and earns full marks?",
+          "question": "In Task A, Sam asks for the Food Standards Agency LONDON postal address and an email to sam@pearson.com. What catches learners out?",
           "options": [
-            "Use BCC when hiding external emails, set View-Only cloud access when editing isn't wanted, and include a clear Subject + Attachment",
-            "Put every recipient in To so everyone sees all addresses",
-            "Leave Subject blank and skip proofreading"
+            "Using the York HQ address instead of the London office (70 Petty France, SW1H 9EX) or forgetting 'Kind regards' in the signature",
+            "Using Google instead of Bing",
+            "Adding a clear subject line"
           ],
           "correct": 0,
-          "why": "UK GDPR / DFS tasks penalise exposed email lists (use BCC), wrong cloud permissions, missing attachments, or blank Subject lines."
+          "why": "Check the city carefully (London, not York) and include both your automated 'Kind regards' signature screenshot and completed email screenshot."
         },
         {
           "id": "c5",
           "stage": "Task B: Flyer Design",
-          "archetype": "Layout & Save Trap",
+          "archetype": "Task B: Flyer Formatting",
           "chapterIdx": 5,
           "cueSec": 290,
           "cueLabel": "Task B: Flyer Design",
-          "question": "In 'Task B: Flyer Design', after formatting the document, flyer, or slide, what final check protects your task marks?",
+          "question": "In Task B, what exact formatting must you apply to SANDWICH FLYER.docx?",
           "options": [
-            "Confirm a clean 1-page or 1-slide layout with readable text contrast, Alt Text or captions if asked, and save with the EXACT requested filename and folder",
-            "Leave the starter filename unchanged",
-            "Let two lines spill onto an extra blank page"
+            "Portrait page, plain text prices separated by spaces, and stretched image",
+            "Landscape page, real 2×3 AutoFit table, Square-wrapped SANDWICH.jpg cropped, 5 cm high (Proportions locked), +30% contrast, and page border",
+            "Delete the title and save as a spreadsheet"
           ],
-          "correct": 0,
-          "why": "Assessors check both visual layout fitness (no overflows, clean wrapping) and exact filename/folder compliance."
+          "correct": 1,
+          "why": "Use a real Word Table with AutoFit Contents, set Wrap Text to Square before moving the image, lock aspect ratio for 5 cm height, and set Contrast +30%."
         },
         {
           "id": "c6",
           "stage": "Task C: Spreadsheet & Chart",
-          "archetype": "Chart & Data Trap",
+          "archetype": "Task C: Spreadsheet & Chart",
           "chapterIdx": 6,
           "cueSec": 378,
           "cueLabel": "Task C: Spreadsheet & Chart",
-          "question": "In 'Task C: Spreadsheet & Chart', what two mistakes commonly drop marks on spreadsheet sorting, currency formatting, and charts?",
+          "question": "In SANDWICH SALES.xlsx, how do you format currency and sort A3:F11 without breaking Row 12 (Average)?",
           "options": [
-            "Sorting ONLY one column without expanding the full table, OR including the Total row inside the chart",
-            "Using Currency (£) with 2 decimal places",
-            "Adding clear axis labels and a chart title"
+            "Format EVERY cell including sales counts as £, and sort A3:H12",
+            "Insert a line graph on the same sheet",
+            "Format ONLY Price (B4:B11) and Income (H4:H11) as £, highlight A3:F11 only to sort by Price, and move a Bar/Column chart to a NEW sheet"
           ],
-          "correct": 0,
-          "why": "Always select the entire table range before sorting, exclude Totals from charts, and add clear chart titles and axis labels."
+          "correct": 2,
+          "why": "Never put £ signs on sandwich quantities/averages, leave Row 12 out of the sort, and put the titled, labelled chart on its own worksheet."
         },
         {
           "id": "c7",
           "stage": "Task D: Online Form",
-          "archetype": "Online Form Trap",
+          "archetype": "Task D: Online Meter Form",
           "chapterIdx": 7,
           "cueSec": 531,
           "cueLabel": "Task D: Online Form",
-          "question": "In 'Task D: Online Form', before submitting an online form, what detail often costs easy marks?",
+          "question": "When filling UTILITY.html with the meter photo reading, which two details earn easy marks?",
           "options": [
-            "Check date format (DD/MM/YYYY), required fields (*), postcode capitalisation, and take confirmation screenshot evidence if asked",
-            "Skip optional-looking boxes without reading instructions",
-            "Submit before checking spelling"
+            "Enter '032075' (keep the leading zero!), upload ELECTRICITY READING.jpg, tick ONLY Email & Text, and click 'Submit and save a copy'",
+            "Drop the leading zero ('32075') and tick all 4 boxes including Post",
+            "Type the meter reading into the postcode box"
           ],
           "correct": 0,
-          "why": "Onscreen forms require exact format compliance and evidence capture when prompted by the brief."
+          "why": "Always copy leading zeros exactly ('032075'), match only the requested Email + Text marketing ticks, and save a copy of the submitted form."
         },
         {
           "id": "c8",
           "stage": "Task E: Folders & Web Fix",
-          "archetype": "Copyright & File Trap",
+          "archetype": "Task E: Folders & Web Fix",
           "chapterIdx": 8,
           "cueSec": 578,
           "cueLabel": "Task E: Folders & Web Fix",
-          "question": "In 'Task E: Folders & Web Fix', when sourcing online text/images or organising files, what rule must you follow?",
+          "question": "In Task E, you create Devices → Printer and save a reliable online fix for a disconnecting wireless printer. What 3 things must your screenshot prove?",
           "options": [
-            "Credit sources / check copyright licences, use clear descriptive filenames inside tidy folders, and verify file extensions (.pdf/.docx)",
-            "Use any copyrighted image with no attribution",
-            "Save everything unsorted into Downloads"
+            "Only a Google search results list without opening any page",
+            "Only the printer price on a shopping site",
+            "1) Practical fix steps, 2) recent/current date (e.g. Windows 11), and 3) reliable https:// URL bar clearly visible in a descriptively named file inside Devices\\Printer"
           ],
-          "correct": 0,
-          "why": "DFS exams test reliable source evaluation, copyright awareness, and structured folder/filename hygiene."
+          "correct": 2,
+          "why": "Nest Printer INSIDE Devices, avoid vague names like 'Task E', and include the browser address bar so https:// and the official site are visible."
         }
       ]
     },
@@ -10817,82 +10817,82 @@
         {
           "id": "c2",
           "stage": "Section A: Q1–Q10",
-          "archetype": "Digital Knowledge Trap",
+          "archetype": "Section A Knowledge",
           "chapterIdx": 2,
           "cueSec": 26,
           "cueLabel": "Section A: Q1–Q10",
-          "question": "In 'Section A: Q1–Q10', when answering Part A onscreen knowledge questions, what strategy avoids careless drops?",
+          "question": "In Section A, which combination matches the mark scheme answers?",
           "options": [
-            "Read EVERY option carefully for absolutes ('always'/'never') and match security/GDPR rules (MFA, HTTPS, strong passphrases) directly to the scenario",
-            "Pick the first option immediately",
-            "Skip checking whether multiple checkboxes are required"
+            "Printer = output device; Ease of Access = screen reader/magnifier; Location 'Public' = privacy risk; Cloud = sharing files via internet",
+            "Printer = input device; USB stick = best way to share files online",
+            "Microphone = output device; footrest = helps RSI in wrists"
           ],
           "correct": 0,
-          "why": "Part A questions often distinguish MFA, phishing cues, and UK GDPR obligations via subtle wording — check single vs multi-select too."
+          "why": "Output devices send data OUT (Printer); Ease of Access holds accessibility tools; wrist rests help RSI; Cloud shares files online."
         },
         {
           "id": "c3",
           "stage": "Section B: Tasks A–C",
-          "archetype": "Digital Knowledge Trap",
+          "archetype": "Section B Naming & Saving",
           "chapterIdx": 3,
           "cueSec": 192,
           "cueLabel": "Section B: Tasks A–C",
-          "question": "In 'Section B: Tasks A–C', when answering Part A onscreen knowledge questions, what strategy avoids careless drops?",
+          "question": "In Section B, what filename rule applies when saving LOCAL BUSINESS.pptx for Fran?",
           "options": [
-            "Read EVERY option carefully for absolutes ('always'/'never') and match security/GDPR rules (MFA, HTTPS, strong passphrases) directly to the scenario",
-            "Pick the first option immediately",
-            "Skip checking whether multiple checkboxes are required"
+            "Save it as 'LOCAL BUSINESS.pptx' or 'Presentation.pptx'",
+            "Save inside SAMS DFS ENTRY 3 with a clear new filename describing the topic (like 'Apprenticeships Advert.pptx')",
+            "Save it only in Downloads with your own first name"
           ],
-          "correct": 0,
-          "why": "Part A questions often distinguish MFA, phishing cues, and UK GDPR obligations via subtle wording — check single vs multi-select too."
+          "correct": 1,
+          "why": "The mark scheme rejects 'LOCAL BUSINESS', 'Presentation', or just your name — include words like 'Apprenticeships' or 'Advert'."
         },
         {
           "id": "c4",
           "stage": "Task A: Search, Contacts & Email",
-          "archetype": "Privacy & Email Trap",
+          "archetype": "Task A: Search & Email",
           "chapterIdx": 4,
           "cueSec": 201,
           "cueLabel": "Task A: Search, Contacts & Email",
-          "question": "In 'Task A: Search, Contacts & Email', when emailing multiple external contacts or sharing a cloud folder, what protects personal data and earns full marks?",
+          "question": "In Task A, you search for the UK 16–18 apprentice minimum wage and email the evidence document. What must your search screenshot show?",
           "options": [
-            "Use BCC when hiding external emails, set View-Only cloud access when editing isn't wanted, and include a clear Subject + Attachment",
-            "Put every recipient in To so everyone sees all addresses",
-            "Leave Subject blank and skip proofreading"
+            "Only the final wage number without the search bar",
+            "A cropped picture of your email inbox",
+            "BOTH the search engine bar and your exact search words, before entering the gov.uk URL and wage in TASK A EVIDENCE.docx and attaching it"
           ],
-          "correct": 0,
-          "why": "UK GDPR / DFS tasks penalise exposed email lists (use BCC), wrong cloud permissions, missing attachments, or blank Subject lines."
+          "correct": 2,
+          "why": "Do not crop off the search box — the mark scheme checks your visible search words as well as the official gov.uk URL and rate."
         },
         {
           "id": "c5",
           "stage": "Task B: Presentation Editing",
-          "archetype": "Digital Knowledge Trap",
+          "archetype": "Task B: Slides Formatting",
           "chapterIdx": 5,
           "cueSec": 280,
           "cueLabel": "Task B: Presentation Editing",
-          "question": "In 'Task B: Presentation Editing', when answering Part A onscreen knowledge questions, what strategy avoids careless drops?",
+          "question": "In Task B, what exact formatting must you apply to the presentation slides?",
           "options": [
-            "Read EVERY option carefully for absolutes ('always'/'never') and match security/GDPR rules (MFA, HTTPS, strong passphrases) directly to the scenario",
-            "Pick the first option immediately",
-            "Skip checking whether multiple checkboxes are required"
+            "Slide 1 title 48 pt Red, left-aligned body text, July updated to August, phone/email/date added, and Slide 3 image resized to 8 cm × 8 cm matching Slide 2",
+            "Keep placeholder brackets << >> on Slide 1 and stretch Slide 3 image to full page",
+            "Set title to 12 pt grey and right-align all slides"
           ],
           "correct": 0,
-          "why": "Part A questions often distinguish MFA, phishing cues, and UK GDPR obligations via subtle wording — check single vs multi-select too."
+          "why": "Delete placeholder brackets cleanly, set title to 48 pt Red, align Slide 1 body left, and make both Slide 2 and Slide 3 images 8 cm × 8 cm with zero text overlap."
         },
         {
           "id": "c6",
           "stage": "Task C: Online Application Form",
-          "archetype": "Online Form Trap",
+          "archetype": "Task C: Online Form",
           "chapterIdx": 6,
           "cueSec": 343,
           "cueLabel": "Task C: Online Application Form",
-          "question": "In 'Task C: Online Application Form', before submitting an online form, what detail often costs easy marks?",
+          "question": "In Task C (WORK EXPERIENCE.html), which detail causes the most avoidable mistakes?",
           "options": [
-            "Check date format (DD/MM/YYYY), required fields (*), postcode capitalisation, and take confirmation screenshot evidence if asked",
-            "Skip optional-looking boxes without reading instructions",
-            "Submit before checking spelling"
+            "Choosing 'Office' from the dropdown",
+            "Typing the exact password ('23samsv2#dfs') in BOTH password boxes (use the eye icon to verify) and clicking 'Submit and save a copy'",
+            "Entering '6' for number of weeks"
           ],
-          "correct": 0,
-          "why": "Onscreen forms require exact format compliance and evidence capture when prompted by the brief."
+          "correct": 1,
+          "why": "Every single field (including DOB 09/06/2005 and matching passwords) must be accurate before clicking 'Submit and save a copy'."
         }
       ]
     },

@@ -7,7 +7,7 @@
 
   var STORAGE_PROGRESS = 'mfs_vc_progress_v1';
   var STORAGE_AUTOPAUSE = 'mfs_ccq_auto_pause';
-  var DATA_VERSION = '2026-11-20-v1';
+  var DATA_VERSION = '2026-12-08-v1';
   var LETTERS = ['A', 'B', 'C', 'D'];
 
   var _scriptEl = document.currentScript || document.querySelector('script[src*="mfs-video-checks.js"]');

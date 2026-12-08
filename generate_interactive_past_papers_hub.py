@@ -777,44 +777,85 @@ def build_interactive_past_papers_page():
       padding: 14px 22px;
       margin-top: 18px;
       display: flex;
+      flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
-      gap: 16px;
+      gap: 14px 16px;
       color: #ffffff;
-      border-left: 4px solid var(--accent, #00b87c);
+      border-left: 4px solid var(--accent, #047857);
+      box-sizing: border-box;
+      max-width: 100%;
       animation: fadeIn 0.2s ease;
     }
     .dynamic-hub-text {
       display: flex;
-      align-items: center;
+      align-items: flex-start;
       gap: 10px;
       font-size: 0.95rem;
       font-weight: 600;
-      flex: 1;
+      line-height: 1.45;
+      flex: 1 1 260px;
+      min-width: 0;
+    }
+    .dynamic-hub-text i {
+      margin-top: 3px;
+      flex-shrink: 0;
+    }
+    .dynamic-hub-text span {
+      flex: 1 1 auto;
+      min-width: 0;
+      overflow-wrap: break-word;
     }
     .dynamic-hub-text strong {
       color: #38bdf8;
-      font-weight: 800;
+      font-weight: 700;
     }
     .dynamic-hub-btn {
-      background: #00b87c;
+      background: #047857;
       color: #ffffff !important;
-      padding: 9px 20px;
+      padding: 10px 20px;
       border-radius: 100px;
       font-weight: 700;
       font-size: 0.88rem;
+      line-height: 1.35;
       text-decoration: none;
-      white-space: nowrap;
+      white-space: normal;
+      text-align: center;
       transition: all 0.2s ease;
       display: inline-flex;
       align-items: center;
+      justify-content: center;
       gap: 6px;
-      flex-shrink: 0;
-      box-shadow: 0 4px 12px rgba(0, 184, 124, 0.35);
+      flex: 0 1 auto;
+      max-width: 100%;
+      box-sizing: border-box;
+      box-shadow: 0 4px 12px rgba(4, 120, 87, 0.35);
     }
     .dynamic-hub-btn:hover {
-      background: #009966;
+      background: #065f46;
       transform: translateY(-1px);
+    }
+    @media (max-width: 768px) {
+      .dynamic-hub-banner {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 12px;
+        padding: 14px 16px;
+        margin-top: 14px;
+      }
+      .dynamic-hub-text {
+        flex: none;
+        width: 100%;
+        font-size: 0.9375rem;
+        line-height: 1.5;
+      }
+      .dynamic-hub-btn {
+        width: 100%;
+        border-radius: 12px;
+        padding: 11px 16px;
+        min-height: 44px;
+        font-size: 0.9375rem;
+      }
     }
 
     /* Tag and Button Accents */

@@ -445,6 +445,9 @@
 
     // Initialize Mobile Circular Icon Keys & Compact Paper Titles
     initMobileIconRowsAndKeys();
+
+    // Initialize Phone Zero-Clutter Mode (bare video, collapsed sections, filter pills)
+    initMobileZeroClutter();
   }
 
   /**
@@ -687,6 +690,277 @@
             parent.classList.contains('boundaries-table-wrap') ||
             parent.classList.contains('comparison-table-container')) {
           parent.style.overflowX = 'visible';
+        }
+      }
+    }
+  }
+
+  /**
+   * Phone Zero-Clutter Engine (<= 768px CSS activates visual changes):
+   * - Bare video player with YouTube chip tucked inside chapters drawer
+   * - Interactive lab desktop/tablet notice
+   * - Collapsible revision sections (collapsed until tapped) + Floating Sections pill
+   * - Past Papers secondary filters tucked behind More filters pill
+   */
+  function initMobileZeroClutter() {
+    // A. Bare Video Player enhancements
+    var station = document.getElementById('videoMasterclassStation');
+    if (station) {
+      var jumpBar = document.getElementById('mcJumpBar');
+      var ytLink = document.getElementById('mcYoutubeLink');
+      if (jumpBar && ytLink && !jumpBar.querySelector('.mfs-mob-yt-chip')) {
+        var ytChip = document.createElement('a');
+        ytChip.className = 'mfs-mob-yt-chip';
+        ytChip.href = ytLink.href;
+        ytChip.target = '_blank';
+        ytChip.rel = 'noopener';
+        ytChip.innerHTML = '<i class="fa-brands fa-youtube"></i> Watch on YouTube';
+        jumpBar.appendChild(ytChip);
+
+        station.querySelectorAll('.mc-part-tab').forEach(function(tab) {
+          tab.addEventListener('click', function() {
+            setTimeout(function() {
+              if (ytLink && ytChip) ytChip.href = ytLink.href;
+            }, 0);
+          });
+        });
+      }
+
+      // Wrap verbose subtitle inside multi-part tabs so phones show concise "Part 1", "Part 2"
+      station.querySelectorAll('.mc-part-tab').forEach(function(tab) {
+        if (tab.querySelector('.mfs-part-sub')) return;
+        var html = tab.innerHTML;
+        var m = html.match(/^(<i[^>]*><\/i>\s*Part\s+\d+)\s*[:\-–]\s*(.+)$/i);
+        if (m) {
+          tab.innerHTML = m[1] + '<span class="mfs-part-sub">: ' + m[2] + '</span>';
+        }
+      });
+    }
+
+    // B. Interactive software lab notice on phones
+    var lab = document.getElementById('interactive-lab');
+    if (lab && !lab.querySelector('.mfs-mob-desktop-note')) {
+      var note = document.createElement('div');
+      note.className = 'mfs-mob-desktop-note';
+      note.innerHTML = '<i class="fa-solid fa-laptop"></i><span><strong>Best on a laptop or tablet:</strong> Open this page on a larger screen to use the interactive software lab.</span>';
+      lab.insertBefore(note, lab.firstChild);
+    }
+
+    // C. Collapsible Revision Sections + Floating Sections Jump Pill
+    var revContainer = document.querySelector('.revision-content') || document.querySelector('main') || document.querySelector('.dfs-layout-wrap');
+    if (revContainer) {
+      var allSections = Array.prototype.slice.call(
+        revContainer.querySelectorAll('section.revision-section, section.dfs-section')
+      );
+      if (allSections.length >= 3) {
+        var skipCollapse = {
+          'video-station': true,
+          'golden-rules': true,
+          'interactive-lab': true,
+          'level-progression-card': true,
+          'curriculum-links': true
+        };
+
+        var jumpItems = [];
+
+        function pickIcon(id) {
+          if (!id) return 'fa-book-open';
+          var low = id.toLowerCase();
+          if (low.indexOf('video') !== -1) return 'fa-circle-play';
+          if (low.indexOf('golden') !== -1) return 'fa-star';
+          if (low.indexOf('spec') !== -1) return 'fa-clipboard-check';
+          if (low.indexOf('real-world') !== -1) return 'fa-earth-europe';
+          if (low.indexOf('model') !== -1) return 'fa-lightbulb';
+          if (low.indexOf('trap') !== -1 || low.indexOf('mistake') !== -1) return 'fa-triangle-exclamation';
+          if (low.indexOf('practice') !== -1 || low.indexOf('drill') !== -1) return 'fa-circle-check';
+          if (low.indexOf('download') !== -1) return 'fa-file-arrow-down';
+          return 'fa-book-open';
+        }
+
+        function cleanHeadingText(el) {
+          if (!el) return '';
+          var clone = el.cloneNode(true);
+          clone.querySelectorAll('span[style*="float"], .badge, .section-badge, .dfs-section-badge').forEach(function(b) {
+            if (b.parentNode) b.parentNode.removeChild(b);
+          });
+          return (clone.textContent || '').replace(/\s+/g, ' ').trim();
+        }
+
+        var urlHash = (window.location.hash || '').replace(/^#/, '');
+
+        allSections.forEach(function(sec) {
+          var sid = sec.getAttribute('id') || '';
+          var icon = pickIcon(sid);
+
+          if (sid === 'video-station') {
+            jumpItems.push({ id: sid, label: 'Video Masterclass', icon: icon, el: sec });
+            return;
+          }
+          if (sid === 'golden-rules') {
+            var grH2 = sec.querySelector('h2');
+            jumpItems.push({ id: sid, label: cleanHeadingText(grH2) || 'Key Golden Rules', icon: icon, el: sec });
+            return;
+          }
+          if (skipCollapse[sid]) {
+            return;
+          }
+          if (sec.querySelector('.mfs-mob-acc-btn')) {
+            return;
+          }
+
+          var headEl = null;
+          var titleText = '';
+          var h2 = sec.querySelector(':scope > h2, :scope > .section-header-row, :scope > .dfs-section-header, :scope > .math-visual-card > .math-visual-card-title');
+          if (!h2) {
+            h2 = sec.querySelector('h2, .dfs-section-title, .math-visual-card-title');
+          }
+          if (h2) {
+            headEl = h2;
+            var innerTitle = h2.querySelector('h2, .dfs-section-title, .section-title') || h2;
+            titleText = cleanHeadingText(innerTitle);
+          }
+
+          if (!titleText && sid) {
+            var tocMatch = document.querySelector('.sidebar-toc-link[href="#' + sid + '"]');
+            if (tocMatch) {
+              titleText = (tocMatch.textContent || '').replace(/\s+/g, ' ').trim();
+            }
+          }
+          if (!titleText && sid) {
+            titleText = sid.replace(/[-_]+/g, ' ').replace(/\b\w/g, function(c) { return c.toUpperCase(); });
+          }
+          if (!titleText) {
+            titleText = 'Section Details';
+          }
+
+          if (headEl && (headEl.parentNode === sec || (headEl.parentNode && headEl.parentNode.parentNode === sec))) {
+            headEl.classList.add('mfs-mob-dup-head');
+          }
+
+          var startOpen = (urlHash && sid && urlHash === sid);
+          sec.classList.add('mfs-mob-collapsible');
+          if (!startOpen) {
+            sec.classList.add('mfs-mob-collapsed');
+          }
+
+          var btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'mfs-mob-acc-btn';
+          btn.setAttribute('aria-expanded', startOpen ? 'true' : 'false');
+          btn.innerHTML =
+            '<span class="mfs-mob-acc-left"><i class="fa-solid ' + icon + '"></i><span></span></span>' +
+            '<i class="fa-solid fa-chevron-down mfs-mob-acc-chev"></i>';
+          btn.querySelector('.mfs-mob-acc-left span').textContent = titleText;
+
+          btn.addEventListener('click', function() {
+            var nowCollapsed = sec.classList.toggle('mfs-mob-collapsed');
+            btn.setAttribute('aria-expanded', nowCollapsed ? 'false' : 'true');
+          });
+
+          sec.insertBefore(btn, sec.firstChild);
+          jumpItems.push({ id: sid, label: titleText, icon: icon, el: sec, btn: btn });
+        });
+
+        // Floating Sections Pill & Bottom Sheet
+        if (jumpItems.length >= 3 && !document.getElementById('mfsMobSectionsFab')) {
+          var fab = document.createElement('button');
+          fab.id = 'mfsMobSectionsFab';
+          fab.type = 'button';
+          fab.className = 'mfs-mob-sections-fab';
+          fab.setAttribute('aria-label', 'Jump to revision section');
+          fab.innerHTML = '<i class="fa-solid fa-list-ul"></i><span>Sections</span><i class="fa-solid fa-chevron-up" style="font-size:0.72rem; opacity:0.85;"></i>';
+
+          var backdrop = document.createElement('div');
+          backdrop.id = 'mfsMobSectionsBackdrop';
+          backdrop.className = 'mfs-mob-sections-backdrop';
+
+          var sheet = document.createElement('div');
+          sheet.id = 'mfsMobSectionsSheet';
+          sheet.className = 'mfs-mob-sections-sheet';
+          sheet.setAttribute('role', 'dialog');
+          sheet.setAttribute('aria-label', 'Topic sections');
+          sheet.innerHTML =
+            '<div class="mfs-mob-sheet-head"><span>Jump to Section</span><button type="button" class="mfs-mob-sheet-close" aria-label="Close"><i class="fa-solid fa-xmark"></i></button></div>' +
+            '<div class="mfs-mob-sheet-list"></div>';
+
+          var listEl = sheet.querySelector('.mfs-mob-sheet-list');
+
+          function closeSheet() {
+            backdrop.classList.remove('is-open');
+            sheet.classList.remove('is-open');
+          }
+
+          jumpItems.forEach(function(item) {
+            var rowBtn = document.createElement('button');
+            rowBtn.type = 'button';
+            rowBtn.className = 'mfs-mob-sheet-item';
+            rowBtn.innerHTML = '<i class="fa-solid ' + item.icon + '"></i><span></span>';
+            rowBtn.querySelector('span').textContent = item.label;
+            rowBtn.addEventListener('click', function() {
+              closeSheet();
+              if (item.el && item.el.classList.contains('mfs-mob-collapsed')) {
+                item.el.classList.remove('mfs-mob-collapsed');
+                if (item.btn) item.btn.setAttribute('aria-expanded', 'true');
+              }
+              if (item.el && item.el.scrollIntoView) {
+                item.el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+              }
+            });
+            listEl.appendChild(rowBtn);
+          });
+
+          fab.addEventListener('click', function() {
+            backdrop.classList.add('is-open');
+            sheet.classList.add('is-open');
+          });
+          backdrop.addEventListener('click', closeSheet);
+          sheet.querySelector('.mfs-mob-sheet-close').addEventListener('click', closeSheet);
+
+          document.body.appendChild(backdrop);
+          document.body.appendChild(sheet);
+          document.body.appendChild(fab);
+        }
+      }
+    }
+
+    // D. Past Papers Mobile: tuck Format row & Quick Filter Chips behind one pill
+    var papersDir = document.getElementById('papersDirectory');
+    if (papersDir && !document.querySelector('.mfs-mob-more-filters-btn')) {
+      var formatPills = document.getElementById('formatFilterPills');
+      var formatRow = formatPills ? formatPills.closest('.finder-row') : null;
+      var quickChips = document.querySelector('.paper-filter-chips');
+      var filterHost = (formatRow && formatRow.parentNode) || (quickChips && quickChips.parentNode);
+
+      if (filterHost && (formatRow || quickChips)) {
+        var extraEls = [];
+        if (formatRow) {
+          var prevEl = formatRow.previousElementSibling;
+          if (prevEl && prevEl.classList.contains('finder-row-divider')) {
+            prevEl.classList.add('mfs-mob-extra-filter');
+            extraEls.push(prevEl);
+          }
+          formatRow.classList.add('mfs-mob-extra-filter');
+          extraEls.push(formatRow);
+        }
+        if (quickChips) {
+          quickChips.classList.add('mfs-mob-extra-filter');
+          extraEls.push(quickChips);
+        }
+
+        if (extraEls.length > 0) {
+          var moreBtn = document.createElement('button');
+          moreBtn.type = 'button';
+          moreBtn.className = 'mfs-mob-more-filters-btn';
+          moreBtn.setAttribute('aria-expanded', 'false');
+          moreBtn.innerHTML = '<span>More filters</span><i class="fa-solid fa-chevron-down"></i>';
+
+          moreBtn.addEventListener('click', function() {
+            var isOpen = filterHost.classList.toggle('mfs-mob-filters-open');
+            moreBtn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+            moreBtn.querySelector('span').textContent = isOpen ? 'Fewer filters' : 'More filters';
+          });
+
+          extraEls[0].parentNode.insertBefore(moreBtn, extraEls[0]);
         }
       }
     }

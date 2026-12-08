@@ -7833,11 +7833,16 @@ html body .revision-content .rw-inline-context-title {
 
 .rw-section code,
 .rw-inline-context code {
-  background: rgba(2, 132, 199, 0.08);
+  background: rgba(2, 132, 199, 0.06);
   color: #0c4a6e;
   font-weight: 600;
-  padding: 1px 5px;
+  padding: 0 4px;
   border-radius: 4px;
+}
+
+.rw-key {
+  font-weight: 600;
+  color: #0f172a;
 }
 
 .rw-card-body {

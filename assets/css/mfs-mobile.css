@@ -6663,8 +6663,6 @@ a[href^="mailto:"] { overflow-wrap: anywhere !important; word-break: break-word 
     line-height: 1.65 !important;
   }
 
-  .revision-section img:not(.tutor-avatar):not(.mfs-yt-poster),
-  .dfs-section img:not(.tutor-avatar):not(.mfs-yt-poster),
   .rw-photo-wrap img {
     width: 100% !important;
     max-width: 100% !important;
@@ -6673,6 +6671,79 @@ a[href^="mailto:"] { overflow-wrap: anywhere !important; word-break: break-word 
     object-fit: cover !important;
     object-position: center 15% !important;
     border-radius: 10px !important;
+  }
+
+  /* Software UI screenshots & technical diagrams: never crop toolbars or labels */
+  .rw-screenshot-wrap img,
+  .dfs-section img[src*="dfs-ui/"],
+  .dfs-section img[src*="dfs-basics/"],
+  .dfs-section img[src*="/dfs/"] {
+    width: 100% !important;
+    max-width: 100% !important;
+    height: auto !important;
+    aspect-ratio: auto !important;
+    object-fit: contain !important;
+    border-radius: 10px !important;
+    display: block !important;
+  }
+
+  /* All circular tutor avatars & flex callout rows: keep 44x44 circle & full-width text */
+  .tutor-pro-callout img,
+  .tutor-pro-callout img.tutor-avatar-img,
+  .mfs-topic-body .tutor-pro-callout img.tutor-avatar-img,
+  .math-visual-card .tutor-pro-callout img.tutor-avatar-img,
+  .model-example-card .tutor-pro-callout img.tutor-avatar-img,
+  .model-steps-container .tutor-pro-callout img.tutor-avatar-img,
+  .tutor-insight-callout img,
+  .mfs-l1-tutor-tip img,
+  .examiner-guidance-box img[src*="avatars/"],
+  .revision-section img[src*="avatars/"]:not(.hero-showcase-img),
+  .dfs-section img[src*="avatars/"]:not(.hero-showcase-img),
+  img[src*="avatars/"]:not(.hero-showcase-img),
+  img.tutor-avatar,
+  img.tutor-avatar-img {
+    width: 44px !important;
+    min-width: 44px !important;
+    max-width: 44px !important;
+    height: 44px !important;
+    min-height: 44px !important;
+    max-height: 44px !important;
+    aspect-ratio: 1 / 1 !important;
+    border-radius: 50% !important;
+    object-fit: cover !important;
+    object-position: center 15% !important;
+    flex-shrink: 0 !important;
+    display: block !important;
+  }
+  section.mfs-mob-collapsible .mfs-topic-head {
+    padding: 12px 12px !important;
+  }
+  section.mfs-mob-collapsible .mfs-topic-card > div[style*="padding"] {
+    padding: 12px 10px !important;
+  }
+  .tutor-pro-callout:has(img),
+  .tutor-insight-callout:has(img),
+  .mfs-l1-tutor-tip:has(img),
+  .examiner-guidance-box:has(img) {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: flex-start !important;
+    gap: 12px !important;
+    padding: 12px 14px !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+  }
+  .tutor-pro-callout:has(img) > div,
+  .tutor-insight-callout:has(img) > div,
+  .mfs-l1-tutor-tip:has(img) > div,
+  .examiner-guidance-box:has(img) > div,
+  .revision-section div:has(> img[src*="avatars/"]) > div,
+  .dfs-section div:has(> img[src*="avatars/"]) > div {
+    flex: 1 1 auto !important;
+    min-width: 0 !important;
+    overflow-wrap: break-word !important;
+    word-break: normal !important;
   }
 
   /* Compact, Scannable Revision Hero */

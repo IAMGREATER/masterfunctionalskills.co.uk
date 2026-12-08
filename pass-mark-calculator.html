@@ -226,9 +226,42 @@
       padding: 14px 20px;
       border-bottom: 1px solid var(--border);
       color: var(--text-primary);
+      vertical-align: middle;
     }
     .boundaries-table tr:hover td {
       background: #faf8f2;
+    }
+    .boundaries-table .boundary-board-logo {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 10px;
+      padding: 6px 12px;
+      min-width: 124px;
+      height: 46px;
+      box-sizing: border-box;
+      vertical-align: middle;
+    }
+    .boundaries-table .boundary-board-logo img {
+      height: 30px !important;
+      width: auto !important;
+      max-width: 118px !important;
+      max-height: 32px !important;
+      object-fit: contain !important;
+      display: block !important;
+    }
+    @media (max-width: 768px) {
+      .boundaries-table .boundary-board-logo {
+        margin-top: 4px;
+        min-width: 132px;
+        height: 48px;
+      }
+      .boundaries-table .boundary-board-logo img {
+        height: 32px !important;
+        max-width: 132px !important;
+      }
     }
   </style>
   <link rel="stylesheet" href="assets/css/mfs-mobile.css?v=20261208v8">
@@ -551,7 +584,7 @@
           </thead>
           <tbody>
             <tr>
-              <td data-label="Exam Board"><strong>Pearson Edexcel</strong></td>
+              <td data-label="Exam Board"><span class="boundary-board-logo" title="Pearson Edexcel"><img src="assets/img/boards/edexcel.png" alt="Pearson Edexcel" loading="lazy"></span></td>
               <td data-label="Subject & Level">Maths Level 2</td>
               <td data-label="Paper Components">Sec A: Non-Calc (16m) + Sec B: Calc (48m)</td>
               <td data-label="Total Marks">64 Marks</td>
@@ -559,7 +592,7 @@
               <td data-label="Pass %"><span style="font-weight:700; color:#047857;">~56%</span></td>
             </tr>
             <tr>
-              <td data-label="Exam Board"><strong>City & Guilds</strong></td>
+              <td data-label="Exam Board"><span class="boundary-board-logo" title="City &amp; Guilds"><img src="assets/img/boards/city-and-guilds.png" alt="City &amp; Guilds" loading="lazy"></span></td>
               <td data-label="Subject & Level">Maths Level 2</td>
               <td data-label="Paper Components">Sec 1: Non-Calc (15m) + Sec 2: Calc (45m)</td>
               <td data-label="Total Marks">60 Marks</td>
@@ -567,7 +600,7 @@
               <td data-label="Pass %"><span style="font-weight:700; color:#047857;">~55%</span></td>
             </tr>
             <tr>
-              <td data-label="Exam Board"><strong>Open Awards</strong></td>
+              <td data-label="Exam Board"><span class="boundary-board-logo" title="Open Awards"><img src="assets/img/boards/open-awards.png" alt="Open Awards" loading="lazy"></span></td>
               <td data-label="Subject & Level">Maths Level 2</td>
               <td data-label="Paper Components">Section A (15m) + Section B (45m)</td>
               <td data-label="Total Marks">60 Marks</td>
@@ -575,7 +608,7 @@
               <td data-label="Pass %"><span style="font-weight:700; color:#047857;">~54%</span></td>
             </tr>
             <tr>
-              <td data-label="Exam Board"><strong>NCFE</strong></td>
+              <td data-label="Exam Board"><span class="boundary-board-logo" title="NCFE"><img src="assets/img/boards/ncfe.png" alt="NCFE" loading="lazy"></span></td>
               <td data-label="Subject & Level">Maths Level 2</td>
               <td data-label="Paper Components">Section A (15m) + Section B (45m)</td>
               <td data-label="Total Marks">60 Marks</td>
@@ -583,7 +616,7 @@
               <td data-label="Pass %"><span style="font-weight:700; color:#047857;">~55%</span></td>
             </tr>
             <tr>
-              <td data-label="Exam Board"><strong>AQA</strong></td>
+              <td data-label="Exam Board"><span class="boundary-board-logo" title="AQA"><img src="assets/img/boards/aqa.png" alt="AQA" loading="lazy"></span></td>
               <td data-label="Subject & Level">Maths Level 2</td>
               <td data-label="Paper Components">Paper 1 Non-Calc (20m) + Paper 2 Calc (60m)</td>
               <td data-label="Total Marks">80 Marks</td>
@@ -591,7 +624,7 @@
               <td data-label="Pass %"><span style="font-weight:700; color:#047857;">~55%</span></td>
             </tr>
             <tr>
-              <td data-label="Exam Board"><strong>Pearson Edexcel</strong></td>
+              <td data-label="Exam Board"><span class="boundary-board-logo" title="Pearson Edexcel"><img src="assets/img/boards/edexcel.png" alt="Pearson Edexcel" loading="lazy"></span></td>
               <td data-label="Subject & Level">English Level 2</td>
               <td data-label="Paper Components">Reading (35m) & Writing (50m)</td>
               <td data-label="Total Marks">85 Marks</td>
@@ -599,7 +632,7 @@
               <td data-label="Pass %"><span style="font-weight:700; color:#047857;">~58%</span></td>
             </tr>
             <tr>
-              <td data-label="Exam Board"><strong>City & Guilds</strong></td>
+              <td data-label="Exam Board"><span class="boundary-board-logo" title="City &amp; Guilds"><img src="assets/img/boards/city-and-guilds.png" alt="City &amp; Guilds" loading="lazy"></span></td>
               <td data-label="Subject & Level">English Level 2</td>
               <td data-label="Paper Components">Reading (30m) & Writing (54m)</td>
               <td data-label="Total Marks">84 Marks</td>

@@ -1165,6 +1165,27 @@
       makeSectionDrawer(faqSec, 'Frequently Asked Questions', 'fa-circle-question');
     });
 
+    // 6. Digital Functional Skills Video Walkthrough grids: fully open on desktop/tablet, compact pill bar on mobile (<= 768px)
+    var dfsVideoPages = {
+      'digital-skills-basics.html': true,
+      'digital-functional-skills-entry-3.html': true,
+      'digital-functional-skills-level-1.html': true,
+      'digital-functional-skills.html': true
+    };
+    if (dfsVideoPages[page]) {
+      var vidEl = document.getElementById('video-masterclasses') || document.getElementById('dfs-video-masterclasses');
+      if (vidEl && !vidEl.classList.contains('mfs-mob-section-drawer')) {
+        var vidCount = vidEl.querySelectorAll('.btn-mfs-video').length;
+        var vidLabel = 'Video Walkthroughs' + (vidCount > 0 ? ' (' + vidCount + ')' : '');
+        makeSectionDrawer(vidEl, vidLabel, 'fa-circle-play');
+        vidEl.classList.add('mfs-mob-section-drawer--video');
+        var vTitle = vidEl.querySelector(':scope > .mfs-mob-drawer-bar .mfs-mob-drawer-title');
+        if (vTitle) vTitle.textContent = vidLabel;
+        var vIcon = vidEl.querySelector(':scope > .mfs-mob-drawer-bar .mfs-mob-drawer-left i');
+        if (vIcon) vIcon.className = 'fa-solid fa-circle-play';
+      }
+    }
+
     // Auto-expand any collapsed drawer when user taps an in-page #anchor link pointing inside it
     document.addEventListener('click', function(ev) {
       var link = ev.target && ev.target.closest ? ev.target.closest('a[href^="#"]') : null;

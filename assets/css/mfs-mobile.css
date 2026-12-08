@@ -7958,4 +7958,41 @@ html body .revision-content .rw-screenshot-wrap img:not(.tutor-avatar-img):not([
   .mfs-mob-section-drawer:not(.is-mob-collapsed) .mfs-mob-drawer-chev {
     transform: rotate(180deg);
   }
+
+  /* Digital Functional Skills Video Walkthroughs: sleek high-contrast pill bar on mobile only */
+  section.mfs-mob-section-drawer--video.is-mob-collapsed {
+    padding: 0 8px !important;
+    margin: 14px 0 18px 0 !important;
+  }
+  div.mfs-mob-section-drawer--video.is-mob-collapsed {
+    padding: 0 !important;
+    margin: 20px 0 6px 0 !important;
+  }
+  div.mfs-mob-section-drawer--video:not(.is-mob-collapsed) {
+    padding: 16px 14px 20px 14px !important;
+  }
+  .mfs-mob-section-drawer--video > .mfs-mob-drawer-bar {
+    background: linear-gradient(135deg, #0a0f1d 0%, #0f172a 100%) !important;
+    color: #ffffff !important;
+    border: 2px solid #0284c7 !important;
+    border-left: 2px solid #0284c7 !important;
+    border-radius: 999px !important;
+    padding: 12px 18px !important;
+    min-height: 52px;
+    box-shadow: 0 4px 14px rgba(15, 23, 42, 0.16);
+  }
+  div.mfs-mob-section-drawer--video:not(.is-mob-collapsed) > .mfs-mob-drawer-bar {
+    width: 100%;
+    margin: 0 0 16px 0;
+  }
+  .mfs-mob-section-drawer--video > .mfs-mob-drawer-bar .mfs-mob-drawer-left i,
+  .mfs-mob-section-drawer--video > .mfs-mob-drawer-bar .mfs-mob-drawer-chev {
+    color: #38bdf8 !important;
+  }
+  .mfs-mob-section-drawer--video > .mfs-mob-drawer-bar .mfs-mob-drawer-title {
+    color: #ffffff !important;
+  }
+  .mfs-mob-section-drawer--video > .mfs-mob-drawer-bar .mfs-mob-drawer-hint {
+    color: #e0f2fe !important;
+  }
 }

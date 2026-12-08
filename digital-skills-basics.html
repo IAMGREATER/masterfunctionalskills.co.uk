@@ -11,20 +11,29 @@
   <link rel="stylesheet" href="assets/css/mfs-theme.css?v=20261208v10">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
   <link rel="stylesheet" href="assets/css/mfs-revision.css?v=20261208v9">
-  <link rel="stylesheet" href="assets/css/mfs-mobile.css?v=20261208v8">
+  <link rel="stylesheet" href="assets/css/mfs-mobile.css?v=20261208v9">
   <link rel="stylesheet" href="assets/css/mfs-video-modal.css?v=20261122v1">
   <script src="assets/js/mfs-pwa.js" defer></script>
   
   <style>
-    .basics-module-grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(290px, 1fr)); gap:18px; margin-top:18px; }
+    .basics-module-grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(290px, 1fr)); gap:18px; margin-top:6px; }
     .basics-unit-card { background:#ffffff; border:1.5px solid #cbd5e1; border-radius:14px; padding:22px; display:flex; flex-direction:column; justify-content:space-between; box-shadow:0 6px 18px rgba(15,23,42,0.05); transition:transform .16s ease, border-color .16s ease; }
     .basics-unit-card:hover { transform:translateY(-2px); border-color:#0284c7; }
     .basics-unit-num { display:inline-block; background:#e0f2fe; color:#0369a1; font-weight:700; font-size: 0.875rem; padding:3px 10px; border-radius:999px; margin-bottom:10px; }
+    .mfs-hub-unit[data-unit-cat="devices"] .basics-unit-num { background:#e0f2fe; color:#0369a1; }
+    .mfs-hub-unit[data-unit-cat="devices"] .basics-unit-card:hover { border-color:#0284c7; }
+    .mfs-hub-unit[data-unit-cat="creating"] .basics-unit-num { background:#d1fae5; color:#047857; }
+    .mfs-hub-unit[data-unit-cat="creating"] .basics-unit-card:hover { border-color:#059669; }
+    .mfs-hub-unit[data-unit-cat="transacting"] .basics-unit-num { background:#fef3c7; color:#b45309; }
+    .mfs-hub-unit[data-unit-cat="transacting"] .basics-unit-card:hover { border-color:#d97706; }
+    .basics-module-desc { color:var(--text-muted); font-size:0.9375rem; margin:2px 2px 6px; line-height:1.55; }
+    #basicsFilterBar .mfs-filter-pill.active i,
+    #basicsFilterBar .mfs-filter-pill:hover i { color:#ffffff !important; }
     .basics-unit-card h3 { font-size:1.1rem; margin:0 0 8px; color:#0f172a; line-height:1.35; }
     .basics-unit-card p { font-size:0.9rem; color:#475569; line-height:1.55; margin:0 0 16px; }
     .basics-unit-card { height:100%; box-sizing:border-box; }
     .basics-unit-card .btn-card-action { margin-top:auto; width:100%; min-height:44px; box-sizing:border-box; display:flex; align-items:center; justify-content:center; text-align:center; }
-    .basics-pack-grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(270px, 1fr)); gap:18px; margin-top:20px; }
+    .basics-pack-grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(270px, 1fr)); gap:18px; margin-top:4px; }
     .basics-pack-card { background:#0f172a; color:#f8fafc; border:2px solid #0284c7; border-radius:16px; padding:24px; height:100%; box-sizing:border-box; display:flex; flex-direction:column; justify-content:space-between; }
   </style>
 </head>
@@ -177,7 +186,7 @@
         </button>
       </div>
     </div>
-    <script src="assets/js/mfs-mobile.js?v=20261208v3" defer></script>
+    <script src="assets/js/mfs-mobile.js?v=20261208v4" defer></script>
   </header>
 
   <section class="mfs-hero-section">
@@ -373,151 +382,181 @@
         </div>
       </div>
 <!-- MFS-RW-HUB:END -->
-      <div style="margin-bottom:10px;">
-        <span style="display:inline-block; background:#e0f2fe; color:#0369a1; font-weight:700; font-size:0.875rem; padding:4px 12px; border-radius:999px; ">Module 1 • Absolute Foundations</span>
-        <h2 style="font-size:1.7rem; margin:10px 0 6px;">Laptop Power, Mouse, Keyboard, Login &amp; Passwords</h2>
-        <p style="color:var(--text-muted); margin:0;">Essential first steps before starting Digital Skills Entry 3.</p>
-      </div>
-      <div class="basics-module-grid">
-        
-        <div class="basics-unit-card">
-          <div>
-            <span class="basics-unit-num">BASICS UNIT 1</span>
-            <h3>1. Turning On Your Laptop, Mouse, Touchpad &amp; Keyboard Basics</h3>
-            <p>Start from absolute zero: turn on your laptop safely, use left-click, double-click, right-click, and type UK email and web symbols without mistakes.</p>
-          </div>
-          <a href="digital-skills/basics/b01-turning-on-mouse-keyboard.html" class="btn-card-action" style="text-align:center;">Open Step-by-Step Guide &rarr;</a>
+      <div class="mfs-hub-filter-bar" id="basicsFilterBar">
+        <div class="mfs-filter-pills">
+          <button type="button" class="mfs-filter-pill active" data-filter="all" onclick="filterBasicsUnits('all', this)"><i class="fa-solid fa-layer-group"></i> All Units (10)</button>
+          <button type="button" class="mfs-filter-pill" data-filter="devices" onclick="filterBasicsUnits('devices', this)"><i class="fa-solid fa-laptop" style="color:#0369a1;"></i> 1. Foundations</button>
+          <button type="button" class="mfs-filter-pill" data-filter="creating" onclick="filterBasicsUnits('creating', this)"><i class="fa-solid fa-folder-open" style="color:#047857;"></i> 2. Everyday Confidence</button>
+          <button type="button" class="mfs-filter-pill" data-filter="transacting" onclick="filterBasicsUnits('transacting', this)"><i class="fa-solid fa-table" style="color:#b45309;"></i> 3. Office &amp; Calc Apps</button>
+          <button type="button" class="mfs-filter-pill" data-filter="slc" onclick="filterBasicsUnits('slc', this)"><i class="fa-solid fa-file-zipper" style="color:#6d28d9;"></i> Starter Packs</button>
         </div>
-        <div class="basics-unit-card">
-          <div>
-            <span class="basics-unit-num">BASICS UNIT 2</span>
-            <h3>2. Logging In, Forgotten Passwords &amp; Safe Account Recovery</h3>
-            <p>Sign into your laptop, email, or course portal smoothly — and follow a calm 5-step process when you forget a password without getting locked out or phished.</p>
-          </div>
-          <a href="digital-skills/basics/b02-logging-in-forgotten-passwords.html" class="btn-card-action" style="text-align:center;">Open Step-by-Step Guide &rarr;</a>
-        </div>
-        <div class="basics-unit-card">
-          <div>
-            <span class="basics-unit-num">BASICS UNIT 3</span>
-            <h3>3. Windows Desktop, Taskbar, Window Controls &amp; Basic Programmes</h3>
-            <p>Know where every basic programme lives on Windows/PC, stop accidentally closing your work with the X button, and run two windows side-by-side.</p>
-          </div>
-          <a href="digital-skills/basics/b03-windows-desktop-basic-programmes.html" class="btn-card-action" style="text-align:center;">Open Step-by-Step Guide &rarr;</a>
+        <div class="mfs-mastery-widget" title="Tick units as you complete them — saved automatically on this device">
+          <span id="mfsMasteryLabel">0 / 10 Mastered</span>
+          <div class="mfs-mastery-track"><div class="mfs-mastery-fill" id="mfsMasteryFill"></div></div>
         </div>
       </div>
 
-      <div style="margin-top:46px; margin-bottom:10px;">
-        <span style="display:inline-block; background:#dcfce7; color:#065f46; font-weight:700; font-size:0.875rem; padding:4px 12px; border-radius:999px; ">Module 2 • Everyday Confidence</span>
-        <h2 style="font-size:1.7rem; margin:10px 0 6px;">Files, Search, Universal App Shortcuts, Web &amp; Email</h2>
-        <p style="color:var(--text-muted); margin:0;">Practical everyday habits that work across every computer and programme.</p>
-      </div>
-      <div class="basics-module-grid">
-        
-        <div class="basics-unit-card">
-          <div>
-            <span class="basics-unit-num">BASICS UNIT 4</span>
-            <h3>4. Creating Folders, Saving Properly &amp; Finding Lost Files</h3>
-            <p>Never lose another downloaded attachment or document: create tidy nested folders, use Save As deliberately, and locate any missing file in seconds.</p>
-          </div>
-          <a href="digital-skills/basics/b04-files-folders-and-file-search.html" class="btn-card-action" style="text-align:center;">Open Step-by-Step Guide &rarr;</a>
-        </div>
-        <div class="basics-unit-card">
-          <div>
-            <span class="basics-unit-num">BASICS UNIT 5</span>
-            <h3>5. Universal Functions Across Every App (Copy, Paste, Undo, Save, Print &amp; PDF)</h3>
-            <p>Learn these ten universal functions once — they work identically inside Microsoft Office, LibreOffice, web browsers, email, and online forms.</p>
-          </div>
-          <a href="digital-skills/basics/b05-universal-app-functions-shortcuts.html" class="btn-card-action" style="text-align:center;">Open Step-by-Step Guide &rarr;</a>
-        </div>
-        <div class="basics-unit-card">
-          <div>
-            <span class="basics-unit-num">BASICS UNIT 6</span>
-            <h3>6. Web Browsers, Safe Searching, Bookmarks &amp; Online Forms</h3>
-            <p>Search online efficiently without falling for top-of-page adverts, manage browser tabs and bookmarks, and submit online forms accurately.</p>
-          </div>
-          <a href="digital-skills/basics/b06-web-search-browsers-online-forms.html" class="btn-card-action" style="text-align:center;">Open Step-by-Step Guide &rarr;</a>
-        </div>
-        <div class="basics-unit-card">
-          <div>
-            <span class="basics-unit-num">BASICS UNIT 7</span>
-            <h3>7. Everyday Email, Attachments, Video Calls &amp; First-Aid Troubleshooting</h3>
-            <p>Write and reply to emails with confidence, attach files without forgetting them, join online tutor lessons calmly, and fix everyday Wi-Fi or sound hiccups.</p>
-          </div>
-          <a href="digital-skills/basics/b07-email-attachments-and-everyday-help.html" class="btn-card-action" style="text-align:center;">Open Step-by-Step Guide &rarr;</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="module-apps" style="padding:54px 0; background:#ffffff; border-bottom:1px solid var(--border);">
-    <div class="mfs-container">
-      <div style="margin-bottom:10px;">
-        <span style="display:inline-block; background:#fef3c7; color:#92400e; font-weight:700; font-size:0.875rem; padding:4px 12px; border-radius:999px; ">Module 3 • Practical Office &amp; LibreOffice Guides</span>
-        <h2 style="font-size:1.75rem; margin:10px 0 6px;">Word / Writer, PowerPoint / Impress &amp; Excel / Calc</h2>
-        <p style="color:var(--text-muted); margin:0;">Step-by-step menu translation tables, interactive sandboxes, printable exercises, and real downloadable starter workbooks.</p>
-      </div>
-      <div class="basics-module-grid">
-        
-        <div class="basics-unit-card">
-          <div>
-            <span class="basics-unit-num">PRACTICAL APP GUIDE • WORD &amp; WRITER</span>
-            <h3>8. Word &amp; LibreOffice Writer Practical Guide (Step-by-Step + Practice Files)</h3>
-            <p>Turn messy plain text into crisp letters, posters, rotas, and flyers in Microsoft Word OR free LibreOffice Writer — including Page Orientation, Tables, Borders, and Lock Aspect Ratio.</p>
-          </div>
-          <a href="digital-skills/basics/b08-word-and-libreoffice-writer.html" class="btn-card-action" style="text-align:center;">Open Step-by-Step Guide &rarr;</a>
-        </div>
-        <div class="basics-unit-card">
-          <div>
-            <span class="basics-unit-num">PRACTICAL APP GUIDE • POWERPOINT &amp; IMPRESS</span>
-            <h3>9. PowerPoint &amp; LibreOffice Impress Practical Guide (Slides, Pictures &amp; Present)</h3>
-            <p>Create tidy multi-slide presentations in Microsoft PowerPoint OR free LibreOffice Impress — master new slides, slide order, readable contrast, pictures, and presenting full-screen.</p>
-          </div>
-          <a href="digital-skills/basics/b09-powerpoint-and-libreoffice-impress.html" class="btn-card-action" style="text-align:center;">Open Step-by-Step Guide &rarr;</a>
-        </div>
-        <div class="basics-unit-card">
-          <div>
-            <span class="basics-unit-num">PRACTICAL HUB • EXCEL &amp; LIBREOFFICE CALC</span>
-            <h3>10. Excel &amp; LibreOffice Calc Practical Mastery Hub (Videos, Guides &amp; 6 Starter Workbooks)</h3>
-            <p>Go from nervous about blank spreadsheet grids to confident with =SUM, =AVERAGE, =MIN, =MAX, =COUNT, =IF, dragging formulas, sorting whole tables safely, and building charts on a new sheet tab.</p>
-          </div>
-          <a href="digital-skills/basics/b10-excel-and-libreoffice-calc.html" class="btn-card-action" style="text-align:center;">Open Step-by-Step Guide &rarr;</a>
-        </div>
-      </div>
-
-      <div class="basics-pack-grid">
-        <div class="basics-pack-card">
-          <div>
-            <div style="color:#38bdf8; font-weight:700; font-size:0.875rem; margin-bottom:6px;">Starter Pack 1 • 6 Workbooks</div>
-            <h3 style="margin:0 0 8px; color:#ffffff; font-size:1.1875rem;">Excel &amp; LibreOffice Calc Practice (.ZIP)</h3>
-            <p style="color:#cbd5e1; font-size:0.9375rem; line-height:1.55;">6 graded starter spreadsheets (Shop Sales, Cafe Orders, Household Budget, Staff Pay, Stock Check =IF, and Sales + Chart Assessment).</p>
-          </div>
-          <div style="display:flex; flex-direction:column; gap:8px; margin-top:14px;">
-            <a href="assets/downloads/dfs-basics/MFS%20Excel%20and%20Calc%20Practice%20Pack.zip" download class="btn-hero-accent" style="text-align:center; justify-content:center;"><i class="fa-solid fa-file-zipper"></i> Download 6 .xlsx Files (.ZIP)</a>
-            <a href="worksheets/dfs-basics-excel-calc-exercises.html" class="btn-card-action" style="background:#1e293b; color:#e2e8f0; border-color:#334155; text-align:center;">Printable Exercises &amp; Answer Key &rarr;</a>
+      <div id="basicsUnitsDirectory">
+        <div class="mfs-hub-unit" id="basics-module-1" data-unit-cat="devices" data-default-collapsed="0">
+          <button type="button" class="mfs-hub-unit-head" aria-expanded="true">
+            <span class="mfs-hub-unit-left"><i class="fa-solid fa-laptop"></i><span>Module 1: Laptop Power, Mouse, Keyboard, Login &amp; Passwords</span></span>
+            <span class="mfs-hub-unit-right"><span class="mfs-hub-unit-count">3 units</span><i class="fa-solid fa-chevron-down mfs-hub-unit-chev"></i></span>
+          </button>
+          <div class="mfs-hub-unit-body">
+            <p class="basics-module-desc">Essential first steps before starting Digital Skills Entry 3.</p>
+            <div class="basics-module-grid">
+              <div class="basics-unit-card">
+                <div>
+                  <span class="basics-unit-num">BASICS UNIT 1</span>
+                  <h3>1. Turning On Your Laptop, Mouse, Touchpad &amp; Keyboard Basics</h3>
+                  <p>Start from absolute zero: turn on your laptop safely, use left-click, double-click, right-click, and type UK email and web symbols without mistakes.</p>
+                </div>
+                <a href="digital-skills/basics/b01-turning-on-mouse-keyboard.html" class="btn-card-action" style="text-align:center;">Open Step-by-Step Guide &rarr;</a>
+              </div>
+              <div class="basics-unit-card">
+                <div>
+                  <span class="basics-unit-num">BASICS UNIT 2</span>
+                  <h3>2. Logging In, Forgotten Passwords &amp; Safe Account Recovery</h3>
+                  <p>Sign into your laptop, email, or course portal smoothly — and follow a calm 5-step process when you forget a password without getting locked out or phished.</p>
+                </div>
+                <a href="digital-skills/basics/b02-logging-in-forgotten-passwords.html" class="btn-card-action" style="text-align:center;">Open Step-by-Step Guide &rarr;</a>
+              </div>
+              <div class="basics-unit-card">
+                <div>
+                  <span class="basics-unit-num">BASICS UNIT 3</span>
+                  <h3>3. Windows Desktop, Taskbar, Window Controls &amp; Basic Programmes</h3>
+                  <p>Know where every basic programme lives on Windows/PC, stop accidentally closing your work with the X button, and run two windows side-by-side.</p>
+                </div>
+                <a href="digital-skills/basics/b03-windows-desktop-basic-programmes.html" class="btn-card-action" style="text-align:center;">Open Step-by-Step Guide &rarr;</a>
+              </div>
+            </div>
           </div>
         </div>
 
-        <div class="basics-pack-card">
-          <div>
-            <div style="color:#38bdf8; font-weight:700; font-size:0.875rem; margin-bottom:6px;">Starter Pack 2 • Word &amp; Writer</div>
-            <h3 style="margin:0 0 8px; color:#ffffff; font-size:1.1875rem;">Word &amp; Writer Practice Pack (.ZIP)</h3>
-            <p style="color:#cbd5e1; font-size:0.9375rem; line-height:1.55;">3 real unformatted .docx starter files: Community Notice Flyer, Appointment Letter, and Weekly Shift Rota Table.</p>
-          </div>
-          <div style="display:flex; flex-direction:column; gap:8px; margin-top:14px;">
-            <a href="assets/downloads/dfs-basics/MFS%20Word%20and%20Writer%20Practice%20Pack.zip" download class="btn-hero-accent" style="text-align:center; justify-content:center;"><i class="fa-solid fa-file-zipper"></i> Download 3 .docx Files (.ZIP)</a>
-            <a href="worksheets/dfs-basics-writer-impress-exercises.html" class="btn-card-action" style="background:#1e293b; color:#e2e8f0; border-color:#334155; text-align:center;">Printable Writer &amp; Slides Exercises &rarr;</a>
+        <div class="mfs-hub-unit is-collapsed" id="basics-module-2" data-unit-cat="creating" data-default-collapsed="1">
+          <button type="button" class="mfs-hub-unit-head" aria-expanded="false">
+            <span class="mfs-hub-unit-left"><i class="fa-solid fa-folder-open"></i><span>Module 2: Files, Search, Universal App Shortcuts, Web &amp; Email</span></span>
+            <span class="mfs-hub-unit-right"><span class="mfs-hub-unit-count">4 units</span><i class="fa-solid fa-chevron-down mfs-hub-unit-chev"></i></span>
+          </button>
+          <div class="mfs-hub-unit-body">
+            <p class="basics-module-desc">Practical everyday habits that work across every computer and programme.</p>
+            <div class="basics-module-grid">
+              <div class="basics-unit-card">
+                <div>
+                  <span class="basics-unit-num">BASICS UNIT 4</span>
+                  <h3>4. Creating Folders, Saving Properly &amp; Finding Lost Files</h3>
+                  <p>Never lose another downloaded attachment or document: create tidy nested folders, use Save As deliberately, and locate any missing file in seconds.</p>
+                </div>
+                <a href="digital-skills/basics/b04-files-folders-and-file-search.html" class="btn-card-action" style="text-align:center;">Open Step-by-Step Guide &rarr;</a>
+              </div>
+              <div class="basics-unit-card">
+                <div>
+                  <span class="basics-unit-num">BASICS UNIT 5</span>
+                  <h3>5. Universal Functions Across Every App (Copy, Paste, Undo, Save, Print &amp; PDF)</h3>
+                  <p>Learn these ten universal functions once — they work identically inside Microsoft Office, LibreOffice, web browsers, email, and online forms.</p>
+                </div>
+                <a href="digital-skills/basics/b05-universal-app-functions-shortcuts.html" class="btn-card-action" style="text-align:center;">Open Step-by-Step Guide &rarr;</a>
+              </div>
+              <div class="basics-unit-card">
+                <div>
+                  <span class="basics-unit-num">BASICS UNIT 6</span>
+                  <h3>6. Web Browsers, Safe Searching, Bookmarks &amp; Online Forms</h3>
+                  <p>Search online efficiently without falling for top-of-page adverts, manage browser tabs and bookmarks, and submit online forms accurately.</p>
+                </div>
+                <a href="digital-skills/basics/b06-web-search-browsers-online-forms.html" class="btn-card-action" style="text-align:center;">Open Step-by-Step Guide &rarr;</a>
+              </div>
+              <div class="basics-unit-card">
+                <div>
+                  <span class="basics-unit-num">BASICS UNIT 7</span>
+                  <h3>7. Everyday Email, Attachments, Video Calls &amp; First-Aid Troubleshooting</h3>
+                  <p>Write and reply to emails with confidence, attach files without forgetting them, join online tutor lessons calmly, and fix everyday Wi-Fi or sound hiccups.</p>
+                </div>
+                <a href="digital-skills/basics/b07-email-attachments-and-everyday-help.html" class="btn-card-action" style="text-align:center;">Open Step-by-Step Guide &rarr;</a>
+              </div>
+            </div>
           </div>
         </div>
 
-        <div class="basics-pack-card">
-          <div>
-            <div style="color:#38bdf8; font-weight:700; font-size:0.875rem; margin-bottom:6px;">Starter Pack 3 • Slides &amp; Core</div>
-            <h3 style="margin:0 0 8px; color:#ffffff; font-size:1.1875rem;">PowerPoint / Impress + Core Drills</h3>
-            <p style="color:#cbd5e1; font-size:0.9375rem; line-height:1.55;">2 starter .pptx decks plus printable worksheet exercises covering login, passwords, folders, search, and universal shortcuts.</p>
+        <div class="mfs-hub-unit is-collapsed" id="module-apps" data-unit-cat="transacting" data-default-collapsed="1">
+          <button type="button" class="mfs-hub-unit-head" aria-expanded="false">
+            <span class="mfs-hub-unit-left"><i class="fa-solid fa-table"></i><span>Module 3: Word / Writer, PowerPoint / Impress &amp; Excel / Calc</span></span>
+            <span class="mfs-hub-unit-right"><span class="mfs-hub-unit-count">3 units</span><i class="fa-solid fa-chevron-down mfs-hub-unit-chev"></i></span>
+          </button>
+          <div class="mfs-hub-unit-body">
+            <p class="basics-module-desc">Step-by-step menu translation tables, interactive sandboxes, printable exercises, and real downloadable starter workbooks.</p>
+            <div class="basics-module-grid">
+              <div class="basics-unit-card">
+                <div>
+                  <span class="basics-unit-num">PRACTICAL APP GUIDE • WORD &amp; WRITER</span>
+                  <h3>8. Word &amp; LibreOffice Writer Practical Guide (Step-by-Step + Practice Files)</h3>
+                  <p>Turn messy plain text into crisp letters, posters, rotas, and flyers in Microsoft Word OR free LibreOffice Writer — including Page Orientation, Tables, Borders, and Lock Aspect Ratio.</p>
+                </div>
+                <a href="digital-skills/basics/b08-word-and-libreoffice-writer.html" class="btn-card-action" style="text-align:center;">Open Step-by-Step Guide &rarr;</a>
+              </div>
+              <div class="basics-unit-card">
+                <div>
+                  <span class="basics-unit-num">PRACTICAL APP GUIDE • POWERPOINT &amp; IMPRESS</span>
+                  <h3>9. PowerPoint &amp; LibreOffice Impress Practical Guide (Slides, Pictures &amp; Present)</h3>
+                  <p>Create tidy multi-slide presentations in Microsoft PowerPoint OR free LibreOffice Impress — master new slides, slide order, readable contrast, pictures, and presenting full-screen.</p>
+                </div>
+                <a href="digital-skills/basics/b09-powerpoint-and-libreoffice-impress.html" class="btn-card-action" style="text-align:center;">Open Step-by-Step Guide &rarr;</a>
+              </div>
+              <div class="basics-unit-card">
+                <div>
+                  <span class="basics-unit-num">PRACTICAL HUB • EXCEL &amp; LIBREOFFICE CALC</span>
+                  <h3>10. Excel &amp; LibreOffice Calc Practical Mastery Hub (Videos, Guides &amp; 6 Starter Workbooks)</h3>
+                  <p>Go from nervous about blank spreadsheet grids to confident with =SUM, =AVERAGE, =MIN, =MAX, =COUNT, =IF, dragging formulas, sorting whole tables safely, and building charts on a new sheet tab.</p>
+                </div>
+                <a href="digital-skills/basics/b10-excel-and-libreoffice-calc.html" class="btn-card-action" style="text-align:center;">Open Step-by-Step Guide &rarr;</a>
+              </div>
+            </div>
           </div>
-          <div style="display:flex; flex-direction:column; gap:8px; margin-top:14px;">
-            <a href="assets/downloads/dfs-basics/MFS%20PowerPoint%20and%20Impress%20Practice%20Pack.zip" download class="btn-hero-accent" style="text-align:center; justify-content:center;"><i class="fa-solid fa-file-zipper"></i> Download 2 .pptx Files (.ZIP)</a>
-            <a href="worksheets/dfs-basics-core-exercises.html" class="btn-card-action" style="background:#1e293b; color:#e2e8f0; border-color:#334155; text-align:center;">Printable Basics Exercises &amp; Key &rarr;</a>
+        </div>
+
+        <div class="mfs-hub-unit is-collapsed" id="basics-starter-packs" data-unit-cat="slc" data-default-collapsed="1">
+          <button type="button" class="mfs-hub-unit-head" aria-expanded="false">
+            <span class="mfs-hub-unit-left"><i class="fa-solid fa-file-zipper"></i><span>Downloadable Starter Packs &amp; Printable Exercises</span></span>
+            <span class="mfs-hub-unit-right"><span class="mfs-hub-unit-count">3 packs</span><i class="fa-solid fa-chevron-down mfs-hub-unit-chev"></i></span>
+          </button>
+          <div class="mfs-hub-unit-body">
+            <p class="basics-module-desc">11 real starter .xlsx, .docx, and .pptx files plus printable exercises with full answer keys.</p>
+            <div class="basics-pack-grid">
+              <div class="basics-pack-card">
+                <div>
+                  <div style="color:#38bdf8; font-weight:700; font-size:0.875rem; margin-bottom:6px;">Starter Pack 1 • 6 Workbooks</div>
+                  <h3 style="margin:0 0 8px; color:#ffffff; font-size:1.1875rem;">Excel &amp; LibreOffice Calc Practice (.ZIP)</h3>
+                  <p style="color:#cbd5e1; font-size:0.9375rem; line-height:1.55;">6 graded starter spreadsheets (Shop Sales, Cafe Orders, Household Budget, Staff Pay, Stock Check =IF, and Sales + Chart Assessment).</p>
+                </div>
+                <div style="display:flex; flex-direction:column; gap:8px; margin-top:14px;">
+                  <a href="assets/downloads/dfs-basics/MFS%20Excel%20and%20Calc%20Practice%20Pack.zip" download class="btn-hero-accent" style="text-align:center; justify-content:center;"><i class="fa-solid fa-file-zipper"></i> Download 6 .xlsx Files (.ZIP)</a>
+                  <a href="worksheets/dfs-basics-excel-calc-exercises.html" class="btn-card-action" style="background:#1e293b; color:#e2e8f0; border-color:#334155; text-align:center;">Printable Exercises &amp; Answer Key &rarr;</a>
+                </div>
+              </div>
+
+              <div class="basics-pack-card">
+                <div>
+                  <div style="color:#38bdf8; font-weight:700; font-size:0.875rem; margin-bottom:6px;">Starter Pack 2 • Word &amp; Writer</div>
+                  <h3 style="margin:0 0 8px; color:#ffffff; font-size:1.1875rem;">Word &amp; Writer Practice Pack (.ZIP)</h3>
+                  <p style="color:#cbd5e1; font-size:0.9375rem; line-height:1.55;">3 real unformatted .docx starter files: Community Notice Flyer, Appointment Letter, and Weekly Shift Rota Table.</p>
+                </div>
+                <div style="display:flex; flex-direction:column; gap:8px; margin-top:14px;">
+                  <a href="assets/downloads/dfs-basics/MFS%20Word%20and%20Writer%20Practice%20Pack.zip" download class="btn-hero-accent" style="text-align:center; justify-content:center;"><i class="fa-solid fa-file-zipper"></i> Download 3 .docx Files (.ZIP)</a>
+                  <a href="worksheets/dfs-basics-writer-impress-exercises.html" class="btn-card-action" style="background:#1e293b; color:#e2e8f0; border-color:#334155; text-align:center;">Printable Writer &amp; Slides Exercises &rarr;</a>
+                </div>
+              </div>
+
+              <div class="basics-pack-card">
+                <div>
+                  <div style="color:#38bdf8; font-weight:700; font-size:0.875rem; margin-bottom:6px;">Starter Pack 3 • Slides &amp; Core</div>
+                  <h3 style="margin:0 0 8px; color:#ffffff; font-size:1.1875rem;">PowerPoint / Impress + Core Drills</h3>
+                  <p style="color:#cbd5e1; font-size:0.9375rem; line-height:1.55;">2 starter .pptx decks plus printable worksheet exercises covering login, passwords, folders, search, and universal shortcuts.</p>
+                </div>
+                <div style="display:flex; flex-direction:column; gap:8px; margin-top:14px;">
+                  <a href="assets/downloads/dfs-basics/MFS%20PowerPoint%20and%20Impress%20Practice%20Pack.zip" download class="btn-hero-accent" style="text-align:center; justify-content:center;"><i class="fa-solid fa-file-zipper"></i> Download 2 .pptx Files (.ZIP)</a>
+                  <a href="worksheets/dfs-basics-core-exercises.html" class="btn-card-action" style="background:#1e293b; color:#e2e8f0; border-color:#334155; text-align:center;">Printable Basics Exercises &amp; Key &rarr;</a>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </div>
@@ -670,5 +709,105 @@
   </footer>
   <script src="assets/js/mfs-video-modal.js?v=20261122v1"></script>
   <script src="assets/js/mfs-tint.js?v=20261120v12"></script>
+  <script>
+    (function() {
+      var unitEls = Array.prototype.slice.call(document.querySelectorAll('#basicsUnitsDirectory .mfs-hub-unit'));
+      unitEls.forEach(function(unit) {
+        var head = unit.querySelector(':scope > .mfs-hub-unit-head');
+        if (!head) return;
+        head.addEventListener('click', function() {
+          var nowCollapsed = unit.classList.toggle('is-collapsed');
+          head.setAttribute('aria-expanded', nowCollapsed ? 'false' : 'true');
+        });
+      });
+
+      function expandUnitById(id) {
+        if (!id) return;
+        var el = document.getElementById(id);
+        if (!el) return;
+        var unit = el.classList.contains('mfs-hub-unit') ? el : el.closest('.mfs-hub-unit');
+        if (unit) {
+          unit.style.display = '';
+          unit.classList.remove('is-collapsed');
+          var head = unit.querySelector(':scope > .mfs-hub-unit-head');
+          if (head) head.setAttribute('aria-expanded', 'true');
+        }
+      }
+
+      window.filterBasicsUnits = function(cat, btn) {
+        document.querySelectorAll('#basicsFilterBar .mfs-filter-pill').forEach(function(b) {
+          b.classList.toggle('active', b === btn);
+        });
+        unitEls.forEach(function(unit) {
+          var unitCat = unit.getAttribute('data-unit-cat');
+          var head = unit.querySelector(':scope > .mfs-hub-unit-head');
+          if (cat === 'all') {
+            unit.style.display = '';
+            var defCol = unit.getAttribute('data-default-collapsed') === '1';
+            unit.classList.toggle('is-collapsed', defCol);
+            if (head) head.setAttribute('aria-expanded', defCol ? 'false' : 'true');
+          } else if (unitCat === cat) {
+            unit.style.display = '';
+            unit.classList.remove('is-collapsed');
+            if (head) head.setAttribute('aria-expanded', 'true');
+          } else {
+            unit.style.display = 'none';
+          }
+        });
+      };
+
+      if (window.location.hash && window.location.hash.length > 1) {
+        expandUnitById(window.location.hash.slice(1));
+      }
+      document.addEventListener('click', function(ev) {
+        var link = ev.target && ev.target.closest ? ev.target.closest('a[href^="#"]') : null;
+        if (!link) return;
+        var href = link.getAttribute('href') || '';
+        if (href.length > 1) expandUnitById(href.slice(1));
+      });
+
+      // Wire mastery progress checkboxes on all 10 unit cards (compatible with mfs-tint.js key)
+      var items = Array.prototype.slice.call(document.querySelectorAll('#basicsUnitsDirectory .basics-unit-card'));
+      var STORAGE_KEY = 'mfs_prog_digital_skills_basics';
+      var saved = {};
+      try { saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}'); } catch (e) {}
+
+      function updateMasteryBar() {
+        var done = 0;
+        items.forEach(function(item) {
+          var chk = item.querySelector('.mfs-topic-done-chk, .mfs-mastery-check');
+          if (chk && chk.checked) done++;
+        });
+        var lbl = document.getElementById('mfsMasteryLabel');
+        var fill = document.getElementById('mfsMasteryFill');
+        if (lbl) lbl.textContent = done + ' / ' + items.length + ' Mastered';
+        if (fill && items.length > 0) fill.style.width = Math.round((done / items.length) * 100) + '%';
+      }
+
+      items.forEach(function(item, idx) {
+        var titleEl = item.querySelector('h3');
+        if (!titleEl || item.querySelector('.mfs-topic-done-chk, .mfs-mastery-check')) return;
+        var key = (titleEl.textContent || ('item_' + idx)).trim().toLowerCase().replace(/\s+/g, '_');
+        var chk = document.createElement('input');
+        chk.type = 'checkbox';
+        chk.className = 'mfs-topic-done-chk';
+        chk.title = 'Mark topic as revised';
+        chk.setAttribute('aria-label', 'Mark topic as revised');
+        chk.checked = !!saved[key];
+        chk.addEventListener('click', function(ev) { ev.stopPropagation(); });
+        chk.addEventListener('change', function() {
+          saved[key] = chk.checked;
+          try { localStorage.setItem(STORAGE_KEY, JSON.stringify(saved)); } catch (e) {}
+          updateMasteryBar();
+        });
+        titleEl.style.display = 'flex';
+        titleEl.style.alignItems = 'flex-start';
+        titleEl.style.gap = '6px';
+        chk.style.marginTop = '3px';
+        titleEl.insertBefore(chk, titleEl.firstChild);
+      });
+      updateMasteryBar();
+    })();
+  </script>
 </body>
 </html>

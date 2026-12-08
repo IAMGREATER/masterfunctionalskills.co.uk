@@ -8,6 +8,7 @@
   margin-top: 16px;
   width: 100%;
   box-sizing: border-box;
+  scroll-margin-top: 84px;
 }
 
 .mfs-vc-card {
@@ -288,6 +289,30 @@ body.dyslexia-mode .mfs-vc-card {
 
 .mfs-vc-btn-continue:hover {
   background: #10b981;
+}
+
+.mfs-vc-btn-continue-fs {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(2, 132, 199, 0.22);
+  border: 1px solid #38bdf8;
+  color: #e0f2fe;
+  font-family: inherit;
+  font-size: 0.82rem;
+  font-weight: 700;
+  padding: 8px 13px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+
+.mfs-vc-btn-continue-fs:hover,
+.mfs-vc-btn-continue-fs:focus-visible {
+  background: #0284c7;
+  border-color: #7dd3fc;
+  color: #ffffff;
+  outline: none;
 }
 
 .mfs-vc-btn-skip {

@@ -257,10 +257,14 @@
           if (prev < ch.end - 0.1 && t >= ch.end - 0.25) {
             ctx.pausedChapterIdxs[ch.idx] = true;
             ctx.pausedChapter = ch;
+            ctx.collapsed = false;
             var checkIdx = ctx.video.checks.findIndex(function (c) { return c.chapterIdx === ch.idx; });
             if (checkIdx !== -1) ctx.selectedCheckIdx = checkIdx;
             pauseCtxPlayer(ctx);
+            var wasFs = exitFullscreenIfActive(ctx);
+            ctx.wasFullscreenOnPause = wasFs;
             renderCtx(ctx);
+            scrollToQuickCheck(ctx, wasFs ? 180 : 60);
             break;
           }
         }
@@ -292,6 +296,75 @@
     }
   }
 
+  function getFullscreenEl() {
+    return document.fullscreenElement ||
+      document.webkitFullscreenElement ||
+      document.mozFullScreenElement ||
+      document.msFullscreenElement ||
+      null;
+  }
+
+  function exitFullscreenIfActive(ctx) {
+    var fsEl = getFullscreenEl();
+    if (fsEl) {
+      var exitFn = document.exitFullscreen ||
+        document.webkitExitFullscreen ||
+        document.mozCancelFullScreen ||
+        document.msExitFullscreen;
+      if (typeof exitFn === 'function') {
+        try {
+          var res = exitFn.call(document);
+          if (res && typeof res.catch === 'function') res.catch(function () {});
+        } catch (e) {}
+      }
+      return true;
+    }
+    if (ctx && ctx.videoEl && ctx.videoEl.webkitDisplayingFullscreen && typeof ctx.videoEl.webkitExitFullscreen === 'function') {
+      try { ctx.videoEl.webkitExitFullscreen(); } catch (e) {}
+      return true;
+    }
+    return false;
+  }
+
+  function canRequestFullscreen(el) {
+    if (!el) return false;
+    return typeof el.requestFullscreen === 'function' ||
+      typeof el.webkitRequestFullscreen === 'function' ||
+      typeof el.mozRequestFullScreen === 'function' ||
+      typeof el.msRequestFullscreen === 'function' ||
+      (el.tagName && el.tagName.toLowerCase() === 'video' && typeof el.webkitEnterFullscreen === 'function');
+  }
+
+  function requestCtxFullscreen(ctx) {
+    var mediaEl = ctx && ctx.getMediaEl ? ctx.getMediaEl() : null;
+    if (!mediaEl) return;
+    var reqFn = mediaEl.requestFullscreen ||
+      mediaEl.webkitRequestFullscreen ||
+      mediaEl.mozRequestFullScreen ||
+      mediaEl.msRequestFullscreen;
+    if (typeof reqFn === 'function') {
+      try {
+        var res = reqFn.call(mediaEl);
+        if (res && typeof res.catch === 'function') res.catch(function () {});
+      } catch (e) {}
+      return;
+    }
+    if (mediaEl.tagName && mediaEl.tagName.toLowerCase() === 'video' && typeof mediaEl.webkitEnterFullscreen === 'function') {
+      try { mediaEl.webkitEnterFullscreen(); } catch (e) {}
+    }
+  }
+
+  function scrollToQuickCheck(ctx, delayMs) {
+    if (!ctx || !ctx.container || typeof ctx.container.scrollIntoView !== 'function') return;
+    setTimeout(function () {
+      if (!ctx.container || !document.body.contains(ctx.container)) return;
+      ctx.container.scrollIntoView({
+        behavior: 'smooth',
+        block: ctx.compact ? 'nearest' : 'start'
+      });
+    }, delayMs || 60);
+  }
+
   function buildEmbedUrl(ytId, startSec, autoplay) {
     var origin = (window.location.protocol === 'http:' || window.location.protocol === 'https:')
       ? '&origin=' + encodeURIComponent(window.location.origin)
@@ -306,6 +379,7 @@
     if (!ctx) return;
     var sec = Math.max(0, Math.floor(Number(seconds) || 0));
     ctx.pausedChapter = null;
+    ctx.wasFullscreenOnPause = false;
     ctx.lastTime = sec;
 
     if (shouldScroll && ctx.scrollTarget) {
@@ -365,10 +439,14 @@
     attachPlayback(ctx);
   }
 
-  function continueAfterPause(ctx) {
+  function continueAfterPause(ctx, reenterFullscreen) {
     if (!ctx || !ctx.video) return;
     var paused = ctx.pausedChapter;
     ctx.pausedChapter = null;
+    ctx.wasFullscreenOnPause = false;
+    if (reenterFullscreen) {
+      requestCtxFullscreen(ctx);
+    }
     var chapters = ctx.video.chapters || [];
     var nextCh = null;
     if (paused) {
@@ -496,6 +574,10 @@
 
     var pauseBannerHtml = '';
     if (isMock && ctx.pausedChapter) {
+      var mediaEl = ctx.getMediaEl ? ctx.getMediaEl() : null;
+      var contFsBtn = (ctx.wasFullscreenOnPause && canRequestFullscreen(mediaEl))
+        ? '<button type="button" class="mfs-vc-btn-continue-fs" data-vc-continue-fs="1"><i class="fa-solid fa-expand"></i> Continue in full screen</button>'
+        : '';
       pauseBannerHtml =
         '<div class="mfs-vc-pause-banner">' +
         '<div class="mfs-vc-pause-banner-text">' +
@@ -504,6 +586,7 @@
         '</div>' +
         '<div class="mfs-vc-pause-actions">' +
         '<button type="button" class="mfs-vc-btn-continue" data-vc-continue="1">Continue to next question <i class="fa-solid fa-arrow-right"></i></button>' +
+        contFsBtn +
         '<button type="button" class="mfs-vc-btn-skip" data-vc-skip-pause="1">Skip check &amp; keep watching</button>' +
         '</div>' +
         '</div>';
@@ -619,7 +702,10 @@
       autoBtn.addEventListener('click', function () {
         ctx.autoPauseEnabled = !ctx.autoPauseEnabled;
         setAutoPausePref(ctx.autoPauseEnabled);
-        if (!ctx.autoPauseEnabled) ctx.pausedChapter = null;
+        if (!ctx.autoPauseEnabled) {
+          ctx.pausedChapter = null;
+          ctx.wasFullscreenOnPause = false;
+        }
         renderCtx(ctx);
       });
     }
@@ -631,10 +717,18 @@
       });
     }
 
+    var contFsBtn = root.querySelector('[data-vc-continue-fs]');
+    if (contFsBtn) {
+      contFsBtn.addEventListener('click', function () {
+        continueAfterPause(ctx, true);
+      });
+    }
+
     var skipBtn = root.querySelector('[data-vc-skip-pause]');
     if (skipBtn) {
       skipBtn.addEventListener('click', function () {
         ctx.pausedChapter = null;
+        ctx.wasFullscreenOnPause = false;
         renderCtx(ctx);
         playCtxPlayer(ctx);
       });
@@ -654,6 +748,7 @@
         if (!isNaN(idx)) {
           ctx.selectedCheckIdx = idx;
           ctx.pausedChapter = null;
+          ctx.wasFullscreenOnPause = false;
           renderCtx(ctx);
         }
       });
@@ -712,6 +807,7 @@
       activeChapterIdx: null,
       pausedChapter: null,
       pausedChapterIdxs: {},
+      wasFullscreenOnPause: false,
       lastTime: null,
       ytPlayer: null,
       ytReady: false,

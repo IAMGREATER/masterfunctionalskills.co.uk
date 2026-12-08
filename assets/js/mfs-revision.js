@@ -972,12 +972,12 @@ document.addEventListener('DOMContentLoaded', function() {
     if (!document.querySelector('link[href*="mfs-video-checks.css"]')) {
       var lk = document.createElement('link');
       lk.rel = 'stylesheet';
-      lk.href = MFS_REV_ROOT + 'assets/css/mfs-video-checks.css?v=20261121v1';
+      lk.href = MFS_REV_ROOT + 'assets/css/mfs-video-checks.css?v=20261208a';
       document.head.appendChild(lk);
     }
     if (!window.MfsVideoChecks && !document.querySelector('script[src*="mfs-video-checks.js"]')) {
       var sc = document.createElement('script');
-      sc.src = MFS_REV_ROOT + 'assets/js/mfs-video-checks.js?v=20261121v1';
+      sc.src = MFS_REV_ROOT + 'assets/js/mfs-video-checks.js?v=20261208a';
       sc.defer = true;
       document.body.appendChild(sc);
     }

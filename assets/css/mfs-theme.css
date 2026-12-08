@@ -4829,3 +4829,195 @@ input, select, textarea, button {
     display: none !important;
   }
 }
+
+/* ==========================================================================
+   PAST PAPERS DIRECTORY — SUBJECT COLOUR-CODED FRAMED GROUPS (2026-12)
+   - Matches functional-skills-past-papers.html across all 38 board hubs
+   - Colour-coded 2px border + tinted header + collapsible accordion chevron
+   ========================================================================== */
+#papersDirectory .paper-group-section {
+  --pp-bg: #f1f5f9;
+  --pp-hover: #e2e8f0;
+  --pp-border: #94a3b8;
+  --pp-fg: #0f172a;
+  background: var(--bg-card, #ffffff);
+  border: 2px solid var(--pp-border);
+  border-radius: 14px;
+  margin-bottom: 24px;
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+}
+
+#papersDirectory .paper-group-section[data-subject="maths-level-2"] {
+  --pp-bg: #dbeafe;
+  --pp-hover: #bfdbfe;
+  --pp-border: #60a5fa;
+  --pp-fg: #1d4ed8;
+}
+
+#papersDirectory .paper-group-section[data-subject="maths-level-1"] {
+  --pp-bg: #e0f2fe;
+  --pp-hover: #bae6fd;
+  --pp-border: #38bdf8;
+  --pp-fg: #0369a1;
+}
+
+#papersDirectory .paper-group-section[data-subject="maths-entry-level-3"] {
+  --pp-bg: #ecfeff;
+  --pp-hover: #cffafe;
+  --pp-border: #22d3ee;
+  --pp-fg: #0e7490;
+}
+
+#papersDirectory .paper-group-section[data-subject="english-level-2"] {
+  --pp-bg: #ede9fe;
+  --pp-hover: #ddd6fe;
+  --pp-border: #a78bfa;
+  --pp-fg: #6d28d9;
+}
+
+#papersDirectory .paper-group-section[data-subject="english-level-1"] {
+  --pp-bg: #f3e8ff;
+  --pp-hover: #e9d5ff;
+  --pp-border: #c084fc;
+  --pp-fg: #7e22ce;
+}
+
+#papersDirectory .paper-group-section[data-subject="english-entry-level-3"] {
+  --pp-bg: #eef2ff;
+  --pp-hover: #e0e7ff;
+  --pp-border: #818cf8;
+  --pp-fg: #4338ca;
+}
+
+#papersDirectory .paper-group-section[data-subject="digital-skills"] {
+  --pp-bg: #cffafe;
+  --pp-hover: #a5f3fc;
+  --pp-border: #22d3ee;
+  --pp-fg: #0e7490;
+}
+
+#papersDirectory .paper-group-section[data-group-tone="legacy"] {
+  --pp-bg: #fef3c7;
+  --pp-hover: #fde68a;
+  --pp-border: #f59e0b;
+  --pp-fg: #92400e;
+}
+
+#papersDirectory .paper-group-section[data-group-tone="mfs"] {
+  --pp-bg: #dcfce7;
+  --pp-hover: #bbf7d0;
+  --pp-border: #34d399;
+  --pp-fg: #047857;
+}
+
+#papersDirectory .paper-group-section[data-group-tone="writing"] {
+  --pp-bg: #ffe4e6;
+  --pp-hover: #fecdd3;
+  --pp-border: #fb7185;
+  --pp-fg: #be123c;
+}
+
+#papersDirectory .paper-group-section[data-group-tone="speaking"] {
+  --pp-bg: #ccfbf1;
+  --pp-hover: #99f6e4;
+  --pp-border: #2dd4bf;
+  --pp-fg: #0f766e;
+}
+
+#papersDirectory .paper-group-header {
+  background: var(--pp-bg) !important;
+  border-bottom: 2px solid var(--pp-border) !important;
+  padding: 14px 20px !important;
+  margin-bottom: 0 !important;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  cursor: pointer;
+  user-select: none;
+  transition: background 0.16s ease;
+}
+
+#papersDirectory .paper-group-header:hover {
+  background: var(--pp-hover) !important;
+}
+
+#papersDirectory .paper-group-section.is-collapsed {
+  margin-bottom: 14px;
+}
+
+#papersDirectory .paper-group-section.is-collapsed .paper-group-header {
+  border-bottom-color: transparent !important;
+}
+
+#papersDirectory .paper-group-section.is-collapsed .paper-group-list {
+  display: none !important;
+}
+
+#papersDirectory .pp-group-right {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+  margin-left: auto;
+}
+
+#papersDirectory .pp-group-chev {
+  color: var(--pp-fg);
+  font-size: 0.9rem;
+  transition: transform 0.2s ease;
+  margin-left: 4px;
+  flex-shrink: 0;
+}
+
+#papersDirectory .paper-group-section:not(.is-collapsed) .pp-group-chev {
+  transform: rotate(180deg);
+}
+
+#papersDirectory .paper-group-title {
+  color: var(--pp-fg) !important;
+  margin: 0 !important;
+}
+
+#papersDirectory .paper-group-count {
+  background: rgba(255, 255, 255, 0.88) !important;
+  color: var(--pp-fg) !important;
+  border: 1px solid var(--pp-border) !important;
+  border-radius: 999px !important;
+  padding: 4px 12px !important;
+  font-weight: 700 !important;
+  font-size: 0.875rem !important;
+}
+
+#papersDirectory .paper-group-list {
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background: var(--bg-card, #ffffff);
+}
+
+#papersDirectory .paper-group-list .past-paper-row {
+  margin-bottom: 0 !important;
+}
+
+#papersDirectory .paper-group-list .past-paper-row:hover {
+  border-color: var(--pp-border) !important;
+}
+
+#papersDirectory .past-paper-row .past-paper-tag-board,
+#papersDirectory .past-paper-row .past-paper-tag-subject {
+  display: none !important;
+}
+
+@media (max-width: 768px) {
+  #papersDirectory .paper-group-header {
+    padding: 11px 12px !important;
+  }
+  #papersDirectory .paper-group-list {
+    padding: 10px 8px !important;
+    gap: 8px !important;
+  }
+}

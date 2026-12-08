@@ -14,7 +14,7 @@
   <meta name="apple-mobile-web-app-title" content="MFS Skills">
   <link rel="apple-touch-icon" href="assets/img/favicon-192x192.png">
   <script src="assets/js/mfs-pwa.js" defer></script>
-  <link rel="stylesheet" href="assets/css/mfs-theme.css?v=20261208v5">
+  <link rel="stylesheet" href="assets/css/mfs-theme.css?v=20261208v6">
 <link rel="stylesheet" href="assets/css/mfs-video-modal.css?v=20261122v1">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
   <link rel="stylesheet" href="assets/css/mfs-mobile.css?v=20261208v6">
@@ -267,7 +267,7 @@
     <!-- PAPERS DIRECTORY -->
     <div id="papersDirectory">
       
-        <section class="paper-group-section">
+        <section class="paper-group-section" data-subject="maths-level-2">
           <div class="paper-group-header">
             <h3 class="paper-group-title">
               <i class="fa-solid fa-folder-open"></i> Edexcel Functional Skills Maths Level 2
@@ -390,7 +390,7 @@
           </div>
         </section>
         
-        <section class="paper-group-section">
+        <section class="paper-group-section" data-subject="maths-level-2" data-group-tone="legacy">
           <div class="paper-group-header">
             <h3 class="paper-group-title">
               <i class="fa-solid fa-folder-open"></i> Edexcel Functional Skills Maths Level 2 (Old Specification)
@@ -621,10 +621,61 @@
       const clearBtn = document.getElementById("clearSearchBtn");
       const chips = document.querySelectorAll(".filter-chip");
       const rows = document.querySelectorAll(".past-paper-row");
-      const sections = document.querySelectorAll(".paper-group-section");
+      const sections = document.querySelectorAll("#papersDirectory .paper-group-section");
       const counterEl = document.getElementById("visiblePapersCount");
+      const noNotice = document.getElementById("noPapersNotice");
 
       let currentChipFilter = "";
+
+      sections.forEach(function(sec, idx) {
+        const header = sec.querySelector(".paper-group-header");
+        if (!header) return;
+        const defaultCollapsed = idx > 0;
+        sec.setAttribute("data-default-collapsed", defaultCollapsed ? "1" : "0");
+        if (defaultCollapsed) {
+          sec.classList.add("is-collapsed");
+        }
+        header.setAttribute("role", "button");
+        header.setAttribute("tabindex", "0");
+        header.setAttribute("aria-expanded", defaultCollapsed ? "false" : "true");
+
+        let rightWrap = header.querySelector(".pp-group-right");
+        const countEl = header.querySelector(".paper-group-count");
+        if (!rightWrap) {
+          rightWrap = document.createElement("span");
+          rightWrap.className = "pp-group-right";
+          if (countEl && countEl.parentNode === header) {
+            header.replaceChild(rightWrap, countEl);
+            rightWrap.appendChild(countEl);
+          } else {
+            header.appendChild(rightWrap);
+          }
+        }
+        if (!header.querySelector(".pp-group-chev")) {
+          const chev = document.createElement("i");
+          chev.className = "fa-solid fa-chevron-down pp-group-chev";
+          chev.setAttribute("aria-hidden", "true");
+          rightWrap.appendChild(chev);
+        }
+
+        function toggleSection() {
+          const nowCollapsed = sec.classList.toggle("is-collapsed");
+          header.setAttribute("aria-expanded", nowCollapsed ? "false" : "true");
+        }
+
+        header.addEventListener("click", function(ev) {
+          if (ev.target && ev.target.closest("a, button")) return;
+          toggleSection();
+        });
+
+        header.addEventListener("keydown", function(ev) {
+          if (ev.target && ev.target.closest("a, button")) return;
+          if (ev.key === "Enter" || ev.key === " ") {
+            ev.preventDefault();
+            toggleSection();
+          }
+        });
+      });
 
       function filterPapers() {
         const query = (searchInput ? searchInput.value.toLowerCase().trim() : "");
@@ -637,9 +688,8 @@
 
         rows.forEach(function(row) {
           const searchData = (row.getAttribute("data-search-term") || row.textContent).toLowerCase();
-          
-          let matchesQuery = !query || searchData.includes(query);
-          let matchesChip = !chipRegex || chipRegex.test(searchData);
+          const matchesQuery = !query || searchData.includes(query);
+          const matchesChip = !chipRegex || chipRegex.test(searchData);
 
           if (matchesQuery && matchesChip) {
             row.style.display = "flex";
@@ -649,14 +699,40 @@
           }
         });
 
+        const isFiltered = Boolean(query || currentChipFilter);
+
         sections.forEach(function(sec) {
           const secRows = sec.querySelectorAll(".past-paper-row");
-          const hasVisible = Array.from(secRows).some(function(r) { return r.style.display !== "none"; });
+          let secVisible = 0;
+          secRows.forEach(function(r) {
+            if (r.style.display !== "none") secVisible++;
+          });
+          const hasVisible = secVisible > 0;
           sec.style.display = hasVisible ? "block" : "none";
+
+          const countEl = sec.querySelector(".paper-group-count");
+          if (countEl) {
+            countEl.textContent = secVisible + (secVisible === 1 ? " Paper" : " Papers");
+          }
+
+          const header = sec.querySelector(".paper-group-header");
+          if (hasVisible) {
+            if (isFiltered) {
+              sec.classList.remove("is-collapsed");
+              if (header) header.setAttribute("aria-expanded", "true");
+            } else {
+              const defCol = sec.getAttribute("data-default-collapsed") === "1";
+              sec.classList.toggle("is-collapsed", defCol);
+              if (header) header.setAttribute("aria-expanded", defCol ? "false" : "true");
+            }
+          }
         });
 
         if (counterEl) {
           counterEl.textContent = visibleCount;
+        }
+        if (noNotice) {
+          noNotice.style.display = visibleCount === 0 ? "block" : "none";
         }
       }
 
@@ -682,6 +758,5 @@
       });
     });
   </script>
-  <script src="assets/js/mfs-video-modal.js?v=20261121v2"></script>
 </body>
 </html>

@@ -448,6 +448,9 @@
 
     // Initialize Phone Zero-Clutter Mode (bare video, collapsed sections, filter pills)
     initMobileZeroClutter();
+
+    // Initialize Mobile Collapsible Section Touchlines (homepage + long hubs/FAQs)
+    initMobileSectionDrawers();
   }
 
   /**
@@ -1028,6 +1031,159 @@
         };
       })(col, h4);
     }
+  }
+
+  /**
+   * Mobile Tap-to-Expand Section Touchlines
+   * Reduces below-the-fold scrolling on homepage & long landing/FAQ pages on <= 768px phones.
+   * Desktop & tablet (>= 769px) hide .mfs-mob-drawer-bar and keep all sections expanded.
+   */
+  function initMobileSectionDrawers() {
+    if (document.body.getAttribute('data-mob-drawers-init') === 'true') return;
+    document.body.setAttribute('data-mob-drawers-init', 'true');
+
+    var urlHash = (window.location.hash || '').replace(/^#/, '');
+
+    function cleanSectionTitle(el, fallback) {
+      if (!el) return fallback;
+      var h = el.querySelector('h2, h3, .section-title, .mfs-section-title h2, .mfs-section-title h3');
+      if (!h) return fallback;
+      var clone = h.cloneNode(true);
+      clone.querySelectorAll('span.badge, .section-tag, .badge-count').forEach(function(b) {
+        if (b.parentNode) b.parentNode.removeChild(b);
+      });
+      var txt = (clone.textContent || '').replace(/\s+/g, ' ').trim();
+      return txt || fallback;
+    }
+
+    function iconForTitle(title, fallbackIcon) {
+      var low = (title || '').toLowerCase();
+      if (low.indexOf('faq') !== -1 || low.indexOf('question') !== -1) return 'fa-circle-question';
+      if (low.indexOf('career') !== -1 || low.indexOf('university') !== -1) return 'fa-briefcase';
+      if (low.indexOf('qualification') !== -1 || low.indexOf('subject') !== -1) return 'fa-layer-group';
+      if (low.indexOf('syllabus') !== -1) return 'fa-list-check';
+      if (low.indexOf('compare') !== -1) return 'fa-table-columns';
+      if (low.indexOf('how ') !== -1) return 'fa-route';
+      if (low.indexOf('protection') !== -1 || low.indexOf('bundle') !== -1) return 'fa-shield-halved';
+      if (low.indexOf('exam mode') !== -1) return 'fa-laptop';
+      if (low.indexOf('accept') !== -1 || low.indexOf('awarding') !== -1 || low.indexOf('standard') !== -1) return 'fa-building-columns';
+      if (low.indexOf('learner') !== -1) return 'fa-comments';
+      if (low.indexOf('included') !== -1) return 'fa-circle-check';
+      if (low.indexOf('guidance') !== -1 || low.indexOf('not sure') !== -1) return 'fa-headset';
+      return fallbackIcon || 'fa-chevron-down';
+    }
+
+    function makeSectionDrawer(el, fallbackTitle, fallbackIcon) {
+      if (!el || el.classList.contains('mfs-mob-section-drawer')) return;
+      if (el.querySelector(':scope > .mfs-mob-acc-btn, :scope > .mfs-mob-drawer-bar')) return;
+
+      var title = cleanSectionTitle(el, fallbackTitle || 'More details');
+      var icon = iconForTitle(title, fallbackIcon);
+      var sid = el.getAttribute('id') || '';
+      var startOpen = !!(urlHash && ((sid && sid === urlHash) || el.querySelector('#' + CSS.escape(urlHash))));
+
+      el.classList.add('mfs-mob-section-drawer');
+      if (!startOpen) {
+        el.classList.add('is-mob-collapsed');
+      }
+
+      var btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'mfs-mob-drawer-bar';
+      btn.setAttribute('aria-expanded', startOpen ? 'true' : 'false');
+      btn.innerHTML =
+        '<span class="mfs-mob-drawer-left"><i class="fa-solid ' + icon + '"></i><span class="mfs-mob-drawer-title"></span></span>' +
+        '<span class="mfs-mob-drawer-right"><span class="mfs-mob-drawer-hint">' + (startOpen ? 'Hide' : 'Tap to open') + '</span><i class="fa-solid fa-chevron-down mfs-mob-drawer-chev"></i></span>';
+      btn.querySelector('.mfs-mob-drawer-title').textContent = title;
+
+      btn.addEventListener('click', function() {
+        var nowCollapsed = el.classList.toggle('is-mob-collapsed');
+        btn.setAttribute('aria-expanded', nowCollapsed ? 'false' : 'true');
+        btn.querySelector('.mfs-mob-drawer-hint').textContent = nowCollapsed ? 'Tap to open' : 'Hide';
+      });
+
+      el.insertBefore(btn, el.firstChild);
+    }
+
+    var page = (window.location.pathname.split('/').pop() || 'index.html').toLowerCase();
+    if (!page || page === '/') page = 'index.html';
+
+    // 1. Homepage: keep Hero, Awarding Bodies, Hub Cards & Pocket Revision Cards open; collapse everything below Pocket Revision Cards
+    if (page === 'index.html') {
+      var homeSections = Array.prototype.slice.call(document.body.querySelectorAll(':scope > section'));
+      var pocketIdx = -1;
+      for (var i = 0; i < homeSections.length; i++) {
+        if ((homeSections[i].textContent || '').indexOf('Pocket Revision Cards') !== -1) {
+          pocketIdx = i;
+          break;
+        }
+      }
+      if (pocketIdx !== -1) {
+        for (var j = pocketIdx + 1; j < homeSections.length; j++) {
+          makeSectionDrawer(homeSections[j], 'More Information', 'fa-layer-group');
+        }
+      }
+    }
+
+    // 2. Main Past Papers page: collapse bottom Subject Directory (#subjects-grid)
+    if (page === 'functional-skills-past-papers.html') {
+      makeSectionDrawer(document.getElementById('subjects-grid'), 'Functional Skills Past Papers by Subject & Level', 'fa-folder-open');
+    }
+
+    // 3. Courses page: keep Hero + #courses-catalogue open; collapse top promo strips & every section below #courses-catalogue
+    if (page === 'courses.html') {
+      makeSectionDrawer(document.querySelector('section.awarding-bodies-section'), 'Courses Matched to Real Exam Standards', 'fa-building-columns');
+      makeSectionDrawer(document.querySelector('section.feature-strip-section'), 'What Is Included in Every Course', 'fa-circle-check');
+      var cat = document.getElementById('courses-catalogue');
+      if (cat) {
+        var cur = cat.nextElementSibling;
+        while (cur && cur.tagName !== 'FOOTER') {
+          if (cur.tagName === 'SECTION' || (cur.tagName === 'DIV' && cur.querySelector('.cta-consult-banner'))) {
+            makeSectionDrawer(cur, 'Course Details', 'fa-list-check');
+          }
+          cur = cur.nextElementSibling;
+        }
+      }
+    }
+
+    // 4. Exams page: keep Hero + #exam-pricing open; collapse every section below #exam-pricing
+    if (page === 'exams.html') {
+      var pricing = document.getElementById('exam-pricing');
+      if (pricing) {
+        var exCur = pricing.nextElementSibling;
+        while (exCur && exCur.tagName !== 'FOOTER') {
+          if (exCur.tagName === 'SECTION') {
+            makeSectionDrawer(exCur, 'Exam Details', 'fa-shield-halved');
+          }
+          exCur = exCur.nextElementSibling;
+        }
+      }
+    }
+
+    // 5. Site-wide FAQs on all remaining pages (revise.html, subject hubs, digital hub, etc.)
+    document.querySelectorAll('section.mfs-faq-section, section.faq-section').forEach(function(faqSec) {
+      makeSectionDrawer(faqSec, 'Frequently Asked Questions', 'fa-circle-question');
+    });
+
+    // Auto-expand any collapsed drawer when user taps an in-page #anchor link pointing inside it
+    document.addEventListener('click', function(ev) {
+      var link = ev.target && ev.target.closest ? ev.target.closest('a[href^="#"]') : null;
+      if (!link) return;
+      var href = link.getAttribute('href') || '';
+      if (href.length < 2) return;
+      var targetEl = document.getElementById(href.slice(1));
+      if (!targetEl) return;
+      var drawer = targetEl.classList.contains('mfs-mob-section-drawer') ? targetEl : targetEl.closest('.mfs-mob-section-drawer');
+      if (drawer && drawer.classList.contains('is-mob-collapsed')) {
+        drawer.classList.remove('is-mob-collapsed');
+        var bar = drawer.querySelector(':scope > .mfs-mob-drawer-bar');
+        if (bar) {
+          bar.setAttribute('aria-expanded', 'true');
+          var hint = bar.querySelector('.mfs-mob-drawer-hint');
+          if (hint) hint.textContent = 'Hide';
+        }
+      }
+    });
   }
 
   if (document.readyState === 'loading') {

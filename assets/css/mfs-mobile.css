@@ -13,7 +13,8 @@
 .mfs-mobile-toggle,
 .mfs-drawer-backdrop,
 .mfs-mobile-drawer,
-.mobile-card-gesture-hint {
+.mobile-card-gesture-hint,
+.mfs-mob-drawer-bar {
   display: none;
 }
 
@@ -7866,5 +7867,95 @@ html body .revision-content .rw-screenshot-wrap img:not(.tutor-avatar-img):not([
   .past-paper-title {
     font-size: 0.96rem !important;
     line-height: 1.4 !important;
+  }
+
+  /* ==========================================================================
+     MOBILE COLLAPSIBLE SECTION TOUCHLINES (2026-12)
+     - Homepage (below Pocket Revision Cards), Past Papers bottom dir, FAQs, Courses & Exams
+     ========================================================================== */
+  .mfs-mob-section-drawer.is-mob-collapsed {
+    padding: 0 8px !important;
+    margin: 0 0 10px 0 !important;
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+  }
+  .mfs-mob-section-drawer.is-mob-collapsed > :not(.mfs-mob-drawer-bar) {
+    display: none !important;
+  }
+  .mfs-mob-section-drawer:not(.is-mob-collapsed) {
+    padding-top: 18px !important;
+  }
+  .mfs-mob-drawer-bar {
+    display: flex !important;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    width: 100%;
+    min-height: 52px;
+    padding: 13px 14px;
+    background: var(--bg-card, #fffdf9);
+    color: var(--navy-dark, #0f172a);
+    border: 1.5px solid var(--border-hover, #cbd5e1);
+    border-left: 4px solid var(--accent, #2563eb);
+    border-radius: 12px;
+    font-family: 'Lexend', sans-serif;
+    font-size: 0.96rem;
+    font-weight: 700;
+    line-height: 1.3;
+    text-align: left;
+    cursor: pointer;
+    box-shadow: 0 2px 6px rgba(15, 23, 42, 0.05);
+    box-sizing: border-box;
+    transition: background 0.16s ease, border-color 0.16s ease;
+  }
+  .mfs-mob-section-drawer:not(.is-mob-collapsed) > .mfs-mob-drawer-bar {
+    width: calc(100% - 16px);
+    margin: 0 8px 12px 8px;
+    background: var(--accent-light, #eff6ff);
+    border-color: var(--accent, #2563eb);
+    color: var(--navy-dark, #0f172a);
+  }
+  .mfs-container.mfs-mob-section-drawer:not(.is-mob-collapsed) > .mfs-mob-drawer-bar {
+    width: 100%;
+    margin: 0 0 12px 0;
+  }
+  .mfs-mob-drawer-left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex: 1 1 auto;
+    min-width: 0;
+  }
+  .mfs-mob-drawer-left i {
+    color: var(--accent, #2563eb);
+    font-size: 1rem;
+    flex-shrink: 0;
+  }
+  .mfs-mob-drawer-title {
+    font-size: 0.96rem;
+    font-weight: 700;
+    line-height: 1.3;
+    overflow-wrap: break-word;
+  }
+  .mfs-mob-drawer-right {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    flex-shrink: 0;
+  }
+  .mfs-mob-drawer-hint {
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: var(--text-muted, #475569);
+    white-space: nowrap;
+  }
+  .mfs-mob-drawer-chev {
+    font-size: 0.875rem;
+    color: var(--accent, #2563eb);
+    transition: transform 0.2s ease;
+  }
+  .mfs-mob-section-drawer:not(.is-mob-collapsed) .mfs-mob-drawer-chev {
+    transform: rotate(180deg);
   }
 }

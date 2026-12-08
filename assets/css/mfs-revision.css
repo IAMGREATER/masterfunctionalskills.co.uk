@@ -3144,9 +3144,10 @@ p {
 .math-stepdown-tag {
   font-size: 0.875rem;
   font-weight: 700;
-  text-transform: uppercase;
+  text-transform: none;
   padding: 4px 10px;
   border-radius: 6px;
+  background: #0369a1;
   color: #ffffff;
   white-space: nowrap;
 }
@@ -8070,4 +8071,25 @@ html body .revision-content .rw-inline-context-title {
   .mfs-mini-pv {
     grid-template-columns: 1fr;
   }
+}
+
+.progression-banner {
+  background: linear-gradient(135deg, var(--navy-dark, #0b172d) 0%, #0d1b3e 100%);
+  color: #ffffff;
+  border-radius: 16px;
+  padding: 28px 32px;
+  margin-top: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+  border-left: 4px solid var(--accent, #2563eb);
+}
+
+.progression-title {
+  color: #ffffff;
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin: 0 0 8px 0;
 }

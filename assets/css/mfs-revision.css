@@ -658,7 +658,7 @@ p {
   align-items: flex-start;
 }
 .example-step-pill {
-  background: #10b981;
+  background: #047857;
   color: #ffffff;
   font-size: 0.92rem;
   font-weight: 700;
@@ -1818,7 +1818,7 @@ p {
 .pfs-pill-l1,
 .badge-level-fs-level-1,
 .filter-item-fs-level-1 {
-  background: #16a34a !important;
+  background: #15803d !important;
   color: #ffffff !important;
   font-size: 0.92rem !important;
   font-weight: 700 !important;
@@ -1838,7 +1838,7 @@ p {
 .pfs-pill-l2,
 .badge-level-fs-level-2,
 .filter-item-fs-level-2 {
-  background: var(--mfs-amber-deep, #d97706) !important;
+  background: var(--mfs-amber-deep, #b45309) !important;
   color: #ffffff !important;
   font-size: var(--mfs-fs-pill, 0.92rem) !important;
   font-weight: 700 !important;
@@ -5879,12 +5879,12 @@ p {
    SPRINT 6 — TIER DIFFERENTIATION & VISUAL MATHS MASTER BOARD SYSTEM
    ========================================================================== */
 .badge-pill-l1 {
-  background: var(--mfs-emerald, #16a34a);
+  background: var(--mfs-emerald, #15803d);
   color: #ffffff;
   border: 1px solid #4ade80;
   font-size: var(--mfs-fs-pill, 0.92rem);
   font-weight: 700;
-  text-transform: uppercase;
+  text-transform: none;
   letter-spacing: 0.05em;
   padding: 5px 14px;
   border-radius: 9999px;

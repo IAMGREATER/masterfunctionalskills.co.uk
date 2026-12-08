@@ -21,8 +21,8 @@
   <script src="assets/js/mfs-pwa.js" defer></script>
   <link rel="stylesheet" href="assets/css/mfs-theme.css?v=20261208v5">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-  <link rel="stylesheet" href="assets/css/mfs-revision.css?v=20261208v5">
-  <link rel="stylesheet" href="assets/css/mfs-mobile.css?v=20261208v4">
+  <link rel="stylesheet" href="assets/css/mfs-revision.css?v=20261208v6">
+  <link rel="stylesheet" href="assets/css/mfs-mobile.css?v=20261208v5">
   <link rel="canonical" href="https://masterfunctionalskills.co.uk/functional-skills-numbers-and-place-value-level-1.html">
   <!-- MFS-OG-START -->
   <meta property="og:type" content="website">
@@ -870,26 +870,41 @@
                   <div class="rw-photo-wrap">
                     <img src="assets/img/book_photos/classroom_studying_adults/library_books.jpg" alt="Organised grid of labelled reference records cleanly framed on display" loading="lazy" />
                   </div>
-                  <div class="rw-story-caption">Always count commas backwards <strong>from the RIGHT in threes</strong> (<code>8 | 050 | 309</code> = <code>&#x27;eight million, fifty thousand, three hundred and nine&#x27;</code>).</div>
+                  <div class="rw-story-caption">Always group digits in threes from the right (e.g. <strong>8,050,309</strong> = eight million, fifty thousand, three hundred and nine).</div>
                 </div>
                 <div class="rw-prop-card">
-                  <div class="rw-prop-title"><span>LEVEL 1 PLACE VALUE</span><span>Chunk by 3s</span></div>
-                <div class="rw-prop-row"><span><code>7</code>th Digit (<code>1,000,000</code>)</span><strong><strong>Millions</strong> (<code>one million</code>)</strong></div>
-                <div class="rw-prop-row"><span><code>4th–6th</code> (<code>HTh | TTh | Th</code>)</span><strong><strong>Thousands</strong> block (<code>keep 0 placeholders cleanly!</code>)</strong></div>
-                <div class="rw-prop-row"><span>Bank Overdraft (<code>−</code>)</span><strong><code>-£150</code> + <code>+£200</code> deposit = jumps via <code>0</code> to <strong><code>+£50</code></strong>!</strong></div>
-                  <div class="rw-prop-row rw-prop-total"><span>Value Q:</span><strong>In <code>642,810</code>, the <code>4</code> is worth <strong><code>40,000</code></strong> (<code>forty thousand</code>)!</strong></div>
+                  <div class="rw-prop-title"><span>Level 1 Place Value</span><span>Group in 3s</span></div>
+                  <div class="mfs-pv-chunks" aria-label="Example number 1,642,810 split into Millions, Thousands and Units">
+                    <div class="mfs-pv-chunk mfs-pv-chunk--m">
+                      <span class="mfs-pv-chunk-lbl">Millions</span>
+                      <span class="mfs-pv-chunk-num">1</span>
+                    </div>
+                    <div class="mfs-pv-chunk mfs-pv-chunk--th">
+                      <span class="mfs-pv-chunk-lbl">Thousands</span>
+                      <span class="mfs-pv-chunk-num">642</span>
+                    </div>
+                    <div class="mfs-pv-chunk mfs-pv-chunk--u">
+                      <span class="mfs-pv-chunk-lbl">Units</span>
+                      <span class="mfs-pv-chunk-num">810</span>
+                    </div>
+                  </div>
+                  <div class="rw-prop-row"><span>Millions (7th digit)</span><strong>1,000,000 (one million)</strong></div>
+                  <div class="rw-prop-row"><span>Thousands (digits 4 to 6)</span><strong>Hundred thousands, Ten thousands and Thousands &mdash; always keep 0 placeholders</strong></div>
+                  <div class="rw-prop-row"><span>Units (last 3 digits)</span><strong>Hundreds, Tens and Ones</strong></div>
+                  <div class="rw-prop-row"><span>Bank overdraft example</span><strong>Start at -&pound;150 and pay in &pound;200: first clear &pound;150 to &pound;0, leaving +&pound;50 in credit</strong></div>
+                  <div class="rw-prop-row rw-prop-total"><span>Digit value check (642,810)</span><strong>The 4 sits in the Ten thousands column, so it is worth <strong>40,000</strong> (forty thousand).</strong></div>
                 </div>
               </div>
               <div class="rw-story-body">
                 <h3>Meet the Zero-Bridge Check for Bank Overdrafts &amp; Lifts</h3>
-                <p class="rw-intro" style="margin-bottom:10px;">Notice how jumping onto <code>£0</code> first handles every negative bank calculation cleanly:</p>
+                <p class="rw-intro" style="margin-bottom:10px;">Notice how jumping onto &pound;0 first handles every negative bank calculation cleanly:</p>
                 <ol class="rw-steps">
-                <li><span class="rw-step-num">1</span><span>Put quick commas from right to left every three digits (<code>1050400</code> → <code>1,050,400</code>) before reading or writing in words.</span></li>
-                <li><span class="rw-step-num">2</span><span>When asked <code>&#x27;What is the value of digit X?&#x27;</code>, copy that digit + turn every digit AFTER it to <code>0</code> (<code>e.g. 5 in 354,120 → 50,000</code>).</span></li>
-                <li><span class="rw-step-num">3</span><span>On bank overdrafts (<code>Balance −£120; wage +£450 paid in</code>), first clear the <strong><code>£120</code></strong> debt to <code>£0</code>, leaving <strong><code>+£330</code></strong> in credit!</span></li>
+                <li><span class="rw-step-num">1</span><span>Put commas from right to left every three digits (<code>1050400</code> &rarr; <code>1,050,400</code>) before reading or writing in words.</span></li>
+                <li><span class="rw-step-num">2</span><span>When asked &lsquo;What is the value of digit X?&rsquo;, copy that digit and turn every digit after it to <code>0</code> (e.g. 5 in 354,120 &rarr; <strong>50,000</strong>).</span></li>
+                <li><span class="rw-step-num">3</span><span>On bank overdrafts (Balance -&pound;120; wage +&pound;450 paid in), first clear the <strong>&pound;120</strong> debt to &pound;0, leaving <strong>+&pound;330</strong> in credit.</span></li>
                 </ol>
                 <div class="rw-subi-tip">
-                  <i class="fa-solid fa-circle-check"></i> <strong>Subi&#x27;s Real-Life Tip: Check the spelling AND word match carefully — never write <code>zero</code> placeholders missing when translating <code>&#x27;two hundred and four thousand&#x27;</code> (<code>204,000</code>, NEVER <code>24,000</code>)!</strong>
+                  <i class="fa-solid fa-circle-check"></i> <span><strong>Subi&rsquo;s tip:</strong> Always count your digits and keep zero placeholders — &lsquo;two hundred and four thousand&rsquo; is <strong>204,000</strong>, never 24,000.</span>
                 </div>
               </div>
             </div>
@@ -916,7 +931,7 @@
                 <span class="example-step-pill">Step 1</span>
                 <span class="model-step-title">Write in digits using 6 columns</span>
               </div>
-              <div class="model-step-col-desc"><div class="mfs-step-calc-board"><div class="mfs-step-calc-line">H-Th: 3 | T-Th: 0 | Th: 6 | H: 4 | T: 8 | U: 0</div><span class="mfs-step-result-chip">&rarr; 306,480</span></div></div>
+              <div class="model-step-col-desc"><div class="mfs-mini-pv" role="table" aria-label="306,480 placed in Thousands and Units columns"><div class="mfs-mini-pv-group mfs-mini-pv-group--th"><div class="mfs-mini-pv-glabel">Thousands</div><div class="mfs-mini-pv-cells"><div class="mfs-mini-pv-cell"><span class="mfs-mini-pv-col">H-Th</span><span class="mfs-mini-pv-dig">3</span></div><div class="mfs-mini-pv-cell mfs-mini-pv-cell--zero"><span class="mfs-mini-pv-col">T-Th</span><span class="mfs-mini-pv-dig">0</span></div><div class="mfs-mini-pv-cell mfs-mini-pv-cell--hi"><span class="mfs-mini-pv-col">Th</span><span class="mfs-mini-pv-dig">6</span></div></div></div><div class="mfs-mini-pv-group mfs-mini-pv-group--u"><div class="mfs-mini-pv-glabel">Units</div><div class="mfs-mini-pv-cells"><div class="mfs-mini-pv-cell"><span class="mfs-mini-pv-col">H</span><span class="mfs-mini-pv-dig">4</span></div><div class="mfs-mini-pv-cell"><span class="mfs-mini-pv-col">T</span><span class="mfs-mini-pv-dig">8</span></div><div class="mfs-mini-pv-cell"><span class="mfs-mini-pv-col">U</span><span class="mfs-mini-pv-dig">0</span></div></div></div></div><span class="mfs-step-result-chip">&rarr; 306,480 (keep the 0 in Ten thousands)</span></div>
               <div class="model-step-col-criteria">
                 <span class="criteria-badge-teal"><i class="fa-solid fa-award" style="font-size:0.78rem; margin-right:4px; opacity:0.85;"></i>[B1] Correct 6-digit figure with zero in ten-thousands</span>
               </div>

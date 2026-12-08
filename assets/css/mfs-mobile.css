@@ -7594,4 +7594,15 @@ html body .revision-content .rw-screenshot-wrap img:not(.tutor-avatar-img):not([
     font-size: 1rem !important;
     line-height: 1.65 !important;
   }
+  .rw-prop-row {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    text-align: left !important;
+  }
+  .rw-prop-row > strong {
+    text-align: left !important;
+    width: 100% !important;
+    font-weight: 400 !important;
+  }
 }

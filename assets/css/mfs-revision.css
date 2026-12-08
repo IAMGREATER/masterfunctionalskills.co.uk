@@ -7852,3 +7852,217 @@ html body .revision-content .rw-inline-context-title {
   color: #14532d;
   padding: 12px 16px;
 }
+
+/* ==========================================================================
+   CLEAR STACKED PROPERTY ROWS (.rw-prop-card) & MINI PLACE VALUE TABLE
+   - Stacks label cleanly above explanation (stops narrow squeezed right-text)
+   - Compact 2-group x 3-col Place Value grid for Worked Models & mobile
+   ========================================================================== */
+.rw-prop-card {
+  padding: 14px 16px;
+}
+
+.rw-prop-title {
+  font-size: 0.9375rem;
+  font-weight: 700;
+  color: #0f172a;
+  padding-bottom: 8px;
+  margin-bottom: 6px;
+  border-bottom: 1.5px solid #e2e8f0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 6px;
+}
+
+.rw-prop-row {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 3px;
+  padding: 8px 0;
+  border-bottom: 1px dashed #e2e8f0;
+  text-align: left;
+}
+
+.rw-prop-row:last-child {
+  border-bottom: none;
+  padding-bottom: 2px;
+}
+
+.rw-prop-row > span:first-child {
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: #0369a1;
+  line-height: 1.35;
+  text-align: left;
+}
+
+.rw-prop-row > strong {
+  font-size: 0.9375rem;
+  font-weight: 400;
+  color: #1e293b;
+  line-height: 1.5;
+  text-align: left;
+  width: 100%;
+}
+
+.rw-prop-row > strong strong,
+.rw-prop-row > strong code {
+  font-weight: 600;
+}
+
+.rw-prop-total {
+  border-top: 1.5px solid #cbd5e1;
+  border-bottom: none;
+  margin-top: 4px;
+  background: #f0f9ff;
+  border-radius: 8px;
+  padding: 10px 12px;
+}
+
+.mfs-pv-chunks {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 6px;
+  margin: 8px 0 10px;
+}
+
+.mfs-pv-chunk {
+  border-radius: 8px;
+  padding: 7px 4px;
+  text-align: center;
+  border: 1px solid #cbd5e1;
+  background: #f8fafc;
+}
+
+.mfs-pv-chunk-lbl {
+  display: block;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #475569;
+  line-height: 1.25;
+}
+
+.mfs-pv-chunk-num {
+  display: block;
+  font-size: 1.0625rem;
+  font-weight: 700;
+  color: #0f172a;
+  font-variant-numeric: tabular-nums;
+  margin-top: 2px;
+}
+
+.mfs-pv-chunk--m {
+  background: #f0f9ff;
+  border-color: #7dd3fc;
+}
+.mfs-pv-chunk--m .mfs-pv-chunk-lbl {
+  color: #0369a1;
+}
+
+.mfs-pv-chunk--th {
+  background: #fff7ed;
+  border-color: #fdba74;
+}
+.mfs-pv-chunk--th .mfs-pv-chunk-lbl {
+  color: #c2410c;
+}
+
+.mfs-pv-chunk--u {
+  background: #f0fdf4;
+  border-color: #86efac;
+}
+.mfs-pv-chunk--u .mfs-pv-chunk-lbl {
+  color: #15803d;
+}
+
+.mfs-mini-pv {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  width: 100%;
+  margin: 4px 0 8px;
+}
+
+.mfs-mini-pv-group {
+  border-radius: 8px;
+  border: 1.5px solid #cbd5e1;
+  background: #f8fafc;
+  padding: 6px;
+}
+
+.mfs-mini-pv-group--th {
+  background: #fff7ed;
+  border-color: #fdba74;
+}
+
+.mfs-mini-pv-group--u {
+  background: #f0fdf4;
+  border-color: #86efac;
+}
+
+.mfs-mini-pv-glabel {
+  font-size: 0.875rem;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 5px;
+  color: #0f172a;
+}
+
+.mfs-mini-pv-group--th .mfs-mini-pv-glabel {
+  color: #9a3412;
+}
+
+.mfs-mini-pv-group--u .mfs-mini-pv-glabel {
+  color: #166534;
+}
+
+.mfs-mini-pv-cells {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 4px;
+}
+
+.mfs-mini-pv-cell {
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  padding: 5px 3px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+}
+
+.mfs-mini-pv-cell--zero {
+  background: #fef3c7;
+  border-color: #f59e0b;
+}
+
+.mfs-mini-pv-cell--hi {
+  background: #e0f2fe;
+  border-color: #0284c7;
+}
+
+.mfs-mini-pv-col {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #475569;
+  line-height: 1.15;
+}
+
+.mfs-mini-pv-dig {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #0f172a;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.2;
+}
+
+@media (max-width: 520px) {
+  .mfs-mini-pv {
+    grid-template-columns: 1fr;
+  }
+}

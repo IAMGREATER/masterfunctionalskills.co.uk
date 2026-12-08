@@ -92,7 +92,7 @@ body {
   background: #1e293b;
   color: #94a3b8;
   padding: 10px 0;
-  font-size: 0.85rem;
+  font-size: 0.875rem;
   border-bottom: 1px solid rgba(255, 255, 255, 0.08);
 }
 
@@ -135,7 +135,7 @@ body {
   padding: 3px 10px;
   border-radius: 20px;
   font-weight: 700;
-  font-size: 0.78rem;
+  font-size: 0.875rem;
   letter-spacing: 0.03em;
   text-transform: uppercase;
 }
@@ -181,14 +181,14 @@ body {
   border: 1px solid rgba(56, 189, 248, 0.4);
   padding: 4px 10px;
   border-radius: 6px;
-  font-size: 0.82rem;
+  font-size: 0.875rem;
   font-weight: 700;
   letter-spacing: 0.05em;
 }
 
 .dfs-time-tag {
   color: #94a3b8;
-  font-size: 0.85rem;
+  font-size: 0.875rem;
   display: inline-flex;
   align-items: center;
   gap: 5px;
@@ -222,7 +222,7 @@ body {
   color: #f1f5f9;
   border-radius: 8px;
   padding: 6px 12px;
-  font-size: 0.82rem;
+  font-size: 0.875rem;
   display: inline-flex;
   align-items: center;
   gap: 6px;
@@ -283,7 +283,7 @@ body {
 .dfs-section-badge {
   background: var(--sky-blue-bg);
   color: var(--sky-blue);
-  font-size: 0.78rem;
+  font-size: 0.875rem;
   font-weight: 700;
   padding: 4px 10px;
   border-radius: 6px;
@@ -368,7 +368,7 @@ body {
   padding: 6px 14px;
   text-decoration: none;
   font-weight: 600;
-  font-size: 0.82rem;
+  font-size: 0.875rem;
   display: inline-flex;
   align-items: center;
   gap: 8px;
@@ -453,7 +453,7 @@ body {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  font-size: 0.78rem;
+  font-size: 0.875rem;
   font-weight: 600;
   color: #475569;
   border-bottom: 1px solid #cbd5e1;
@@ -583,7 +583,7 @@ body {
 .dfs-mark-tag {
   background: #dc2626;
   color: #ffffff;
-  font-size: 0.72rem;
+  font-size: 0.875rem;
   font-weight: 800;
   padding: 2px 8px;
   border-radius: 4px;
@@ -640,7 +640,7 @@ body {
 .dfs-drill-q-num {
   background: #e0f2fe;
   color: #0284c7;
-  font-size: 0.8rem;
+  font-size: 0.875rem;
   font-weight: 800;
   padding: 3px 8px;
   border-radius: 6px;
@@ -747,7 +747,7 @@ body {
 }
 
 .dfs-autosave-status {
-  font-size: 0.78rem;
+  font-size: 0.875rem;
   color: #10b981;
   display: inline-flex;
   align-items: center;
@@ -900,7 +900,7 @@ body {
   border: 1px solid #bae6fd;
   border-radius: 20px;
   padding: 6px 14px;
-  font-size: 0.85rem;
+  font-size: 0.875rem;
   font-weight: 600;
   text-decoration: none;
   display: inline-flex;
@@ -980,7 +980,7 @@ body {
   color: #ffffff;
   padding: 4px 10px;
   border-radius: 6px;
-  font-size: 0.85rem;
+  font-size: 0.875rem;
   font-weight: 800;
 }
 
@@ -1023,7 +1023,7 @@ body {
 }
 
 .dfs-card-code {
-  font-size: 0.75rem;
+  font-size: 0.875rem;
   font-weight: 800;
   color: #0284c7;
   background: #e0f2fe;
@@ -1032,7 +1032,7 @@ body {
 }
 
 .dfs-card-time {
-  font-size: 0.75rem;
+  font-size: 0.875rem;
   color: #64748b;
   display: inline-flex;
   align-items: center;
@@ -1059,7 +1059,7 @@ body {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  font-size: 0.82rem;
+  font-size: 0.875rem;
   font-weight: 700;
   color: #0284c7;
   padding-top: 12px;
@@ -1123,7 +1123,7 @@ body {
 .badge-count {
   background: #e0f2fe;
   color: #0284c7;
-  font-size: 0.8rem;
+  font-size: 0.875rem;
   font-weight: 800;
   padding: 4px 10px;
   border-radius: 20px;
@@ -1150,7 +1150,7 @@ body {
   padding: 6px 14px;
   border-radius: 6px;
   font-family: inherit;
-  font-size: 0.85rem;
+  font-size: 0.875rem;
   font-weight: 700;
   color: #64748b;
   cursor: pointer;
@@ -1217,7 +1217,7 @@ body {
   border-radius: 20px;
   padding: 5px 12px;
   font-family: inherit;
-  font-size: 0.82rem;
+  font-size: 0.875rem;
   font-weight: 600;
   color: #475569;
   cursor: pointer;
@@ -1242,7 +1242,7 @@ body {
   background: #1e293b;
   color: #f1f5f9;
   font-weight: 700;
-  font-size: 0.82rem;
+  font-size: 0.875rem;
   text-transform: uppercase;
   letter-spacing: 0.05em;
   padding: 10px 28px;
@@ -1291,7 +1291,7 @@ body {
 }
 
 .topic-category-tag {
-  font-size: 0.72rem;
+  font-size: 0.875rem;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.05em;
@@ -1320,7 +1320,7 @@ body {
 .btn-mfs-revise {
   background: #0284c7;
   color: #ffffff !important;
-  font-size: 0.82rem;
+  font-size: 0.875rem;
   font-weight: 700;
   padding: 6px 14px;
   border-radius: 20px;
@@ -1341,7 +1341,7 @@ body {
   background: #ffffff;
   color: #334155 !important;
   border: 1px solid #cbd5e1;
-  font-size: 0.82rem;
+  font-size: 0.875rem;
   font-weight: 600;
   padding: 5px 12px;
   border-radius: 20px;
@@ -1385,7 +1385,7 @@ body {
   background: #ffffff;
   color: #dc2626 !important;
   border: 1px solid #fecaca;
-  font-size: 0.82rem;
+  font-size: 0.875rem;
   font-weight: 600;
   padding: 5px 12px;
   border-radius: 20px;
@@ -1456,14 +1456,14 @@ body {
 }
 
 .feature-card-body p {
-  font-size: 0.85rem;
+  font-size: 0.875rem;
   color: var(--slate-text);
   line-height: 1.5;
   margin: 0;
 }
 
 .btn-card-action {
-  font-size: 0.85rem;
+  font-size: 0.875rem;
   font-weight: 700;
   color: #0284c7;
   text-decoration: none;
@@ -1533,7 +1533,7 @@ body {
   background: rgba(56, 189, 248, 0.15);
   color: #38bdf8;
   border: 1px solid rgba(56, 189, 248, 0.35);
-  font-size: 0.75rem;
+  font-size: 0.875rem;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.05em;
@@ -1595,7 +1595,7 @@ body {
 }
 
 .dfs-mock-card-desc {
-  font-size: 0.85rem;
+  font-size: 0.875rem;
   color: #cbd5e1;
   line-height: 1.5;
   margin-bottom: 16px;
@@ -1609,7 +1609,7 @@ body {
   gap: 8px;
   padding: 10px 16px;
   border-radius: 8px;
-  font-size: 0.85rem;
+  font-size: 0.875rem;
   font-weight: 700;
   text-decoration: none;
   transition: all 0.15s ease;
@@ -1675,7 +1675,7 @@ body {
 }
 
 .exam-bridge-content p {
-  font-size: 0.85rem;
+  font-size: 0.875rem;
   color: #475569;
   margin: 0 0 12px 0;
   line-height: 1.45;
@@ -1693,7 +1693,7 @@ body {
   gap: 6px;
   padding: 8px 14px;
   border-radius: 6px;
-  font-size: 0.8rem;
+  font-size: 0.875rem;
   font-weight: 700;
   text-decoration: none;
   transition: all 0.15s ease;
@@ -1746,7 +1746,7 @@ body {
   gap: 10px 16px;
 }
 .dfs-sticky-toc-label {
-  font-size: 0.82rem;
+  font-size: 0.875rem;
   font-weight: 800;
   text-transform: uppercase;
   letter-spacing: 0.05em;
@@ -1769,7 +1769,7 @@ body {
   border-radius: 999px;
   background: #f1f5f9;
   color: #0f172a;
-  font-size: 0.84rem;
+  font-size: 0.875rem;
   font-weight: 600;
   text-decoration: none;
   border: 1px solid #e2e8f0;
@@ -1797,7 +1797,7 @@ body {
     align-items: flex-start;
   }
   .dfs-sticky-toc-label {
-    font-size: 0.74rem;
+    font-size: 0.875rem;
   }
   .dfs-sticky-toc-links {
     flex-wrap: nowrap;
@@ -1814,7 +1814,23 @@ body {
   .dfs-sticky-toc-links a {
     flex-shrink: 0;
     white-space: nowrap;
-    padding: 5px 10px;
-    font-size: 0.78rem;
+    padding: 6px 12px;
+    font-size: 0.875rem;
   }
+}
+
+/* MFS Dyslexia-Friendly Type Scale Floor for Digital Skills Pages (2026-12) */
+.dfs-subnav-bar,
+.dfs-spec-code,
+.dfs-time-tag,
+.dfs-obj-tag,
+.dfs-level-badge-pill,
+.dfs-section-badge,
+.dfs-sticky-toc-label,
+.dfs-sticky-toc-links a,
+.btn-yt-direct,
+.dfs-kbd {
+  font-size: 0.875rem;
+  text-transform: none;
+  letter-spacing: 0.01em;
 }

@@ -254,7 +254,7 @@ p {
   padding: 8px 10px;
   border-radius: 8px;
   color: #475569;
-  font-size: 0.87rem;
+  font-size: 0.875rem;
   font-weight: 600;
   text-decoration: none;
   transition: all 0.15s ease;
@@ -304,7 +304,7 @@ p {
   color: #ffffff;
   padding: 6px 14px;
   border-radius: 9999px;
-  font-size: 0.80rem;
+  font-size: 0.875rem;
   font-weight: 700;
   cursor: pointer;
   display: inline-flex;
@@ -374,7 +374,7 @@ p {
 
   .mobile-toc-bar > div:first-child {
     display: block !important;
-    font-size: 0.84rem !important;
+    font-size: 0.875rem !important;
     font-weight: 700 !important;
     min-width: 0 !important;
     overflow: hidden !important;
@@ -1189,7 +1189,7 @@ p {
   background: #dcfce7;
   border: 1px solid #86efac;
   color: #15803d;
-  font-size: 0.86rem;
+  font-size: 0.875rem;
   font-weight: 800;
   padding: 4px 12px;
   border-radius: 6px;
@@ -1227,7 +1227,7 @@ p {
   background: #dcfce7;
   color: #15803d;
   font-weight: 800;
-  font-size: 0.82rem;
+  font-size: 0.875rem;
   padding: 3px 10px;
   border-radius: 6px;
   border: 1px solid #86efac;
@@ -1350,7 +1350,7 @@ p {
 .icon-workout { background: #eff6ff; color: #2563eb; }
 .tile-badge-wrap { margin-bottom: 5px; }
 .badge-tile-type {
-  font-size: 0.72rem;
+  font-size: 0.875rem;
   font-weight: 800;
   text-transform: uppercase;
   letter-spacing: 0.5px;
@@ -1419,7 +1419,7 @@ p {
 }
 .download-tile-desc {
   display: block;
-  font-size: 0.8rem;
+  font-size: 0.875rem;
   color: #64748b;
   line-height: 1.35;
 }
@@ -1437,7 +1437,7 @@ p {
   gap: 6px;
   padding: 7px 10px;
   border-radius: 7px;
-  font-size: 0.82rem;
+  font-size: 0.875rem;
   font-weight: 700;
   text-decoration: none;
   white-space: nowrap;
@@ -1510,7 +1510,7 @@ p {
 }
 .next-topic-info strong {
   display: block;
-  font-size: 0.86rem;
+  font-size: 0.875rem;
   text-transform: uppercase;
   letter-spacing: 0.06em;
   color: #64748b;
@@ -2046,7 +2046,7 @@ p {
   align-items: center;
   gap: 6px;
   color: #38bdf8;
-  font-size: 0.8rem;
+  font-size: 0.875rem;
   letter-spacing: 0.05em;
   text-transform: uppercase;
   margin-bottom: 4px;
@@ -2369,7 +2369,7 @@ p {
   .video-tab-btn {
     flex: 1;
     justify-content: center;
-    font-size: 0.82rem;
+    font-size: 0.875rem;
   }
   .download-pack-row {
     flex-direction: column;
@@ -2387,12 +2387,12 @@ p {
 
 /* Main Math Visual Card */
 .math-visual-card {
-  background: #ffffff;
+  background: var(--bg-card, #ffffff);
   border: 2px solid #bae6fd;
-  border-radius: 16px;
-  padding: 24px;
-  margin: 22px 0 28px;
-  box-shadow: 0 4px 18px rgba(2, 132, 199, 0.08);
+  border-radius: 14px;
+  padding: 16px 18px;
+  margin: 14px 0 18px;
+  box-shadow: 0 3px 12px rgba(2, 132, 199, 0.06);
 }
 
 .math-visual-card-header {
@@ -2400,47 +2400,48 @@ p {
   justify-content: space-between;
   align-items: center;
   flex-wrap: wrap;
-  gap: 12px;
-  margin-bottom: 20px;
-  padding-bottom: 14px;
+  gap: 10px;
+  margin-bottom: 14px;
+  padding-bottom: 10px;
   border-bottom: 2px solid #e0f2fe;
 }
 
 .math-visual-title {
-  font-size: 1.25rem;
+  font-size: var(--mfs-text-lg, 1.1875rem);
   font-weight: 800;
   color: #0369a1;
   display: flex;
   align-items: center;
-  gap: 10px;
+  gap: 8px;
 }
 
 .math-visual-badge {
   background: #e0f2fe;
   color: #0369a1;
-  font-size: 0.95rem;
-  font-weight: 800;
-  padding: 5px 14px;
+  font-size: var(--mfs-text-xs, 0.875rem);
+  font-weight: 700;
+  padding: 4px 12px;
   border-radius: 9999px;
-  text-transform: uppercase;
-  letter-spacing: 0.04em;
+  text-transform: none;
+  letter-spacing: 0.01em;
 }
 
 /* Two-column calculation grid */
 .math-two-col-grid {
   display: grid;
-  grid-template-columns: minmax(320px, 44%) 1fr;
-  gap: 26px;
-  align-items: stretch;
+  grid-template-columns: minmax(220px, 310px) minmax(0, 1fr);
+  gap: 18px;
+  align-items: start;
 }
 .math-two-col-grid > * {
-  height: 100%;
+  height: auto;
   box-sizing: border-box;
 }
 
-@media (max-width: 900px) {
+@media (max-width: 820px) {
   .math-two-col-grid {
     grid-template-columns: 1fr;
+    gap: 12px;
   }
   .math-two-col-grid > * {
     height: auto;
@@ -2452,7 +2453,11 @@ p {
   background: #f8fafc;
   border: 2px solid #cbd5e1;
   border-radius: 12px;
-  padding: 24px 28px;
+  padding: 14px 18px;
+  width: fit-content;
+  max-width: 100%;
+  min-width: min(210px, 100%);
+  margin-inline: auto;
   font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
   box-shadow: inset 0 2px 6px rgba(0,0,0,0.02);
   position: relative;
@@ -2461,28 +2466,39 @@ p {
   box-sizing: border-box;
 }
 
+.math-two-col-grid > .math-col-board,
+.model-step-col-desc .math-col-board {
+  margin-inline: 0;
+}
+
+@media (max-width: 820px) {
+  .math-two-col-grid > .math-col-board {
+    margin-inline: auto;
+  }
+}
+
 /* Place Value Header Row */
 .math-pv-row {
   display: flex;
   justify-content: flex-end;
-  gap: 16px;
-  font-size: 1rem;
+  gap: 8px;
+  font-size: var(--mfs-text-xs, 0.875rem);
   font-weight: 800;
   color: #64748b;
   text-transform: none;
-  padding-bottom: 10px;
+  padding-bottom: 6px;
   border-bottom: 2px solid #e2e8f0;
-  margin-bottom: 14px;
-  padding-right: 6px;
+  margin-bottom: 8px;
+  padding-right: 2px;
 }
 
 .math-pv-cell {
-  width: 36px;
+  width: 28px;
   text-align: center;
 }
 
 .math-pv-dot {
-  width: 14px;
+  width: 12px;
   color: #ef4444;
   text-align: center;
 }
@@ -2492,17 +2508,17 @@ p {
   display: flex;
   justify-content: flex-end;
   align-items: center;
-  gap: 16px;
-  font-size: 2rem;
+  gap: 8px;
+  font-size: 1.5rem;
   font-weight: 800;
   color: #0f172a;
-  line-height: 1.45;
-  padding-right: 6px;
+  line-height: 1.35;
+  padding-right: 2px;
   font-variant-numeric: tabular-nums;
 }
 
 .math-calc-cell {
-  width: 36px;
+  width: 28px;
   text-align: center;
 }
 
@@ -2513,14 +2529,14 @@ p {
 
 .math-calc-cell.math-unit {
   color: #64748b;
-  font-size: 1.7rem;
+  font-size: 1.35rem;
 }
 
 .math-calc-cell.math-dot {
-  width: 14px;
+  width: 12px;
   color: #ef4444;
   font-weight: 900;
-  font-size: 2.2rem;
+  font-size: 1.6rem;
   line-height: 0.8;
   display: flex;
   justify-content: center;
@@ -2538,35 +2554,35 @@ p {
 /* Divider Lines */
 .math-calc-divider {
   border: none;
-  height: 3px;
+  height: 2.5px;
   background: #0f172a;
-  margin: 10px 0;
+  margin: 6px 0;
   border-radius: 2px;
 }
 
 .math-calc-double-divider {
   border: none;
-  border-top: 3.5px solid #0f172a;
-  border-bottom: 3.5px solid #0f172a;
-  height: 10px;
-  margin: 10px 0 6px;
+  border-top: 3px solid #0f172a;
+  border-bottom: 3px solid #0f172a;
+  height: 7px;
+  margin: 6px 0 4px;
 }
 
 /* Carries Row */
 .math-calc-carries {
   display: flex;
   justify-content: flex-end;
-  gap: 16px;
-  font-size: 1.25rem;
+  gap: 8px;
+  font-size: 1rem;
   font-weight: 900;
   color: #dc2626;
-  padding-right: 6px;
-  margin-top: 4px;
+  padding-right: 2px;
+  margin-top: 2px;
 }
 
 /* Result Row */
 .math-calc-row.math-result {
-  font-size: 2.25rem;
+  font-size: 1.6rem;
   font-weight: 900;
   color: #15803d;
 }
@@ -2579,12 +2595,12 @@ p {
 .math-borrow-top-row {
   display: flex;
   justify-content: flex-end;
-  gap: 16px;
-  font-size: 1.35rem;
+  gap: 8px;
+  font-size: 1rem;
   font-weight: 900;
   color: #dc2626;
-  padding-right: 6px;
-  margin-bottom: 4px;
+  padding-right: 2px;
+  margin-bottom: 2px;
 }
 
 .math-borrow-cell {
@@ -2779,7 +2795,7 @@ p {
     margin-top: 2px;
   }
   .tutor-speech-text {
-    font-size: 0.86rem;
+    font-size: 0.875rem;
     line-height: 1.5;
   }
 }
@@ -3026,7 +3042,7 @@ p {
 }
 
 .math-bidmas-tier-badge .tier-order {
-  font-size: 0.72rem;
+  font-size: 0.875rem;
   letter-spacing: 0.5px;
   text-transform: uppercase;
   margin-top: 4px;
@@ -3126,7 +3142,7 @@ p {
 }
 
 .math-stepdown-tag {
-  font-size: 0.78rem;
+  font-size: 0.875rem;
   font-weight: 800;
   text-transform: uppercase;
   padding: 4px 10px;
@@ -3260,13 +3276,13 @@ p {
   .badge-pill-accent,
   .badge-pill-gold,
   .badge-pill-outline {
-    font-size: 0.85rem !important;
+    font-size: 0.875rem !important;
     padding: 4px 10px !important;
     letter-spacing: 0.02em !important;
   }
   .revision-hero-meta-bar {
     gap: 8px !important;
-    font-size: 0.80rem !important;
+    font-size: 0.875rem !important;
     padding-top: 12px !important;
     margin-top: 6px !important;
     border-top: 1px solid rgba(255, 255, 255, 0.1) !important;
@@ -3275,7 +3291,7 @@ p {
     box-sizing: border-box !important;
   }
   .hero-meta-item {
-    font-size: 0.80rem !important;
+    font-size: 0.875rem !important;
     gap: 6px !important;
   }
   .hero-quick-actions {
@@ -3291,7 +3307,7 @@ p {
     width: 100% !important;
     justify-content: center !important;
     padding: 9px 14px !important;
-    font-size: 0.84rem !important;
+    font-size: 0.875rem !important;
     border-radius: 8px !important;
   }
   /* Resized hero visual card and book/concept image: full width in portrait view */
@@ -3324,14 +3340,14 @@ p {
   }
   .revision-hero-caption-bar {
     padding: 7px 10px 4px !important;
-    font-size: 0.76rem !important;
+    font-size: 0.875rem !important;
     line-height: 1.35 !important;
     width: 100% !important;
     max-width: 100% !important;
     box-sizing: border-box !important;
   }
   .revision-hero-caption-bar strong {
-    font-size: 0.72rem !important;
+    font-size: 0.875rem !important;
     gap: 4px !important;
     margin-bottom: 2px !important;
   }
@@ -3473,14 +3489,14 @@ p {
     width: 100% !important;
     max-width: 100% !important;
     min-width: 0 !important;
-    font-size: 0.85rem !important;
+    font-size: 0.875rem !important;
   }
   .mfs-topic-body th,
   .mfs-topic-body td,
   .table-responsive th,
   .table-responsive td {
     padding: 6px 4px !important;
-    font-size: 0.82rem !important;
+    font-size: 0.875rem !important;
     line-height: 1.4 !important;
     white-space: normal !important;
     word-break: break-word !important;
@@ -3506,7 +3522,7 @@ p {
     max-width: 100% !important;
   }
   .rule-card-amber p {
-    font-size: 0.85rem !important;
+    font-size: 0.875rem !important;
     line-height: 1.45 !important;
     width: 100% !important;
     max-width: 100% !important;
@@ -3645,11 +3661,11 @@ p {
     border-radius: 8px !important;
   }
   .examiner-guidance-header {
-    font-size: 0.82rem !important;
+    font-size: 0.875rem !important;
     gap: 6px !important;
   }
   .examiner-guidance-text {
-    font-size: 0.80rem !important;
+    font-size: 0.875rem !important;
     line-height: 1.45 !important;
   }
 
@@ -3672,7 +3688,7 @@ p {
     max-width: 100% !important;
   }
   .examiner-pitfall-desc {
-    font-size: 0.85rem !important;
+    font-size: 0.875rem !important;
     line-height: 1.45 !important;
     margin-bottom: 8px !important;
     width: 100% !important;
@@ -3680,7 +3696,7 @@ p {
   }
   .examiner-pitfall-fix {
     padding: 8px 10px !important;
-    font-size: 0.82rem !important;
+    font-size: 0.875rem !important;
     line-height: 1.4 !important;
     width: 100% !important;
     max-width: 100% !important;
@@ -3839,7 +3855,7 @@ p {
   }
 
   .practice-q-stem em {
-    font-size: 0.84rem !important;
+    font-size: 0.875rem !important;
   }
 
   .practice-q-stem .math-frac {
@@ -3905,12 +3921,12 @@ p {
   .practice-interactive-wrap label,
   .working-scratchpad-label,
   .practice-notes-label {
-    font-size: 0.76rem !important;
+    font-size: 0.875rem !important;
     font-weight: 700 !important;
     color: #475569 !important;
     margin-bottom: 4px !important;
     display: block !important;
-    line-height: 1.3 !important;
+    line-height: 1.4 !important;
   }
 
   .practice-scratchpad,
@@ -3940,10 +3956,11 @@ p {
   .btn-reveal-solution,
   .btn-toggle-solution {
     width: 100% !important;
-    padding: 7px 12px !important;
-    font-size: 0.78rem !important;
+    min-height: 44px !important;
+    padding: 9px 14px !important;
+    font-size: 0.9375rem !important;
     font-weight: 700 !important;
-    border-radius: 6px !important;
+    border-radius: 8px !important;
     display: flex !important;
     justify-content: center !important;
     align-items: center !important;
@@ -3958,11 +3975,11 @@ p {
 
   .practice-solution-drawer,
   .solution-drawer {
-    padding: 8px 10px !important;
+    padding: 10px 12px !important;
     margin-top: 8px !important;
     background: #f0fdf4 !important;
     border: 1px solid #86efac !important;
-    border-radius: 6px !important;
+    border-radius: 8px !important;
     width: 100% !important;
     box-sizing: border-box !important;
   }
@@ -3973,15 +3990,15 @@ p {
     font-weight: 800 !important;
     color: #166534 !important;
     margin-bottom: 6px !important;
-    line-height: 1.3 !important;
+    line-height: 1.35 !important;
   }
 
   .practice-solution-drawer div,
   .practice-solution-drawer p,
   .practice-solution-drawer span,
   .practice-solution-drawer li {
-    font-size: 0.80rem !important;
-    line-height: 1.4 !important;
+    font-size: 0.9375rem !important;
+    line-height: 1.55 !important;
   }
 
   .practice-solution-drawer strong {
@@ -3990,11 +4007,11 @@ p {
 
   .practice-solution-drawer .math-col-board,
   .solution-drawer .math-col-board {
-    padding: 6px 8px !important;
-    margin: 4px 0 6px 0 !important;
-    font-size: 0.80rem !important;
-    border-radius: 4px !important;
-    width: 100% !important;
+    padding: 10px 12px !important;
+    margin: 6px auto !important;
+    font-size: 0.9375rem !important;
+    border-radius: 8px !important;
+    width: fit-content !important;
     max-width: 100% !important;
     box-sizing: border-box !important;
     overflow-x: auto !important;
@@ -4002,22 +4019,22 @@ p {
   }
 
   .practice-solution-drawer .math-col-board div {
-    font-size: 0.80rem !important;
-    line-height: 1.4 !important;
+    font-size: 0.9375rem !important;
+    line-height: 1.5 !important;
   }
 
   .practice-solution-drawer div[style*="font-size:1."],
   .practice-solution-drawer div[style*="font-size: 1."],
   .practice-solution-drawer strong[style*="font-size:1."],
   .practice-solution-drawer strong[style*="font-size: 1."] {
-    font-size: 0.85rem !important;
-    line-height: 1.4 !important;
+    font-size: 0.9375rem !important;
+    line-height: 1.5 !important;
   }
 
   .practice-solution-drawer div:has(> strong:only-child),
   .practice-solution-drawer div[style*="color:#166534"],
   .practice-solution-drawer div[style*="color:#15803d"] {
-    font-size: 0.82rem !important;
+    font-size: 0.9375rem !important;
     font-weight: 800 !important;
     margin-top: 6px !important;
   }
@@ -4025,8 +4042,8 @@ p {
   .practice-solution-drawer div[style*="italic"],
   .practice-solution-drawer .solution-tip,
   .practice-solution-drawer .examiner-tip {
-    font-size: 0.98rem !important;
-    line-height: 1.35 !important;
+    font-size: 0.95rem !important;
+    line-height: 1.5 !important;
     color: #15803d !important;
     font-style: italic !important;
     margin-top: 4px !important;
@@ -4109,22 +4126,22 @@ p {
 
   .model-scenario p,
   .model-scenario span {
-    font-size: 0.78rem !important;
-    line-height: 1.35 !important;
+    font-size: 0.9375rem !important;
+    line-height: 1.5 !important;
     margin-bottom: 4px !important;
   }
 
   .model-q-stem {
-    font-size: 0.84rem !important;
-    line-height: 1.45 !important;
+    font-size: 0.95rem !important;
+    line-height: 1.55 !important;
     color: #1e293b !important;
     width: 100% !important;
     box-sizing: border-box !important;
   }
 
   .model-q-stem * {
-    font-size: 0.84rem !important;
-    line-height: 1.45 !important;
+    font-size: 0.95rem !important;
+    line-height: 1.55 !important;
   }
 
   .model-steps-container {
@@ -4169,25 +4186,26 @@ p {
   }
 
   .model-step-col-desc * {
-    font-size: 0.80rem !important;
-    line-height: 1.4 !important;
+    font-size: 0.9375rem !important;
+    line-height: 1.55 !important;
   }
 
   .model-step-col-desc .math-col-board {
-    padding: 6px 8px !important;
-    margin: 4px 0 !important;
-    font-size: 0.80rem !important;
-    width: 100% !important;
+    padding: 10px 14px !important;
+    margin: 6px auto !important;
+    font-size: 0.9375rem !important;
+    width: fit-content !important;
+    max-width: 100% !important;
     box-sizing: border-box !important;
   }
 
   .model-step-col-desc .math-col-board div {
-    font-size: 0.80rem !important;
-    line-height: 1.4 !important;
+    font-size: 0.9375rem !important;
+    line-height: 1.5 !important;
   }
 
   .model-step-col-desc .math-col-board strong {
-    font-size: 0.84rem !important;
+    font-size: 0.95rem !important;
   }
 
   .model-step-col-criteria {
@@ -4196,17 +4214,17 @@ p {
   }
 
   .criteria-badge-teal {
-    font-size: 0.90rem !important;
-    padding: 2px 6px !important;
-    border-radius: 4px !important;
+    font-size: 0.875rem !important;
+    padding: 4px 8px !important;
+    border-radius: 6px !important;
     display: inline-block !important;
   }
 
   .model-final-answer {
     margin-top: 10px !important;
     padding: 10px 14px !important;
-    font-size: 1.05rem !important;
-    line-height: 1.35 !important;
+    font-size: 1rem !important;
+    line-height: 1.5 !important;
     width: 100% !important;
     box-sizing: border-box !important;
     gap: 8px !important;
@@ -4214,7 +4232,7 @@ p {
 
   .model-final-answer div,
   .model-final-answer strong {
-    font-size: 0.80rem !important;
+    font-size: 0.95rem !important;
   }
 
   .model-final-answer i {
@@ -4223,25 +4241,25 @@ p {
 
   .examiner-guidance-box {
     margin-top: 8px !important;
-    padding: 6px 8px !important;
+    padding: 10px 12px !important;
     width: 100% !important;
     box-sizing: border-box !important;
   }
 
   .examiner-guidance-header {
-    font-size: 0.76rem !important;
+    font-size: 0.875rem !important;
     font-weight: 700 !important;
     margin-bottom: 4px !important;
   }
 
   .examiner-guidance-text {
-    font-size: 0.76rem !important;
-    line-height: 1.35 !important;
+    font-size: 0.9375rem !important;
+    line-height: 1.5 !important;
   }
 
   /* 10. MATH VISUAL BOARDS & FORMULAS (FULL WIDTH) */
   .math-visual-card {
-    padding: 10px 10px !important;
+    padding: 12px 12px !important;
     margin: 10px 0 !important;
     width: 100% !important;
     max-width: 100% !important;
@@ -4251,35 +4269,37 @@ p {
     box-sizing: border-box !important;
   }
   .math-visual-card-title {
-    font-size: 0.95rem !important;
+    font-size: 1rem !important;
     margin-bottom: 6px !important;
   }
   .math-step-explanation {
-    font-size: 0.84rem !important;
-    line-height: 1.45 !important;
+    font-size: 0.9375rem !important;
+    line-height: 1.55 !important;
   }
   .math-col-board {
-    padding: 6px 8px !important;
-    font-size: 1.10rem !important;
+    padding: 10px 12px !important;
+    font-size: 1.15rem !important;
+    width: fit-content !important;
     max-width: 100% !important;
+    margin-inline: auto !important;
     overflow-x: auto !important;
   }
   .math-calc-cell {
     font-size: 1.25rem !important;
-    min-width: 20px !important;
-    height: 30px !important;
+    min-width: 22px !important;
+    height: auto !important;
   }
   .math-pv-header {
-    font-size: 0.70rem !important;
+    font-size: 0.875rem !important;
   }
   .math-stepdown-line {
-    font-size: 1.02rem !important;
+    font-size: 1rem !important;
     gap: 6px !important;
     padding: 6px 8px !important;
   }
   .math-stepdown-tag {
-    font-size: 0.70rem !important;
-    padding: 3px 6px !important;
+    font-size: 0.875rem !important;
+    padding: 3px 8px !important;
   }
   .math-frac-bracket-board {
     padding: 10px 8px !important;
@@ -4304,11 +4324,11 @@ p {
     padding: 12px 14px !important;
   }
   .download-card-title {
-    font-size: 0.95rem !important;
+    font-size: 1rem !important;
   }
   .btn-download-action {
-    padding: 8px 12px !important;
-    font-size: 0.80rem !important;
+    padding: 9px 14px !important;
+    font-size: 0.875rem !important;
   }
 }
 
@@ -4458,7 +4478,7 @@ p {
   }
 
   .practice-q-stem em {
-    font-size: 0.84rem !important;
+    font-size: 0.875rem !important;
   }
 
   .practice-q-stem .math-frac {
@@ -4524,12 +4544,12 @@ p {
   .practice-interactive-wrap label,
   .working-scratchpad-label,
   .practice-notes-label {
-    font-size: 0.76rem !important;
+    font-size: 0.875rem !important;
     font-weight: 700 !important;
     color: #475569 !important;
     margin-bottom: 4px !important;
     display: block !important;
-    line-height: 1.3 !important;
+    line-height: 1.4 !important;
   }
 
   .practice-scratchpad,
@@ -4559,10 +4579,11 @@ p {
   .btn-reveal-solution,
   .btn-toggle-solution {
     width: 100% !important;
-    padding: 7px 12px !important;
-    font-size: 0.78rem !important;
+    min-height: 44px !important;
+    padding: 9px 14px !important;
+    font-size: 0.9375rem !important;
     font-weight: 700 !important;
-    border-radius: 6px !important;
+    border-radius: 8px !important;
     display: flex !important;
     justify-content: center !important;
     align-items: center !important;
@@ -4577,11 +4598,11 @@ p {
 
   .practice-solution-drawer,
   .solution-drawer {
-    padding: 8px 10px !important;
+    padding: 10px 12px !important;
     margin-top: 8px !important;
     background: #f0fdf4 !important;
     border: 1px solid #86efac !important;
-    border-radius: 6px !important;
+    border-radius: 8px !important;
     width: 100% !important;
     box-sizing: border-box !important;
   }
@@ -4592,15 +4613,15 @@ p {
     font-weight: 800 !important;
     color: #166534 !important;
     margin-bottom: 6px !important;
-    line-height: 1.3 !important;
+    line-height: 1.35 !important;
   }
 
   .practice-solution-drawer div,
   .practice-solution-drawer p,
   .practice-solution-drawer span,
   .practice-solution-drawer li {
-    font-size: 0.80rem !important;
-    line-height: 1.4 !important;
+    font-size: 0.9375rem !important;
+    line-height: 1.55 !important;
   }
 
   .practice-solution-drawer strong {
@@ -4609,11 +4630,11 @@ p {
 
   .practice-solution-drawer .math-col-board,
   .solution-drawer .math-col-board {
-    padding: 6px 8px !important;
-    margin: 4px 0 6px 0 !important;
-    font-size: 0.80rem !important;
-    border-radius: 4px !important;
-    width: 100% !important;
+    padding: 10px 12px !important;
+    margin: 6px auto !important;
+    font-size: 0.9375rem !important;
+    border-radius: 8px !important;
+    width: fit-content !important;
     max-width: 100% !important;
     box-sizing: border-box !important;
     overflow-x: auto !important;
@@ -4621,22 +4642,22 @@ p {
   }
 
   .practice-solution-drawer .math-col-board div {
-    font-size: 0.80rem !important;
-    line-height: 1.4 !important;
+    font-size: 0.9375rem !important;
+    line-height: 1.5 !important;
   }
 
   .practice-solution-drawer div[style*="font-size:1."],
   .practice-solution-drawer div[style*="font-size: 1."],
   .practice-solution-drawer strong[style*="font-size:1."],
   .practice-solution-drawer strong[style*="font-size: 1."] {
-    font-size: 0.85rem !important;
-    line-height: 1.4 !important;
+    font-size: 0.9375rem !important;
+    line-height: 1.5 !important;
   }
 
   .practice-solution-drawer div:has(> strong:only-child),
   .practice-solution-drawer div[style*="color:#166534"],
   .practice-solution-drawer div[style*="color:#15803d"] {
-    font-size: 0.82rem !important;
+    font-size: 0.9375rem !important;
     font-weight: 800 !important;
     margin-top: 6px !important;
   }
@@ -4644,8 +4665,8 @@ p {
   .practice-solution-drawer div[style*="italic"],
   .practice-solution-drawer .solution-tip,
   .practice-solution-drawer .examiner-tip {
-    font-size: 0.98rem !important;
-    line-height: 1.35 !important;
+    font-size: 0.95rem !important;
+    line-height: 1.5 !important;
     color: #15803d !important;
     font-style: italic !important;
     margin-top: 4px !important;
@@ -4706,18 +4727,18 @@ p {
   }
 
   .math-pv-row {
-    font-size: 0.76rem !important;
+    font-size: 0.875rem !important;
     padding-bottom: 4px !important;
     margin-bottom: 6px !important;
   }
 
   .math-calc-row {
-    font-size: 1.15rem !important;
+    font-size: 1.25rem !important;
     line-height: 1.35 !important;
   }
 
   .math-calc-row.math-result {
-    font-size: 1.22rem !important;
+    font-size: 1.32rem !important;
   }
 
   .math-pv-cell,
@@ -4755,7 +4776,7 @@ p {
   }
 
   .math-bar-model.math-bar-dense .math-bar-cell {
-    font-size: 0.65rem !important;
+    font-size: 0.875rem !important;
     padding: 5px 1px !important;
   }
 
@@ -4786,7 +4807,7 @@ p {
   .math-master-table th,
   .math-master-table td {
     padding: 7px 6px !important;
-    font-size: 0.86rem !important;
+    font-size: 0.875rem !important;
     line-height: 1.35 !important;
   }
 }
@@ -4810,7 +4831,7 @@ p {
   background: rgba(8, 145, 178, 0.24);
   border: 1px solid rgba(103, 232, 249, 0.45);
   color: #67e8f9;
-  font-size: 0.85rem;
+  font-size: 0.875rem;
   font-weight: 800;
   padding: 4px 12px;
   border-radius: 9999px;
@@ -4829,7 +4850,7 @@ p {
   color: #e2e8f0;
   border-radius: 8px;
   padding: 5px 11px;
-  font-size: 0.82rem;
+  font-size: 0.875rem;
   display: inline-flex;
   align-items: center;
   gap: 6px;
@@ -4933,7 +4954,7 @@ p {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  font-size: 0.78rem;
+  font-size: 0.875rem;
   font-weight: 600;
   color: #475569;
   border-bottom: 1px solid #cbd5e1;
@@ -5036,7 +5057,7 @@ p {
   gap: 6px;
   background: #0891b2;
   color: #ffffff;
-  font-size: 0.8rem;
+  font-size: 0.875rem;
   font-weight: 800;
   padding: 4px 12px;
   border-radius: 9999px;
@@ -5083,7 +5104,7 @@ p {
 .dfs-mark-tag {
   background: #dc2626;
   color: #ffffff;
-  font-size: 0.74rem;
+  font-size: 0.875rem;
   font-weight: 800;
   padding: 2px 8px;
   border-radius: 4px;
@@ -5140,7 +5161,7 @@ p {
 .dfs-drill-q-num {
   background: #ecfeff;
   color: #0e7490;
-  font-size: 0.8rem;
+  font-size: 0.875rem;
   font-weight: 800;
   padding: 3px 8px;
   border-radius: 6px;
@@ -5241,7 +5262,7 @@ p {
 }
 
 .dfs-autosave-status {
-  font-size: 0.8rem;
+  font-size: 0.875rem;
   color: #10b981;
   display: inline-flex;
   align-items: center;
@@ -5350,7 +5371,7 @@ p {
   border: 1px solid #cbd5e1;
   padding: 7px 13px;
   border-radius: 8px;
-  font-size: 0.85rem;
+  font-size: 0.875rem;
   font-weight: 700;
   cursor: pointer;
 }
@@ -5376,7 +5397,7 @@ p {
   background: #e0f2fe;
   color: #0369a1;
   font-weight: 800;
-  font-size: 0.82rem;
+  font-size: 0.875rem;
   padding: 4px 8px;
   border-radius: 6px;
   white-space: nowrap;
@@ -5487,7 +5508,7 @@ p {
   display: flex;
   flex-direction: column;
   gap: 4px;
-  font-size: 0.85rem;
+  font-size: 0.875rem;
   font-weight: 700;
   color: #334155;
 }
@@ -5648,7 +5669,7 @@ p {
   gap: 6px;
   padding: 8px 14px;
   border-radius: 6px;
-  font-size: 0.85rem;
+  font-size: 0.875rem;
   font-weight: 700;
   text-decoration: none;
 }
@@ -5665,7 +5686,7 @@ p {
   border-radius: 12px;
 }
 .dfs-rev-links-title {
-  font-size: 0.86rem;
+  font-size: 0.875rem;
   font-weight: 700;
   color: #64748b;
   text-transform: uppercase;
@@ -5679,7 +5700,7 @@ p {
   border: 1px solid #a5f3fc;
   border-radius: 20px;
   padding: 6px 14px;
-  font-size: 0.86rem;
+  font-size: 0.875rem;
   font-weight: 600;
   text-decoration: none;
   display: inline-flex;
@@ -5735,7 +5756,7 @@ p {
   box-shadow: 0 2px 6px rgba(15, 23, 42, 0.04);
 }
 .math-calc-callout-label {
-  font-size: 0.72rem;
+  font-size: 0.875rem;
   font-weight: 800;
   text-transform: uppercase;
   letter-spacing: 0.05em;
@@ -5829,7 +5850,7 @@ p {
   gap: 10px;
   pointer-events: none;
   color: #e2e8f0;
-  font-size: 0.82rem;
+  font-size: 0.875rem;
   font-weight: 700;
 }
 .mfs-yt-badge-pill {
@@ -5849,7 +5870,7 @@ p {
     left: 10px;
     right: 10px;
     bottom: 8px;
-    font-size: 0.74rem;
+    font-size: 0.875rem;
   }
 }
 
@@ -6094,7 +6115,7 @@ html[data-dyslexia="true"] .mfs-l1-tutor-tip {
   align-items: center;
   justify-content: space-between;
   gap: 8px;
-  font-size: 0.86rem;
+  font-size: 0.875rem;
   letter-spacing: 0.03em;
   padding-bottom: 10px;
   margin-bottom: 10px;
@@ -6102,7 +6123,7 @@ html[data-dyslexia="true"] .mfs-l1-tutor-tip {
 
 .sidebar-toc-link {
   padding: 8px 10px;
-  font-size: 0.87rem;
+  font-size: 0.875rem;
   line-height: 1.35;
   border-radius: 8px;
 }
@@ -6134,7 +6155,7 @@ html[data-dyslexia="true"] .mfs-l1-tutor-tip {
   white-space: normal !important;
   text-align: left !important;
   line-height: 1.3 !important;
-  font-size: 0.82rem !important;
+  font-size: 0.875rem !important;
   padding: 8px 12px !important;
   border-radius: 8px !important;
   justify-content: flex-start !important;
@@ -6196,7 +6217,7 @@ html[data-dyslexia="true"] .mfs-l1-tutor-tip {
   border: none !important;
   border-top: 1px solid rgba(255, 255, 255, 0.08) !important;
   border-radius: 0 !important;
-  font-size: 0.84rem !important;
+  font-size: 0.875rem !important;
   font-weight: 700 !important;
   cursor: pointer !important;
   box-sizing: border-box !important;
@@ -6256,7 +6277,7 @@ html[data-dyslexia="true"] .mfs-l1-tutor-tip {
   border: 1px solid #26395c !important;
   border-radius: 8px !important;
   padding: 6px 10px !important;
-  font-size: 0.78rem !important;
+  font-size: 0.875rem !important;
   font-weight: 600 !important;
   white-space: nowrap !important;
   transition: all 0.15s ease;
@@ -6404,11 +6425,11 @@ html[data-dyslexia="true"] .mfs-l1-tutor-tip {
 .revision-sidebar.toc-drawer-open .sidebar-toc-title {
   white-space: nowrap;
   flex-wrap: nowrap;
-  font-size: 0.80rem;
+  font-size: 0.875rem;
 }
 .revision-sidebar.toc-drawer-open .sidebar-toc-title > span:nth-child(2) {
   margin-left: auto;
-  font-size: 0.75rem;
+  font-size: 0.875rem;
 }
 .mfs-toc-close-btn {
   background: #f1f5f9;
@@ -6435,7 +6456,7 @@ html[data-dyslexia="true"] .mfs-l1-tutor-tip {
     bottom: 16px;
     left: 14px;
     padding: 9px 15px;
-    font-size: 0.84rem;
+    font-size: 0.875rem;
     max-width: calc(100vw - 28px);
   }
   .revision-sidebar.toc-drawer-open {
@@ -6579,7 +6600,7 @@ html[data-dyslexia="true"] .mfs-l1-tutor-tip {
   background: var(--accent-light, #eff6ff);
 }
 .mfs-model-acc-hint {
-  font-size: 0.80rem;
+  font-size: 0.875rem;
   font-weight: 600;
   color: #64748b;
   margin-left: auto;
@@ -6633,7 +6654,7 @@ html[data-dyslexia="true"] .mfs-l1-tutor-tip {
   border: 1px solid #bfdbfe;
   border-radius: 999px;
   padding: 4px 12px;
-  font-size: 0.82rem;
+  font-size: 0.875rem;
   font-weight: 800;
   letter-spacing: 0.01em;
 }
@@ -6733,7 +6754,7 @@ html[data-dyslexia="true"] .mfs-l1-tutor-tip {
   flex: 1;
 }
 .rw-card-tag {
-  font-size: 0.78rem;
+  font-size: 0.875rem;
   font-weight: 800;
   color: #0369a1;
   display: inline-flex;
@@ -6782,7 +6803,7 @@ html[data-dyslexia="true"] .mfs-l1-tutor-tip {
 }
 .rw-story-caption {
   padding: 9px 12px;
-  font-size: 0.86rem;
+  font-size: 0.875rem;
   line-height: 1.45;
   color: #475569;
   font-weight: 600;
@@ -6873,7 +6894,7 @@ html[data-dyslexia="true"] .mfs-l1-tutor-tip {
   background: #0284c7;
   color: #ffffff;
   font-weight: 800;
-  font-size: 0.86rem;
+  font-size: 0.875rem;
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -6962,6 +6983,373 @@ html[data-dyslexia="true"] .mfs-l1-tutor-tip {
   font-size: 0.93rem;
   line-height: 1.55;
   color: #1e293b;
+}
+
+/* ==========================================================================
+   COMPACT PLACE VALUE BOARD, BUS-STOP DIVISION & DIAGRAM ERGONOMICS (2026-12)
+   - Stops Place Value grids, bus-stop division, column sums & SVGs from bloating
+   - Enforces dyslexia-safe >= 14px pills / 15-16px body across desktop, tablet & mobile
+   ========================================================================== */
+.mfs-topic-body {
+  padding: 16px 18px !important;
+}
+
+.math-step-list {
+  gap: 8px;
+}
+
+.math-step-item {
+  padding: 10px 14px;
+}
+
+.math-card-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 12px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid #e0f2fe;
+}
+
+.math-card-badge {
+  background: #e0f2fe;
+  color: #0369a1;
+  font-size: var(--mfs-text-xs, 0.875rem);
+  font-weight: 700;
+  padding: 4px 12px;
+  border-radius: 9999px;
+  text-transform: none;
+  letter-spacing: 0.01em;
+}
+
+.math-card-title {
+  font-size: var(--mfs-text-lg, 1.1875rem);
+  font-weight: 800;
+  color: #0f172a;
+}
+
+/* Compact 7-Column Place Value Board */
+.mfs-pv-board {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 6px;
+  margin-bottom: 12px;
+  text-align: center;
+}
+
+.mfs-pv-col {
+  border-radius: 10px;
+  padding: 8px 4px;
+  border: 1.5px solid #cbd5e1;
+  background: #f8fafc;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+}
+
+.mfs-pv-col--millions {
+  background: #f0f9ff;
+  border-color: #0284c7;
+  --pv-accent: #0284c7;
+  --pv-pill-bg: #e0f2fe;
+}
+
+.mfs-pv-col--thousands {
+  background: #fff7ed;
+  border-color: #ea580c;
+  --pv-accent: #c2410c;
+  --pv-pill-bg: #ffedd5;
+}
+
+.mfs-pv-col--units {
+  background: #f0fdf4;
+  border-color: #16a34a;
+  --pv-accent: #15803d;
+  --pv-pill-bg: #dcfce7;
+}
+
+.mfs-pv-name {
+  font-size: var(--mfs-text-xs, 0.875rem);
+  font-weight: 800;
+  color: var(--pv-accent, #0369a1);
+  line-height: 1.2;
+}
+
+.mfs-pv-unit {
+  font-size: var(--mfs-text-xs, 0.875rem);
+  color: #475569;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.mfs-pv-digit {
+  font-size: 1.55rem;
+  font-weight: 900;
+  color: #0f172a;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.15;
+  margin: 2px 0;
+}
+
+.mfs-pv-digit--zero {
+  color: #64748b;
+}
+
+.mfs-pv-val {
+  font-size: var(--mfs-text-xs, 0.875rem);
+  font-weight: 800;
+  color: var(--pv-accent, #0369a1);
+  background: var(--pv-pill-bg, #e0f2fe);
+  border-radius: 6px;
+  padding: 2px 6px;
+  font-variant-numeric: tabular-nums;
+  max-width: 100%;
+}
+
+.mfs-pv-summary {
+  background: #f8fafc;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  padding: 12px 14px;
+}
+
+.mfs-pv-spoken-label {
+  font-size: var(--mfs-text-xs, 0.875rem);
+  font-weight: 700;
+  color: #475569;
+  margin-bottom: 4px;
+}
+
+.mfs-pv-spoken-text {
+  font-size: var(--mfs-text-lg, 1.1875rem);
+  font-weight: 800;
+  color: #0f172a;
+  margin-bottom: 10px;
+  line-height: 1.4;
+}
+
+.mfs-pv-qa-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 10px;
+}
+
+.mfs-pv-qa-card {
+  background: var(--bg-card, #ffffff);
+  border-left: 4px solid #0284c7;
+  padding: 8px 12px;
+  border-radius: 6px;
+  font-size: var(--mfs-text-sm, 0.9375rem);
+  color: #334155;
+  line-height: 1.45;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+}
+
+.mfs-pv-qa-card--orange {
+  border-left-color: #ea580c;
+}
+
+@media (max-width: 640px) {
+  .mfs-pv-board {
+    min-width: 470px;
+  }
+}
+
+/* Compact Bus-Stop Division Layout (No horizontal empty stretch) */
+.mfs-bus-stop-board {
+  width: fit-content;
+  max-width: 100%;
+  min-width: 0 !important;
+  margin: 0 auto;
+  padding: 14px 18px !important;
+  align-items: center;
+}
+
+.mfs-bus-stop {
+  display: inline-flex;
+  flex-direction: column;
+  width: fit-content;
+  max-width: 100%;
+  font-variant-numeric: tabular-nums;
+}
+
+.mfs-bus-quotient-row {
+  display: flex;
+  align-items: center;
+  margin-bottom: 4px;
+}
+
+.mfs-bus-divisor-spacer {
+  width: 34px;
+  flex-shrink: 0;
+}
+
+.mfs-bus-quotient-digits {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 0 8px 0 12px;
+  border-left: 3px solid transparent;
+  font-size: 1.5rem;
+  font-weight: 900;
+  color: #15803d;
+  line-height: 1.2;
+}
+
+.mfs-bus-dividend-row {
+  display: inline-flex;
+  align-items: center;
+}
+
+.mfs-bus-divisor {
+  width: 34px;
+  flex-shrink: 0;
+  text-align: center;
+  font-size: 1.55rem;
+  font-weight: 900;
+  color: #0369a1;
+  padding-right: 4px;
+}
+
+.mfs-bus-frame {
+  flex: 0 1 auto !important;
+  border-top: 3px solid #0f172a;
+  border-left: 3px solid #0f172a;
+  border-top-left-radius: 5px;
+  padding: 8px 8px 6px 10px;
+  background: #ffffff;
+}
+
+.mfs-bus-dividend-digits {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: #0f172a;
+  line-height: 1.2;
+}
+
+.mfs-bus-cell {
+  width: 24px;
+  text-align: center;
+  position: relative;
+}
+
+.mfs-bus-dot {
+  width: 10px;
+  text-align: center;
+  color: #ef4444;
+  font-size: 1.55rem;
+  font-weight: 900;
+  line-height: 0.9;
+}
+
+.mfs-bus-carry {
+  position: absolute;
+  left: -4px;
+  top: -8px;
+  font-size: 0.875rem;
+  color: #dc2626;
+  font-weight: 900;
+}
+
+.mfs-bus-trail {
+  background: #dcfce7;
+  color: #15803d;
+  border-radius: 4px;
+  font-weight: 900;
+}
+
+.mfs-bus-answer {
+  text-align: center;
+  font-size: var(--mfs-text-sm, 0.9375rem);
+  color: #15803d;
+  font-weight: 800;
+  margin-top: 10px;
+  background: #f0fdf4;
+  border: 1px solid #86efac;
+  border-radius: 6px;
+  padding: 4px 12px;
+}
+
+/* Ergonomic Diagram & SVG Compaction Across All Revision Pages */
+.diagram-panel-box svg[viewBox],
+.math-visual-card svg[viewBox],
+.revision-content svg[viewBox]:not(.fa-svg):not([width="16"]):not([width="18"]):not([width="20"]):not([width="24"]) {
+  max-width: min(100%, 580px) !important;
+  max-height: 290px;
+  width: auto;
+  height: auto;
+  display: block;
+  margin: 8px auto;
+}
+
+.rw-section {
+  padding: 18px 20px;
+}
+
+.rw-photo-wrap {
+  max-height: 210px;
+}
+
+.mfs-scroll-x-mobile {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* Mobile & Portrait Tablet Width Maximisation & Readable Floors */
+@media (max-width: 768px) {
+  .mfs-topic-body {
+    padding: 12px 10px !important;
+  }
+  .math-visual-card {
+    padding: 12px 10px !important;
+    margin: 10px 0 14px !important;
+  }
+  .mfs-topic-title {
+    font-size: 1.08rem !important;
+    line-height: 1.35 !important;
+  }
+  .mfs-topic-stem {
+    font-size: 0.9375rem !important;
+    line-height: 1.5 !important;
+  }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+  .revision-content p,
+  .revision-content li,
+  .math-step-desc,
+  .math-step-explain,
+  .model-q-stem {
+    font-size: 1rem !important;
+    line-height: 1.65 !important;
+  }
+}
+
+.math-col-board:has(.math-calc-row, .math-pv-row) {
+  max-width: min(100%, 320px);
+  width: fit-content;
+}
+
+.math-col-board > div {
+  max-width: 100%;
+  white-space: normal;
+}
+
+.rw-kicker,
+.rw-card-tag,
+.download-tile-desc,
+.download-combo-btn,
+.mfs-vc-pill,
+.mfs-vc-tutor-pill,
+.mfs-vc-progress {
+  font-size: 0.875rem;
 }
 
 

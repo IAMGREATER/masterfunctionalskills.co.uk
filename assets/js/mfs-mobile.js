@@ -451,6 +451,9 @@
 
     // Initialize Mobile Collapsible Section Touchlines (homepage + long hubs/FAQs)
     initMobileSectionDrawers();
+
+    // Initialize Mobile-Only Compact Selling Card Toggles (courses, exams, shop, exam-*)
+    initMobileSellingCards();
   }
 
   /**
@@ -1107,6 +1110,7 @@
 
     var page = (window.location.pathname.split('/').pop() || 'index.html').toLowerCase();
     if (!page || page === '/') page = 'index.html';
+    if (page.indexOf('.') === -1) page = page + '.html';
 
     // 1. Homepage: keep Hero, Awarding Bodies, Hub Cards & Pocket Revision Cards open; collapse everything below Pocket Revision Cards
     if (page === 'index.html') {
@@ -1146,8 +1150,9 @@
       }
     }
 
-    // 4. Exams page: keep Hero + #exam-pricing open; collapse every section below #exam-pricing
+    // 4. Exams page: keep Hero + #exam-pricing open; collapse Level 1/DFS strip & every section below #exam-pricing
     if (page === 'exams.html') {
+      makeSectionDrawer(document.querySelector('.mfs-l1-dfs-exam-strip'), 'Level 1, Level 2 & Digital Skills Exams', 'fa-layer-group');
       var pricing = document.getElementById('exam-pricing');
       if (pricing) {
         var exCur = pricing.nextElementSibling;
@@ -1157,6 +1162,37 @@
           }
           exCur = exCur.nextElementSibling;
         }
+      }
+    }
+
+    // 4b. Individual course selling pages: keep Hero & #packages open; collapse middle marketing & FAQ sections
+    if (/^course-(maths|english|digital-skills)/.test(page)) {
+      var heroSec = document.querySelector('section.mfs-hero-section');
+      document.body.querySelectorAll(':scope > section').forEach(function(sec) {
+        if (sec === heroSec || sec.id === 'packages') return;
+        makeSectionDrawer(sec, 'Course Details & Syllabus', 'fa-list-check');
+      });
+    }
+
+    // 4c. Study Shop FAQ block
+    if (page === 'shop.html') {
+      makeSectionDrawer(document.querySelector('.shop-faq-wrap'), 'Frequently Asked Questions', 'fa-circle-question');
+    }
+
+    // 4d. Tutors & Resource Hub: collapse the 6 bulky downloadable resource libraries on mobile
+    if (page === 'tutors.html') {
+      ['dfe-statutory', 'edexcel', 'city-guilds', 'open-awards', 'worksheets-library', 'curriculum-design'].forEach(function(id) {
+        makeSectionDrawer(document.getElementById(id), 'Tutor Resource Section', 'fa-folder-open');
+      });
+    }
+
+    // 4e. Book Exam optional sections: collapse Step 4 (Extra Time) and Step 5 (Optional Upgrades) cleanly
+    if (page === 'book-exam.html') {
+      makeSectionDrawer(document.getElementById('sectionStep4'), '4. Extra Time & Access Adjustments (Optional)', 'fa-universal-access');
+      var addonCard = document.getElementById('addonResitCard');
+      var step5Card = addonCard ? addonCard.closest('.booking-card') : null;
+      if (step5Card) {
+        makeSectionDrawer(step5Card, '5. Optional Pass Protection & Course Upgrade', 'fa-shield-halved');
       }
     }
 
@@ -1196,6 +1232,70 @@
           if (hint) hint.textContent = 'Hide';
         }
       }
+    });
+  }
+
+  function initMobileSellingCards() {
+    if (document.body.getAttribute('data-mob-selling-init') === 'true') return;
+    document.body.setAttribute('data-mob-selling-init', 'true');
+
+    function addCardExpander(card, targetNodes, label, openLabel) {
+      var nodes = Array.prototype.slice.call(targetNodes || []).filter(Boolean);
+      if (!card || nodes.length === 0) return;
+      if (nodes[0].parentNode && nodes[0].parentNode.classList.contains('mfs-mob-card-extra')) return;
+
+      var wrap = document.createElement('div');
+      wrap.className = 'mfs-mob-card-extra is-mob-card-collapsed';
+      var parent = nodes[0].parentNode;
+      parent.insertBefore(wrap, nodes[0]);
+      nodes.forEach(function(n) { wrap.appendChild(n); });
+
+      var btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'mfs-mob-card-more-btn';
+      btn.setAttribute('aria-expanded', 'false');
+      btn.innerHTML = '<span></span><i class="fa-solid fa-chevron-down mfs-mob-card-chev"></i>';
+      var lblSpan = btn.querySelector('span');
+      lblSpan.textContent = label;
+
+      btn.addEventListener('click', function() {
+        var isCollapsed = wrap.classList.toggle('is-mob-card-collapsed');
+        btn.setAttribute('aria-expanded', isCollapsed ? 'false' : 'true');
+        lblSpan.textContent = isCollapsed ? label : (openLabel || 'Hide details');
+      });
+
+      parent.insertBefore(btn, wrap);
+    }
+
+    // 1. Courses catalogue (.course-card-enhanced)
+    document.querySelectorAll('.course-card-enhanced').forEach(function(card) {
+      var feat = card.querySelector('.card-features-section');
+      if (!feat) return;
+      var cnt = feat.querySelectorAll('.card-checklist li').length;
+      addCardExpander(card, [feat], "What's included" + (cnt ? ' (' + cnt + ')' : ''), 'Hide features');
+    });
+
+    // 2. Exams hub cards (.exam-card-v2)
+    document.querySelectorAll('.exam-card-v2').forEach(function(card) {
+      var comp = card.querySelector('.card-component-box');
+      var list = card.querySelector('.card-features-list');
+      var teaser = card.querySelector('.card-addon-teaser');
+      addCardExpander(card, [comp, list, teaser], "Exam details & what's included", 'Hide details');
+    });
+
+    // 3. Individual course pricing cards (.pricing-card)
+    document.querySelectorAll('.pricing-card').forEach(function(card) {
+      var list = card.querySelector('ul.feature-check-list');
+      if (!list) return;
+      var cnt = list.querySelectorAll('li').length;
+      addCardExpander(card, [list], "What's included" + (cnt ? ' (' + cnt + ')' : ''), 'Hide features');
+    });
+
+    // 4. Individual exam landing pages (.native-grid-2 info card)
+    document.querySelectorAll('.native-grid-2 .native-card:not(.featured)').forEach(function(card) {
+      var list = card.querySelector('ul.native-check');
+      if (!list) return;
+      addCardExpander(card, [list], 'Exam breakdown & details', 'Hide breakdown');
     });
   }
 

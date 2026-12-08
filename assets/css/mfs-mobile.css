@@ -14,8 +14,12 @@
 .mfs-drawer-backdrop,
 .mfs-mobile-drawer,
 .mobile-card-gesture-hint,
-.mfs-mob-drawer-bar {
+.mfs-mob-drawer-bar,
+.mfs-mob-card-more-btn {
   display: none;
+}
+.mfs-mob-card-extra {
+  display: contents;
 }
 
 @media (max-width: 1024px),
@@ -7994,5 +7998,210 @@ html body .revision-content .rw-screenshot-wrap img:not(.tutor-avatar-img):not([
   }
   .mfs-mob-section-drawer--video > .mfs-mob-drawer-bar .mfs-mob-drawer-hint {
     color: #e0f2fe !important;
+  }
+
+  /* ==========================================================================
+     MOBILE-ONLY COMPACT SELLING, COURSE, EXAM BOOKING, SHOP & TUTOR PAGES (2026-12)
+     - Keeps desktop & tablet (>= 769px) 100% untouched via @media (max-width: 768px)
+     ========================================================================== */
+  .mfs-mob-card-extra {
+    display: block;
+  }
+  .mfs-mob-card-extra.is-mob-card-collapsed {
+    display: none !important;
+  }
+  .mfs-mob-card-more-btn {
+    display: flex !important;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    width: 100%;
+    min-height: 44px;
+    padding: 10px 14px;
+    margin: 10px 0 8px 0;
+    background: var(--bg-card-alt, #f8fafc);
+    color: var(--navy-dark, #0f172a);
+    border: 1.5px solid var(--border-hover, #cbd5e1);
+    border-radius: 10px;
+    font-family: 'Lexend', sans-serif;
+    font-size: 0.9rem;
+    font-weight: 700;
+    line-height: 1.3;
+    cursor: pointer;
+    box-sizing: border-box;
+    text-align: left;
+  }
+  .mfs-mob-card-more-btn .mfs-mob-card-chev {
+    color: var(--accent, #0284c7);
+    font-size: 0.875rem;
+    transition: transform 0.18s ease;
+    flex-shrink: 0;
+  }
+  .mfs-mob-card-more-btn[aria-expanded="true"] {
+    background: var(--accent-light, #eff6ff);
+    border-color: var(--accent, #0284c7);
+  }
+  .mfs-mob-card-more-btn[aria-expanded="true"] .mfs-mob-card-chev {
+    transform: rotate(180deg);
+  }
+  .exam-card-v2 > .mfs-mob-card-more-btn {
+    width: calc(100% - 28px);
+    margin: 10px 14px 12px 14px;
+  }
+
+  /* Hide decorative secondary hero panels & trust bars above selling cards on phone */
+  .courses-hero .mfs-hero-grid > div:last-child,
+  body:has(#packages) .mfs-hero-section .mfs-hero-grid > div:last-child,
+  body:has(#productGrid) .mfs-hero-section .moat-strip,
+  body:has(#productGrid) .mfs-hero-section .mfs-hero-grid > div:last-child,
+  .exam-hero-trust-bar {
+    display: none !important;
+  }
+
+  /* Calm, compact spacing on Courses cards */
+  .courses-hero {
+    padding: 24px 0 !important;
+  }
+  #courses-catalogue {
+    padding: 24px 0 32px !important;
+  }
+  .course-card-enhanced .banner-icon-circle,
+  .course-card-enhanced .banner-category-name,
+  .course-card-enhanced .card-meta-bar,
+  .course-card-enhanced .pricing-subtext {
+    display: none !important;
+  }
+  .course-card-enhanced .card-hero-banner {
+    padding: 12px 14px !important;
+  }
+  .course-card-enhanced .banner-top-row {
+    margin-bottom: 6px !important;
+  }
+  .course-card-enhanced .banner-course-title {
+    font-size: 1.15rem !important;
+    line-height: 1.25 !important;
+  }
+  .course-card-enhanced .card-main-body {
+    padding: 10px 14px 6px !important;
+  }
+  .course-card-enhanced .card-pitch-text {
+    font-size: 0.9375rem !important;
+    line-height: 1.45 !important;
+    margin-bottom: 8px !important;
+  }
+  .course-card-enhanced .card-bottom-actions {
+    padding: 12px 14px 14px !important;
+  }
+  .course-card-enhanced .card-pricing-box {
+    margin-bottom: 10px !important;
+  }
+  .course-card-enhanced .price-number {
+    font-size: 1.85rem !important;
+  }
+  .course-card-enhanced .card-buttons-group {
+    gap: 8px !important;
+  }
+  .course-card-enhanced .btn-card-enrol,
+  .course-card-enhanced .btn-card-syllabus {
+    padding: 10px 14px !important;
+  }
+
+  /* Calm, compact spacing on Exams cards */
+  body:has(#exam-pricing) .mfs-hero {
+    padding: 24px 0 20px !important;
+  }
+  .exam-card-v2 .banner-icon-box,
+  .exam-card-v2 .price-caption,
+  .exam-card-v2 .banner-title-box p,
+  #exam-pricing .section-head p {
+    display: none !important;
+  }
+  .exam-packages-grid {
+    gap: 14px !important;
+  }
+  .exam-card-v2 .exam-popular-ribbon {
+    padding: 6px 12px !important;
+    font-size: 0.875rem !important;
+  }
+  .exam-card-v2 .card-banner {
+    padding: 10px 14px !important;
+  }
+  .exam-card-v2 .banner-meta-row {
+    margin-bottom: 6px !important;
+  }
+  .exam-card-v2 .card-pricing-area {
+    padding: 10px 14px !important;
+  }
+  .exam-card-v2 .turnaround-pill {
+    margin-top: 6px !important;
+  }
+  .exam-card-v2 .price-figure {
+    font-size: 2rem !important;
+  }
+  .exam-card-v2 > .mfs-mob-card-more-btn {
+    margin: 6px 14px 8px 14px;
+  }
+  .exam-card-v2 .card-action-footer {
+    padding: 10px 14px 12px !important;
+  }
+  .exam-card-v2 .card-component-box {
+    margin: 8px 14px 0 !important;
+  }
+  .exam-card-v2 .card-features-list {
+    padding: 12px 16px !important;
+  }
+  .exam-card-v2 .card-addon-teaser {
+    margin: 0 14px 12px !important;
+  }
+  #exam-pricing {
+    padding: 20px 0 24px !important;
+  }
+  #exam-pricing .section-head {
+    margin-bottom: 14px !important;
+  }
+
+  /* Book Exam page: show full description only on selected option & align optional step drawers */
+  .booking-card.mfs-mob-section-drawer.is-mob-collapsed {
+    padding: 0 !important;
+    margin-bottom: 14px !important;
+  }
+  .booking-card.mfs-mob-section-drawer:not(.is-mob-collapsed) > .mfs-mob-drawer-bar {
+    width: 100%;
+    margin: 0 0 14px 0;
+  }
+  .booking-wrapper .subject-option {
+    padding: 14px 14px !important;
+  }
+  .booking-wrapper .subject-option:not(.selected) .subject-meta {
+    display: none !important;
+  }
+  .booking-wrapper .subject-price-row {
+    margin-top: 10px !important;
+    padding-top: 8px !important;
+  }
+  .booking-wrapper .adjustment-option:not(:has(input:checked)) .adjustment-text span {
+    display: none !important;
+  }
+  .booking-wrapper .addon-card {
+    padding: 14px !important;
+  }
+  .booking-wrapper .addon-card:not(.selected) .addon-details p {
+    display: none !important;
+  }
+
+  /* Shop FAQ touchline (cards already use 5I horizontal layout) */
+  .shop-faq-wrap.mfs-mob-section-drawer.is-mob-collapsed {
+    padding: 0 !important;
+    margin-top: 20px !important;
+  }
+
+  /* Individual exam-*.html pages: put booking/price card right below hero on phone */
+  .native-grid-2 {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 16px !important;
+  }
+  .native-grid-2 .native-card.featured {
+    order: -1 !important;
   }
 }

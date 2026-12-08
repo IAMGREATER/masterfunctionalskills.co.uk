@@ -6637,9 +6637,22 @@ a[href^="mailto:"] { overflow-wrap: anywhere !important; word-break: break-word 
   .revision-page-wrapper,
   .revision-content,
   .dfs-layout-wrap .mfs-container,
-  .mfs-directory-section .mfs-container {
+  .mfs-directory-section .mfs-container,
+  .rf-shell,
+  .hub-toolbar-container,
+  .hub-domain-section,
+  .past-papers-container,
+  .video-hero-container,
+  .video-station-container,
+  .video-main-content,
+  .calc-container,
+  .faq-container,
+  .mem-wrap,
+  .section-wrap > .mfs-container,
+  .mfs-section > .mfs-container {
     width: 100% !important;
     max-width: 100% !important;
+    min-width: 0 !important;
     padding-left: 12px !important;
     padding-right: 12px !important;
     box-sizing: border-box !important;
@@ -6991,5 +7004,178 @@ a[href^="mailto:"] { overflow-wrap: anywhere !important; word-break: break-word 
     color: var(--accent, #0284c7);
     width: 18px;
     text-align: center;
+  }
+
+  /* 7. Universal Phone Consistency Across All Landing, Hub & Tool Pages */
+  input,
+  select,
+  textarea {
+    font-size: 16px !important;
+  }
+
+  .mfs-hero-section.mfs-hero-compact,
+  .courses-hero,
+  .tutor-hero,
+  .tools-hero,
+  .mfs-hero,
+  .contact-hero,
+  .membership-hero,
+  .native-hero,
+  .rf-hero,
+  .video-hero-section {
+    padding: 18px 0 20px !important;
+  }
+  .hub-hero {
+    padding: 18px 12px 20px !important;
+  }
+  .hub-hero-title-box {
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+    margin: 0 auto 8px auto !important;
+    backdrop-filter: none !important;
+  }
+  .mfs-hero-section.mfs-hero-compact h1,
+  .courses-hero h1,
+  .tutor-hero h1,
+  .tools-hero h1,
+  .mfs-hero h1,
+  .contact-hero h1,
+  .membership-hero h1,
+  .native-hero h1,
+  .rf-hero-title,
+  .hub-hero h1,
+  .hub-hero-title,
+  .video-hero-section h1 {
+    font-size: 1.48rem !important;
+    line-height: 1.25 !important;
+    margin: 0 0 8px 0 !important;
+  }
+  .mfs-hero-section.mfs-hero-compact .hero-description,
+  .courses-hero p,
+  .tutor-hero p,
+  .tools-hero p,
+  .mfs-hero p,
+  .contact-hero p,
+  .membership-hero p,
+  .native-hero p,
+  .rf-hero-sub,
+  .hub-hero p {
+    font-size: 0.96rem !important;
+    line-height: 1.55 !important;
+    margin: 0 0 12px 0 !important;
+  }
+  .rf-hero-actions,
+  .exam-hero-trust-bar,
+  .styles-explainer,
+  .view-toggle-wrapper {
+    display: none !important;
+  }
+  .hero-badge-tag,
+  .section-tag {
+    display: inline-block !important;
+    padding: 5px 12px !important;
+    border-radius: 10px !important;
+    font-size: 0.78rem !important;
+    line-height: 1.38 !important;
+    max-width: 100% !important;
+    margin-bottom: 10px !important;
+    text-transform: none !important;
+  }
+
+  .mfs-features-section,
+  .mfs-faq-section,
+  .section-wrap,
+  .mfs-section,
+  .tools-benefits-section,
+  .feature-strip-section,
+  .comparison-section,
+  .rf-main {
+    padding: 18px 0 !important;
+  }
+
+  .mfs-revise-hub-grid,
+  .basics-module-grid,
+  .faq-grid,
+  .rf-cards-grid,
+  .rf-pair-grid,
+  .rf-cmp-grid,
+  .rf-sorter-grid,
+  .rf-formula-row,
+  .rf-exam-tips-grid,
+  .mem-grid,
+  .tools-grid,
+  .acceptance-grid {
+    display: grid !important;
+    grid-template-columns: 1fr !important;
+    gap: 12px !important;
+  }
+  .mfs-revise-hub-grid {
+    gap: 20px !important;
+    padding-top: 8px;
+  }
+  .mem-grid {
+    margin: 18px auto 24px !important;
+  }
+
+  .rf-section,
+  .basics-unit-card,
+  .faq-card,
+  .mem-card,
+  .benefit-card,
+  .acceptance-card,
+  .exam-card-v2 {
+    padding: 16px 14px !important;
+    margin-bottom: 12px !important;
+    border-radius: 12px !important;
+  }
+  .rf-h2,
+  .basics-unit-card h3,
+  .faq-card h3 {
+    font-size: 1.12rem !important;
+    line-height: 1.3 !important;
+  }
+  .rf-lead,
+  .rf-card-row,
+  .basics-unit-card p,
+  .faq-card p {
+    font-size: 0.96rem !important;
+    line-height: 1.6 !important;
+  }
+
+  /* Worksheets Domain Pills: smooth 1-row swipe strip without crowding */
+  .hub-toolbar {
+    padding: 12px !important;
+    gap: 10px !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+  }
+  .hub-domain-pills {
+    display: flex !important;
+    flex-wrap: nowrap !important;
+    overflow-x: auto !important;
+    gap: 8px !important;
+    padding-bottom: 4px !important;
+    -webkit-overflow-scrolling: touch;
+  }
+  .hub-domain-pill {
+    flex-shrink: 0 !important;
+    white-space: nowrap !important;
+    min-height: 38px !important;
+  }
+
+  /* Primary Button & Tab Tap Floors */
+  .btn-card-action,
+  .btn-hero-accent,
+  .btn-hero-navy,
+  .btn-hero-outline,
+  .btn-hero-primary,
+  .btn-hero-secondary,
+  .btn-card-enrol,
+  .rf-tab-btn,
+  .rf-cmp-pill,
+  .rf-sort-btn {
+    min-height: 44px !important;
   }
 }

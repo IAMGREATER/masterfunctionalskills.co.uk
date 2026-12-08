@@ -7547,28 +7547,39 @@ a[href^="mailto:"] { overflow-wrap: anywhere !important; word-break: break-word 
   font-size: 0.875rem !important;
 }
 
-/* Real-Life photo scaling & typography hierarchy on mobile/tablet (<= 1024px) */
+/* Real-Life photo scaling (all viewports & zoom levels) */
+.rw-photo-wrap,
+.rw-screenshot-wrap {
+  width: 100% !important;
+  aspect-ratio: 16 / 10 !important;
+  height: auto !important;
+  max-height: none !important;
+}
+html body .revision-content .rw-photo-wrap img:not(.tutor-avatar-img):not([src*="avatars/"]):not(.mfs-yt-poster),
+html body .revision-content .real-photo-card img:not(.tutor-avatar-img):not([src*="avatars/"]):not(.mfs-yt-poster),
+html body .revision-hero-img-wrap img:not(.tutor-avatar-img):not([src*="avatars/"]):not(.mfs-yt-poster) {
+  width: 100% !important;
+  height: 100% !important;
+  max-width: 100% !important;
+  max-height: none !important;
+  margin: 0 !important;
+  object-fit: cover !important;
+  object-position: center 15% !important;
+  border-radius: 0 !important;
+  display: block !important;
+}
+html body .revision-content .rw-screenshot-wrap img:not(.tutor-avatar-img):not([src*="avatars/"]):not(.mfs-yt-poster) {
+  width: 100% !important;
+  height: 100% !important;
+  max-width: 100% !important;
+  max-height: none !important;
+  margin: 0 !important;
+  object-fit: contain !important;
+  display: block !important;
+}
+
+/* Real-Life typography hierarchy on mobile/tablet (<= 1024px) */
 @media (max-width: 1024px) {
-  html body .revision-content .rw-photo-wrap img:not(.tutor-avatar-img):not([src*="avatars/"]):not(.mfs-yt-poster) {
-    width: 100% !important;
-    height: 100% !important;
-    max-width: 100% !important;
-    max-height: none !important;
-    margin: 0 !important;
-    object-fit: cover !important;
-    object-position: center 15% !important;
-    border-radius: 0 !important;
-    display: block !important;
-  }
-  html body .revision-content .rw-screenshot-wrap img:not(.tutor-avatar-img):not([src*="avatars/"]):not(.mfs-yt-poster) {
-    width: 100% !important;
-    height: 100% !important;
-    max-width: 100% !important;
-    max-height: none !important;
-    margin: 0 !important;
-    object-fit: contain !important;
-    display: block !important;
-  }
   html body .revision-content .rw-card-title,
   html body .revision-content .rw-story-body h3,
   html body .revision-content .rw-inline-context-title {

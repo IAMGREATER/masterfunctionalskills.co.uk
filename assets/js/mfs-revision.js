@@ -1100,12 +1100,106 @@ document.addEventListener('DOMContentLoaded', function() {
 
 
 /* ==========================================================================
-   8-STEP LEARNING JOURNEY: progress bar that follows the learner down the page
-   - Highlights the current step, ticks off steps already passed
-   - Shows "Step X of 8 · title" on tablet/phone
-   - Opens the matching collapsed section on phones when a step is tapped
+   READING PROGRESS LINE + 8-STEP LEARNING JOURNEY
+   - Thin green completion line across all revision pages:
+     * Desktop (> 1024px): glued beneath sticky .mfs-navbar banner
+     * Mobile & Tablet (<= 1024px / touch): fixed at the very top (top: 0)
+   - Static 8-step journey bar at top of pilot lesson, tracking current step
    ========================================================================== */
 (function () {
+  function initReadProgressLine() {
+    if (!document.body) return;
+
+    var progress = document.querySelector('.mfs-read-progress');
+    var barFill = null;
+    if (!progress) {
+      progress = document.createElement('div');
+      progress.className = 'mfs-read-progress';
+      progress.setAttribute('role', 'progressbar');
+      progress.setAttribute('aria-label', 'Page reading progress');
+      progress.setAttribute('aria-valuemin', '0');
+      progress.setAttribute('aria-valuemax', '100');
+      progress.setAttribute('aria-valuenow', '0');
+      barFill = document.createElement('div');
+      barFill.className = 'mfs-read-progress-fill';
+      progress.appendChild(barFill);
+      document.body.appendChild(progress);
+    } else {
+      barFill = progress.querySelector('.mfs-read-progress-fill');
+    }
+    if (!barFill) return;
+
+    function getScrollMetrics() {
+      var docEl = document.documentElement;
+      var body = document.body;
+      var se = document.scrollingElement || docEl;
+      var winY = window.pageYOffset || window.scrollY || 0;
+      var seTop = se ? se.scrollTop : 0;
+      var bodyTop = body ? body.scrollTop : 0;
+      var docTop = docEl ? docEl.scrollTop : 0;
+      var scrollTop = Math.max(winY, seTop, bodyTop, docTop);
+      var maxScroll = 0;
+      if (body && bodyTop > 0 && body.scrollHeight > body.clientHeight) {
+        maxScroll = body.scrollHeight - body.clientHeight;
+      } else if (se && se.scrollHeight > se.clientHeight) {
+        maxScroll = se.scrollHeight - se.clientHeight;
+      } else {
+        var sh = Math.max(docEl ? docEl.scrollHeight : 0, body ? body.scrollHeight : 0);
+        maxScroll = Math.max(0, sh - window.innerHeight);
+      }
+      return { scrollTop: scrollTop, maxScroll: maxScroll };
+    }
+
+    function positionBar() {
+      var nav = document.querySelector('.mfs-navbar');
+      if (nav) {
+        var pos = getComputedStyle(nav).position;
+        if (pos === 'sticky' || pos === 'fixed') {
+          var rect = nav.getBoundingClientRect();
+          progress.style.setProperty('--mfs-progress-top', Math.max(0, Math.round(rect.bottom)) + 'px');
+          return;
+        }
+      }
+      progress.style.setProperty('--mfs-progress-top', '0px');
+    }
+
+    function updateProgress() {
+      positionBar();
+      var m = getScrollMetrics();
+      var pct = 0;
+      if (m.maxScroll > 0) {
+        if (m.scrollTop >= m.maxScroll - 2) {
+          pct = 100;
+        } else {
+          pct = Math.min(100, Math.max(0, (m.scrollTop / m.maxScroll) * 100));
+        }
+      }
+      barFill.style.width = pct.toFixed(2) + '%';
+      progress.setAttribute('aria-valuenow', String(Math.round(pct)));
+    }
+
+    var scheduled = false;
+    function scheduleUpdate() {
+      if (scheduled) return;
+      scheduled = true;
+      window.requestAnimationFrame(function () {
+        scheduled = false;
+        updateProgress();
+      });
+    }
+
+    window.addEventListener('scroll', scheduleUpdate, { passive: true });
+    document.addEventListener('scroll', scheduleUpdate, { passive: true, capture: true });
+    window.addEventListener('resize', scheduleUpdate, { passive: true });
+    window.addEventListener('load', scheduleUpdate);
+    document.addEventListener('click', function (e) {
+      if (e.target && e.target.closest && e.target.closest('.mfs-mob-acc-btn, summary')) {
+        setTimeout(scheduleUpdate, 60);
+      }
+    }, { passive: true });
+    updateProgress();
+  }
+
   function initJourney() {
     var bar = document.querySelector('.mfs-journey');
     if (!bar) return;
@@ -1124,8 +1218,7 @@ document.addEventListener('DOMContentLoaded', function() {
         var pos = getComputedStyle(nav).position;
         if (pos === 'sticky' || pos === 'fixed') top = nav.getBoundingClientRect().height;
       }
-      bar.style.setProperty('--mfs-journey-top', (top + 8) + 'px');
-      return top + bar.getBoundingClientRect().height + 24;
+      return top + 16;
     }
 
     var offset = stickyTop();
@@ -1185,15 +1278,20 @@ document.addEventListener('DOMContentLoaded', function() {
       if (!target) return;
       e.preventDefault();
       openStep(id);
-      target.style.scrollMarginTop = (offset - 12) + 'px';
+      target.style.scrollMarginTop = offset + 'px';
       target.scrollIntoView({ behavior: 'smooth', block: 'start' });
       if (history.replaceState) history.replaceState(null, '', '#' + id);
     });
   }
 
-  if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', initJourney);
-  } else {
+  function initAll() {
+    initReadProgressLine();
     initJourney();
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initAll);
+  } else {
+    initAll();
   }
 })();

@@ -7336,9 +7336,12 @@ html[data-dyslexia="true"] .mfs-l1-tutor-tip {
   padding: 18px 20px;
 }
 
-.rw-photo-wrap {
+.rw-photo-wrap,
+.rw-screenshot-wrap {
+  width: 100%;
   aspect-ratio: 16 / 10;
-  max-height: 240px;
+  height: auto;
+  max-height: none;
 }
 
 .mfs-scroll-x-mobile {
@@ -7405,9 +7408,8 @@ html[data-dyslexia="true"] .mfs-l1-tutor-tip {
    Progress bar · step headers · next-step bridges · quick checks · next plan
    ========================================================================== */
 .mfs-journey {
-  position: sticky;
-  top: var(--mfs-journey-top, 0px);
-  z-index: 900;
+  position: relative;
+  z-index: 1;
   background: var(--bg-card, #ffffff);
   border: 1.5px solid var(--border, #e2e8f0);
   border-radius: 14px;
@@ -7483,6 +7485,7 @@ html[data-dyslexia="true"] .mfs-l1-tutor-tip {
   color: #ffffff;
 }
 .mfs-journey-track {
+  display: none;
   height: 5px;
   background: #e2e8f0;
   border-radius: 999px;
@@ -7502,7 +7505,7 @@ html[data-dyslexia="true"] .mfs-l1-tutor-tip {
   margin: 34px 0 14px;
   padding: 0 0 10px 16px;
   border-left: 5px solid #0284c7;
-  scroll-margin-top: 118px;
+  scroll-margin-top: 90px;
 }
 .mfs-step-header:first-of-type {
   margin-top: 6px;
@@ -7730,6 +7733,13 @@ html[data-dyslexia="true"] .mfs-l1-tutor-tip {
   .mfs-step-header {
     margin-top: 26px;
     padding-left: 12px;
+    scroll-margin-top: 18px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .mfs-step-header {
+    scroll-margin-top: 18px;
   }
 }
 
@@ -7740,31 +7750,31 @@ html[data-dyslexia="true"] .mfs-l1-tutor-tip {
 
 /* ==========================================================================
    REAL-LIFE PHOTO SCALING & CALM VISUAL DESIGN (2026-12)
-   - Stops mobile generic img rules from shrinking .rw-photo-wrap photos
+   - Stops zoomed-desktop & mobile generic img rules from shrinking photos
    - Enforces clear heading > body hierarchy across desktop, tablet & mobile
    - Unifies surfaces onto 2 calm layers + subtle sky-tinted number chips
    ========================================================================== */
-@media (max-width: 1024px) {
-  html body .revision-content .rw-photo-wrap img:not(.tutor-avatar-img):not([src*="avatars/"]):not(.mfs-yt-poster) {
-    width: 100% !important;
-    height: 100% !important;
-    max-width: 100% !important;
-    max-height: none !important;
-    margin: 0 !important;
-    object-fit: cover !important;
-    object-position: center 15% !important;
-    border-radius: 0 !important;
-    display: block !important;
-  }
-  html body .revision-content .rw-screenshot-wrap img:not(.tutor-avatar-img):not([src*="avatars/"]):not(.mfs-yt-poster) {
-    width: 100% !important;
-    height: 100% !important;
-    max-width: 100% !important;
-    max-height: none !important;
-    margin: 0 !important;
-    object-fit: contain !important;
-    display: block !important;
-  }
+html body .revision-content .rw-photo-wrap img:not(.tutor-avatar-img):not([src*="avatars/"]):not(.mfs-yt-poster),
+html body .revision-content .real-photo-card img:not(.tutor-avatar-img):not([src*="avatars/"]):not(.mfs-yt-poster),
+html body .revision-hero-img-wrap img:not(.tutor-avatar-img):not([src*="avatars/"]):not(.mfs-yt-poster) {
+  width: 100% !important;
+  height: 100% !important;
+  max-width: 100% !important;
+  max-height: none !important;
+  margin: 0 !important;
+  object-fit: cover !important;
+  object-position: center 15% !important;
+  border-radius: 0 !important;
+  display: block !important;
+}
+html body .revision-content .rw-screenshot-wrap img:not(.tutor-avatar-img):not([src*="avatars/"]):not(.mfs-yt-poster) {
+  width: 100% !important;
+  height: 100% !important;
+  max-width: 100% !important;
+  max-height: none !important;
+  margin: 0 !important;
+  object-fit: contain !important;
+  display: block !important;
 }
 
 html body .revision-content .rw-card-title,

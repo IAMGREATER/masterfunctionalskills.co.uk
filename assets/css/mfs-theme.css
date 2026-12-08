@@ -4776,3 +4776,45 @@ em, i:not([class*="fa"]), cite, dfn, var, address {
 input, select, textarea, button {
   font-family: inherit;
 }
+
+/* ==========================================================================
+   REVISION PAGE READING PROGRESS LINE (2026-12)
+   - Thin green completion line across full viewport width
+   - Desktop (> 1024px, fine pointer): attached directly under sticky .mfs-navbar
+   - Mobile & Tablet (<= 1024px / touch): fixed at the very top of viewport (top: 0)
+   ========================================================================== */
+.mfs-read-progress {
+  position: fixed;
+  left: 0;
+  right: 0;
+  top: var(--mfs-progress-top, 0px);
+  width: 100%;
+  height: 4px;
+  z-index: 1001;
+  background: rgba(22, 163, 74, 0.14);
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.mfs-read-progress-fill {
+  height: 100%;
+  width: 0%;
+  background: #16a34a;
+  transition: width 0.08s linear;
+  will-change: width;
+}
+
+@media (max-width: 1024px),
+       (orientation: landscape) and (max-height: 850px),
+       (max-height: 650px),
+       (hover: none) and (pointer: coarse) {
+  .mfs-read-progress {
+    top: 0 !important;
+  }
+}
+
+@media print {
+  .mfs-read-progress {
+    display: none !important;
+  }
+}

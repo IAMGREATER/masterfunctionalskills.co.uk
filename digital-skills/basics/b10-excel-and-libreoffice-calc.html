@@ -9,8 +9,8 @@
   <link rel="icon" type="image/svg+xml" href="../../assets/img/favicon.svg">
   <meta name="theme-color" content="#0f172a">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
-  <link rel="stylesheet" href="../../assets/css/mfs-theme.css?v=20261208v4">
-  <link rel="stylesheet" href="../../assets/css/mfs-revision.css?v=20261208v4">
+  <link rel="stylesheet" href="../../assets/css/mfs-theme.css?v=20261208v5">
+  <link rel="stylesheet" href="../../assets/css/mfs-revision.css?v=20261208v5">
   <link rel="stylesheet" href="../../assets/css/mfs-mobile.css?v=20261208v4">
   <script src="../../assets/js/mfs-pwa.js" defer></script>
 </head>
@@ -220,27 +220,42 @@
           <span style="font-size:0.86rem; color:#64748b; font-weight:700;">7 Sections</span>
         </div>
         <ul class="sidebar-toc-list" id="tocList">
-          <li><a href="#video-station" class="sidebar-toc-link"><i class="fa-solid fa-circle-play" style="color:#ef4444;"></i> Video Masterclass</a></li>
-          <!-- MFS-RW-PILOT:TOC-START -->
-          <li><a href="#real-world-life" class="sidebar-toc-link">Real-Life Uses</a></li>
-          <!-- MFS-RW-PILOT:TOC-END -->
-          <li><a href="#teaching" class="sidebar-toc-link"><i class="fa-solid fa-book-open"></i> Step-by-Step Guide</a></li>
-          <li><a href="#cheat-sheet" class="sidebar-toc-link"><i class="fa-solid fa-table-columns"></i> Reference Table</a></li>
-          <li><a href="#visuals" class="sidebar-toc-link"><i class="fa-regular fa-image"></i> Visual Screenshots</a></li>
-          <li><a href="#interactive-lab" class="sidebar-toc-link"><i class="fa-solid fa-laptop-code"></i> Practice Lab</a></li>
-          <li><a href="#traps" class="sidebar-toc-link"><i class="fa-solid fa-triangle-exclamation"></i> Beginner Traps</a></li>
-          <li><a href="#downloads" class="sidebar-toc-link"><i class="fa-regular fa-file-pdf"></i> Tasks &amp; Downloads</a></li>
+          <li><a href="#step-1" class="sidebar-toc-link"><i class="fa-solid fa-flag"></i> 1. Start here</a></li>
+          <li><a href="#step-2" class="sidebar-toc-link"><i class="fa-solid fa-earth-europe"></i> 2. See it in real life</a></li>
+          <li><a href="#step-3" class="sidebar-toc-link"><i class="fa-solid fa-stairs"></i> 3. Learn it step by step</a></li>
+          <li><a href="#step-4" class="sidebar-toc-link"><i class="fa-solid fa-lightbulb"></i> 4. Key rules</a></li>
+          <li><a href="#step-5" class="sidebar-toc-link"><i class="fa-solid fa-triangle-exclamation"></i> 5. Avoid these mistakes</a></li>
+          <li><a href="#step-6" class="sidebar-toc-link"><i class="fa-solid fa-forward"></i> 6. Keep going</a></li>
         </ul>
       </aside>
 
       <div class="revision-content">
+        <nav class="mfs-journey" style="--mfs-steps: 6;" aria-label="Your 6-step learning journey">
+          <div class="mfs-journey-now"><span class="mfs-journey-now-num">Step 1 of 6</span> <span class="mfs-journey-now-title">Start here</span></div>
+          <ol class="mfs-journey-steps">
+            <li><a href="#step-1" data-step="1"><span class="mfs-journey-dot">1</span><span class="mfs-journey-label">Start here</span></a></li>
+            <li><a href="#step-2" data-step="2"><span class="mfs-journey-dot">2</span><span class="mfs-journey-label">See it in real life</span></a></li>
+            <li><a href="#step-3" data-step="3"><span class="mfs-journey-dot">3</span><span class="mfs-journey-label">Learn it step by step</span></a></li>
+            <li><a href="#step-4" data-step="4"><span class="mfs-journey-dot">4</span><span class="mfs-journey-label">Key rules</span></a></li>
+            <li><a href="#step-5" data-step="5"><span class="mfs-journey-dot">5</span><span class="mfs-journey-label">Avoid these mistakes</span></a></li>
+            <li><a href="#step-6" data-step="6"><span class="mfs-journey-dot">6</span><span class="mfs-journey-label">Keep going</span></a></li>
+          </ol>
+          <div class="mfs-journey-track"><div class="mfs-journey-fill"></div></div>
+        </nav>
 
-        <section id="video-station" class="dfs-section" style="margin-bottom: 32px;">
+
+        
+        <div class="mfs-step-header" id="step-1" data-step="1">
+          <span class="mfs-step-num">Step 1 of 6</span>
+          <h2 class="mfs-step-title"><i class="fa-solid fa-flag"></i> Start here</h2>
+          <p class="mfs-step-purpose">What you will learn and the topic video</p>
+        </div>
+<section id="video-station" class="dfs-section" style="margin-bottom: 32px;">
           <div id="videoMasterclassStation" style="position:relative; border-radius:14px; overflow:hidden; background:#070d1e; box-shadow:0 10px 30px rgba(0,0,0,0.35);">
             <div class="video-exemplar-head" style="background:#070d1e; border: 2px solid #0284c7; border-bottom:0; border-radius:14px 14px 0 0; padding:18px 22px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px;">
               <div style="display:flex; align-items:center; gap:14px;">
                 <div>
-                  <div id="mcVideoTitle" style="color:#ffffff; font-size:1.18rem; font-weight:800; display:flex; align-items:center; gap:8px;">
+                  <div id="mcVideoTitle" style="color:#ffffff; font-size:1.18rem; font-weight:700; display:flex; align-items:center; gap:8px;">
                     <i class="fa-brands fa-youtube" style="color:#ef4444;"></i> Excel &amp; LibreOffice Calc Formulas &amp; Charts Guide
                   </div>
                   <div id="mcTutorMeta" style="color:#94a3b8; font-size:0.88rem; font-weight:600; margin-top:3px;">
@@ -280,7 +295,7 @@
         
         <div style="margin:18px 0; padding:18px 20px; border-radius:14px; background:linear-gradient(135deg,#0f172a,#1e293b); border:2px solid #0284c7; color:#f8fafc; display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:14px;">
           <div style="flex:1 1 280px;">
-            <div style="color:#38bdf8; font-weight:800; font-size:0.8rem; text-transform:uppercase; margin-bottom:4px;">Download Real Practice Files</div>
+            <div style="color:#38bdf8; font-weight:700; font-size:0.8rem; text-transform:uppercase; margin-bottom:4px;">Download Real Practice Files</div>
             <div style="font-size:0.95rem; line-height:1.5;">Contains 6 ready-to-edit .xlsx files (each with Instructions + Data tabs): Corner Shop Sales, Cafe Orders, Household Budget, Staff Pay, Stock Check =IF, and Full Sales + Chart Assessment.</div>
           </div>
           <a href="../../assets/downloads/dfs-basics/MFS Excel and Calc Practice Pack.zip" download class="btn-hero-accent" style="white-space:normal; text-align:center; justify-content:center; max-width:100%;"><i class="fa-solid fa-file-zipper"></i> Download 6 .xlsx Workbooks (.ZIP)</a>
@@ -292,7 +307,18 @@
         </div>
 
         <!-- MFS-RW-PILOT:LIFE-START -->
-        <section id="real-world-life" class="revision-section rw-section rw-life-section">
+        
+        <a class="mfs-step-next" href="#step-2">
+          <span class="mfs-step-next-label">Next: Step 2</span>
+          <span class="mfs-step-next-title">See it in real life <i class="fa-solid fa-arrow-down"></i></span>
+        </a>
+
+        <div class="mfs-step-header" id="step-2" data-step="2">
+          <span class="mfs-step-num">Step 2 of 6</span>
+          <h2 class="mfs-step-title"><i class="fa-solid fa-earth-europe"></i> See it in real life</h2>
+          <p class="mfs-step-purpose">Where this topic shows up at work and at home</p>
+        </div>
+<section id="real-world-life" class="revision-section rw-section rw-life-section">
           <div class="rw-head">
             <span class="rw-kicker"><i class="fa-solid fa-earth-europe"></i> Real Life • Digital Skills Basics</span>
           </div>
@@ -324,7 +350,18 @@
           </div>
         </section>
 <!-- MFS-RW-PILOT:LIFE-END -->
-        <section id="teaching" class="revision-section">
+        
+        <a class="mfs-step-next" href="#step-3">
+          <span class="mfs-step-next-label">Next: Step 3</span>
+          <span class="mfs-step-next-title">Learn it step by step <i class="fa-solid fa-arrow-down"></i></span>
+        </a>
+
+        <div class="mfs-step-header" id="step-3" data-step="3">
+          <span class="mfs-step-num">Step 3 of 6</span>
+          <h2 class="mfs-step-title"><i class="fa-solid fa-stairs"></i> Learn it step by step</h2>
+          <p class="mfs-step-purpose">Core skills broken down into clear steps</p>
+        </div>
+<section id="teaching" class="revision-section">
           <div class="section-header-row">
             <h2 class="section-title"><i class="fa-solid fa-book-open"></i> Step-by-Step Practical Guide</h2>
           </div>
@@ -410,7 +447,18 @@
           </div>
         </section>
 
-        <section id="cheat-sheet" class="revision-section">
+        
+        <a class="mfs-step-next" href="#step-4">
+          <span class="mfs-step-next-label">Next: Step 4</span>
+          <span class="mfs-step-next-title">Key rules <i class="fa-solid fa-arrow-down"></i></span>
+        </a>
+
+        <div class="mfs-step-header" id="step-4" data-step="4">
+          <span class="mfs-step-num">Step 4 of 6</span>
+          <h2 class="mfs-step-title"><i class="fa-solid fa-lightbulb"></i> Key rules</h2>
+          <p class="mfs-step-purpose">The main rules to remember</p>
+        </div>
+<section id="cheat-sheet" class="revision-section">
           <div class="section-header-row">
             <h2 class="section-title"><i class="fa-solid fa-table-columns"></i> Microsoft Excel vs LibreOffice Calc — Exact Formula &amp; Menu Translation</h2>
           </div>
@@ -460,7 +508,18 @@
           </div>
         </section>
 
-        <section id="traps" class="revision-section">
+        
+        <a class="mfs-step-next" href="#step-5">
+          <span class="mfs-step-next-label">Next: Step 5</span>
+          <span class="mfs-step-next-title">Avoid these mistakes <i class="fa-solid fa-arrow-down"></i></span>
+        </a>
+
+        <div class="mfs-step-header" id="step-5" data-step="5">
+          <span class="mfs-step-num">Step 5 of 6</span>
+          <h2 class="mfs-step-title"><i class="fa-solid fa-triangle-exclamation"></i> Avoid these mistakes</h2>
+          <p class="mfs-step-purpose">The slips that lose marks most often</p>
+        </div>
+<section id="traps" class="revision-section">
           <div class="section-header-row">
             <h2 class="section-title"><i class="fa-solid fa-triangle-exclamation"></i> Three Common Beginner Traps</h2>
           </div>
@@ -485,7 +544,18 @@
         </div>
         </section>
 
-        <section id="downloads" class="revision-section">
+        
+        <a class="mfs-step-next" href="#step-6">
+          <span class="mfs-step-next-label">Next: Step 6</span>
+          <span class="mfs-step-next-title">Keep going <i class="fa-solid fa-arrow-down"></i></span>
+        </a>
+
+        <div class="mfs-step-header" id="step-6" data-step="6">
+          <span class="mfs-step-num">Step 6 of 6</span>
+          <h2 class="mfs-step-title"><i class="fa-solid fa-forward"></i> Keep going</h2>
+          <p class="mfs-step-purpose">Practice sheets and your next step</p>
+        </div>
+<section id="downloads" class="revision-section">
           <div class="section-header-row">
             <h2 class="section-title"><i class="fa-solid fa-pen-ruler"></i> Guided Practical Task &amp; Printable Worksheets</h2>
           </div>
@@ -521,6 +591,15 @@
             </div>
           </div>
         </section>
+        <div class="mfs-next-plan">
+          <div class="mfs-next-plan-title"><i class="fa-solid fa-list-check"></i> What to do next</div>
+          <ol class="mfs-next-plan-list">
+            <li><strong>Quick Drills</strong> &mdash; about 10 minutes. Open or print the drills sheet above to warm up.</li>
+            <li><strong>Exam Practice</strong> &mdash; about 20&ndash;25 minutes. Then mark your work using the Answers sheet.</li>
+            <li><strong>Not sure?</strong> Go back to <a href="#step-3">Step 3</a> and read through the key steps again.</li>
+          </ol>
+        </div>
+
 
         <div class="dfs-topic-nav-bar">
           <div><a href="b09-powerpoint-and-libreoffice-impress.html" class="dfs-nav-btn"><i class="fa-solid fa-arrow-left"></i> Previous: PowerPoint &amp; LibreOffice Impress Practical Guide</a></div>

@@ -762,3 +762,117 @@ em, i:not([class*="fa"]), cite, dfn, var, address {
 input, select, textarea, button {
   font-family: inherit;
 }
+
+p strong,
+p b,
+li strong,
+li b,
+td strong,
+td b,
+dd strong,
+dd b {
+  font-weight: 600;
+}
+
+/* ==========================================================================
+   WORKSHEET PLAIN-ENGLISH GUIDE & SELF-CHECK (2026-12)
+   ========================================================================== */
+.mfs-ws-guide {
+  background: #f0f9ff;
+  border: 1px solid #bae6fd;
+  border-left: 4px solid #0284c7;
+  border-radius: 10px;
+  padding: 12px 16px;
+  margin: 14px 0 18px;
+  color: #0f172a;
+  font-size: 0.95rem;
+  line-height: 1.55;
+  break-inside: avoid;
+}
+
+.mfs-ws-guide-title {
+  font-weight: 700;
+  color: #0369a1;
+  margin-bottom: 6px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 1rem;
+}
+
+.mfs-ws-guide ol {
+  margin: 0;
+  padding-left: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.mfs-ws-checkin {
+  background: #f0fdf4;
+  border: 1px solid #86efac;
+  border-left: 4px solid #16a34a;
+  border-radius: 10px;
+  padding: 14px 16px;
+  margin: 20px 0 14px;
+  color: #0f172a;
+  font-size: 0.95rem;
+  line-height: 1.55;
+  break-inside: avoid;
+}
+
+.mfs-ws-checkin-title {
+  font-weight: 700;
+  color: #166534;
+  margin-bottom: 8px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 1rem;
+}
+
+.mfs-ws-checkin-list {
+  list-style: none;
+  margin: 0 0 8px;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.mfs-ws-checkin-box {
+  display: inline-block;
+  width: 15px;
+  height: 15px;
+  border: 1.5px solid #16a34a;
+  border-radius: 3px;
+  margin-right: 8px;
+  vertical-align: -2px;
+  background: #ffffff;
+}
+
+.mfs-ws-checkin-links {
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 1px dashed #86efac;
+  font-size: 0.92rem;
+  color: #1e293b;
+}
+
+.mfs-ws-checkin-links a {
+  color: #0369a1;
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+@media print {
+  .mfs-ws-guide,
+  .mfs-ws-checkin {
+    background: #ffffff !important;
+    border-color: #94a3b8 !important;
+    box-shadow: none !important;
+  }
+  .mfs-ws-checkin-links {
+    display: none !important;
+  }
+}

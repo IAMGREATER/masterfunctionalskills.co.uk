@@ -3850,7 +3850,7 @@ p {
   }
 
   .practice-q-stem strong {
-    font-weight: 700 !important;
+    font-weight: 600 !important;
     font-size: 1.02rem !important;
   }
 
@@ -4473,7 +4473,7 @@ p {
   }
 
   .practice-q-stem strong {
-    font-weight: 700 !important;
+    font-weight: 600 !important;
     font-size: 1.02rem !important;
   }
 
@@ -7435,7 +7435,7 @@ html[data-dyslexia="true"] .mfs-l1-tutor-tip {
   margin: 0;
   padding: 0;
   display: grid;
-  grid-template-columns: repeat(8, minmax(0, 1fr));
+  grid-template-columns: repeat(var(--mfs-steps, 8), minmax(0, 1fr));
   gap: 6px;
 }
 .mfs-journey-steps a {

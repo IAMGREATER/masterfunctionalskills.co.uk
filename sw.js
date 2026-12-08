@@ -1,4 +1,4 @@
-const CACHE_NAME = 'mfs-cache-v20261208-v29';
+const CACHE_NAME = 'mfs-cache-v20261208-v30';
 
 const RELATIVE_ASSETS = [
   '',

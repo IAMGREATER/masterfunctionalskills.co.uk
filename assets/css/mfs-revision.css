@@ -7152,9 +7152,53 @@ html[data-dyslexia="true"] .mfs-l1-tutor-tip {
   border-left-color: #ea580c;
 }
 
-@media (max-width: 640px) {
+@media (max-width: 720px) {
   .mfs-pv-board {
-    min-width: 470px;
+    grid-template-columns: 1fr;
+    min-width: 0;
+    gap: 6px;
+  }
+  .mfs-pv-col {
+    display: grid;
+    grid-template-columns: 1fr 44px minmax(92px, auto);
+    grid-template-rows: auto auto;
+    align-items: center;
+    column-gap: 10px;
+    row-gap: 1px;
+    padding: 8px 12px;
+    text-align: left;
+  }
+  .mfs-pv-name {
+    grid-column: 1;
+    grid-row: 1;
+    font-size: 0.9375rem !important;
+    font-weight: 700;
+  }
+  .mfs-pv-unit {
+    grid-column: 1;
+    grid-row: 2;
+    font-size: 0.875rem !important;
+    font-weight: 400;
+    color: #475569;
+  }
+  .mfs-pv-digit {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+    font-size: 1.5rem;
+    text-align: center;
+    margin: 0;
+  }
+  .mfs-pv-val {
+    grid-column: 3;
+    grid-row: 1 / span 2;
+    justify-self: end;
+    text-align: right;
+    white-space: nowrap;
+    padding: 4px 10px;
+    font-size: 0.9375rem !important;
+  }
+  .mfs-pv-qa-grid {
+    grid-template-columns: 1fr;
   }
 }
 
@@ -7293,7 +7337,8 @@ html[data-dyslexia="true"] .mfs-l1-tutor-tip {
 }
 
 .rw-photo-wrap {
-  max-height: 210px;
+  aspect-ratio: 16 / 10;
+  max-height: 240px;
 }
 
 .mfs-scroll-x-mobile {
@@ -7691,4 +7736,109 @@ html[data-dyslexia="true"] .mfs-l1-tutor-tip {
 /* Old 6-step loop is replaced by the journey bar where the journey exists */
 .revision-content:has(.mfs-journey) .mfs-learner-loop {
   display: none !important;
+}
+
+/* ==========================================================================
+   REAL-LIFE PHOTO SCALING & CALM VISUAL DESIGN (2026-12)
+   - Stops mobile generic img rules from shrinking .rw-photo-wrap photos
+   - Enforces clear heading > body hierarchy across desktop, tablet & mobile
+   - Unifies surfaces onto 2 calm layers + subtle sky-tinted number chips
+   ========================================================================== */
+@media (max-width: 1024px) {
+  html body .revision-content .rw-photo-wrap img:not(.tutor-avatar-img):not([src*="avatars/"]):not(.mfs-yt-poster) {
+    width: 100% !important;
+    height: 100% !important;
+    max-width: 100% !important;
+    max-height: none !important;
+    margin: 0 !important;
+    object-fit: cover !important;
+    object-position: center 15% !important;
+    border-radius: 0 !important;
+    display: block !important;
+  }
+  html body .revision-content .rw-screenshot-wrap img:not(.tutor-avatar-img):not([src*="avatars/"]):not(.mfs-yt-poster) {
+    width: 100% !important;
+    height: 100% !important;
+    max-width: 100% !important;
+    max-height: none !important;
+    margin: 0 !important;
+    object-fit: contain !important;
+    display: block !important;
+  }
+}
+
+html body .revision-content .rw-card-title,
+html body .revision-content .rw-story-body h3,
+html body .revision-content .rw-inline-context-title {
+  font-size: 1.125rem !important;
+  font-weight: 700 !important;
+  line-height: 1.35 !important;
+  color: var(--navy-dark, #0f172a) !important;
+  margin: 2px 0 6px !important;
+}
+
+.rw-intro,
+.rw-card-text,
+.rw-steps li,
+.rw-subi-tip {
+  font-size: 1rem !important;
+  font-weight: 400;
+  line-height: 1.65 !important;
+  color: #1e293b;
+}
+
+.rw-story-caption,
+.rw-prop-card {
+  font-size: 0.9375rem !important;
+  font-weight: 400;
+  line-height: 1.55 !important;
+}
+
+.rw-card-tag,
+.rw-kicker {
+  font-size: 0.875rem !important;
+  font-weight: 600 !important;
+}
+
+.rw-life-card,
+.rw-story-photo-card,
+.rw-prop-card,
+.rw-steps li {
+  background: var(--bg-card, #ffffff);
+  border: 1px solid var(--border, #e2e8f0);
+}
+
+.rw-prop-card {
+  border-top: 3px solid #0284c7;
+}
+
+.rw-section .rw-inline-context {
+  background: transparent !important;
+  border: none !important;
+  border-top: 1.5px solid var(--border, #e2e8f0) !important;
+  border-radius: 0 !important;
+  padding: 20px 0 0 !important;
+  margin: 22px 0 0 !important;
+}
+
+.rw-section code,
+.rw-inline-context code {
+  background: rgba(2, 132, 199, 0.08);
+  color: #0c4a6e;
+  font-weight: 600;
+  padding: 1px 5px;
+  border-radius: 4px;
+}
+
+.rw-card-body {
+  padding: 16px 16px 18px;
+  gap: 8px;
+}
+
+.rw-subi-tip {
+  background: #f0fdf4;
+  border: 1px solid #bbf7d0;
+  border-left: 4px solid #16a34a;
+  color: #14532d;
+  padding: 12px 16px;
 }

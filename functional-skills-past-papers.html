@@ -553,6 +553,108 @@
   <meta name="twitter:description" content="Download free genuine past papers, official mark schemes, and sit interactive online mock tests for Pearson Edexcel, City &amp; Guilds, Open Awards, NCFE, and AQA Functional Skills Maths, English, and Digital Skills.">
   <meta name="twitter:image" content="https://masterfunctionalskills.co.uk/assets/img/mfs-og-card.png">
   <!-- MFS-OG-END -->
+
+  <!-- SUBJECT COLOUR-CODED FRAMED PAPER GROUPS & REPEATED PILL CLEANUP -->
+  <style>
+    #papersDirectory .paper-group-section {
+      --pp-bg: #f1f5f9;
+      --pp-border: #94a3b8;
+      --pp-fg: #0f172a;
+      background: var(--bg-card, #ffffff);
+      border: 2px solid var(--pp-border);
+      border-radius: 14px;
+      margin-bottom: 28px;
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+    }
+    #papersDirectory .paper-group-section[data-subject="maths-level-2"] {
+      --pp-bg: #dbeafe;
+      --pp-border: #60a5fa;
+      --pp-fg: #1d4ed8;
+    }
+    #papersDirectory .paper-group-section[data-subject="maths-level-1"] {
+      --pp-bg: #e0f2fe;
+      --pp-border: #38bdf8;
+      --pp-fg: #0369a1;
+    }
+    #papersDirectory .paper-group-section[data-subject="english-level-2"] {
+      --pp-bg: #ede9fe;
+      --pp-border: #a78bfa;
+      --pp-fg: #6d28d9;
+    }
+    #papersDirectory .paper-group-section[data-subject="english-level-1"] {
+      --pp-bg: #f3e8ff;
+      --pp-border: #c084fc;
+      --pp-fg: #7e22ce;
+    }
+    #papersDirectory .paper-group-section[data-subject="digital-skills"] {
+      --pp-bg: #cffafe;
+      --pp-border: #22d3ee;
+      --pp-fg: #0e7490;
+    }
+
+    #papersDirectory .paper-group-header {
+      background: var(--pp-bg) !important;
+      border-bottom: 2px solid var(--pp-border) !important;
+      padding: 14px 20px !important;
+      margin-bottom: 0 !important;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    #papersDirectory .paper-group-title {
+      color: var(--pp-fg) !important;
+      margin: 0 !important;
+    }
+    #papersDirectory .paper-group-count {
+      background: rgba(255, 255, 255, 0.88) !important;
+      color: var(--pp-fg) !important;
+      border: 1px solid var(--pp-border) !important;
+      border-radius: 999px !important;
+      padding: 4px 12px !important;
+      font-weight: 700 !important;
+      font-size: 0.82rem !important;
+    }
+    #papersDirectory .paper-group-list {
+      padding: 14px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      background: var(--bg-card, #ffffff);
+    }
+    #papersDirectory .paper-group-list .past-paper-row {
+      margin-bottom: 0 !important;
+    }
+    #papersDirectory .paper-group-list .past-paper-row:hover {
+      border-color: var(--pp-border) !important;
+    }
+
+    /* Hide repeated board & subject pills inside grouped sections */
+    #papersDirectory .past-paper-row .past-paper-tag-board,
+    #papersDirectory .past-paper-row .past-paper-tag-subject {
+      display: none !important;
+    }
+    /* Collapse empty tag containers while keeping Legacy / New Spec pills visible */
+    #papersDirectory .past-paper-row .past-paper-tags:not(:has(.past-paper-tag-spec)),
+    body.mfs-multi-board-hub #papersDirectory .past-paper-row .past-paper-tags:not(:has(.past-paper-tag-spec)) {
+      display: none !important;
+    }
+    #papersDirectory .past-paper-row .past-paper-tags:has(.past-paper-tag-spec) {
+      margin-bottom: 4px !important;
+    }
+
+    @media (max-width: 768px) {
+      #papersDirectory .paper-group-header {
+        padding: 11px 12px !important;
+      }
+      #papersDirectory .paper-group-list {
+        padding: 10px 10px !important;
+        gap: 8px !important;
+      }
+    }
+  </style>
 </head>
 <body>
   <!-- UNIFORM MINIMAL NAVIGATION -->

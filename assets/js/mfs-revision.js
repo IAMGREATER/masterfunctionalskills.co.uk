@@ -977,7 +977,7 @@ document.addEventListener('DOMContentLoaded', function() {
     }
     if (!window.MfsVideoChecks && !document.querySelector('script[src*="mfs-video-checks.js"]')) {
       var sc = document.createElement('script');
-      sc.src = MFS_REV_ROOT + 'assets/js/mfs-video-checks.js?v=20261208a';
+      sc.src = MFS_REV_ROOT + 'assets/js/mfs-video-checks.js?v=20261208b';
       sc.defer = true;
       document.body.appendChild(sc);
     }

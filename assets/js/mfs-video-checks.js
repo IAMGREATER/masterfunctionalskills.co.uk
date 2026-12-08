@@ -7,7 +7,7 @@
 
   var STORAGE_PROGRESS = 'mfs_vc_progress_v1';
   var STORAGE_AUTOPAUSE = 'mfs_ccq_auto_pause';
-  var DATA_VERSION = '2026-12-08-v1';
+  var DATA_VERSION = '2026-12-08-v2';
   var LETTERS = ['A', 'B', 'C', 'D'];
 
   var _scriptEl = document.currentScript || document.querySelector('script[src*="mfs-video-checks.js"]');
@@ -115,6 +115,22 @@
       return data.videos[data.byYtId[identifier]];
     }
     return null;
+  }
+
+  function findCheckIdxForChapter(video, chapterIdx) {
+    if (!video || !video.checks || chapterIdx === null || chapterIdx === undefined) return -1;
+    return video.checks.findIndex(function (c) {
+      return c.chapterIdx === chapterIdx;
+    });
+  }
+
+  function hasPerQuestionChecks(video) {
+    if (!video || video.mode !== 'mock' || !video.chapters || !video.chapters.length || !video.checks || !video.checks.length) {
+      return false;
+    }
+    return video.chapters.some(function (ch) {
+      return Boolean(ch.isQuestion) && findCheckIdxForChapter(video, ch.idx) !== -1;
+    });
   }
 
   function ensureYouTubeApi() {
@@ -255,11 +271,12 @@
           if (!ch.isQuestion) continue;
           if (ctx.pausedChapterIdxs[ch.idx]) continue;
           if (prev < ch.end - 0.1 && t >= ch.end - 0.25) {
+            var checkIdx = findCheckIdxForChapter(ctx.video, ch.idx);
+            if (checkIdx === -1) continue;
             ctx.pausedChapterIdxs[ch.idx] = true;
             ctx.pausedChapter = ch;
             ctx.collapsed = false;
-            var checkIdx = ctx.video.checks.findIndex(function (c) { return c.chapterIdx === ch.idx; });
-            if (checkIdx !== -1) ctx.selectedCheckIdx = checkIdx;
+            ctx.selectedCheckIdx = checkIdx;
             pauseCtxPlayer(ctx);
             var wasFs = exitFullscreenIfActive(ctx);
             ctx.wasFullscreenOnPause = wasFs;
@@ -563,7 +580,7 @@
     var collapseTxt = ctx.collapsed ? 'Open Check' : 'Hide';
 
     var autoPauseBtn = '';
-    if (isMock && v.chapters && v.chapters.length > 0) {
+    if (isMock && hasPerQuestionChecks(v)) {
       autoPauseBtn =
         '<button type="button" class="mfs-vc-pause-switch" role="switch" aria-checked="' + (ctx.autoPauseEnabled ? 'true' : 'false') + '" data-vc-toggle-autopause="1">' +
         '<span>Pause after each question for a quick check</span>' +

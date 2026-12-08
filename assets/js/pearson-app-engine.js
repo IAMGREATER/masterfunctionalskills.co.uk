@@ -243,7 +243,7 @@ function renderScreen(index) {
           <button type="button" class="btn-summary-action" onclick="showPearsonReportModal()">
             GENERATE REPORT <i class="fa-solid fa-circle-chevron-right"></i>
           </button>
-          <button type="button" class="btn-summary-action" onclick="goToNextScreen()" style="color:#d85c13; font-weight:800;">
+          <button type="button" class="btn-summary-action" onclick="goToNextScreen()" style="color:#d85c13; font-weight:700;">
             COMPLETE SECTION <i class="fa-solid fa-circle-chevron-right"></i>
           </button>
         </div>
@@ -461,7 +461,7 @@ function renderScreen(index) {
             `;
           }).join("")}
 
-          <div style="margin-top:14px; padding-top:10px; display:flex; justify-content:space-between; font-weight:800; font-size:1.05rem; color:#0f172a;">
+          <div style="margin-top:14px; padding-top:10px; display:flex; justify-content:space-between; font-weight:700; font-size:1.05rem; color:#0f172a;">
             <span>Section B Subtotal:</span>
             <span style="color:#0284c7;">${totalSecBScored} / ${(set.totalMarks || 54) - 10} Marks</span>
           </div>
@@ -471,7 +471,7 @@ function renderScreen(index) {
           <button type="button" class="btn-summary-action" onclick="goToScreen(${index - 1})">
             <i class="fa-solid fa-circle-chevron-left"></i> BACK TO TASKS
           </button>
-          <button type="button" class="btn-summary-action" onclick="showPearsonReportModal()" style="color:#d85c13; font-size:1.15rem; font-weight:800;">
+          <button type="button" class="btn-summary-action" onclick="showPearsonReportModal()" style="color:#d85c13; font-size:1.15rem; font-weight:700;">
             <i class="fa-solid fa-file-lines"></i> GENERATE REPORT <i class="fa-solid fa-circle-chevron-right"></i>
           </button>
         </div>
@@ -772,7 +772,7 @@ function showPearsonReportModal() {
         <td style="font-family:ui-monospace,monospace; font-weight:700;">${testNum} (Q${q.qNum})</td>
         <td style="text-align:left; font-weight:600;">${q.title || "Digital Functional Skill"}</td>
         <td style="color:#64748b;">Computer Marked</td>
-        <td style="font-weight:800; color:${isCorrect ? "#15803d" : "#dc2626"}; font-size:0.95rem;">${isCorrect ? "1" : "0"}</td>
+        <td style="font-weight:700; color:${isCorrect ? "#15803d" : "#dc2626"}; font-size:0.95rem;">${isCorrect ? "1" : "0"}</td>
         <td>
           ${isSkipped 
             ? '<span class="pop-pill-warn"><i class="fa-regular fa-circle"></i> Skipped</span>' 
@@ -910,7 +910,7 @@ function showPearsonReportModal() {
           <div class="pop-meta-cell-label">Candidate Name</div>
           <div class="pop-meta-cell-val">
             <input type="text" value="${popCandidateName}" onchange="popCandidateName = this.value" class="pop-no-print" placeholder="Candidate Name">
-            <span class="pop-print-only" style="font-weight:800; font-size:10pt;">${popCandidateName}</span>
+            <span class="pop-print-only" style="font-weight:700; font-size:10pt;">${popCandidateName}</span>
           </div>
         </div>
         <div class="pop-meta-cell">
@@ -976,7 +976,7 @@ function showPearsonReportModal() {
           <i class="fa-solid fa-list-ol" style="color:var(--pop-orange);"></i>
           Part 1: Section A — Core Digital Knowledge & Understanding (10 Marks)
         </h3>
-        <span style="font-size:0.92rem; font-weight:800; color:#0284c7;">Subtotal: ${secAScore} / 10 Marks</span>
+        <span style="font-size:0.92rem; font-weight:700; color:#0284c7;">Subtotal: ${secAScore} / 10 Marks</span>
       </div>
 
       <table class="pop-table">
@@ -1024,7 +1024,7 @@ function showPearsonReportModal() {
 
       ${secBTasksHtml}
 
-      <div style="background:#0f172a; color:#ffffff; border-radius:8px; padding:10px 16px; display:flex; justify-content:space-between; align-items:center; font-weight:800; font-size:0.95rem; margin-bottom:22px;">
+      <div style="background:#0f172a; color:#ffffff; border-radius:8px; padding:10px 16px; display:flex; justify-content:space-between; align-items:center; font-weight:700; font-size:0.95rem; margin-bottom:22px;">
         <span>Section B Subtotal (Practical Tasks & Evidence):</span>
         <span style="color:#38bdf8;">${secBScore} / ${secBPossible} Marks (${Math.round((secBScore / Math.max(1, secBPossible)) * 100)}%)</span>
       </div>

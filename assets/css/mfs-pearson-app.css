@@ -115,7 +115,7 @@
   align-items: center;
   justify-content: center;
   font-size: 0.65rem;
-  font-weight: bold;
+  font-weight: 700;
 }
 
 .pearson-title-controls {
@@ -128,7 +128,7 @@
   padding: 4px 8px;
   font-size: 0.8rem;
   font-family: inherit;
-  font-weight: bold;
+  font-weight: 700;
   border: 1px solid #bfbfbf;
   border-radius: 4px;
   background: #ffffff;
@@ -192,7 +192,7 @@
   align-items: center;
   justify-content: center;
   font-size: 1.6rem;
-  font-weight: bold;
+  font-weight: 700;
   font-family: Georgia, serif;
 }
 
@@ -693,7 +693,7 @@
   background: #002f6c;
   color: #ffffff;
   font-size: 0.72rem;
-  font-weight: 800;
+  font-weight: 700;
   letter-spacing: 0.08em;
   padding: 3px 8px;
   border-radius: 4px;
@@ -704,7 +704,7 @@
 .pop-brand-title {
   margin: 0;
   font-size: 1.45rem;
-  font-weight: 900;
+  font-weight: 700;
   letter-spacing: -0.02em;
   color: #0f172a;
   line-height: 1.15;
@@ -723,7 +723,7 @@
 
 .pop-doc-type {
   font-size: 0.95rem;
-  font-weight: 800;
+  font-weight: 700;
   color: #d85c13;
   letter-spacing: 0.02em;
   text-transform: uppercase;
@@ -824,7 +824,7 @@
 
 .pop-outcome-title {
   font-size: 1.2rem;
-  font-weight: 800;
+  font-weight: 700;
   letter-spacing: -0.01em;
   margin-bottom: 2px;
 }
@@ -841,7 +841,7 @@
 
 .pop-score-big {
   font-size: 2rem;
-  font-weight: 900;
+  font-weight: 700;
   line-height: 1;
 }
 
@@ -871,14 +871,14 @@
 
 .pop-stat-num {
   font-size: 1.55rem;
-  font-weight: 900;
+  font-weight: 700;
   line-height: 1.1;
   color: #0f172a;
 }
 
 .pop-stat-label {
   font-size: 0.72rem;
-  font-weight: 800;
+  font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.04em;
   color: #64748b;
@@ -898,7 +898,7 @@
 .pop-section-heading {
   margin: 0;
   font-size: 1.08rem;
-  font-weight: 800;
+  font-weight: 700;
   color: #0f172a;
   display: flex;
   align-items: center;
@@ -948,7 +948,7 @@
 .pop-table-subtotal {
   background: #0f172a !important;
   color: #ffffff !important;
-  font-weight: 800;
+  font-weight: 700;
   font-size: 0.95rem;
 }
 
@@ -980,7 +980,7 @@
 
 .pop-task-card-title {
   font-size: 0.96rem;
-  font-weight: 800;
+  font-weight: 700;
   color: #0f172a;
   display: flex;
   align-items: center;
@@ -989,7 +989,7 @@
 
 .pop-task-card-tally {
   font-size: 0.88rem;
-  font-weight: 800;
+  font-weight: 700;
   padding: 3px 10px;
   border-radius: 6px;
   background: #e2e8f0;
@@ -1440,7 +1440,7 @@
     border: 1px solid #f37021 !important;
     color: #ffffff !important;
     font-size: 0.80rem !important;
-    font-weight: 800 !important;
+    font-weight: 700 !important;
     font-variant-numeric: tabular-nums !important;
     white-space: nowrap !important;
     flex-shrink: 0 !important;

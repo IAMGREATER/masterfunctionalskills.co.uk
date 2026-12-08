@@ -85,7 +85,7 @@
 
 .mfs-modal-series {
   font-size: 0.875rem;
-  font-weight: 800;
+  font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.8px;
   color: #38bdf8;
@@ -94,7 +94,7 @@
 .mfs-modal-title {
   margin: 0;
   font-size: 1.18rem;
-  font-weight: 800;
+  font-weight: 700;
   color: #ffffff;
   letter-spacing: -0.3px;
 }
@@ -207,7 +207,7 @@
 
 .mfs-placeholder-heading {
   font-size: 1.35rem;
-  font-weight: 800;
+  font-weight: 700;
   color: #ffffff;
   margin: 0;
 }
@@ -248,7 +248,7 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  font-weight: 800;
+  font-weight: 700;
   color: #ffffff;
   font-size: 0.95rem;
 }

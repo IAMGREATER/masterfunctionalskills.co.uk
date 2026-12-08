@@ -95,7 +95,7 @@ p {
   background: var(--accent, #2563eb);
   color: #ffffff;
   font-size: 0.90rem;
-  font-weight: 800;
+  font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.05em;
   padding: 4px 14px;
@@ -105,7 +105,7 @@ p {
   background: #f59e0b;
   color: #070d1e;
   font-size: 0.90rem;
-  font-weight: 800;
+  font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.05em;
   padding: 4px 14px;
@@ -122,7 +122,7 @@ p {
 }
 .revision-hero-title {
   font-size: 2.35rem;
-  font-weight: 800;
+  font-weight: 700;
   line-height: 1.25;
   margin: 0 0 14px 0;
   color: #ffffff;
@@ -164,7 +164,7 @@ p {
 .btn-hero-action {
   background: #f59e0b;
   color: #070d1e;
-  font-weight: 800;
+  font-weight: 700;
   padding: 10px 20px;
   border-radius: var(--radius-md, 8px);
   text-decoration: none;
@@ -227,7 +227,7 @@ p {
 }
 .sidebar-toc-title {
   font-size: 0.92rem;
-  font-weight: 800;
+  font-weight: 700;
   color: var(--navy-dark, #070d1e);
   text-transform: uppercase;
   letter-spacing: 0.05em;
@@ -453,7 +453,7 @@ p {
 }
 .section-title {
   font-size: 1.65rem;
-  font-weight: 800;
+  font-weight: 700;
   color: var(--navy-dark, #070d1e);
   display: flex;
   align-items: center;
@@ -495,7 +495,7 @@ p {
   background: #f43f5e;
   color: #ffffff;
   font-size: 0.90rem;
-  font-weight: 800;
+  font-weight: 700;
   padding: 4px 12px;
   border-radius: 6px;
   text-transform: uppercase;
@@ -521,7 +521,7 @@ p {
 }
 .skill-title-text {
   font-size: 1.45rem;
-  font-weight: 800;
+  font-weight: 700;
   color: var(--navy-dark, #070d1e);
   margin: 0 0 16px 0;
 }
@@ -538,7 +538,7 @@ p {
 }
 .formula-spotlight-tag {
   font-size: 0.92rem;
-  font-weight: 800;
+  font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.06em;
   color: var(--accent, #2563eb);
@@ -550,7 +550,7 @@ p {
 }
 .formula-math-display {
   font-size: 1.35rem;
-  font-weight: 800;
+  font-weight: 700;
   color: var(--navy-dark, #070d1e);
   letter-spacing: 0.02em;
   margin-bottom: 8px;
@@ -623,7 +623,7 @@ p {
 }
 .example-worked-title {
   font-size: 1.15rem;
-  font-weight: 800;
+  font-weight: 700;
   color: #065f46;
   display: flex;
   align-items: center;
@@ -634,7 +634,7 @@ p {
   border: 1px solid #a7f3d0;
   color: #065f46;
   font-size: 0.92rem;
-  font-weight: 800;
+  font-weight: 700;
   padding: 4px 12px;
   border-radius: var(--radius-full, 9999px);
 }
@@ -661,7 +661,7 @@ p {
   background: #10b981;
   color: #ffffff;
   font-size: 0.92rem;
-  font-weight: 800;
+  font-weight: 700;
   padding: 4px 10px;
   border-radius: 6px;
   flex-shrink: 0;
@@ -697,7 +697,7 @@ p {
 }
 .example-final-answer-text {
   font-size: 1.15rem;
-  font-weight: 800;
+  font-weight: 700;
   color: #065f46;
   display: flex;
   align-items: center;
@@ -719,7 +719,7 @@ p {
   align-items: center;
   gap: 10px;
   color: #92400e;
-  font-weight: 800;
+  font-weight: 700;
   font-size: 1.12rem;
   margin-bottom: 10px;
 }
@@ -740,7 +740,7 @@ p {
   border: 2px solid #f59e0b;
   color: #92400e;
   font-size: 1.08rem;
-  font-weight: 800;
+  font-weight: 700;
   padding: 8px 18px;
   border-radius: 8px;
   margin-top: 6px;
@@ -760,7 +760,7 @@ p {
   align-items: center;
   gap: 10px;
   color: #9f1239;
-  font-weight: 800;
+  font-weight: 700;
   font-size: 1.12rem;
   margin-bottom: 8px;
 }
@@ -815,7 +815,7 @@ p {
   border: 1px solid #bfdbfe;
   color: #1d4ed8;
   font-size: 0.95rem;
-  font-weight: 800;
+  font-weight: 700;
   padding: 5px 14px;
   border-radius: var(--radius-full, 9999px);
   text-transform: uppercase;
@@ -851,7 +851,7 @@ p {
   background: var(--navy-dark, #070d1e);
   color: #ffffff;
   font-size: 0.95rem;
-  font-weight: 800;
+  font-weight: 700;
   padding: 5px 12px;
   border-radius: 6px;
   flex-shrink: 0;
@@ -880,7 +880,7 @@ p {
 }
 .mark-scheme-tag {
   font-size: var(--mfs-fs-pill, 0.92rem);
-  font-weight: 800;
+  font-weight: 700;
   color: var(--mfs-teal, #0f766e);
   background: var(--mfs-teal-soft, #f0fdfa);
   border: 1px solid #99f6e4;
@@ -935,7 +935,7 @@ p {
   line-height: 1.45;
 }
 .model-step-title {
-  font-weight: 800;
+  font-weight: 700;
   color: #0f172a;
   font-size: 1.05rem;
   line-height: 1.45;
@@ -989,7 +989,7 @@ p {
   gap: 12px;
 }
 .model-final-text {
-  font-weight: 800;
+  font-weight: 700;
   font-size: 1.2rem;
 }
 
@@ -1017,7 +1017,7 @@ p {
 }
 .practice-q-num, .practice-q-title {
   font-size: 1.25rem;
-  font-weight: 800;
+  font-weight: 700;
   color: var(--navy-dark, #070d1e);
   display: flex;
   align-items: center;
@@ -1028,7 +1028,7 @@ p {
   border: 1.5px solid #93c5fd;
   color: #1d4ed8;
   font-size: 0.9rem;
-  font-weight: 800;
+  font-weight: 700;
   padding: 6px 16px;
   border-radius: var(--radius-full, 9999px);
   display: inline-flex;
@@ -1173,7 +1173,7 @@ p {
   display: block !important;
 }
 .solution-drawer-title {
-  font-weight: 800;
+  font-weight: 700;
   color: #14532d;
   font-size: 1.22rem;
   margin-bottom: 20px;
@@ -1190,7 +1190,7 @@ p {
   border: 1px solid #86efac;
   color: #15803d;
   font-size: 0.875rem;
-  font-weight: 800;
+  font-weight: 700;
   padding: 4px 12px;
   border-radius: 6px;
   text-transform: uppercase;
@@ -1218,7 +1218,7 @@ p {
 }
 .solution-step-tag {
   font-size: 0.92rem;
-  font-weight: 800;
+  font-weight: 700;
   color: #166534;
   text-transform: uppercase;
   letter-spacing: 0.5px;
@@ -1226,7 +1226,7 @@ p {
 .solution-step-mark {
   background: #dcfce7;
   color: #15803d;
-  font-weight: 800;
+  font-weight: 700;
   font-size: 0.875rem;
   padding: 3px 10px;
   border-radius: 6px;
@@ -1239,7 +1239,7 @@ p {
   border-radius: 8px;
   padding: 8px 18px;
   font-size: 1.25rem;
-  font-weight: 800;
+  font-weight: 700;
   color: #0f172a;
   font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   font-feature-settings: 'tnum';
@@ -1266,7 +1266,7 @@ p {
 }
 .solution-final-label {
   font-size: 1.12rem;
-  font-weight: 800;
+  font-weight: 700;
   color: #065f46;
   display: flex;
   align-items: center;
@@ -1274,7 +1274,7 @@ p {
 }
 .solution-final-value {
   font-size: 1.55rem;
-  font-weight: 900;
+  font-weight: 700;
   color: #047857;
   font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
   background: #ffffff;
@@ -1351,7 +1351,7 @@ p {
 .tile-badge-wrap { margin-bottom: 5px; }
 .badge-tile-type {
   font-size: 0.875rem;
-  font-weight: 800;
+  font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.5px;
   background: #eff6ff;
@@ -1412,7 +1412,7 @@ p {
 .download-tile-title {
   display: block;
   font-size: 0.96rem;
-  font-weight: 800;
+  font-weight: 700;
   color: var(--navy-dark, #070d1e);
   margin-bottom: 2px;
   line-height: 1.3;
@@ -1518,7 +1518,7 @@ p {
 }
 .next-topic-info span {
   font-size: 1.18rem;
-  font-weight: 800;
+  font-weight: 700;
   color: var(--navy-dark, #070d1e);
 }
 .btn-next-topic {
@@ -1560,7 +1560,7 @@ p {
 }
 .pfs-card-title {
   font-size: 1.45rem;
-  font-weight: 800;
+  font-weight: 700;
   color: #1e293b;
   margin: 0 0 8px 0;
   display: flex;
@@ -1570,7 +1570,7 @@ p {
 }
 .pfs-card-title .pfs-prefix {
   color: #00a8ff;
-  font-weight: 800;
+  font-weight: 700;
 }
 .pfs-card-stem {
   font-size: 1.08rem;
@@ -1608,7 +1608,7 @@ p {
 }
 .pfs-formula-display {
   font-size: 1.35rem;
-  font-weight: 800;
+  font-weight: 700;
   color: #0f172a;
   background: #f8fafc;
   border: 1.5px solid #e2e8f0;
@@ -1633,7 +1633,7 @@ p {
   align-items: center;
   justify-content: space-between;
   color: #065f46;
-  font-weight: 800;
+  font-weight: 700;
   font-size: 1.08rem;
   box-shadow: 0 1px 3px rgba(16, 185, 129, 0.08);
 }
@@ -1675,7 +1675,7 @@ p {
   font-feature-settings: 'tnum';
   font-variant-numeric: tabular-nums;
   font-size: 1.85rem;
-  font-weight: 800;
+  font-weight: 700;
   padding: 10px 22px;
   border-radius: 8px;
   box-shadow: 0 2px 5px rgba(0, 0, 0, 0.04);
@@ -1706,21 +1706,21 @@ p {
 /* Digit Highlights */
 .digit-blue {
   color: #0284c7;
-  font-weight: 900;
+  font-weight: 700;
   background: #e0f2fe;
   padding: 0 4px;
   border-radius: 4px;
 }
 .digit-red {
   color: #e11d48;
-  font-weight: 900;
+  font-weight: 700;
   background: #ffe4e6;
   padding: 0 4px;
   border-radius: 4px;
 }
 .digit-green {
   color: #059669;
-  font-weight: 900;
+  font-weight: 700;
   background: #d1fae5;
   padding: 0 4px;
   border-radius: 4px;
@@ -1745,7 +1745,7 @@ p {
 }
 .big-answer-title {
   font-size: 1.15rem;
-  font-weight: 800;
+  font-weight: 700;
   color: #065f46;
   display: flex;
   align-items: center;
@@ -1763,7 +1763,7 @@ p {
   color: #065f46;
   font-family: 'Courier New', Courier, monospace;
   font-size: 1.55rem;
-  font-weight: 900;
+  font-weight: 700;
   padding: 6px 16px;
   border-radius: 6px;
   letter-spacing: 0.04em;
@@ -1771,7 +1771,7 @@ p {
 .answer-arrow {
   color: #059669;
   font-size: 1.2rem;
-  font-weight: 900;
+  font-weight: 700;
 }
 
 /* Steps Box */
@@ -1794,7 +1794,7 @@ p {
   line-height: 1.65;
 }
 .pfs-step-tag {
-  font-weight: 800;
+  font-weight: 700;
   color: #00a8ff;
   font-size: 0.9rem;
   min-width: 60px;
@@ -1821,7 +1821,7 @@ p {
   background: #16a34a !important;
   color: #ffffff !important;
   font-size: 0.92rem !important;
-  font-weight: 800 !important;
+  font-weight: 700 !important;
   padding: 5px 12px !important;
   border-radius: 5px !important;
   display: inline-flex !important;
@@ -1841,7 +1841,7 @@ p {
   background: var(--mfs-amber-deep, #d97706) !important;
   color: #ffffff !important;
   font-size: var(--mfs-fs-pill, 0.92rem) !important;
-  font-weight: 800 !important;
+  font-weight: 700 !important;
   padding: 5px 12px !important;
   border-radius: 5px !important;
   display: inline-flex !important;
@@ -1880,7 +1880,7 @@ p {
   font-family: 'Inter', system-ui, -apple-system, sans-serif !important;
   font-feature-settings: 'tnum';
   font-variant-numeric: tabular-nums;
-  font-weight: 800;
+  font-weight: 700;
   color: #0284c7;
   font-size: 1.15rem;
   padding: 1px 4px;
@@ -1898,7 +1898,7 @@ p {
   font-feature-settings: 'tnum';
   font-variant-numeric: tabular-nums;
   font-size: 1.6rem;
-  font-weight: 800;
+  font-weight: 700;
   padding: 8px 18px;
   border-radius: 8px;
   box-shadow: 0 2px 5px rgba(2, 132, 199, 0.08);
@@ -1925,7 +1925,7 @@ p {
   align-items: center;
   gap: 8px;
   font-size: 1.05rem;
-  font-weight: 800;
+  font-weight: 700;
   color: #0f172a;
   margin-bottom: 12px;
 }
@@ -1955,7 +1955,7 @@ p {
   font-feature-settings: 'tnum';
   font-variant-numeric: tabular-nums;
   font-size: 1.4rem;
-  font-weight: 800;
+  font-weight: 700;
   color: #0f172a;
   letter-spacing: 0.08em;
   line-height: 1.4;
@@ -2139,7 +2139,7 @@ p {
   gap: 8px;
   color: #1e40af;
   font-size: 0.95rem;
-  font-weight: 800;
+  font-weight: 700;
   margin-bottom: 4px;
 }
 
@@ -2163,7 +2163,7 @@ p {
   display: flex;
   align-items: center;
   gap: 8px;
-  font-weight: 800;
+  font-weight: 700;
   color: #9f1239;
   font-size: 1.05rem;
   margin-bottom: 6px;
@@ -2215,7 +2215,7 @@ p {
 
 .video-exemplar-title {
   font-size: 1.25rem;
-  font-weight: 800;
+  font-weight: 700;
   color: #0f172a;
   display: flex;
   align-items: center;
@@ -2291,7 +2291,7 @@ p {
 
 .jump-label {
   font-size: 0.95rem;
-  font-weight: 800;
+  font-weight: 700;
   color: #64748b;
   white-space: nowrap;
   display: inline-flex;
@@ -2408,7 +2408,7 @@ p {
 
 .math-visual-title {
   font-size: var(--mfs-text-lg, 1.1875rem);
-  font-weight: 800;
+  font-weight: 700;
   color: #0369a1;
   display: flex;
   align-items: center;
@@ -2483,7 +2483,7 @@ p {
   justify-content: flex-end;
   gap: 8px;
   font-size: var(--mfs-text-xs, 0.875rem);
-  font-weight: 800;
+  font-weight: 700;
   color: #64748b;
   text-transform: none;
   padding-bottom: 6px;
@@ -2510,7 +2510,7 @@ p {
   align-items: center;
   gap: 8px;
   font-size: 1.5rem;
-  font-weight: 800;
+  font-weight: 700;
   color: #0f172a;
   line-height: 1.35;
   padding-right: 2px;
@@ -2524,7 +2524,7 @@ p {
 
 .math-calc-cell.math-symbol {
   color: #0284c7;
-  font-weight: 900;
+  font-weight: 700;
 }
 
 .math-calc-cell.math-unit {
@@ -2535,7 +2535,7 @@ p {
 .math-calc-cell.math-dot {
   width: 12px;
   color: #ef4444;
-  font-weight: 900;
+  font-weight: 700;
   font-size: 1.6rem;
   line-height: 0.8;
   display: flex;
@@ -2574,7 +2574,7 @@ p {
   justify-content: flex-end;
   gap: 8px;
   font-size: 1rem;
-  font-weight: 900;
+  font-weight: 700;
   color: #dc2626;
   padding-right: 2px;
   margin-top: 2px;
@@ -2583,7 +2583,7 @@ p {
 /* Result Row */
 .math-calc-row.math-result {
   font-size: 1.6rem;
-  font-weight: 900;
+  font-weight: 700;
   color: #15803d;
 }
 
@@ -2597,7 +2597,7 @@ p {
   justify-content: flex-end;
   gap: 8px;
   font-size: 1rem;
-  font-weight: 900;
+  font-weight: 700;
   color: #dc2626;
   padding-right: 2px;
   margin-bottom: 2px;
@@ -2669,7 +2669,7 @@ p {
   background: #0284c7;
   color: #ffffff;
   font-size: 0.95rem;
-  font-weight: 800;
+  font-weight: 700;
   padding: 4px 12px;
   border-radius: 6px;
   text-transform: uppercase;
@@ -2677,13 +2677,13 @@ p {
 
 .math-step-col-name {
   font-size: 1.1rem;
-  font-weight: 800;
+  font-weight: 700;
   color: #0f172a;
 }
 
 .math-step-math-line {
   font-size: 1.35rem;
-  font-weight: 800;
+  font-weight: 700;
   color: #0369a1;
   background: #ffffff;
   padding: 8px 16px;
@@ -2703,7 +2703,7 @@ p {
 .math-carry-tag {
   background: #fee2e2;
   color: #dc2626;
-  font-weight: 800;
+  font-weight: 700;
   padding: 3px 10px;
   border-radius: 6px;
   font-size: 0.92rem;
@@ -2713,7 +2713,7 @@ p {
 .math-borrow-tag {
   background: #fef3c7;
   color: #b45309;
-  font-weight: 800;
+  font-weight: 700;
   padding: 3px 10px;
   border-radius: 6px;
   font-size: 0.92rem;
@@ -2749,7 +2749,7 @@ p {
 
 .tutor-speech-title {
   font-size: 1.12rem;
-  font-weight: 800;
+  font-weight: 700;
   color: #0369a1;
   margin-bottom: 6px;
   display: flex;
@@ -2818,7 +2818,7 @@ p {
   color: #ffffff;
   padding: 16px 22px;
   font-size: 1.15rem;
-  font-weight: 800;
+  font-weight: 700;
   text-align: left;
   letter-spacing: 0.02em;
 }
@@ -2845,7 +2845,7 @@ p {
 
 .math-calc-cell-large {
   font-size: 1.35rem;
-  font-weight: 800;
+  font-weight: 700;
   font-variant-numeric: tabular-nums;
   color: #0f172a;
   display: inline-block;
@@ -2855,7 +2855,7 @@ p {
   background: #dcfce7;
   border: 2px solid #86efac;
   color: #15803d;
-  font-weight: 800;
+  font-weight: 700;
   font-size: 1.25rem;
   padding: 8px 18px;
   border-radius: 8px;
@@ -2889,7 +2889,7 @@ p {
   background: #0284c7;
   color: #ffffff;
   font-size: 0.95rem;
-  font-weight: 800;
+  font-weight: 700;
   padding: 4px 12px;
   border-radius: 6px;
   text-transform: uppercase;
@@ -2897,7 +2897,7 @@ p {
 
 .exam-model-step-title-text {
   font-size: 1.15rem;
-  font-weight: 800;
+  font-weight: 700;
   color: #0f172a;
 }
 
@@ -2940,7 +2940,7 @@ p {
   vertical-align: middle;
   text-align: center;
   padding: 0 4px;
-  font-weight: 800;
+  font-weight: 700;
   line-height: 1;
 }
 .math-frac-num {
@@ -2954,7 +2954,7 @@ p {
   display: inline-flex;
   align-items: center;
   gap: 4px;
-  font-weight: 800;
+  font-weight: 700;
   vertical-align: middle;
 }
 .math-mixed-whole {
@@ -2977,7 +2977,7 @@ p {
   flex: 1;
   padding: 14px 4px;
   text-align: center;
-  font-weight: 800;
+  font-weight: 700;
   font-size: 1.05rem;
   border-right: 1px solid #cbd5e1;
   background: #f1f5f9;
@@ -3031,7 +3031,7 @@ p {
   align-items: center;
   justify-content: center;
   padding: 16px 10px;
-  font-weight: 900;
+  font-weight: 700;
   color: #ffffff;
   text-align: center;
 }
@@ -3143,7 +3143,7 @@ p {
 
 .math-stepdown-tag {
   font-size: 0.875rem;
-  font-weight: 800;
+  font-weight: 700;
   text-transform: uppercase;
   padding: 4px 10px;
   border-radius: 6px;
@@ -3169,7 +3169,7 @@ p {
   padding: 2px 8px;
   border-radius: 6px;
   color: #854d0e;
-  font-weight: 900;
+  font-weight: 700;
 }
 
 .math-stepdown-arrow {
@@ -3200,7 +3200,7 @@ p {
   align-items: center;
   vertical-align: middle;
   font-size: 1.4rem;
-  font-weight: 800;
+  font-weight: 700;
   padding: 0 8px;
 }
 
@@ -3752,7 +3752,7 @@ p {
     font-size: 0.98rem !important;
     line-height: 1.35 !important;
     margin: 0 !important;
-    font-weight: 800 !important;
+    font-weight: 700 !important;
     width: 100% !important;
     box-sizing: border-box !important;
   }
@@ -3802,7 +3802,7 @@ p {
   .practice-q-marks,
   .practice-card-marks {
     font-size: 0.88rem !important;
-    font-weight: 800 !important;
+    font-weight: 700 !important;
     padding: 2px 7px !important;
     border-radius: 999px !important;
     line-height: 1.2 !important;
@@ -3850,7 +3850,7 @@ p {
   }
 
   .practice-q-stem strong {
-    font-weight: 800 !important;
+    font-weight: 700 !important;
     font-size: 1.02rem !important;
   }
 
@@ -3897,7 +3897,7 @@ p {
     font-size: 0.86rem !important;
     line-height: 1 !important;
     width: auto !important;
-    font-weight: 800 !important;
+    font-weight: 700 !important;
   }
 
   .practice-q-stem img,
@@ -3987,7 +3987,7 @@ p {
   .practice-solution-drawer > div:first-child,
   .solution-drawer-title {
     font-size: 1.05rem !important;
-    font-weight: 800 !important;
+    font-weight: 700 !important;
     color: #166534 !important;
     margin-bottom: 6px !important;
     line-height: 1.35 !important;
@@ -4002,7 +4002,7 @@ p {
   }
 
   .practice-solution-drawer strong {
-    font-weight: 800 !important;
+    font-weight: 700 !important;
   }
 
   .practice-solution-drawer .math-col-board,
@@ -4035,7 +4035,7 @@ p {
   .practice-solution-drawer div[style*="color:#166534"],
   .practice-solution-drawer div[style*="color:#15803d"] {
     font-size: 0.9375rem !important;
-    font-weight: 800 !important;
+    font-weight: 700 !important;
     margin-top: 6px !important;
   }
 
@@ -4045,7 +4045,7 @@ p {
     font-size: 0.95rem !important;
     line-height: 1.5 !important;
     color: #15803d !important;
-    font-style: italic !important;
+    font-style:normal !important;
     margin-top: 4px !important;
   }
 
@@ -4077,7 +4077,7 @@ p {
     font-size: 0.98rem !important;
     line-height: 1.35 !important;
     margin: 0 !important;
-    font-weight: 800 !important;
+    font-weight: 700 !important;
     width: 100% !important;
     box-sizing: border-box !important;
   }
@@ -4375,7 +4375,7 @@ p {
     font-size: 0.98rem !important;
     line-height: 1.35 !important;
     margin: 0 !important;
-    font-weight: 800 !important;
+    font-weight: 700 !important;
     width: 100% !important;
     box-sizing: border-box !important;
   }
@@ -4425,7 +4425,7 @@ p {
   .practice-q-marks,
   .practice-card-marks {
     font-size: 0.88rem !important;
-    font-weight: 800 !important;
+    font-weight: 700 !important;
     padding: 2px 7px !important;
     border-radius: 999px !important;
     line-height: 1.2 !important;
@@ -4473,7 +4473,7 @@ p {
   }
 
   .practice-q-stem strong {
-    font-weight: 800 !important;
+    font-weight: 700 !important;
     font-size: 1.02rem !important;
   }
 
@@ -4520,7 +4520,7 @@ p {
     font-size: 0.86rem !important;
     line-height: 1 !important;
     width: auto !important;
-    font-weight: 800 !important;
+    font-weight: 700 !important;
   }
 
   .practice-q-stem img,
@@ -4610,7 +4610,7 @@ p {
   .practice-solution-drawer > div:first-child,
   .solution-drawer-title {
     font-size: 1.05rem !important;
-    font-weight: 800 !important;
+    font-weight: 700 !important;
     color: #166534 !important;
     margin-bottom: 6px !important;
     line-height: 1.35 !important;
@@ -4625,7 +4625,7 @@ p {
   }
 
   .practice-solution-drawer strong {
-    font-weight: 800 !important;
+    font-weight: 700 !important;
   }
 
   .practice-solution-drawer .math-col-board,
@@ -4658,7 +4658,7 @@ p {
   .practice-solution-drawer div[style*="color:#166534"],
   .practice-solution-drawer div[style*="color:#15803d"] {
     font-size: 0.9375rem !important;
-    font-weight: 800 !important;
+    font-weight: 700 !important;
     margin-top: 6px !important;
   }
 
@@ -4668,7 +4668,7 @@ p {
     font-size: 0.95rem !important;
     line-height: 1.5 !important;
     color: #15803d !important;
-    font-style: italic !important;
+    font-style:normal !important;
     margin-top: 4px !important;
   }
 }
@@ -4832,7 +4832,7 @@ p {
   border: 1px solid rgba(103, 232, 249, 0.45);
   color: #67e8f9;
   font-size: 0.875rem;
-  font-weight: 800;
+  font-weight: 700;
   padding: 4px 12px;
   border-radius: 9999px;
 }
@@ -4917,7 +4917,7 @@ p {
   display: flex;
   align-items: center;
   justify-content: center;
-  font-weight: 800;
+  font-weight: 700;
   font-size: 0.95rem;
   flex-shrink: 0;
 }
@@ -5058,7 +5058,7 @@ p {
   background: #0891b2;
   color: #ffffff;
   font-size: 0.875rem;
-  font-weight: 800;
+  font-weight: 700;
   padding: 4px 12px;
   border-radius: 9999px;
   text-transform: uppercase;
@@ -5105,7 +5105,7 @@ p {
   background: #dc2626;
   color: #ffffff;
   font-size: 0.875rem;
-  font-weight: 800;
+  font-weight: 700;
   padding: 2px 8px;
   border-radius: 4px;
   letter-spacing: 0.04em;
@@ -5162,7 +5162,7 @@ p {
   background: #ecfeff;
   color: #0e7490;
   font-size: 0.875rem;
-  font-weight: 800;
+  font-weight: 700;
   padding: 3px 8px;
   border-radius: 6px;
   flex-shrink: 0;
@@ -5355,7 +5355,7 @@ p {
   margin-bottom: 14px;
   color: #0f172a;
   font-size: 0.98rem;
-  font-weight: 500;
+  font-weight: 400;
 }
 
 .dfs-lab-tabs {
@@ -5396,7 +5396,7 @@ p {
 .dfs-fx-cellref {
   background: #e0f2fe;
   color: #0369a1;
-  font-weight: 800;
+  font-weight: 700;
   font-size: 0.875rem;
   padding: 4px 8px;
   border-radius: 6px;
@@ -5405,7 +5405,7 @@ p {
 
 .dfs-fx-badge {
   font-family: Georgia, serif;
-  font-style: italic;
+  font-style:normal;
   font-weight: 700;
   color: #64748b;
   padding: 0 4px;
@@ -5456,7 +5456,7 @@ p {
   background: #fef9c3 !important;
   border: 2px solid #0891b2 !important;
   font-family: monospace;
-  font-weight: 800;
+  font-weight: 700;
   color: #0f172a;
 }
 
@@ -5607,7 +5607,7 @@ p {
 }
 
 .dfs-lab-fb-head {
-  font-weight: 800;
+  font-weight: 700;
   margin-bottom: 8px;
   color: #0f172a;
   display: flex;
@@ -5659,7 +5659,7 @@ p {
 }
 
 .exam-bridge-content { flex-grow: 1; }
-.exam-bridge-content h4 { font-size: 1.05rem; font-weight: 800; color: #0f172a; margin: 0 0 4px; }
+.exam-bridge-content h4 { font-size: 1.05rem; font-weight: 700; color: #0f172a; margin: 0 0 4px; }
 .exam-bridge-content p { font-size: 0.9rem; color: #475569; margin: 0 0 12px; line-height: 1.5; }
 .exam-bridge-actions { display: flex; gap: 10px; flex-wrap: wrap; }
 
@@ -5757,7 +5757,7 @@ p {
 }
 .math-calc-callout-label {
   font-size: 0.875rem;
-  font-weight: 800;
+  font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.05em;
   color: var(--accent, #0284c7);
@@ -5766,7 +5766,7 @@ p {
 }
 .math-calc-equation {
   font-size: 1.2rem;
-  font-weight: 800;
+  font-weight: 700;
   color: #0f172a;
   font-variant-numeric: tabular-nums;
   line-height: 1.45;
@@ -5824,7 +5824,7 @@ p {
   background: rgba(220, 38, 38, 0.94);
   color: #ffffff;
   font-size: 1rem;
-  font-weight: 800;
+  font-weight: 700;
   letter-spacing: 0.02em;
   box-shadow: 0 14px 32px rgba(0, 0, 0, 0.55);
   cursor: pointer;
@@ -5882,7 +5882,7 @@ p {
   color: #ffffff;
   border: 1px solid #4ade80;
   font-size: var(--mfs-fs-pill, 0.92rem);
-  font-weight: 800;
+  font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.05em;
   padding: 5px 14px;
@@ -5896,7 +5896,7 @@ p {
   color: #070d1e;
   border: 1px solid #fcd34d;
   font-size: var(--mfs-fs-pill, 0.92rem);
-  font-weight: 800;
+  font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.05em;
   padding: 5px 14px;
@@ -5910,7 +5910,7 @@ p {
   color: #ffffff;
   border: 1px solid #5eead4;
   font-size: var(--mfs-fs-pill, 0.92rem);
-  font-weight: 800;
+  font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.05em;
   padding: 5px 14px;
@@ -5947,7 +5947,7 @@ html[data-level="level-1"] .mfs-step-calc-board {
 }
 .mfs-step-calc-line {
   font-size: 1.24rem;
-  font-weight: 800;
+  font-weight: 700;
   color: var(--mfs-navy, #0f172a);
   font-variant-numeric: tabular-nums;
   line-height: 1.55;
@@ -5960,7 +5960,7 @@ html[data-level="level-1"] .mfs-step-calc-board {
   color: var(--mfs-emerald-deep, #15803d);
   border: 1px solid #86efac;
   font-size: 1.05rem;
-  font-weight: 800;
+  font-weight: 700;
   padding: 4px 12px;
   border-radius: 8px;
   font-variant-numeric: tabular-nums;
@@ -6001,7 +6001,7 @@ html[data-level="level-1"] .mfs-step-calc-board {
 }
 .mfs-pastel-label {
   font-size: 0.88rem;
-  font-weight: 800;
+  font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.04em;
   color: #0369a1;
@@ -6013,7 +6013,7 @@ html[data-level="level-1"] .mfs-step-calc-board {
 
 .mfs-pastel-math {
   font-size: var(--mfs-fs-calc, 1.28rem);
-  font-weight: 900;
+  font-weight: 700;
   color: var(--mfs-navy, #0f172a);
   font-variant-numeric: tabular-nums;
   line-height: 1.45;
@@ -6655,7 +6655,7 @@ html[data-dyslexia="true"] .mfs-l1-tutor-tip {
   border-radius: 999px;
   padding: 4px 12px;
   font-size: 0.875rem;
-  font-weight: 800;
+  font-weight: 700;
   letter-spacing: 0.01em;
 }
 .rw-intro {
@@ -6706,7 +6706,7 @@ html[data-dyslexia="true"] .mfs-l1-tutor-tip {
 .rw-inline-context-title {
   margin: 0 0 12px 0;
   font-size: 1.08rem;
-  font-weight: 800;
+  font-weight: 700;
   color: var(--navy-dark, #0f172a);
 }
 .rw-life-card {
@@ -6755,7 +6755,7 @@ html[data-dyslexia="true"] .mfs-l1-tutor-tip {
 }
 .rw-card-tag {
   font-size: 0.875rem;
-  font-weight: 800;
+  font-weight: 700;
   color: #0369a1;
   display: inline-flex;
   align-items: center;
@@ -6764,7 +6764,7 @@ html[data-dyslexia="true"] .mfs-l1-tutor-tip {
 .rw-card-title {
   margin: 0;
   font-size: 1rem;
-  font-weight: 800;
+  font-weight: 700;
   line-height: 1.35;
   color: var(--navy-dark, #0f172a);
 }
@@ -6818,7 +6818,7 @@ html[data-dyslexia="true"] .mfs-l1-tutor-tip {
   color: #1e293b;
 }
 .rw-prop-title {
-  font-weight: 800;
+  font-weight: 700;
   font-size: 0.88rem;
   color: #0f172a;
   padding-bottom: 6px;
@@ -6848,7 +6848,7 @@ html[data-dyslexia="true"] .mfs-l1-tutor-tip {
   border-top: 1.5px solid #475569;
   margin-top: 6px;
   padding-top: 6px;
-  font-weight: 800;
+  font-weight: 700;
 }
 .rw-prop-total > span:first-child {
   color: #0f172a;
@@ -6893,7 +6893,7 @@ html[data-dyslexia="true"] .mfs-l1-tutor-tip {
   border-radius: 999px;
   background: #0284c7;
   color: #ffffff;
-  font-weight: 800;
+  font-weight: 700;
   font-size: 0.875rem;
   display: inline-flex;
   align-items: center;
@@ -6948,7 +6948,7 @@ html[data-dyslexia="true"] .mfs-l1-tutor-tip {
   padding: 9px 12px;
 }
 .rw-answer-toggle summary {
-  font-weight: 800;
+  font-weight: 700;
   font-size: 0.92rem;
   color: #0369a1;
   cursor: pointer;
@@ -6970,7 +6970,7 @@ html[data-dyslexia="true"] .mfs-l1-tutor-tip {
   border-radius: 50%;
   background: #e0f2fe;
   color: #0369a1;
-  font-weight: 800;
+  font-weight: 700;
   flex-shrink: 0;
 }
 .rw-answer-toggle[open] summary::before {
@@ -7026,7 +7026,7 @@ html[data-dyslexia="true"] .mfs-l1-tutor-tip {
 
 .math-card-title {
   font-size: var(--mfs-text-lg, 1.1875rem);
-  font-weight: 800;
+  font-weight: 700;
   color: #0f172a;
 }
 
@@ -7073,7 +7073,7 @@ html[data-dyslexia="true"] .mfs-l1-tutor-tip {
 
 .mfs-pv-name {
   font-size: var(--mfs-text-xs, 0.875rem);
-  font-weight: 800;
+  font-weight: 700;
   color: var(--pv-accent, #0369a1);
   line-height: 1.2;
 }
@@ -7087,7 +7087,7 @@ html[data-dyslexia="true"] .mfs-l1-tutor-tip {
 
 .mfs-pv-digit {
   font-size: 1.55rem;
-  font-weight: 900;
+  font-weight: 700;
   color: #0f172a;
   font-variant-numeric: tabular-nums;
   line-height: 1.15;
@@ -7100,7 +7100,7 @@ html[data-dyslexia="true"] .mfs-l1-tutor-tip {
 
 .mfs-pv-val {
   font-size: var(--mfs-text-xs, 0.875rem);
-  font-weight: 800;
+  font-weight: 700;
   color: var(--pv-accent, #0369a1);
   background: var(--pv-pill-bg, #e0f2fe);
   border-radius: 6px;
@@ -7125,7 +7125,7 @@ html[data-dyslexia="true"] .mfs-l1-tutor-tip {
 
 .mfs-pv-spoken-text {
   font-size: var(--mfs-text-lg, 1.1875rem);
-  font-weight: 800;
+  font-weight: 700;
   color: #0f172a;
   margin-bottom: 10px;
   line-height: 1.4;
@@ -7194,7 +7194,7 @@ html[data-dyslexia="true"] .mfs-l1-tutor-tip {
   padding: 0 8px 0 12px;
   border-left: 3px solid transparent;
   font-size: 1.5rem;
-  font-weight: 900;
+  font-weight: 700;
   color: #15803d;
   line-height: 1.2;
 }
@@ -7209,7 +7209,7 @@ html[data-dyslexia="true"] .mfs-l1-tutor-tip {
   flex-shrink: 0;
   text-align: center;
   font-size: 1.55rem;
-  font-weight: 900;
+  font-weight: 700;
   color: #0369a1;
   padding-right: 4px;
 }
@@ -7228,7 +7228,7 @@ html[data-dyslexia="true"] .mfs-l1-tutor-tip {
   align-items: center;
   gap: 6px;
   font-size: 1.5rem;
-  font-weight: 800;
+  font-weight: 700;
   color: #0f172a;
   line-height: 1.2;
 }
@@ -7244,7 +7244,7 @@ html[data-dyslexia="true"] .mfs-l1-tutor-tip {
   text-align: center;
   color: #ef4444;
   font-size: 1.55rem;
-  font-weight: 900;
+  font-weight: 700;
   line-height: 0.9;
 }
 
@@ -7254,21 +7254,21 @@ html[data-dyslexia="true"] .mfs-l1-tutor-tip {
   top: -8px;
   font-size: 0.875rem;
   color: #dc2626;
-  font-weight: 900;
+  font-weight: 700;
 }
 
 .mfs-bus-trail {
   background: #dcfce7;
   color: #15803d;
   border-radius: 4px;
-  font-weight: 900;
+  font-weight: 700;
 }
 
 .mfs-bus-answer {
   text-align: center;
   font-size: var(--mfs-text-sm, 0.9375rem);
   color: #15803d;
-  font-weight: 800;
+  font-weight: 700;
   margin-top: 10px;
   background: #f0fdf4;
   border: 1px solid #86efac;
@@ -7354,3 +7354,341 @@ html[data-dyslexia="true"] .mfs-l1-tutor-tip {
 
 
 
+
+/* ==========================================================================
+   8-STEP LEARNING JOURNEY (2026-12 pilot)
+   Progress bar · step headers · next-step bridges · quick checks · next plan
+   ========================================================================== */
+.mfs-journey {
+  position: sticky;
+  top: var(--mfs-journey-top, 0px);
+  z-index: 900;
+  background: var(--bg-card, #ffffff);
+  border: 1.5px solid var(--border, #e2e8f0);
+  border-radius: 14px;
+  padding: 10px 14px 12px;
+  margin: 0 0 22px;
+  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.06);
+}
+.mfs-journey-now {
+  display: none;
+  font-size: var(--mfs-text-sm, 0.9375rem);
+  color: var(--navy-dark, #0f172a);
+  margin-bottom: 8px;
+}
+.mfs-journey-now-num {
+  font-weight: 700;
+  color: #0369a1;
+}
+.mfs-journey-now-title {
+  font-weight: 600;
+}
+.mfs-journey-steps {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(8, minmax(0, 1fr));
+  gap: 6px;
+}
+.mfs-journey-steps a {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  text-decoration: none;
+  color: #475569;
+  font-size: var(--mfs-text-xs, 0.875rem);
+  font-weight: 600;
+  text-align: center;
+  line-height: 1.25;
+  padding: 4px 2px;
+  border-radius: 8px;
+  min-height: 44px;
+}
+.mfs-journey-steps a:hover {
+  background: #f0f9ff;
+  color: #0369a1;
+}
+.mfs-journey-dot {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 2px solid #cbd5e1;
+  background: #ffffff;
+  color: #475569;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: var(--mfs-text-xs, 0.875rem);
+  flex-shrink: 0;
+}
+.mfs-journey-steps a.is-done .mfs-journey-dot {
+  background: #dcfce7;
+  border-color: #16a34a;
+  color: #166534;
+}
+.mfs-journey-steps a.is-current {
+  color: #0f172a;
+}
+.mfs-journey-steps a.is-current .mfs-journey-dot {
+  background: #0284c7;
+  border-color: #0284c7;
+  color: #ffffff;
+}
+.mfs-journey-track {
+  height: 5px;
+  background: #e2e8f0;
+  border-radius: 999px;
+  margin-top: 8px;
+  overflow: hidden;
+}
+.mfs-journey-fill {
+  height: 100%;
+  width: 12.5%;
+  background: linear-gradient(90deg, #0284c7, #16a34a);
+  border-radius: 999px;
+  transition: width 0.25s ease;
+}
+
+/* Step headers: the same shape for every step */
+.mfs-step-header {
+  margin: 34px 0 14px;
+  padding: 0 0 10px 16px;
+  border-left: 5px solid #0284c7;
+  scroll-margin-top: 118px;
+}
+.mfs-step-header:first-of-type {
+  margin-top: 6px;
+}
+.mfs-step-num {
+  display: inline-block;
+  font-size: var(--mfs-text-xs, 0.875rem);
+  font-weight: 700;
+  color: #0369a1;
+  background: #e0f2fe;
+  border-radius: 999px;
+  padding: 3px 12px;
+  margin-bottom: 6px;
+}
+.mfs-step-title {
+  font-size: var(--mfs-text-xl, 1.4375rem) !important;
+  font-weight: 700 !important;
+  color: var(--navy-dark, #0f172a) !important;
+  margin: 0 0 4px !important;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  line-height: 1.3 !important;
+}
+.mfs-step-title i {
+  color: #0284c7;
+  font-size: 0.9em;
+}
+.mfs-step-purpose {
+  margin: 0 !important;
+  font-size: var(--mfs-text-base, 1rem);
+  color: #475569;
+  line-height: 1.5;
+}
+/* Section headings inside a step become sub-headings, so there is one clear "big" heading per step */
+.mfs-step-header ~ section .section-title {
+  font-size: var(--mfs-text-lg, 1.1875rem) !important;
+}
+
+/* Next-step bridge */
+.mfs-step-next {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin: 14px 0 6px;
+  padding: 12px 16px;
+  min-height: 48px;
+  background: #f0f9ff;
+  border: 1.5px dashed #7dd3fc;
+  border-radius: 12px;
+  text-decoration: none;
+  color: #0369a1;
+}
+.mfs-step-next:hover {
+  background: #e0f2fe;
+  border-style: solid;
+}
+.mfs-step-next-label {
+  font-size: var(--mfs-text-xs, 0.875rem);
+  font-weight: 600;
+  color: #475569;
+}
+.mfs-step-next-title {
+  font-size: var(--mfs-text-base, 1rem);
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Goals card */
+.mfs-start-here {
+  margin-bottom: 18px;
+}
+.mfs-goals-card {
+  background: var(--bg-card, #ffffff);
+  border: 1.5px solid #86efac;
+  border-left: 5px solid #16a34a;
+  border-radius: 12px;
+  padding: 14px 18px;
+  margin-bottom: 16px;
+}
+.mfs-goals-title {
+  font-size: var(--mfs-text-lg, 1.1875rem);
+  font-weight: 700;
+  color: #14532d;
+  margin-bottom: 8px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.mfs-goals-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.mfs-goals-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: var(--mfs-text-base, 1rem);
+  line-height: 1.5;
+  color: #1e293b;
+}
+.mfs-goals-list li i {
+  color: #16a34a;
+  margin-top: 4px;
+}
+
+/* Quick check after each skill */
+.mfs-quick-check {
+  margin: 14px 0 4px;
+  background: #fffbeb;
+  border: 1.5px solid #fcd34d;
+  border-radius: 12px;
+  padding: 0;
+}
+.mfs-quick-check summary {
+  list-style: none;
+  cursor: pointer;
+  padding: 12px 16px;
+  min-height: 48px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+  font-size: var(--mfs-text-base, 1rem);
+  color: #1e293b;
+}
+.mfs-quick-check summary::-webkit-details-marker {
+  display: none;
+}
+.mfs-quick-check summary::after {
+  content: "Show answer";
+  margin-left: auto;
+  font-size: var(--mfs-text-xs, 0.875rem);
+  font-weight: 700;
+  color: #92400e;
+  background: #fef3c7;
+  border: 1px solid #fcd34d;
+  border-radius: 999px;
+  padding: 3px 12px;
+}
+.mfs-quick-check[open] summary::after {
+  content: "Hide answer";
+}
+.mfs-qc-tag {
+  font-size: var(--mfs-text-xs, 0.875rem);
+  font-weight: 700;
+  color: #92400e;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.mfs-qc-answer {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  padding: 10px 16px 14px;
+  border-top: 1px dashed #fcd34d;
+  font-size: var(--mfs-text-base, 1rem);
+  line-height: 1.55;
+  color: #14532d;
+}
+.mfs-qc-answer i {
+  color: #16a34a;
+  margin-top: 4px;
+}
+
+/* What to do next */
+.mfs-next-plan {
+  background: var(--bg-card, #ffffff);
+  border: 1.5px solid var(--border, #e2e8f0);
+  border-radius: 12px;
+  padding: 14px 18px;
+  margin: 18px 0;
+}
+.mfs-next-plan-title {
+  font-size: var(--mfs-text-lg, 1.1875rem);
+  font-weight: 700;
+  color: var(--navy-dark, #0f172a);
+  margin-bottom: 8px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.mfs-next-plan-list {
+  margin: 0;
+  padding-left: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: var(--mfs-text-base, 1rem);
+  line-height: 1.55;
+  color: #1e293b;
+}
+.mfs-next-plan-list a {
+  color: #0369a1;
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+/* Tablet & phone: compact journey bar showing "Step X of 8" + numbered dots only */
+@media (max-width: 900px) {
+  .mfs-journey {
+    padding: 8px 10px 10px;
+    border-radius: 12px;
+    margin-bottom: 16px;
+  }
+  .mfs-journey-now {
+    display: block;
+  }
+  .mfs-journey-label {
+    display: none;
+  }
+  .mfs-journey-steps a {
+    min-height: 36px;
+    padding: 2px;
+  }
+  .mfs-step-header {
+    margin-top: 26px;
+    padding-left: 12px;
+  }
+}
+
+/* Old 6-step loop is replaced by the journey bar where the journey exists */
+.revision-content:has(.mfs-journey) .mfs-learner-loop {
+  display: none !important;
+}

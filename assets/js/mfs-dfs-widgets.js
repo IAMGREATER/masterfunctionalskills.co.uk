@@ -222,7 +222,7 @@
       const rows = state.sorted ? [...baseRows].sort((a, b) => b.val - a.val) : baseRows;
       const fmtVal = (v) => state.currency ? '&pound;' + v.toFixed(2) : String(v);
       const wrapStyle = state.wrap ? 'white-space:normal;' : 'white-space:nowrap; max-width:115px; overflow:hidden; text-overflow:ellipsis;';
-      const thStyle = state.bold ? 'font-weight:800; background:#0f172a; color:#ffffff;' : 'font-weight:400; background:#ffffff; color:#475569;';
+      const thStyle = state.bold ? 'font-weight:700; background:#0f172a; color:#ffffff;' : 'font-weight:400; background:#ffffff; color:#475569;';
 
       host.innerHTML = `
         <p class="dfs-lab-prompt">Toggle the spreadsheet formatting toolbar so this table meets Pearson Level 1 presentation standards: <strong>Bold &amp; shaded headers</strong>, <strong>Wrap Text</strong> on item names, <strong>Currency (£0.00)</strong> format, and sorted <strong>Highest to Lowest cost</strong>.</p>

@@ -2701,7 +2701,7 @@ function renderSimulatorForTask(task) {
               <tbody>
                 <tr>
                   <th>1</th>
-                  <td colspan="6" class="header-green" style="text-align:center; font-weight:800; font-size:1.1rem;">EXPENDITURE / SALES OVERVIEW</td>
+                  <td colspan="6" class="header-green" style="text-align:center; font-weight:700; font-size:1.1rem;">EXPENDITURE / SALES OVERVIEW</td>
                 </tr>
                 <tr>
                   <th>2</th>
@@ -2737,7 +2737,7 @@ function renderSimulatorForTask(task) {
                   <td class="cell-num" style="background:#fef3c7; font-weight:700;">=AVERAGE(C3:C4)</td>
                   <td class="cell-num" style="background:#fef3c7; font-weight:700;">=AVERAGE(D3:D4)</td>
                   <td class="cell-num" style="background:#fef3c7; font-weight:700;">=AVERAGE(E3:E4)</td>
-                  <td class="cell-num" style="background:#dcfce7; font-weight:800;">£1,533.50</td>
+                  <td class="cell-num" style="background:#dcfce7; font-weight:700;">£1,533.50</td>
                 </tr>
               </tbody>
             </table>

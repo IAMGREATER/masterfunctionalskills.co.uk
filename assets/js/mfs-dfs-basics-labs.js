@@ -382,7 +382,7 @@
           </div>
           <p class="dfs-lab-sub">${ex.prompt}</p>
           <div style="display:flex; flex-wrap:wrap; gap:10px; align-items:center;">
-            <span style="padding:10px 12px; background:#0f172a; color:#38bdf8; border-radius:8px; font-weight:800; font-family:monospace;">fx</span>
+            <span style="padding:10px 12px; background:#0f172a; color:#38bdf8; border-radius:8px; font-weight:700; font-family:monospace;">fx</span>
             <input type="text" class="b-ex-inp" placeholder="Type formula starting with = ..." style="flex:1 1 240px; min-height:46px; padding:10px 14px; border:2px solid #cbd5e1; border-radius:10px; font-family:monospace; font-size:16px; box-sizing:border-box;">
             <button type="button" class="b-ex-run" style="padding:10px 18px; border-radius:10px; border:none; background:#059669; color:#fff; font-weight:700; cursor:pointer;">Press Enter</button>
           </div>

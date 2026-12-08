@@ -3,6 +3,8 @@
    Mobile Portrait Reformatting, Fluid Spacing & Universal Text Wrapping
    ========================================================================== */
 
+@import url('https://fonts.googleapis.com/css2?family=Lexend:wght@400;600;700&display=swap');
+
 /* Universal text wrapping for all worksheets */
 *, *::before, *::after {
   box-sizing: border-box;
@@ -168,7 +170,7 @@ p, span, div, li, td, th, label, h1, h2, h3, h4, .q-stem, .apply-stem, .drill-q,
   }
   .sheet-meta-badge .topic-name {
     font-size: 0.90rem !important;
-    font-weight: 800 !important;
+    font-weight: 700 !important;
   }
   .sheet-meta-badge .spec-tag,
   .badge-level,
@@ -721,4 +723,42 @@ p, span, div, li, td, th, label, h1, h2, h3, h4, .q-stem, .apply-stem, .drill-q,
   .section-ribbon-tag {
     font-size: 0.875rem !important;
   }
+}
+
+/* ==========================================================================
+   MFS UNIFORM TYPOGRAPHY SYSTEM (2026-12)
+   One font (Lexend) · three weights (400 / 600 / 700) · no italics.
+   Body 400 · labels & emphasis 600 · headings & key numbers 700.
+   Font Awesome icon glyphs are excluded so icons keep rendering.
+   ========================================================================== */
+:root {
+  --font-heading: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-body: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-main: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+html body,
+html body *:not(.fa):not(.fas):not(.far):not(.fab):not(.fa-solid):not(.fa-regular):not(.fa-brands):not([class^="fa-"]):not([class*=" fa-"]) {
+  font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;
+}
+
+html body {
+  font-weight: 400;
+}
+
+h1, h2, h3, h4, h5, h6, th, strong, b {
+  font-weight: 700;
+}
+
+*, *::before, *::after {
+  font-style: normal !important;
+}
+
+em, i:not([class*="fa"]), cite, dfn, var, address {
+  font-style: normal !important;
+  font-weight: 600;
+}
+
+input, select, textarea, button {
+  font-family: inherit;
 }

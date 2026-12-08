@@ -51,7 +51,7 @@
 .mock-exam-badge {
   background: var(--accent, #f59e0b);
   color: #0f172a;
-  font-weight: 800;
+  font-weight: 700;
   font-size: 0.75rem;
   padding: 4px 10px;
   border-radius: 6px;
@@ -183,7 +183,7 @@
   font-size: 0.75rem;
   padding: 2px 8px;
   border-radius: 6px;
-  font-weight: 800;
+  font-weight: 700;
 }
 
 /* Data File Download Action Card */
@@ -236,7 +236,7 @@
 .btn-download-pack {
   background: var(--accent, #f59e0b);
   color: #0f172a;
-  font-weight: 800;
+  font-weight: 700;
   font-size: 1rem;
   padding: 12px 24px;
   border-radius: 10px;
@@ -283,7 +283,7 @@
 .mock-marks-badge {
   background: var(--dfs-primary-light);
   color: var(--dfs-primary);
-  font-weight: 800;
+  font-weight: 700;
   font-size: 0.95rem;
   padding: 6px 16px;
   border-radius: 8px;
@@ -323,7 +323,7 @@
 }
 
 .mock-q-num {
-  font-weight: 800;
+  font-weight: 700;
   font-size: 1.05rem;
   color: var(--navy-dark, #0f172a);
 }
@@ -677,7 +677,7 @@
 }
 
 .mock-rubric-title {
-  font-weight: 800;
+  font-weight: 700;
   font-size: 0.95rem;
   color: var(--navy-dark, #0f172a);
   display: flex;
@@ -749,7 +749,7 @@
   color: #0f172a;
   border: none;
   font-size: 1.15rem;
-  font-weight: 800;
+  font-weight: 700;
   padding: 14px 36px;
   border-radius: 12px;
   cursor: pointer;
@@ -806,7 +806,7 @@
   display: inline-block;
   padding: 8px 24px;
   border-radius: 100px;
-  font-weight: 800;
+  font-weight: 700;
   font-size: 1.2rem;
   text-transform: uppercase;
   letter-spacing: 1px;
@@ -841,7 +841,7 @@
 
 .score-stat-num {
   font-size: 1.8rem;
-  font-weight: 800;
+  font-weight: 700;
   color: var(--navy-dark, #0f172a);
 }
 

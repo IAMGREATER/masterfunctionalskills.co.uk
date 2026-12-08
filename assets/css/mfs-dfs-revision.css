@@ -4,6 +4,8 @@
    Strictly adheres to MFS brand identity, dyslexia readability & visual hierarchy.
    ========================================================================== */
 
+@import url('https://fonts.googleapis.com/css2?family=Lexend:wght@400;600;700&display=swap');
+
 :root {
   --primary-navy: #0f172a;
   --secondary-navy: #1e293b;
@@ -114,7 +116,7 @@ body {
 .dfs-breadcrumbs a {
   color: #38bdf8;
   text-decoration: none;
-  font-weight: 500;
+  font-weight: 400;
 }
 
 .dfs-breadcrumbs a:hover {
@@ -196,7 +198,7 @@ body {
 
 .dfs-hero-title {
   font-size: 2.1rem;
-  font-weight: 800;
+  font-weight: 700;
   line-height: 1.25;
   margin-bottom: 12px;
   color: #ffffff;
@@ -268,7 +270,7 @@ body {
 
 .dfs-section-title {
   font-size: 1.45rem;
-  font-weight: 800;
+  font-weight: 700;
   color: var(--primary-navy);
   display: flex;
   align-items: center;
@@ -420,7 +422,7 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
-  font-weight: 800;
+  font-weight: 700;
   font-size: 0.95rem;
   flex-shrink: 0;
 }
@@ -584,7 +586,7 @@ body {
   background: #dc2626;
   color: #ffffff;
   font-size: 0.875rem;
-  font-weight: 800;
+  font-weight: 700;
   padding: 2px 8px;
   border-radius: 4px;
   letter-spacing: 0.04em;
@@ -641,7 +643,7 @@ body {
   background: #e0f2fe;
   color: #0284c7;
   font-size: 0.875rem;
-  font-weight: 800;
+  font-weight: 700;
   padding: 3px 8px;
   border-radius: 6px;
   flex-shrink: 0;
@@ -981,12 +983,12 @@ body {
   padding: 4px 10px;
   border-radius: 6px;
   font-size: 0.875rem;
-  font-weight: 800;
+  font-weight: 700;
 }
 
 .dfs-hub-skill-title {
   font-size: 1.35rem;
-  font-weight: 800;
+  font-weight: 700;
   color: #0f172a;
 }
 
@@ -1024,7 +1026,7 @@ body {
 
 .dfs-card-code {
   font-size: 0.875rem;
-  font-weight: 800;
+  font-weight: 700;
   color: #0284c7;
   background: #e0f2fe;
   padding: 3px 8px;
@@ -1112,7 +1114,7 @@ body {
 
 .directory-head-title-wrap h2 {
   font-size: 1.4rem;
-  font-weight: 800;
+  font-weight: 700;
   color: var(--primary-navy);
   margin: 0;
   display: flex;
@@ -1124,7 +1126,7 @@ body {
   background: #e0f2fe;
   color: #0284c7;
   font-size: 0.875rem;
-  font-weight: 800;
+  font-weight: 700;
   padding: 4px 10px;
   border-radius: 20px;
 }
@@ -1522,7 +1524,7 @@ body {
 
 .dfs-mocks-banner-title {
   font-size: 1.25rem;
-  font-weight: 800;
+  font-weight: 700;
   color: #ffffff;
   display: flex;
   align-items: center;
@@ -1589,7 +1591,7 @@ body {
 
 .dfs-mock-card-title {
   font-size: 1.05rem;
-  font-weight: 800;
+  font-weight: 700;
   color: #ffffff;
   margin-bottom: 6px;
 }
@@ -1669,7 +1671,7 @@ body {
 
 .exam-bridge-content h4 {
   font-size: 1.05rem;
-  font-weight: 800;
+  font-weight: 700;
   color: #0f172a;
   margin: 0 0 4px 0;
 }
@@ -1747,7 +1749,7 @@ body {
 }
 .dfs-sticky-toc-label {
   font-size: 0.875rem;
-  font-weight: 800;
+  font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.05em;
   color: #0f172a;
@@ -1833,4 +1835,42 @@ body {
   font-size: 0.875rem;
   text-transform: none;
   letter-spacing: 0.01em;
+}
+
+/* ==========================================================================
+   MFS UNIFORM TYPOGRAPHY SYSTEM (2026-12)
+   One font (Lexend) · three weights (400 / 600 / 700) · no italics.
+   Body 400 · labels & emphasis 600 · headings & key numbers 700.
+   Font Awesome icon glyphs are excluded so icons keep rendering.
+   ========================================================================== */
+:root {
+  --font-heading: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-body: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-main: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+html body,
+html body *:not(.fa):not(.fas):not(.far):not(.fab):not(.fa-solid):not(.fa-regular):not(.fa-brands):not([class^="fa-"]):not([class*=" fa-"]) {
+  font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;
+}
+
+html body {
+  font-weight: 400;
+}
+
+h1, h2, h3, h4, h5, h6, th, strong, b {
+  font-weight: 700;
+}
+
+*, *::before, *::after {
+  font-style: normal !important;
+}
+
+em, i:not([class*="fa"]), cite, dfn, var, address {
+  font-style: normal !important;
+  font-weight: 600;
+}
+
+input, select, textarea, button {
+  font-family: inherit;
 }

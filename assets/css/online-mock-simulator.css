@@ -90,7 +90,7 @@ body {
   background: var(--sim-blue);
   color: #ffffff;
   font-size: 0.72rem;
-  font-weight: 800;
+  font-weight: 700;
   padding: 4px 8px;
   border-radius: 4px;
   letter-spacing: 0.5px;
@@ -161,7 +161,7 @@ body {
   border-radius: 4px;
   padding: 3px 8px;
   font-size: 0.75rem;
-  font-weight: 800;
+  font-weight: 700;
   cursor: pointer;
   transition: all 0.15s ease;
   display: inline-flex;
@@ -331,7 +331,7 @@ body {
 .sim-q-num-badge {
   background: var(--sim-navy);
   color: #ffffff;
-  font-weight: 800;
+  font-weight: 700;
   font-size: 0.82rem;
   padding: 4px 10px;
   border-radius: 4px;
@@ -388,7 +388,7 @@ body {
 }
 
 .sim-q-scenario-title {
-  font-weight: 800;
+  font-weight: 700;
   color: var(--sim-navy);
   margin-bottom: 8px;
   font-size: 1rem;
@@ -508,7 +508,7 @@ body {
 
 .sim-working-title {
   font-size: 0.95rem;
-  font-weight: 800;
+  font-weight: 700;
   color: var(--sim-navy);
   display: flex;
   align-items: center;
@@ -650,7 +650,7 @@ body {
 
 .sim-final-ans-label {
   font-size: calc(0.88rem * var(--sim-scale, 1));
-  font-weight: 800;
+  font-weight: 700;
   color: var(--sim-navy);
 }
 
@@ -694,7 +694,7 @@ body {
 
 .sim-final-input::placeholder {
   font-size: 0.82rem;
-  font-weight: 500;
+  font-weight: 400;
   color: #94a3b8;
   opacity: 0.85;
 }
@@ -1090,7 +1090,7 @@ body {
   align-items: center !important;
   gap: 4px !important;
   font-size: 0.68rem !important;
-  font-weight: 800 !important;
+  font-weight: 700 !important;
   color: #dc2626 !important;
   text-transform: uppercase !important;
   letter-spacing: 0.4px !important;
@@ -1232,7 +1232,7 @@ body {
 }
 
 .sim-5min-warning-title {
-  font-weight: 800;
+  font-weight: 700;
   font-size: 1rem;
   letter-spacing: 0.3px;
   margin-bottom: 2px;
@@ -1247,7 +1247,7 @@ body {
 .sim-5min-warning-btn {
   background: #ffffff;
   color: #78350f;
-  font-weight: 800;
+  font-weight: 700;
   font-size: 0.82rem;
   border: none;
   border-radius: 6px;
@@ -1306,7 +1306,7 @@ body {
   background: #ffffff;
   color: var(--sim-slate-700);
   font-size: 0.82rem;
-  font-weight: 800;
+  font-weight: 700;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -1421,7 +1421,7 @@ body {
   padding: 2px 7px;
   border-radius: 4px;
   font-size: 0.74rem;
-  font-weight: 800;
+  font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.4px;
 }
@@ -1470,7 +1470,7 @@ body {
 
 .sim-cover-exam-board {
   font-size: 0.82rem;
-  font-weight: 800;
+  font-weight: 700;
   color: #0284c7;
   letter-spacing: 0.6px;
   text-transform: uppercase;
@@ -1478,7 +1478,7 @@ body {
 
 .sim-cover-paper-title {
   font-size: 1.45rem;
-  font-weight: 800;
+  font-weight: 700;
   color: #0f172a;
   margin: 4px 0 0 0;
   line-height: 1.25;
@@ -1491,7 +1491,7 @@ body {
   padding: 6px 14px;
   border-radius: 6px;
   font-family: monospace;
-  font-weight: 800;
+  font-weight: 700;
   font-size: 0.95rem;
 }
 
@@ -1509,7 +1509,7 @@ body {
 
 .sim-cover-sec-title {
   font-size: 1.15rem;
-  font-weight: 800;
+  font-weight: 700;
   letter-spacing: 0.5px;
 }
 
@@ -1547,7 +1547,7 @@ body {
 }
 
 .sim-cover-card-title {
-  font-weight: 800;
+  font-weight: 700;
   color: #0f172a;
   font-size: 0.95rem;
   margin-bottom: 12px;
@@ -1588,7 +1588,7 @@ body {
 .sim-candidate-row strong {
   text-align: right;
   margin-left: auto;
-  font-weight: 800;
+  font-weight: 700;
   color: var(--sim-navy);
   white-space: nowrap;
 }
@@ -1599,7 +1599,7 @@ body {
   min-height: 44px;
   padding: 10px 14px;
   font-size: 16px;
-  font-weight: 800;
+  font-weight: 700;
   color: var(--sim-navy);
   text-align: left;
   margin-left: auto;
@@ -1645,7 +1645,7 @@ body {
   border-radius: 6px;
   padding: 12px 18px;
   font-size: 0.95rem;
-  font-weight: 800;
+  font-weight: 700;
   cursor: pointer;
   display: flex;
   align-items: center;
@@ -1702,7 +1702,7 @@ body {
 
 .sim-modal-title {
   font-size: 1.35rem;
-  font-weight: 800;
+  font-weight: 700;
   color: var(--sim-navy);
 }
 
@@ -1723,7 +1723,7 @@ body {
 }
 
 .sim-review-col-title {
-  font-weight: 800;
+  font-weight: 700;
   font-size: 0.88rem;
   margin-bottom: 8px;
   display: flex;
@@ -1884,7 +1884,7 @@ body {
 
 .sim-source-booklet-title {
   font-size: calc(1rem * var(--sim-scale, 1));
-  font-weight: 800;
+  font-weight: 700;
   color: var(--sim-navy);
   display: flex;
   align-items: center;
@@ -1894,7 +1894,7 @@ body {
 .sim-source-booklet-sub {
   font-size: calc(0.78rem * var(--sim-scale, 1));
   color: #64748b;
-  font-weight: 500;
+  font-weight: 400;
 }
 
 /* Reading Source Insert Tabs & Viewer */
@@ -2031,7 +2031,7 @@ body {
 
 .sim-mode-writing .sim-q-scenario-title {
   font-size: 1.05rem !important;
-  font-weight: 800 !important;
+  font-weight: 700 !important;
   color: #0f172a !important;
   margin-bottom: 8px !important;
 }
@@ -2053,7 +2053,7 @@ body {
 
 .sim-mode-writing #simPromptHeader {
   font-size: 0.82rem !important;
-  font-weight: 800 !important;
+  font-weight: 700 !important;
   color: #0284c7 !important;
   text-transform: uppercase !important;
   letter-spacing: 0.05em !important;
@@ -2349,7 +2349,7 @@ body {
   background: #0284c7;
   color: #ffffff;
   font-size: 0.76rem;
-  font-weight: 800;
+  font-weight: 700;
   padding: 3px 8px;
   border-radius: 4px;
   display: inline-flex;
@@ -2557,7 +2557,7 @@ body {
 
 .mfs-diagram-status-note .status-empty {
   color: #94a3b8;
-  font-style: italic;
+  font-style:normal;
 }
 
 .mfs-diagram-status-note .status-model {
@@ -2710,7 +2710,7 @@ body {
     padding: 6px 9px !important;
     min-height: 36px !important;
     font-size: 0.80rem !important;
-    font-weight: 800 !important;
+    font-weight: 700 !important;
     border-radius: 7px !important;
     white-space: nowrap !important;
   }
@@ -2806,7 +2806,7 @@ body {
     background: #ffffff !important;
     color: #334155 !important;
     font-size: 0.84rem !important;
-    font-weight: 800 !important;
+    font-weight: 700 !important;
     cursor: pointer !important;
     transition: all 0.15s ease !important;
   }
@@ -2873,7 +2873,7 @@ body {
     border: none !important;
     border-radius: 10px !important;
     font-size: 0.90rem !important;
-    font-weight: 800 !important;
+    font-weight: 700 !important;
     cursor: pointer !important;
     box-shadow: 0 4px 12px rgba(2, 132, 199, 0.25) !important;
   }
@@ -2901,7 +2901,7 @@ body {
     border: none !important;
     color: #0369a1 !important;
     font-size: 0.81rem !important;
-    font-weight: 800 !important;
+    font-weight: 700 !important;
     cursor: pointer !important;
     text-align: left !important;
   }
@@ -3042,7 +3042,7 @@ body {
     border-radius: 8px !important;
     color: #0f172a !important;
     font-size: 0.80rem !important;
-    font-weight: 800 !important;
+    font-weight: 700 !important;
     cursor: pointer !important;
     white-space: nowrap !important;
     flex: 1 1 auto !important;

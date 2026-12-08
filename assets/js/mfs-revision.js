@@ -1098,3 +1098,102 @@ document.addEventListener('DOMContentLoaded', function() {
   }
 })();
 
+
+/* ==========================================================================
+   8-STEP LEARNING JOURNEY: progress bar that follows the learner down the page
+   - Highlights the current step, ticks off steps already passed
+   - Shows "Step X of 8 · title" on tablet/phone
+   - Opens the matching collapsed section on phones when a step is tapped
+   ========================================================================== */
+(function () {
+  function initJourney() {
+    var bar = document.querySelector('.mfs-journey');
+    if (!bar) return;
+    var headers = Array.prototype.slice.call(document.querySelectorAll('.mfs-step-header'));
+    if (!headers.length) return;
+    var links = Array.prototype.slice.call(bar.querySelectorAll('.mfs-journey-steps a'));
+    var nowNum = bar.querySelector('.mfs-journey-now-num');
+    var nowTitle = bar.querySelector('.mfs-journey-now-title');
+    var fill = bar.querySelector('.mfs-journey-fill');
+    var total = headers.length;
+
+    function stickyTop() {
+      var nav = document.querySelector('.mfs-navbar');
+      var top = 0;
+      if (nav) {
+        var pos = getComputedStyle(nav).position;
+        if (pos === 'sticky' || pos === 'fixed') top = nav.getBoundingClientRect().height;
+      }
+      bar.style.setProperty('--mfs-journey-top', (top + 8) + 'px');
+      return top + bar.getBoundingClientRect().height + 24;
+    }
+
+    var offset = stickyTop();
+    window.addEventListener('resize', function () { offset = stickyTop(); });
+
+    function setCurrent(idx) {
+      links.forEach(function (a, i) {
+        a.classList.toggle('is-current', i === idx);
+        a.classList.toggle('is-done', i < idx);
+        if (i === idx) a.setAttribute('aria-current', 'step'); else a.removeAttribute('aria-current');
+      });
+      var h = headers[idx];
+      if (nowNum) nowNum.textContent = 'Step ' + (idx + 1) + ' of ' + total;
+      if (nowTitle && h) {
+        var t = h.querySelector('.mfs-step-title');
+        nowTitle.textContent = t ? t.textContent.trim() : '';
+      }
+      if (fill) fill.style.width = ((idx + 1) / total * 100) + '%';
+    }
+
+    var ticking = false;
+    function onScroll() {
+      if (ticking) return;
+      ticking = true;
+      window.requestAnimationFrame(function () {
+        var idx = 0;
+        for (var i = 0; i < headers.length; i++) {
+          if (headers[i].getBoundingClientRect().top - offset <= 0) idx = i;
+        }
+        setCurrent(idx);
+        ticking = false;
+      });
+    }
+    window.addEventListener('scroll', onScroll, { passive: true });
+    document.addEventListener('scroll', onScroll, { passive: true, capture: true });
+    onScroll();
+
+    // When a step link or "Next" bridge is used, open any collapsed phone accordions in that step
+    function openStep(id) {
+      var header = document.getElementById(id);
+      if (!header) return;
+      var el = header.nextElementSibling;
+      while (el && !el.classList.contains('mfs-step-header')) {
+        if (el.classList && el.classList.contains('mfs-mob-collapsed')) {
+          el.classList.remove('mfs-mob-collapsed');
+          var b = el.querySelector('.mfs-mob-acc-btn');
+          if (b) b.setAttribute('aria-expanded', 'true');
+        }
+        el = el.nextElementSibling;
+      }
+    }
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest && e.target.closest('a[href^="#step-"]');
+      if (!a) return;
+      var id = a.getAttribute('href').slice(1);
+      var target = document.getElementById(id);
+      if (!target) return;
+      e.preventDefault();
+      openStep(id);
+      target.style.scrollMarginTop = (offset - 12) + 'px';
+      target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      if (history.replaceState) history.replaceState(null, '', '#' + id);
+    });
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initJourney);
+  } else {
+    initJourney();
+  }
+})();

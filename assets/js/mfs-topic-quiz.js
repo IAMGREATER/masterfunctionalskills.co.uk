@@ -35,17 +35,17 @@
       '<div class="mfs-quiz-dialog" role="dialog" aria-modal="true" aria-labelledby="mfsQuizTitle">',
       '  <div class="mfs-quiz-head">',
       '    <div>',
-      '      <div style="font-size:0.74rem;font-weight:800;color:#38bdf8;text-transform:uppercase;letter-spacing:0.05em;">Instant Self-Marking Assessment</div>',
-      '      <h3 id="mfsQuizTitle" style="margin:2px 0 0;font-size:1.1rem;font-weight:800;color:#fff;">Topic Check</h3>',
+      '      <div style="font-size:0.74rem;font-weight:700;color:#38bdf8;text-transform:uppercase;letter-spacing:0.05em;">Instant Self-Marking Assessment</div>',
+      '      <h3 id="mfsQuizTitle" style="margin:2px 0 0;font-size:1.1rem;font-weight:700;color:#fff;">Topic Check</h3>',
       '    </div>',
       '    <button type="button" id="mfsQuizClose" aria-label="Close quiz" style="background:rgba(255,255,255,0.12);border:1px solid rgba(255,255,255,0.25);color:#fff;width:36px;height:36px;border-radius:8px;cursor:pointer;font-size:1.05rem;">&times;</button>',
       '  </div>',
       '  <div class="mfs-quiz-body" id="mfsQuizBody"></div>',
       '  <div class="mfs-quiz-foot">',
-      '    <div id="mfsQuizScore" style="font-size:0.92rem;font-weight:800;color:#0f172a;">Select an answer for each question, then click Check Answers.</div>',
+      '    <div id="mfsQuizScore" style="font-size:0.92rem;font-weight:700;color:#0f172a;">Select an answer for each question, then click Check Answers.</div>',
       '    <div style="display:flex;gap:10px;">',
       '      <a id="mfsQuizFullSheet" href="#" target="_blank" rel="noopener" style="padding:9px 14px;border-radius:8px;border:1.5px solid #cbd5e1;background:#fff;color:#0f172a;text-decoration:none;font-size:0.85rem;font-weight:700;">Full Printable Exam Sheet</a>',
-      '      <button type="button" id="mfsQuizSubmit" style="padding:9px 18px;border-radius:8px;border:none;background:#0284c7;color:#fff;font-family:inherit;font-size:0.88rem;font-weight:800;cursor:pointer;">Check Answers</button>',
+      '      <button type="button" id="mfsQuizSubmit" style="padding:9px 18px;border-radius:8px;border:none;background:#0284c7;color:#fff;font-family:inherit;font-size:0.88rem;font-weight:700;cursor:pointer;">Check Answers</button>',
       '    </div>',
       '  </div>',
       '</div>'
@@ -136,11 +136,11 @@
           var optsHtml = q.opts.map(function(o, oi) {
             var letter = ['A', 'B', 'C', 'D'][oi];
             return '<button type="button" class="mfs-quiz-opt" data-qi="' + qi + '" data-correct="' + (o.isCorrect ? '1' : '0') + '">' +
-              '<span style="background:#e2e8f0;color:#0f172a;font-weight:800;padding:2px 8px;border-radius:5px;font-size:0.8rem;flex-shrink:0;">' + letter + '</span>' +
+              '<span style="background:#e2e8f0;color:#0f172a;font-weight:700;padding:2px 8px;border-radius:5px;font-size:0.8rem;flex-shrink:0;">' + letter + '</span>' +
               '<span>' + o.text.replace(/</g, '&lt;').replace(/>/g, '&gt;') + '</span></button>';
           }).join('');
           return '<div class="mfs-quiz-qcard" data-qcard="' + qi + '">' +
-            '<div style="font-size:0.78rem;font-weight:800;color:#0284c7;text-transform:uppercase;margin-bottom:6px;">Question ' + (qi + 1) + ' of ' + qData.length + '</div>' +
+            '<div style="font-size:0.78rem;font-weight:700;color:#0284c7;text-transform:uppercase;margin-bottom:6px;">Question ' + (qi + 1) + ' of ' + qData.length + '</div>' +
             '<div style="font-size:0.95rem;line-height:1.6;color:#0f172a;margin-bottom:8px;">' + q.qHtml + '</div>' +
             '<div class="mfs-quiz-opts">' + optsHtml + '</div>' +
             '<div class="mfs-quiz-exp" id="mfsQuizExp' + qi + '"><strong>Model Method:</strong> ' + q.steps.replace(/</g, '&lt;') + '</div>' +
@@ -184,7 +184,7 @@
       })
       .catch(function() {
         body.innerHTML = '<div style="padding:24px;text-align:center;"><p style="margin-bottom:14px;color:#334155;">Open the full exam-style practice paper &amp; mark scheme for <strong>' + title + '</strong>:</p>' +
-          '<a href="worksheets/' + stem + '-worksheet.html" target="_blank" style="display:inline-block;background:#0284c7;color:#fff;padding:10px 20px;border-radius:8px;text-decoration:none;font-weight:800;">Open Practice Questions</a></div>';
+          '<a href="worksheets/' + stem + '-worksheet.html" target="_blank" style="display:inline-block;background:#0284c7;color:#fff;padding:10px 20px;border-radius:8px;text-decoration:none;font-weight:700;">Open Practice Questions</a></div>';
         submitBtn.style.display = 'none';
       });
   }

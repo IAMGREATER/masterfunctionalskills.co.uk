@@ -90,7 +90,7 @@
     font-size: 0.875rem !important;
     letter-spacing: -0.01em !important;
     color: #ffffff !important;
-    font-weight: 800 !important;
+    font-weight: 700 !important;
     margin: 0 !important;
     white-space: nowrap !important;
   }
@@ -102,7 +102,7 @@
   .mfs-brand-title::after {
     content: " FS" !important;
     color: #38bdf8 !important;
-    font-weight: 800 !important;
+    font-weight: 700 !important;
   }
 
   .mfs-brand-subtitle {
@@ -248,7 +248,7 @@
   }
 
   .mfs-drawer-brand {
-    font-weight: 800 !important;
+    font-weight: 700 !important;
     font-size: 0.95rem !important;
     color: #ffffff !important;
     display: flex !important;
@@ -451,7 +451,7 @@
     font-size: 0.88rem !important;
     color: #475569 !important;
     text-decoration: none !important;
-    font-weight: 500 !important;
+    font-weight: 400 !important;
   }
 
   .mfs-drawer-sublink:active {
@@ -897,7 +897,7 @@
     font-size: 1.02rem !important;
     line-height: 1.25 !important;
     margin: 0 !important;
-    font-weight: 800 !important;
+    font-weight: 700 !important;
   }
 
   .past-papers-hero-subtitle {
@@ -1593,7 +1593,7 @@
   .mfs-topic-body table:not(.keep-table-grid):not(.math-matrix-table) td:first-child,
   div:has(> table):not(.keep-table-grid) > table:not(.keep-table-grid):not(.math-matrix-table) td:first-child {
     font-size: 0.95rem !important;
-    font-weight: 800 !important;
+    font-weight: 700 !important;
     color: #0f172a !important;
     padding-top: 0 !important;
     padding-bottom: 8px !important;
@@ -1611,7 +1611,7 @@
     content: attr(data-label);
     display: block !important;
     font-size: 0.80rem !important;
-    font-weight: 800 !important;
+    font-weight: 700 !important;
     text-transform: uppercase !important;
     letter-spacing: 0.5px !important;
     color: #0284c7 !important;
@@ -2904,7 +2904,7 @@
       font-size: 0.98rem !important;
       line-height: 1.35 !important;
       margin: 0 !important;
-      font-weight: 800 !important;
+      font-weight: 700 !important;
       width: 100% !important;
       box-sizing: border-box !important;
     }
@@ -2956,7 +2956,7 @@
   .practice-q-marks,
   .practice-card-marks {
     font-size: 0.88rem !important;
-      font-weight: 800 !important;
+      font-weight: 700 !important;
       padding: 2px 7px !important;
       border-radius: 999px !important;
       line-height: 1.2 !important;
@@ -3006,7 +3006,7 @@
     }
 
     .practice-q-stem strong {
-    font-weight: 800 !important;
+    font-weight: 700 !important;
     font-size: 1.02rem !important;
     }
 
@@ -3053,7 +3053,7 @@
       font-size: 0.86rem !important;
       line-height: 1 !important;
       width: auto !important;
-      font-weight: 800 !important;
+      font-weight: 700 !important;
     }
 
     .practice-q-stem img,
@@ -3142,7 +3142,7 @@
     .practice-solution-drawer > div:first-child,
   .solution-drawer-title {
     font-size: 1.05rem !important;
-      font-weight: 800 !important;
+      font-weight: 700 !important;
       color: #166534 !important;
       margin-bottom: 6px !important;
       line-height: 1.3 !important;
@@ -3157,7 +3157,7 @@
     }
 
     .practice-solution-drawer strong {
-      font-weight: 800 !important;
+      font-weight: 700 !important;
     }
 
     .practice-solution-drawer .math-col-board,
@@ -3190,7 +3190,7 @@
     .practice-solution-drawer div[style*="color:#166534"],
     .practice-solution-drawer div[style*="color:#15803d"] {
       font-size: 0.875rem !important;
-      font-weight: 800 !important;
+      font-weight: 700 !important;
       margin-top: 6px !important;
     }
 
@@ -3200,7 +3200,7 @@
     font-size: 0.98rem !important;
       line-height: 1.35 !important;
       color: #15803d !important;
-      font-style: italic !important;
+      font-style:normal !important;
       margin-top: 4px !important;
     }
 
@@ -3232,7 +3232,7 @@
       font-size: 0.98rem !important;
       line-height: 1.35 !important;
       margin: 0 !important;
-      font-weight: 800 !important;
+      font-weight: 700 !important;
       width: 100% !important;
       box-sizing: border-box !important;
     }
@@ -3874,7 +3874,7 @@
     font-size: 0.98rem !important;
     line-height: 1.35 !important;
     margin: 0 !important;
-    font-weight: 800 !important;
+    font-weight: 700 !important;
     width: 100% !important;
     box-sizing: border-box !important;
   }
@@ -3926,7 +3926,7 @@
   .practice-q-marks,
   .practice-card-marks {
     font-size: 0.88rem !important;
-    font-weight: 800 !important;
+    font-weight: 700 !important;
     padding: 2px 7px !important;
     border-radius: 999px !important;
     line-height: 1.2 !important;
@@ -3976,7 +3976,7 @@
   }
 
   .practice-q-stem strong {
-    font-weight: 800 !important;
+    font-weight: 700 !important;
     font-size: 1.02rem !important;
   }
 
@@ -4023,7 +4023,7 @@
     font-size: 0.86rem !important;
     line-height: 1 !important;
     width: auto !important;
-    font-weight: 800 !important;
+    font-weight: 700 !important;
   }
 
   .practice-q-stem img,
@@ -4112,7 +4112,7 @@
   .practice-solution-drawer > div:first-child,
   .solution-drawer-title {
     font-size: 1.05rem !important;
-    font-weight: 800 !important;
+    font-weight: 700 !important;
     color: #166534 !important;
     margin-bottom: 6px !important;
     line-height: 1.3 !important;
@@ -4127,7 +4127,7 @@
   }
 
   .practice-solution-drawer strong {
-    font-weight: 800 !important;
+    font-weight: 700 !important;
   }
 
   .practice-solution-drawer .math-col-board,
@@ -4160,7 +4160,7 @@
   .practice-solution-drawer div[style*="color:#166534"],
   .practice-solution-drawer div[style*="color:#15803d"] {
     font-size: 0.875rem !important;
-    font-weight: 800 !important;
+    font-weight: 700 !important;
     margin-top: 6px !important;
   }
 
@@ -4170,7 +4170,7 @@
     font-size: 0.98rem !important;
     line-height: 1.35 !important;
     color: #15803d !important;
-    font-style: italic !important;
+    font-style:normal !important;
     margin-top: 4px !important;
   }
 }
@@ -4585,7 +4585,7 @@
   section.revision-section:has(.model-example-card) .section-title {
     font-size: 1.06rem !important;
     line-height: 1.3 !important;
-    font-weight: 800 !important;
+    font-weight: 700 !important;
   }
 
   /* 5. Proportional Card Containers & Headings */
@@ -5354,7 +5354,7 @@ a[href^="mailto:"] { overflow-wrap: anywhere !important; word-break: break-word 
     display: none !important;
   }
   .mfs-mobile-icon-key .mfs-key-label {
-    font-weight: 800 !important;
+    font-weight: 700 !important;
     color: #0f172a !important;
     text-transform: uppercase !important;
     letter-spacing: 0.04em !important;
@@ -5418,7 +5418,7 @@ a[href^="mailto:"] { overflow-wrap: anywhere !important; word-break: break-word 
   }
   .past-paper-title {
     font-size: 0.90rem !important;
-    font-weight: 800 !important;
+    font-weight: 700 !important;
     line-height: 1.25 !important;
     margin: 0 !important;
   }
@@ -5630,7 +5630,7 @@ a[href^="mailto:"] { overflow-wrap: anywhere !important; word-break: break-word 
     border: 1.5px solid #93c5fd !important;
     border-radius: 10px !important;
     font-size: 0.875rem !important;
-    font-weight: 800 !important;
+    font-weight: 700 !important;
     cursor: pointer !important;
   }
   .model-example-card.mfs-model-collapsed .model-steps-container {
@@ -5685,7 +5685,7 @@ a[href^="mailto:"] { overflow-wrap: anywhere !important; word-break: break-word 
     color: #ffffff !important;
     text-decoration: none !important;
     font-size: 0.875rem !important;
-    font-weight: 800 !important;
+    font-weight: 700 !important;
     line-height: 1.2 !important;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.18) !important;
   }
@@ -5817,7 +5817,7 @@ a[href^="mailto:"] { overflow-wrap: anywhere !important; word-break: break-word 
     color: #ffffff;
     border: 1.5px solid #ffffff;
     font-size: 0.68rem;
-    font-weight: 900;
+    font-weight: 700;
     line-height: 1;
     display: flex;
     align-items: center;
@@ -5838,7 +5838,7 @@ a[href^="mailto:"] { overflow-wrap: anywhere !important; word-break: break-word 
     color: #ffffff;
     border: 1.5px solid #ffffff;
     font-size: 0.68rem;
-    font-weight: 900;
+    font-weight: 700;
     line-height: 1;
     display: flex;
     align-items: center;
@@ -5973,7 +5973,7 @@ a[href^="mailto:"] { overflow-wrap: anywhere !important; word-break: break-word 
     border-top: 1px solid #1e3a8a !important;
     border-radius: 0 0 12px 12px !important;
     font-size: 0.875rem !important;
-    font-weight: 800 !important;
+    font-weight: 700 !important;
     cursor: pointer !important;
     box-sizing: border-box !important;
   }
@@ -6431,7 +6431,7 @@ a[href^="mailto:"] { overflow-wrap: anywhere !important; word-break: break-word 
   }
   .past-paper-title {
     font-size: 0.94rem !important;
-    font-weight: 800 !important;
+    font-weight: 700 !important;
     line-height: 1.3 !important;
     margin: 0 !important;
     width: 100% !important;
@@ -6863,7 +6863,7 @@ a[href^="mailto:"] { overflow-wrap: anywhere !important; word-break: break-word 
     color: var(--navy-dark, #0f172a);
     font-family: var(--font-heading, 'Lexend', sans-serif);
     font-size: 0.98rem;
-    font-weight: 800;
+    font-weight: 700;
     line-height: 1.3;
     text-align: left;
     cursor: pointer;
@@ -7038,7 +7038,7 @@ a[href^="mailto:"] { overflow-wrap: anywhere !important; word-break: break-word 
     padding-bottom: 10px;
     margin-bottom: 8px;
     border-bottom: 1px solid #e2e8f0;
-    font-weight: 800;
+    font-weight: 700;
     font-size: 0.94rem;
     color: #0f172a;
   }

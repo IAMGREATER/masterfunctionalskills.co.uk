@@ -149,7 +149,7 @@
       '.mfs-search-item-info { flex-grow: 1; min-width: 0; }' +
       '.mfs-search-item-title { font-weight: 700; font-size: 0.94rem; color: var(--navy, #0b1528); margin-bottom: 2px; }' +
       '.mfs-search-item-desc { font-size: 0.8rem; color: var(--text-muted, #64748b); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }' +
-      '.mfs-search-item-badge { font-size: 0.69rem; font-weight: 800; padding: 3px 9px; border-radius: 100px; text-transform: uppercase; white-space: nowrap; flex-shrink: 0; background: #e0f2fe; color: #0369a1; }' +
+      '.mfs-search-item-badge { font-size: 0.69rem; font-weight: 700; padding: 3px 9px; border-radius: 100px; text-transform: uppercase; white-space: nowrap; flex-shrink: 0; background: #e0f2fe; color: #0369a1; }' +
       '.mfs-search-item-badge.tier-l1 { background: #dcfce7; color: #15803d; border: 1px solid #86efac; }' +
       '.mfs-search-item-badge.tier-l2 { background: #fef3c7; color: #b45309; border: 1px solid #fcd34d; }' +
       '.mfs-search-item-badge.tier-e3, .mfs-search-item-badge.tier-dfs-e3 { background: #ccfbf1; color: #0f766e; border: 1px solid #5eead4; }' +

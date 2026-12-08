@@ -627,18 +627,34 @@
     for (var t = 0; t < tables.length; t++) {
       var table = tables[t];
 
-      // Preserve mathematical data tables, frequency/two-way tables & comparison matrices as true grids
+      // Preserve only compact numeric/data grids as tables; let prose tables stack into cards
+      var hasExplicitStack = table.classList.contains('table-stack-mobile') ||
+                             table.classList.contains('course-compare-table') ||
+                             table.classList.contains('boundaries-table') ||
+                             table.classList.contains('comp-table');
       var allCells = table.querySelectorAll('td');
-      var numCells = 0;
+      var thEls = table.querySelectorAll('thead th, tr:first-child th');
+      var firstRow = table.querySelector('tbody tr') || table.querySelector('tr');
+      var colCount = Math.max(thEls.length, firstRow ? firstRow.children.length : 0);
+      var shortOrNumCells = 0;
+      var totalLen = 0;
+      var maxLen = 0;
       for (var cIdx = 0; cIdx < allCells.length; cIdx++) {
-        var txt = (allCells[cIdx].textContent || '').trim();
-        if (/^[£$€+\-]?\d[\d,.:/%\s×÷+\-]*$/.test(txt) || txt.length <= 14) numCells++;
+        var txt = (allCells[cIdx].textContent || '').replace(/\s+/g, ' ').trim();
+        totalLen += txt.length;
+        if (txt.length > maxLen) maxLen = txt.length;
+        if (/^[£$€+\-]?\d[\d,.:/%\s×÷+\-°]*$/.test(txt) || txt.length <= 10) shortOrNumCells++;
       }
-      var looksLikeDataGrid = (allCells.length > 0 && (numCells / allCells.length) >= 0.45) ||
-                              !!table.closest('.math-visual-card, .worked-model-card, .pfs-card, .revision-section');
-      var isMatrix = table.classList.contains('math-matrix-table') ||
-                     table.classList.contains('keep-table-grid') ||
-                     looksLikeDataGrid;
+      var avgLen = allCells.length > 0 ? (totalLen / allCells.length) : 999;
+      var looksLikeCompactGrid = colCount > 0 && colCount <= 5 &&
+                                 allCells.length > 0 &&
+                                 (shortOrNumCells / allCells.length) >= 0.60 &&
+                                 avgLen <= 10 &&
+                                 maxLen <= 28;
+      var isMatrix = looksLikeCompactGrid ||
+                     (!hasExplicitStack &&
+                      (table.classList.contains('math-matrix-table') ||
+                       table.classList.contains('keep-table-grid')));
       if (isMatrix) {
         table.classList.add('keep-table-grid');
         var pWrap = table.parentElement;

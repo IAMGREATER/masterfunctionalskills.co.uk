@@ -7606,3 +7606,188 @@ html body .revision-content .rw-screenshot-wrap img:not(.tutor-avatar-img):not([
     font-weight: 400 !important;
   }
 }
+
+/* ==========================================================================
+   MOBILE PORTRAIT FULL-WIDTH MARGINS, PROPORTIONAL DIAGRAMS & TABLES (2026-12)
+   - Leaves an even small margin (8px) either side of the screen
+   - Removes nested triple-padding so content & cards fill the phone cleanly
+   - Scales SVGs/diagrams proportionally across full card width
+   - Polishes stacked prose tables & balanced compact numeric grids
+   ========================================================================== */
+@media (max-width: 768px) {
+  .mfs-container,
+  .revision-layout,
+  .revision-page-wrapper,
+  .hub-domain-section,
+  .past-papers-container,
+  .calc-container,
+  .faq-container,
+  .mem-wrap,
+  .rf-shell,
+  .video-main-content,
+  .mfs-directory-section .mfs-container,
+  .dfs-layout-wrap .mfs-container {
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    padding-left: 8px !important;
+    padding-right: 8px !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    box-sizing: border-box !important;
+  }
+
+  .revision-layout .revision-content,
+  .revision-page-wrapper .revision-layout,
+  .revision-page-wrapper .revision-content,
+  .mfs-container .mfs-container,
+  .mfs-container .revision-layout {
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+  }
+
+  .revision-content > .revision-section:has(> .mfs-topic-card),
+  .revision-content > .revision-section:has(> .model-example-card),
+  .revision-content > .dfs-section:has(> .mfs-topic-card) {
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+  }
+
+  html body .revision-content > .revision-section,
+  html body .revision-content > .rw-section,
+  html body .revision-content > .dfs-section,
+  html body .revision-content > section {
+    padding-left: 8px !important;
+    padding-right: 8px !important;
+  }
+
+  .mfs-topic-card,
+  .model-example-card,
+  .practice-q-card,
+  .rw-life-card,
+  .rw-story-photo-card {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+  }
+
+  html body .mfs-topic-head,
+  html body .mfs-topic-body,
+  html body div.revision-content .mfs-topic-card > .mfs-topic-body,
+  html body .model-scenario,
+  html body .model-steps-container {
+    padding-left: 8px !important;
+    padding-right: 8px !important;
+  }
+
+  .mfs-topic-body .math-visual-card,
+  .math-visual-card {
+    padding-left: 8px !important;
+    padding-right: 8px !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+
+  .revision-content svg:not([viewBox="0 0 64 64"]):not(.fa-svg),
+  .mfs-topic-body svg:not([viewBox="0 0 64 64"]):not(.fa-svg),
+  .math-visual-card svg:not([viewBox="0 0 64 64"]):not(.fa-svg),
+  .model-example-card svg:not([viewBox="0 0 64 64"]):not(.fa-svg),
+  .practice-question-card svg:not([viewBox="0 0 64 64"]):not(.fa-svg),
+  .diagram-panel-box svg:not([viewBox="0 0 64 64"]):not(.fa-svg),
+  .vector-diagram-box svg:not([viewBox="0 0 64 64"]):not(.fa-svg) {
+    width: 100% !important;
+    max-width: 100% !important;
+    height: auto !important;
+    max-height: 300px !important;
+    margin: 8px auto !important;
+    display: block !important;
+    box-sizing: border-box !important;
+  }
+
+  .mfs-calc-scroll,
+  .mfs-scroll-x-mobile,
+  .math-col-board {
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  .table-stack-mobile tr,
+  .course-compare-table tr,
+  .boundaries-table tr,
+  .comp-table tr,
+  .mfs-topic-body table:not(.keep-table-grid):not(.math-matrix-table) tr,
+  div:has(> table):not(.keep-table-grid) > table:not(.keep-table-grid):not(.math-matrix-table) tr {
+    padding: 12px !important;
+    margin-bottom: 10px !important;
+    border-radius: 10px !important;
+  }
+
+  .table-stack-mobile td,
+  .course-compare-table td,
+  .boundaries-table td,
+  .comp-table td,
+  .mfs-topic-body table:not(.keep-table-grid):not(.math-matrix-table) td,
+  div:has(> table):not(.keep-table-grid) > table:not(.keep-table-grid):not(.math-matrix-table) td {
+    font-size: 0.9375rem !important;
+    line-height: 1.55 !important;
+    padding: 8px 0 !important;
+    width: 100% !important;
+  }
+
+  .table-stack-mobile td:first-child,
+  .course-compare-table td:first-child,
+  .boundaries-table td:first-child,
+  .comp-table td:first-child,
+  .mfs-topic-body table:not(.keep-table-grid):not(.math-matrix-table) td:first-child,
+  div:has(> table):not(.keep-table-grid) > table:not(.keep-table-grid):not(.math-matrix-table) td:first-child {
+    font-size: 1rem !important;
+    font-weight: 700 !important;
+    padding: 0 0 8px 0 !important;
+    color: #0f172a !important;
+  }
+
+  .table-stack-mobile td[data-label]:not(:first-child)::before,
+  .course-compare-table td[data-label]:not(:first-child)::before,
+  .boundaries-table td[data-label]:not(:first-child)::before,
+  .comp-table td[data-label]:not(:first-child)::before,
+  .boundaries-table td[data-label]:first-child::before,
+  .course-compare-table td[data-label]:first-child::before,
+  .mfs-topic-body table:not(.keep-table-grid):not(.math-matrix-table) td[data-label]:not(:first-child)::before,
+  div:has(> table):not(.keep-table-grid) > table:not(.keep-table-grid):not(.math-matrix-table) td[data-label]:not(:first-child)::before {
+    font-size: 0.875rem !important;
+    text-transform: none !important;
+    letter-spacing: 0 !important;
+    font-weight: 700 !important;
+    color: #0369a1 !important;
+    margin-bottom: 3px !important;
+  }
+
+  table.keep-table-grid,
+  table.math-matrix-table {
+    width: 100% !important;
+    table-layout: auto !important;
+    font-size: 0.875rem !important;
+  }
+
+  table.keep-table-grid th,
+  table.keep-table-grid td,
+  table.math-matrix-table th,
+  table.math-matrix-table td {
+    width: auto !important;
+    padding: 8px 6px !important;
+    font-size: 0.875rem !important;
+    line-height: 1.35 !important;
+    white-space: normal !important;
+    word-break: normal !important;
+    overflow-wrap: break-word !important;
+  }
+}

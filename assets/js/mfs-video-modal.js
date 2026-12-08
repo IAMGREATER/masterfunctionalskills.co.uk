@@ -2214,28 +2214,126 @@
       ytId: '7abZ7FcL6n8',
       localVideo: 'assets/video/sonya-e3-english-reading-everyday-texts-walkthrough.mp4',
       poster: 'assets/img/posters/e3-english-reading-everyday-texts-poster.jpg',
-      title: 'E3 English: Reading Signs, Emails & Instructions (Foundation Lesson)',
+      title: "E3 English: Reading Signs, Emails & Instructions (Foundation Lesson)",
       series: 'Entry 3 English Foundation'
     },
-    'e3-english-sentence-basics': {
-      ytId: 'fobT_DEnKvI',
-      localVideo: 'assets/video/emma-e3-english-sentence-basics-walkthrough.mp4',
-      poster: 'assets/img/posters/e3-english-sentence-basics-poster.jpg',
-      title: 'E3 English: Capitals, Full Stops & Joining Words (Foundation Lesson)',
+    'e3-english-main-points': {
+      ytId: '-bXW5vhP240',
+      localVideo: 'assets/video/emma-e3-english-main-points-walkthrough.mp4',
+      poster: 'assets/img/posters/e3-english-main-points-poster.jpg',
+      title: "E3 English: Finding Main Points & Overall Ideas (Foundation Lesson)",
       series: 'Entry 3 English Foundation'
     },
-    'e3-english-everyday-spellings': {
-      ytId: 'rC3eBmHbbyc',
-      localVideo: 'assets/video/subi-e3-english-everyday-spellings-walkthrough.mp4',
-      poster: 'assets/img/posters/e3-english-everyday-spellings-poster.jpg',
-      title: 'E3 English: Everyday Spellings, Plurals & Homophones (Foundation Lesson)',
+    'e3-english-specific-details': {
+      ytId: 'BAwL1buQrhg',
+      localVideo: 'assets/video/subi-e3-english-specific-details-walkthrough.mp4',
+      poster: 'assets/img/posters/e3-english-specific-details-poster.jpg',
+      title: "E3 English: Extracting Specific Details, Dates & Instructions (Foundation Lesson)",
+      series: 'Entry 3 English Foundation'
+    },
+    'e3-english-text-purpose': {
+      ytId: 'aBFVb2bRb3A',
+      localVideo: 'assets/video/sonya-e3-english-text-purpose-walkthrough.mp4',
+      poster: 'assets/img/posters/e3-english-text-purpose-poster.jpg',
+      title: "E3 English: Identifying Purpose of Straightforward Texts (Foundation Lesson)",
+      series: 'Entry 3 English Foundation'
+    },
+    'e3-english-layout-and-dictionary': {
+      ytId: 'X_eeJNHqNnU',
+      localVideo: 'assets/video/emma-e3-english-layout-and-dictionary-walkthrough.mp4',
+      poster: 'assets/img/posters/e3-english-layout-and-dictionary-poster.jpg',
+      title: "E3 English: Alphabetical Order, Dictionaries & Layout Features (Foundation Lesson)",
       series: 'Entry 3 English Foundation'
     },
     'e3-english-writing-emails-and-forms': {
       ytId: 'h60SvDd-fuA',
       localVideo: 'assets/video/emma-e3-english-writing-emails-and-forms-walkthrough.mp4',
       poster: 'assets/img/posters/e3-english-writing-emails-and-forms-poster.jpg',
-      title: 'E3 English: Writing Short Emails, Notes & Forms (Foundation Lesson)',
+      title: "E3 English: Writing Short Emails, Notes & Forms (Foundation Lesson)",
+      series: 'Entry 3 English Foundation'
+    },
+    'e3-english-formal-letters': {
+      ytId: 'f_c7VwdtmVg',
+      localVideo: 'assets/video/subi-e3-english-formal-letters-walkthrough.mp4',
+      poster: 'assets/img/posters/e3-english-formal-letters-poster.jpg',
+      title: "E3 English: Simple Formal Letters & Polite Requests (Foundation Lesson)",
+      series: 'Entry 3 English Foundation'
+    },
+    'e3-english-notices-and-forms': {
+      ytId: '_rHy-gyr0yc',
+      localVideo: 'assets/video/sonya-e3-english-notices-and-forms-walkthrough.mp4',
+      poster: 'assets/img/posters/e3-english-notices-and-forms-poster.jpg',
+      title: "E3 English: Notices, Headings, Bullet Points & Forms (Foundation Lesson)",
+      series: 'Entry 3 English Foundation'
+    },
+    'e3-english-planning-and-sequencing': {
+      ytId: 'siPThAi1SMg',
+      localVideo: 'assets/video/subi-e3-english-planning-and-sequencing-walkthrough.mp4',
+      poster: 'assets/img/posters/e3-english-planning-and-sequencing-poster.jpg',
+      title: "E3 English: 2-Minute Planning & Logical Sequencing (Foundation Lesson)",
+      series: 'Entry 3 English Foundation'
+    },
+    'e3-english-compound-sentences': {
+      ytId: 'Q7CT7JvwYYM',
+      localVideo: 'assets/video/emma-e3-english-compound-sentences-walkthrough.mp4',
+      poster: 'assets/img/posters/e3-english-compound-sentences-poster.jpg',
+      title: "E3 English: Compound Sentences ('And, But, So') & Paragraphs (Foundation Lesson)",
+      series: 'Entry 3 English Foundation'
+    },
+    'e3-english-sentence-basics': {
+      ytId: 'fobT_DEnKvI',
+      localVideo: 'assets/video/emma-e3-english-sentence-basics-walkthrough.mp4',
+      poster: 'assets/img/posters/e3-english-sentence-basics-poster.jpg',
+      title: "E3 English: Capitals, Full Stops & Joining Words (Foundation Lesson)",
+      series: 'Entry 3 English Foundation'
+    },
+    'e3-english-commas-in-lists': {
+      ytId: 'JXy-v6OpIeI',
+      localVideo: 'assets/video/sonya-e3-english-commas-in-lists-walkthrough.mp4',
+      poster: 'assets/img/posters/e3-english-commas-in-lists-poster.jpg',
+      title: "E3 English: Using Commas in Lists Accurately (Foundation Lesson)",
+      series: 'Entry 3 English Foundation'
+    },
+    'e3-english-grammar-and-tenses': {
+      ytId: 'AI1YWPe366c',
+      localVideo: 'assets/video/subi-e3-english-grammar-and-tenses-walkthrough.mp4',
+      poster: 'assets/img/posters/e3-english-grammar-and-tenses-poster.jpg',
+      title: "E3 English: Subject-Verb Agreement, Past/Present Tense & 'A/An' (Foundation Lesson)",
+      series: 'Entry 3 English Foundation'
+    },
+    'e3-english-everyday-spellings': {
+      ytId: 'rC3eBmHbbyc',
+      localVideo: 'assets/video/subi-e3-english-everyday-spellings-walkthrough.mp4',
+      poster: 'assets/img/posters/e3-english-everyday-spellings-poster.jpg',
+      title: "E3 English: Everyday Spellings, Plurals & Homophones (Foundation Lesson)",
+      series: 'Entry 3 English Foundation'
+    },
+    'e3-english-listening-for-details': {
+      ytId: 'rg9K8g8X20Q',
+      localVideo: 'assets/video/sonya-e3-english-listening-for-details-walkthrough.mp4',
+      poster: 'assets/img/posters/e3-english-listening-for-details-poster.jpg',
+      title: "E3 English: Listening for Key Details in Explanations (Foundation Lesson)",
+      series: 'Entry 3 English Foundation'
+    },
+    'e3-english-asking-questions': {
+      ytId: 'L-Dn60RvNiM',
+      localVideo: 'assets/video/emma-e3-english-asking-questions-walkthrough.mp4',
+      poster: 'assets/img/posters/e3-english-asking-questions-poster.jpg',
+      title: "E3 English: Asking Clear Questions & Making Polite Requests (Foundation Lesson)",
+      series: 'Entry 3 English Foundation'
+    },
+    'e3-english-expressing-opinions': {
+      ytId: 'fcNfd7hllqI',
+      localVideo: 'assets/video/subi-e3-english-expressing-opinions-walkthrough.mp4',
+      poster: 'assets/img/posters/e3-english-expressing-opinions-poster.jpg',
+      title: "E3 English: Expressing Opinions & Answering Questions (Foundation Lesson)",
+      series: 'Entry 3 English Foundation'
+    },
+    'e3-english-group-discussions': {
+      ytId: 'HpWd1lmOvQc',
+      localVideo: 'assets/video/sonya-e3-english-group-discussions-walkthrough.mp4',
+      poster: 'assets/img/posters/e3-english-group-discussions-poster.jpg',
+      title: "E3 English: Group Discussions & Polite Turn-Taking (Foundation Lesson)",
       series: 'Entry 3 English Foundation'
     }
     // === E3_MODAL_END ===

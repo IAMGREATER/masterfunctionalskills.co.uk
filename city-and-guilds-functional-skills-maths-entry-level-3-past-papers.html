@@ -276,7 +276,7 @@
             <span class="paper-group-count">3 Papers</span>
           </div>
           <div class="paper-group-list">
-            <div class="past-paper-row" data-search-term="city guilds 4748 maths entry level 3 e3 community events sample non-calc calc">
+            <div class="past-paper-row" data-search-term="city guilds 4748 maths entry level 3 e3 community events sample non-calc calc model solution">
               <div class="past-paper-meta">
                 <h4 class="past-paper-title">City &amp; Guilds Functional Skills Maths Entry Level 3 (Sample: Community Events)</h4>
               </div>
@@ -284,7 +284,7 @@
                 <a href="assets/downloads/past-papers/city-and-guilds/papers/e3/City-and-Guilds-Maths-E3-Community-Events-QP.pdf" target="_blank" rel="noopener" class="btn-paper btn-paper-qp"><i class="fa-regular fa-file-pdf"></i> Question Paper</a><a href="assets/downloads/past-papers/city-and-guilds/e3/City-and-Guilds-Maths-E3-Community-Events-Model-Solutions.pdf?v=1" target="_blank" rel="noopener" class="btn-paper btn-paper-model"><i class="fa-solid fa-lightbulb"></i> Model Solution</a>
               </div>
             </div>
-            <div class="past-paper-row" data-search-term="city guilds 4748 maths entry level 3 e3 furniture shop sample non-calc calc">
+            <div class="past-paper-row" data-search-term="city guilds 4748 maths entry level 3 e3 furniture shop sample non-calc calc model solution">
               <div class="past-paper-meta">
                 <h4 class="past-paper-title">City &amp; Guilds Functional Skills Maths Entry Level 3 (Sample: Furniture Shop)</h4>
               </div>
@@ -292,7 +292,7 @@
                 <a href="assets/downloads/past-papers/city-and-guilds/papers/e3/City-and-Guilds-Maths-E3-Furniture-Shop-QP.pdf" target="_blank" rel="noopener" class="btn-paper btn-paper-qp"><i class="fa-regular fa-file-pdf"></i> Question Paper</a><a href="assets/downloads/past-papers/city-and-guilds/e3/City-and-Guilds-Maths-E3-Furniture-Shop-Model-Solutions.pdf?v=1" target="_blank" rel="noopener" class="btn-paper btn-paper-model"><i class="fa-solid fa-lightbulb"></i> Model Solution</a>
               </div>
             </div>
-            <div class="past-paper-row" data-search-term="city guilds 4748 maths entry level 3 e3 on the farm sample non-calc calc">
+            <div class="past-paper-row" data-search-term="city guilds 4748 maths entry level 3 e3 on the farm sample non-calc calc model solution">
               <div class="past-paper-meta">
                 <h4 class="past-paper-title">City &amp; Guilds Functional Skills Maths Entry Level 3 (Sample: On the Farm)</h4>
               </div>
@@ -454,6 +454,38 @@
 
       let currentChipFilter = "";
 
+      function rowSearchText(row) {
+        return ((row.getAttribute("data-search-term") || "") + " " + (row.textContent || "")).toLowerCase();
+      }
+
+      function rowMatchesChip(row, filt) {
+        if (!filt) return true;
+        const text = rowSearchText(row);
+        if (filt === "video|walkthrough") {
+          return Boolean(row.querySelector(".btn-paper-video, a[href*='video-solution']")) || /video|walkthrough/i.test(text);
+        }
+        if (filt === "calc|section b") {
+          return /calc|section b/i.test(text.replace(/\bnon[-\s]?calc(?:ulator)?\b/g, " "));
+        }
+        return new RegExp(filt, "i").test(text);
+      }
+
+      // Auto-hide irrelevant filter chips (e.g. Calculator/Non-Calculator on English, Reading/Writing on Maths, empty Video chips)
+      chips.forEach(function(chip) {
+        const filt = chip.getAttribute("data-filter") || "";
+        if (!filt) return;
+        let matchesAny = false;
+        for (let i = 0; i < rows.length; i++) {
+          if (rowMatchesChip(rows[i], filt)) {
+            matchesAny = true;
+            break;
+          }
+        }
+        if (!matchesAny) {
+          chip.style.display = "none";
+        }
+      });
+
       sections.forEach(function(sec, idx) {
         const header = sec.querySelector(".paper-group-header");
         if (!header) return;
@@ -511,12 +543,11 @@
         }
 
         let visibleCount = 0;
-        const chipRegex = currentChipFilter ? new RegExp(currentChipFilter, "i") : null;
 
         rows.forEach(function(row) {
-          const searchData = (row.getAttribute("data-search-term") || row.textContent).toLowerCase();
+          const searchData = rowSearchText(row);
           const matchesQuery = !query || searchData.includes(query);
-          const matchesChip = !chipRegex || chipRegex.test(searchData);
+          const matchesChip = rowMatchesChip(row, currentChipFilter);
 
           if (matchesQuery && matchesChip) {
             row.style.display = "flex";

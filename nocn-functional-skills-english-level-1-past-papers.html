@@ -299,7 +299,7 @@
           </div>
           <div class="paper-group-list">
             
-            <div class="past-paper-row" data-search-term="nocn functional skills english level 1 reading sample paper 1 nocn functional skills english level 1 nocn english level 1 online test xams mock exam interactive onscreen">
+            <div class="past-paper-row" data-search-term="nocn functional skills english level 1 reading sample paper 1 nocn functional skills english level 1 nocn english level 1 online test xams mock exam interactive onscreen video walkthrough model solution">
               <div class="past-paper-meta">
                 <h4 class="past-paper-title">NOCN Functional Skills English Level 1 Reading Sample Paper 1</h4>
               </div>
@@ -308,7 +308,7 @@
               </div>
             </div>
             
-            <div class="past-paper-row" data-search-term="nocn functional skills english level 1 writing sample paper 1 nocn functional skills english level 1 nocn english level 1 online test xams mock exam interactive onscreen">
+            <div class="past-paper-row" data-search-term="nocn functional skills english level 1 writing sample paper 1 nocn functional skills english level 1 nocn english level 1 online test xams mock exam interactive onscreen video walkthrough model solution">
               <div class="past-paper-meta">
                 <h4 class="past-paper-title">NOCN Functional Skills English Level 1 Writing Sample Paper 1</h4>
               </div>
@@ -473,6 +473,38 @@
 
       let currentChipFilter = "";
 
+      function rowSearchText(row) {
+        return ((row.getAttribute("data-search-term") || "") + " " + (row.textContent || "")).toLowerCase();
+      }
+
+      function rowMatchesChip(row, filt) {
+        if (!filt) return true;
+        const text = rowSearchText(row);
+        if (filt === "video|walkthrough") {
+          return Boolean(row.querySelector(".btn-paper-video, a[href*='video-solution']")) || /video|walkthrough/i.test(text);
+        }
+        if (filt === "calc|section b") {
+          return /calc|section b/i.test(text.replace(/\bnon[-\s]?calc(?:ulator)?\b/g, " "));
+        }
+        return new RegExp(filt, "i").test(text);
+      }
+
+      // Auto-hide irrelevant filter chips (e.g. Calculator/Non-Calculator on English, Reading/Writing on Maths, empty Video chips)
+      chips.forEach(function(chip) {
+        const filt = chip.getAttribute("data-filter") || "";
+        if (!filt) return;
+        let matchesAny = false;
+        for (let i = 0; i < rows.length; i++) {
+          if (rowMatchesChip(rows[i], filt)) {
+            matchesAny = true;
+            break;
+          }
+        }
+        if (!matchesAny) {
+          chip.style.display = "none";
+        }
+      });
+
       sections.forEach(function(sec, idx) {
         const header = sec.querySelector(".paper-group-header");
         if (!header) return;
@@ -530,12 +562,11 @@
         }
 
         let visibleCount = 0;
-        const chipRegex = currentChipFilter ? new RegExp(currentChipFilter, "i") : null;
 
         rows.forEach(function(row) {
-          const searchData = (row.getAttribute("data-search-term") || row.textContent).toLowerCase();
+          const searchData = rowSearchText(row);
           const matchesQuery = !query || searchData.includes(query);
-          const matchesChip = !chipRegex || chipRegex.test(searchData);
+          const matchesChip = rowMatchesChip(row, currentChipFilter);
 
           if (matchesQuery && matchesChip) {
             row.style.display = "flex";

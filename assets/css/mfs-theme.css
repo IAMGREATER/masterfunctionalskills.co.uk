@@ -2658,7 +2658,7 @@ main .callout-primary {
   transform: translateY(-1px);
 }
 .past-paper-meta {
-  flex: 1 1 auto;
+  flex: 1 1 250px;
   min-width: 200px;
 }
 .past-paper-tags {
@@ -2777,10 +2777,12 @@ main .callout-primary {
 .past-paper-actions {
   display: flex;
   align-items: center;
-  gap: 8px;
+  gap: 7px;
   flex-wrap: wrap;
   justify-content: flex-end;
-  flex-shrink: 0;
+  flex: 0 1 auto;
+  min-width: 0;
+  max-width: 100%;
 }
 .btn-paper {
   display: inline-flex;
@@ -2788,7 +2790,7 @@ main .callout-primary {
   gap: 6px;
   font-size: 0.875rem;
   font-weight: 700;
-  padding: 7px 12px;
+  padding: 6px 11px;
   border-radius: 8px;
   text-decoration: none;
   transition: all 0.15s ease;
@@ -2944,7 +2946,9 @@ main .callout-primary {
     min-width: 0;
   }
   .past-paper-actions {
+    flex: 0 0 auto;
     width: 100%;
+    max-width: 100%;
     justify-content: flex-start;
     flex-wrap: wrap;
     gap: 8px;
